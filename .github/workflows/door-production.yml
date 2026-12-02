@@ -14,12 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      RELEASE_SHA: 4d1a6df3e76649bcc30252cfe49e1b6d040d41bf
+      RELEASE_SHA: ba6644499e8725802d0bd1df9a698bf090cb3ccc
     steps:
-      - name: Checkout approved V3.2 source
+      - name: Checkout approved V3.3 source
         uses: actions/checkout@v4
         with:
-          ref: 4d1a6df3e76649bcc30252cfe49e1b6d040d41bf
+          ref: ba6644499e8725802d0bd1df9a698bf090cb3ccc
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -35,7 +35,7 @@ jobs:
       - name: Preserve release for inspection
         uses: actions/upload-artifact@v4
         with:
-          name: door-v3.2-release
+          name: door-v3.3-release
           path: |
             ${{ runner.temp }}/door-release
             ${{ runner.temp }}/door-release-manifest.json
