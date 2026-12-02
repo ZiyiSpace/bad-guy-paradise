@@ -186,6 +186,39 @@
     ctx.fillRect(0, 440, W, 60);
   }
 
+  // Clock seeds: identical visual grammar for bait, lethal dots and stepping dots.
+  // Every mark stays inside the original radius; no bobbing, no trap-dependent cues.
+  // BEGIN CLOCK SEED
+  function drawClockSeed(ctx, x, y, radius, t) {
+    if (!Number.isFinite(radius) || radius <= 0) return;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(radius / 6, radius / 6);
+    // An opaque navy-brown silhouette reads against both warm clouds and dark walls.
+    ctx.beginPath(); ctx.arc(0, 0, 6, 0, Math.PI * 2);
+    ctx.fillStyle = '#392b31'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, 5.12, 0, Math.PI * 2);
+    ctx.fillStyle = '#ffcc70'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, 3.85, 0, Math.PI * 2);
+    ctx.fillStyle = '#b86d2f'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, 3.12, 0, Math.PI * 2);
+    ctx.fillStyle = '#f6bc59'; ctx.fill();
+    // The small stamped diamond belongs to every seed, not just safe ones.
+    ctx.beginPath(); ctx.moveTo(0, -2.25); ctx.lineTo(1.65, 0);
+    ctx.lineTo(0, 2.25); ctx.lineTo(-1.65, 0); ctx.closePath();
+    ctx.fillStyle = '#995324'; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(0, -1.15); ctx.lineTo(.8, 0);
+    ctx.lineTo(0, 1.15); ctx.lineTo(-.8, 0); ctx.closePath();
+    ctx.fillStyle = '#fff1b7'; ctx.fill();
+    // In-place material shimmer; common timing, no change to the collision silhouette.
+    ctx.beginPath(); ctx.arc(0, 0, 4.55, Math.PI * 1.06, Math.PI * 1.58);
+    ctx.lineWidth = .8; ctx.lineCap = 'round';
+    ctx.strokeStyle = '#fff4cc'; ctx.globalAlpha *= .83 + .17 * Math.sin((Number.isFinite(t) ? t : 0) * 2.7);
+    ctx.stroke();
+    ctx.restore();
+  }
+  // END CLOCK SEED
+
   function drawPlatform(ctx, p, t) {
     if (!p.alive || p.concealed || p.alpha <= 0.02) return;
     var x = p.x;
@@ -881,17 +914,18 @@
         if (pickup.kind !== 'dot' || pickup.used || pickup.hidden) continue;
         var pickupPixels = rt.level.referencePickupPixels &&
           rt.level.referencePickupPixels[pickup.kind];
-        ctx.beginPath();
         if (pickupPixels) {
+          // Preserve bespoke silhouettes where the original data explicitly supplies one.
+          ctx.beginPath();
           for (var pickupPixel of pickupPixels)
             ctx.rect(pickup.x + pickup.w / 2 + pickupPixel[0],
               pickup.y + pickup.h / 2 + pickupPixel[1],
               pickupPixel[2], pickupPixel[3]);
+          ctx.fillStyle = ART.colors.gold; ctx.fill();
         } else {
-          ctx.arc(pickup.x + pickup.w / 2, pickup.y + pickup.h / 2,
-            pickup.drawRadius, 0, Math.PI * 2);
+          drawClockSeed(ctx, pickup.x + pickup.w / 2, pickup.y + pickup.h / 2,
+            pickup.drawRadius, t);
         }
-        ctx.fillStyle = ART.colors.gold; ctx.fill();
         ctx.fillStyle = referenceColors.solid;
       }
       ctx.fillStyle = ART.colors.danger;
@@ -1274,9 +1308,7 @@
       }
       for (var dotPlatform of rt.platforms) {
         if (dotPlatform.kind !== 'dot' || !dotPlatform.alive || !dotPlatform.solid) continue;
-        ctx.beginPath();
-        ctx.arc(dotPlatform.x + dotPlatform.w / 2, dotPlatform.y + 10, 6, 0, Math.PI * 2);
-        ctx.fill();
+        drawClockSeed(ctx, dotPlatform.x + dotPlatform.w / 2, dotPlatform.y + 10, 6, t);
       }
       // 原作第八门的传送标记是同色的嵌套方框。
       if (rt.level.mainlineEnding) {
