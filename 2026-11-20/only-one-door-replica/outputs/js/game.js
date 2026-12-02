@@ -8,6 +8,7 @@
   sceneCanvas.width = 960; sceneCanvas.height = 540;
   var ctx = sceneCanvas.getContext('2d');
   var overview = false;
+  var cameraLeft = null;
   var STEP = 1 / 120;
   var LEVELS = window.LEVELS || [];
   var CORE = window.OODCore;
@@ -65,7 +66,7 @@
   };
   var heldKeys = new Set();
   var touchPointers = new Map();
-  var pendingTouchRetry = false;
+  var pendingRetry = false;
 
   var playedProfiles = new Set();
   var screenState = 'home';
@@ -78,6 +79,7 @@
     catch (e) { return evidence; }
   }
   function markPlayed() {
+    if (playedProfiles.has(playerStore.active().id)) return;
     playedProfiles.add(playerStore.active().id);
     try { var key = 'ood-played-' + playerStore.active().id; if (storage.getItem(key) !== '1') storage.setItem(key, '1'); } catch (e) {}
   }
@@ -100,13 +102,25 @@
     state.acc = 0;
     screenState = next;
     document.body.dataset.screen = next;
+    $('app').inert = true;
+    if (next === 'home') {
+      if (challenge) challenge.cancel();
+      challenge = null;
+      state.rt = null;
+      state.ending = false;
+      state.postFinale = false;
+      state.index = clamp(save.current, 0, LEVELS.length - 1);
+      updateHUD();
+    }
     $('v2-shell').hidden = false;
+    $('v2-shell').scrollTop = 0;
     $('mobile-menu').classList.add('hidden');
     $('menu').classList.add('hidden');
     $('ending').classList.add('hidden');
     var content = $('v2-content');
     content.replaceChildren();
     $('v2-back').hidden = next === 'home';
+    $('v2-settings').hidden = next === 'settings';
     $('v2-back').textContent = next === 'settings' ? '返回' : next === 'levels' ? '返回章节' : '返回首页';
     var title = document.createElement('h1');
     title.textContent = {home:'坏蛋乐园', chapters:'云海之上的旅程', levels:'选择一道门', pause:'歇一会儿', settings:'按你的习惯', victory:'又过一道门'}[next];
@@ -116,16 +130,24 @@
       sub.className = 'v2-subtitle';
       sub.textContent = '奇诡机械童话';
       content.appendChild(sub);
+      var kicker = document.createElement('p'); kicker.className = 'v2-kicker'; kicker.textContent = 'CLOCKWORK MISCHIEF';
+      content.insertBefore(kicker, title);
+      var tagline = document.createElement('p'); tagline.className = 'v2-tagline';
+      tagline.textContent = '看起来很安全。真的？'; content.appendChild(tagline);
       var controls = document.createElement('p');
       controls.className = 'v2-controls';
       controls.textContent = window.OODMobile.isTouch() ? '左手移动 · 右手跳跃' : '← → / A D 移动 · 空格跳跃 · Esc 暂停';
-      content.appendChild(controls);
-      content.appendChild(action(played() ? '继续游戏 · ' + LEVELS[clamp(save.current, 0, save.unlocked)].id : '开始游戏', function () {
-        enterGame(played() ? clamp(save.current, 0, Math.min(save.unlocked, LEVELS.length - 1)) : 0);
-      }, true));
-      content.appendChild(action('探索章节', function () { showScreen('chapters'); }));
-      content.appendChild(action('排行榜', function () { openFeature('ranking-dialog'); }));
+      var returning = played(), resumeIndex = clamp(save.current, 0, Math.min(save.unlocked, LEVELS.length - 1));
+      var play = action(returning ? '继续游戏' : '开始游戏', function () { enterGame(returning ? resumeIndex : 0); }, true);
+      play.classList.add('v2-start'); content.appendChild(play);
+      var detail = document.createElement('p'); detail.className = 'v2-play-detail';
+      detail.textContent = returning ? '上次关卡 ' + LEVELS[resumeIndex].id + '  ·  已通关 ' + completedCount() + '/' + LEVELS.length : '从第一道门开始你的冒险';
+      content.appendChild(detail);
+      var secondary = document.createElement('div'); secondary.className = 'v2-secondary';
+      secondary.append(action('探索章节', function () { showScreen('chapters'); }), action('排行榜', function () { openFeature('ranking-dialog'); }));
+      content.append(secondary, controls);
     } else if (next === 'chapters') {
+      var chapterGrid = document.createElement('div'); chapterGrid.className = 'v2-chapter-grid'; content.appendChild(chapterGrid);
       [1,2,3].forEach(function (chapter) {
         var rows = LEVELS.filter(function (lv) { return chapterNo(lv) === chapter; });
         var first = LEVELS.indexOf(rows[0]);
@@ -137,29 +159,49 @@
         card.disabled = first > save.unlocked;
         var name = document.createElement('strong'); name.textContent = ['云海钟楼','倒转工坊','奇诡深处'][chapter-1];
         var progress = document.createElement('span'); progress.textContent = card.disabled ? '尚未解锁' : count + ' / ' + rows.length + ' 关';
-        card.replaceChildren(name, progress);
-        content.appendChild(card);
+        var chapterIndex = document.createElement('span'); chapterIndex.className = 'v2-chapter-index'; chapterIndex.textContent = '第' + CH_CN[chapter] + '章';
+        var bar = document.createElement('span'); bar.className = 'v2-progress-track'; bar.setAttribute('aria-hidden','true');
+        var fill = document.createElement('span'); fill.style.width = (100 * count / Math.max(1, rows.length)) + '%'; bar.appendChild(fill);
+        card.replaceChildren(chapterIndex, name, progress, bar);
+        chapterGrid.appendChild(card);
       });
     } else if (next === 'levels') {
+      var chapterRows = LEVELS.filter(function (lv) { return chapterNo(lv) === selectedChapter; });
+      title.textContent = ['云海钟楼','倒转工坊','奇诡深处'][selectedChapter - 1];
+      var chapterDetail = document.createElement('p'); chapterDetail.className = 'v2-section-detail';
+      chapterDetail.textContent = '第' + CH_CN[selectedChapter] + '章 · 已通关 ' + chapterRows.filter(function(lv){ return save.completed[lv.id]; }).length + ' / ' + chapterRows.length;
+      content.appendChild(chapterDetail);
+      var doorGrid = document.createElement('div'); doorGrid.className = 'v2-door-grid'; content.appendChild(doorGrid);
       var doors = new Map();
       LEVELS.forEach(function (lv, index) {
         if (chapterNo(lv) !== selectedChapter) return;
         if (!doors.has(lv.doorNo)) {
           var group = document.createElement('div'); group.className = 'v2-door';
           var heading = document.createElement('h2'); heading.textContent = '第 ' + lv.doorNo + ' 道门';
-          group.appendChild(heading); doors.set(lv.doorNo, group); content.appendChild(group);
+          var stages = document.createElement('div'); stages.className = 'v2-stages';
+          group.append(heading, stages); doors.set(lv.doorNo, stages); doorGrid.appendChild(group);
         }
         var b = action((save.completed[lv.id] ? '✓ ' : '') + lv.stage, function () { enterGame(index); });
         b.disabled = index > save.unlocked;
+        b.classList.toggle('is-completed', !!save.completed[lv.id]);
+        b.classList.toggle('is-current', index === save.current && !b.disabled);
+        if (index === save.current && !b.disabled) b.setAttribute('aria-current', 'true');
         b.setAttribute('aria-label', '关卡 ' + lv.id);
         doors.get(lv.doorNo).appendChild(b);
       });
     } else if (next === 'pause') {
+      var pauseDetail = document.createElement('p'); pauseDetail.className = 'v2-section-detail';
+      pauseDetail.textContent = '关卡 ' + currentLevel().id + ' · 死亡 ' + (save.deaths[currentLevel().id] || 0) + ' 次';
+      content.appendChild(pauseDetail);
       content.appendChild(action('继续游戏', resumeGame, true));
       content.appendChild(action('重新挑战', function () { resumeGame(); restartLevel(true); }));
       content.appendChild(action('选择章节', function () { showScreen('chapters'); }));
       var note = document.createElement('p'); note.textContent = '本次挑战计时继续'; content.appendChild(note);
     } else if (next === 'victory') {
+      var result = challenge && challenge.snapshot();
+      var victoryDetail = document.createElement('p'); victoryDetail.className = 'v2-section-detail';
+      victoryDetail.textContent = currentLevel().id + ' 已通关' + (result && result.finished ? ' · ' + result.deaths + ' 次失败 · ' + formatTime(result.timeMs) : '');
+      content.appendChild(victoryDetail);
       content.appendChild(action('下一关', function () { enterGame(Math.min(state.index + 1, LEVELS.length - 1)); }, true));
       content.appendChild(action('再挑战一次', function () { enterGame(state.index); }));
       content.appendChild(action('选择章节', function () { showScreen('chapters'); }));
@@ -180,6 +222,7 @@
     resetInput();
     screenState = 'playing';
     document.body.dataset.screen = 'playing';
+    $('app').inert = false;
     $('v2-shell').hidden = true;
     state.paused = false; state.last = 0; state.acc = 0;
     canvas.focus({preventScroll:true});
@@ -198,7 +241,13 @@
     else { if (challenge) challenge.cancel(); showScreen('home'); }
   };
   $('btn-rotate-home').onclick = function () { if (challenge) challenge.cancel(); showScreen('home'); };
-  $('btn-camera').onclick = function () { overview = !overview; $('btn-camera').textContent = overview ? '近景' : '全景'; };
+  $('btn-camera').onclick = function () {
+    if (!closeCameraEligible(state.rt)) return;
+    overview = !overview; cameraLeft = null;
+    $('btn-camera').textContent = overview ? '近景' : '全景';
+    $('btn-camera').setAttribute('aria-pressed', String(overview));
+    canvas.focus({preventScroll:true});
+  };
   $('v2-settings').onclick = function () { shellReturn = screenState; showScreen('settings'); };
 
   /* ── 音效（WebAudio 合成，无外部资源） ── */
@@ -422,7 +471,7 @@
   function resetInput() {
     heldKeys.clear();
     touchPointers.clear();
-    pendingTouchRetry = false;
+    pendingRetry = false;
     state.input.left = false;
     state.input.right = false;
     state.input.jump = false;
@@ -436,7 +485,9 @@
     if (!LEVELS.length) return;
     screenState = 'playing';
     document.body.dataset.screen = 'playing';
+    $('app').inert = false;
     $('v2-shell').hidden = true;
+    cameraLeft = null;
     if (!keepChallenge) {
       if (challenge) challenge.cancel();
       challenge = window.OODPlayerStore.createChallenge({ levelId: LEVELS[clamp(i, 0, LEVELS.length - 1)].id });
@@ -455,7 +506,9 @@
     $('menu').classList.add('hidden');
     $('ending').classList.add('hidden');
     updateHUD();
-    showCaption();
+    if (!keepChallenge) showCaption();
+    else { clearTimeout(state.captionTimer); $('caption').classList.remove('show'); }
+    canvas.focus({preventScroll:true});
   }
 
   function restartLevel(manual) {
@@ -471,6 +524,17 @@
       challenge.failure();
     }
     startLevel(state.index, state.rt && state.rt.status !== 'won');
+  }
+
+  // Re-arm contacts already held at the moment the retry is accepted.
+  // A tap released during the death animation still requests one restart,
+  // but must not inject a phantom jump or direction into the new attempt.
+  function restartFromHeldInput() {
+    var keys = Array.from(heldKeys), pointers = Array.from(touchPointers.entries());
+    restartLevel();
+    keys.forEach(function(code) { heldKeys.add(code); });
+    pointers.forEach(function(entry) { touchPointers.set(entry[0], entry[1]); });
+    syncInput();
   }
 
   function markCompleted() {
@@ -530,7 +594,8 @@
 
     if (rt.status === 'dead') {
       countResult(rt);
-      if ((pendingTouchRetry && rt.statusT >= 0.6) || (!rt.level.retryOnInput && rt.statusT >= 0.72)) restartLevel();
+      if (pendingRetry && rt.statusT >= 0.6) restartFromHeldInput();
+      else if (!rt.level.retryOnInput && rt.statusT >= 0.72) restartLevel();
     } else if (rt.status === 'won') {
       countResult(rt);
       if (state.ending) return;
@@ -561,6 +626,34 @@
     }
   }
 
+  function closeCameraEligible(rt) {
+    return !!(rt && !state.postFinale && /^1-1-[1-5]$/.test(rt.level.id));
+  }
+
+  // Pure view fit: world units never change; the destination always uses one
+  // uniform scale. Only the five explicitly reviewed opening layouts can crop.
+  // BEGIN VIEW FIT
+  function fitView(width, height, ratio, touchSize, close, playerX, previousLeft) {
+    var playHeight = close ? Math.max(1, height - Math.min(height * .27, (touchSize + 26) * ratio)) : height;
+    var viewHeight = close ? Math.max(230, Math.min(290, playHeight / ratio * 29 / 32)) : 540;
+    var viewWidth = close ? Math.max(420, Math.min(960, viewHeight * width / playHeight)) : 960;
+    var top = close ? 360 - viewHeight * .80 : 0;
+    var left = 0;
+    if (close) {
+      var maxLeft = 960 - viewWidth;
+      left = previousLeft == null ? playerX - viewWidth * .33 : previousLeft;
+      left = Math.max(0, Math.min(maxLeft, left));
+      if (playerX < left + viewWidth * .30) left = playerX - viewWidth * .30;
+      else if (playerX > left + viewWidth * .68) left = playerX - viewWidth * .68;
+      left = Math.max(0, Math.min(maxLeft, left));
+    }
+    var scale = Math.min(width / viewWidth, playHeight / viewHeight);
+    return { left:left, top:top, viewWidth:viewWidth, viewHeight:viewHeight,
+      x:(width - viewWidth * scale) / 2, y:(playHeight - viewHeight * scale) / 2,
+      drawWidth:viewWidth * scale, drawHeight:viewHeight * scale, playHeight:playHeight, scale:scale };
+  }
+  // END VIEW FIT
+
   function draw() {
     var rt = state.rt;
     if (!rt) return;
@@ -574,19 +667,21 @@
     var width = Math.max(1, Math.round(bounds.width * ratio));
     var height = Math.max(1, Math.round(bounds.height * ratio));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
-    var closeCamera = window.OODMobile.isTouch() && /^1-1-[1-5]$/.test(rt.level.id) && !overview;
-    var viewWidth = closeCamera ? 768 : 960;
-    var viewHeight = closeCamera ? 270 : 540;
-    var left = closeCamera ? clamp(rt.player.x - viewWidth * .3, 0, 960 - viewWidth) : 0;
-    var top = closeCamera ? 140 : 0;
-    var playHeight = closeCamera ? Math.max(1, height - 88 * ratio) : height;
-    var scale = Math.min(width / viewWidth, playHeight / viewHeight);
-    displayContext.fillStyle = '#182238';
+    var mobile = window.OODMobile.isTouch();
+    var eligible = mobile && closeCameraEligible(rt);
+    var cameraButton = $('btn-camera');
+    cameraButton.classList.toggle('hidden', !eligible);
+    var closeCamera = eligible && !overview;
+    var touchSize = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
+    var view = fitView(width, height, ratio, touchSize, closeCamera, rt.player.x + rt.player.w / 2, cameraLeft);
+    cameraLeft = closeCamera ? view.left : null;
+    var matte = displayContext.createLinearGradient(0, 0, 0, height);
+    matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
+    displayContext.fillStyle = matte;
     displayContext.fillRect(0, 0, width, height);
-    displayContext.imageSmoothingEnabled = false;
-    displayContext.drawImage(sceneCanvas, left, top, viewWidth, viewHeight,
-      (width - viewWidth * scale) / 2, (playHeight - viewHeight * scale) / 2,
-      viewWidth * scale, viewHeight * scale);
+    displayContext.imageSmoothingEnabled = view.scale < 1;
+    displayContext.drawImage(sceneCanvas, view.left, view.top, view.viewWidth, view.viewHeight,
+      view.x, view.y, view.drawWidth, view.drawHeight);
     var badge = $('invert-badge');
     if (badge.classList.contains('show') !== !!rt.invert) {
       badge.classList.toggle('show', !!rt.invert);
@@ -603,9 +698,10 @@
       state.acc += dt;
       var guard = 0;
       while (state.acc >= STEP && guard < 10) {
-        tick(STEP);
         state.acc -= STEP;
+        tick(STEP);
         guard++;
+        if (state.paused) { state.acc = 0; break; }
       }
       if (guard >= 10) state.acc = 0;
     }
@@ -698,7 +794,7 @@
     featureDialog.classList.add('hidden');
     featureDialog = null;
     rankingSequence++;
-    state.paused = featureWasPaused || state.ending;
+    state.paused = screenState !== 'playing' || featureWasPaused || state.ending;
     state.last = 0;
     state.acc = 0;
     resetInput();
@@ -712,7 +808,6 @@
   function resumeProfile() {
     save = playerStore.progress();
     var wasOpen = !!featureDialog;
-    startLevel(save.current);
     audio.setMuted(save.muted);
     showScreen('home');
     if (wasOpen) {
@@ -847,20 +942,17 @@
       var key = inputKey(code);
       if (key) state.input[key] = true;
     });
-    touchPointers.forEach(function (key) { state.input[key] = true; });
+    touchPointers.forEach(function (key) { if (key) state.input[key] = true; });
     document.querySelectorAll('.touch-btn').forEach(function (btn) {
       var pressed = false;
       touchPointers.forEach(function (key) { if (key === btn.dataset.key) pressed = true; });
       btn.classList.toggle('active', pressed);
     });
   }
-  function retryFromInput(e) {
-    if (!state.rt || !state.rt.level.retryOnInput ||
-        state.rt.status !== 'dead' || state.rt.statusT < 0.6) return false;
-    e.preventDefault();
-    audio.unlock();
-    restartLevel();
-    return true;
+  function queueRetry() {
+    if (!state.rt || !state.rt.level.retryOnInput || state.rt.status !== 'dead') return;
+    pendingRetry = true;
+    if (state.rt.statusT >= 0.6) restartFromHeldInput();
   }
   function keyDown(e) {
     var code = e.code;
@@ -884,14 +976,8 @@
     }
     if (code === 'Escape') {
       e.preventDefault();
+      if (endingOpen || state.ending) { showScreen('chapters'); return; }
       showScreen('pause');
-      return;
-      if (endingOpen) {
-        $('ending').classList.add('hidden');
-        openMenu();
-        return;
-      }
-      if (menuOpen) closeMenu(); else openMenu();
       return;
     }
     if (code === 'KeyM') {
@@ -906,14 +992,20 @@
       }
       return;
     }
-    if (menuOpen || endingOpen || state.paused) return;
-    if (retryFromInput(e)) return;
+    if (menuOpen || endingOpen || state.paused || !state.rt) return;
     if (inputKey(code)) {
+      e.preventDefault();
+      audio.unlock();
+      if (state.rt.status === 'dead') {
+        if (!state.rt.level.retryOnInput) return;
+        var fresh = !e.repeat && !heldKeys.has(code);
+        heldKeys.add(code); syncInput();
+        if (fresh) queueRetry();
+        return;
+      }
       if (!state.postFinale && state.rt.status === 'playing') { challenge.start(); markPlayed(); }
       heldKeys.add(code);
       syncInput();
-      e.preventDefault();
-      audio.unlock();
     }
   }
   function keyUp(e) {
@@ -926,11 +1018,8 @@
       var key = btn.getAttribute('data-key');
       function down(e, touchId) {
         e.preventDefault();
-        if (state.paused || state.ending || retryFromInput(e)) return;
-        if (state.rt && state.rt.status === 'dead') {
-          if (key === 'jump' && state.rt.level.retryOnInput) pendingTouchRetry = true;
-          return;
-        }
+        if (state.paused || state.ending || !state.rt) return;
+        if (state.rt.status === 'dead' && !state.rt.level.retryOnInput) return;
         audio.unlock();
         if (!state.postFinale && state.rt.status === 'playing') { challenge.start(); markPlayed(); }
         touchPointers.set(touchId === undefined ? e.pointerId : touchId, key);
@@ -938,6 +1027,7 @@
         if (btn.setPointerCapture && e.pointerId !== undefined) {
           try { btn.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
         }
+        if (state.rt.status === 'dead') queueRetry();
       }
       function up(e, touchId) {
         if (e) e.preventDefault();
@@ -948,8 +1038,9 @@
         if (key === 'jump' || !touchPointers.has(id)) return;
         var target = document.elementFromPoint(x, y);
         var direction = target && target.closest('.touch-pad [data-key]');
-        if (direction && touchPointers.get(id) !== direction.dataset.key) {
-          touchPointers.set(id, direction.dataset.key);
+        var next = direction ? direction.dataset.key : null;
+        if (touchPointers.get(id) !== next) {
+          touchPointers.set(id, next);
           syncInput();
         }
       }
