@@ -219,6 +219,47 @@
   }
   // END CLOCK SEED
 
+  // BEGIN STACK OCCLUSION
+  // In 1-6-3 the moving steps physically travel through the two solid banks.
+  // Draw only the part outside opaque terrain; do not alter physics or expose
+  // the hidden section of an incoming step as a gold line inside a wall.
+  function stackVisiblePieces(step, banks) {
+    var pieces=[{x:step.x,y:step.y,w:step.w,h:step.h}];
+    banks.forEach(function(bank){
+      var next=[];
+      pieces.forEach(function(r){
+        var l=Math.max(r.x,bank.x), t=Math.max(r.y,bank.y),
+          right=Math.min(r.x+r.w,bank.x+bank.w), bottom=Math.min(r.y+r.h,bank.y+bank.h);
+        if(l>=right||t>=bottom){next.push(r);return;}
+        function part(x,y,w,h){if(w>0&&h>0)next.push({x:x,y:y,w:w,h:h});}
+        part(r.x,r.y,r.w,t-r.y);
+        part(r.x,bottom,r.w,r.y+r.h-bottom);
+        part(r.x,t,l-r.x,bottom-t);
+        part(right,t,r.x+r.w-right,bottom-t);
+      });
+      pieces=next;
+    });
+    return pieces;
+  }
+  function stackBanks(solids) {
+    return solids.filter(function(s){
+      return !s.concealed && (!s.kind||s.kind==='floor') && !/^stack-/.test(s.id||'') && s.w>0 && s.h>0;
+    });
+  }
+  function drawStackPlatform(ctx,solid,banks,paint) {
+    var parts=stackVisiblePieces(solid,banks);
+    if(!parts.length)return;
+    ctx.save();
+    try {
+      ctx.beginPath();
+      parts.forEach(function(p){ctx.rect(p.x,p.y,p.w,p.h);});
+      ctx.clip();
+      // Keep the trim and texture registered to the original moving body.
+      paint(ctx,solid.x,solid.y,solid.w,solid.h,false);
+    } finally {ctx.restore();}
+  }
+  // END STACK OCCLUSION
+
   function drawPlatform(ctx, p, t) {
     if (!p.alive || p.concealed || p.alpha <= 0.02) return;
     var x = p.x;
@@ -1120,10 +1161,16 @@
         ctx.restore();
       }
       ctx.fillStyle = referenceColors.solid;
-      for (var solid of rt.solidPlatforms()) {
+      var referenceSolids=rt.solidPlatforms();
+      var occludingBanks=rt.level.id==='1-6-3'?stackBanks(referenceSolids):null;
+      for (var solid of referenceSolids) {
         if(rt.level.secondFinaleEnding&&solid.id==='landscape-floor') continue;
         if (solid.concealed) continue;
         if (solid.kind === 'invisible' || solid.kind === 'dot' || solid.kind === 'door' || solid.kind === 'falling-body') continue;
+        if(occludingBanks && /^stack-(base|[1-5])$/.test(solid.id)){
+          drawStackPlatform(ctx,solid,occludingBanks,ART.platform);
+          continue;
+        }
         var companionPixels = rt.level.referenceCompanionPixels &&
           (rt.level.referenceCompanionPixels[solid.id] || rt.level.referenceCompanionPixels.default);
         if (solid.kind === 'companion' && companionPixels) {
