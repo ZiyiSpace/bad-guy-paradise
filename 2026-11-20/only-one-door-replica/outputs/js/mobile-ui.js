@@ -8,7 +8,7 @@
   var noticeTimer;
   function $(id) { return document.getElementById(id); }
   function isTouch() { return root.classList.contains('touch-device'); }
-  function isPortrait() { return isTouch() && window.innerHeight > window.innerWidth; }
+  function isPortrait() { return isTouch() && callbacks && callbacks.inGame() && window.innerHeight > window.innerWidth; }
   function notice(text) {
     $('mobile-notice').textContent = text;
     $('mobile-notice').classList.remove('hidden');
@@ -30,7 +30,7 @@
     }
   }
   function setSize(size) {
-    size = Math.min(76, Math.max(56, Number(size) || 64));
+    size = Math.min(88, Math.max(56, Number(size) || 64));
     root.style.setProperty('--touch-size', size + 'px');
     $('touch-size').value = size;
     $('touch-size-value').textContent = size < 64 ? '小' : size > 64 ? '大' : '标准';
@@ -45,6 +45,7 @@
     $('mobile-mute-state').textContent = callbacks.isMuted() ? '已关闭' : '已开启';
   }
   function openMenu() {
+    if (callbacks && callbacks.openPause) { callbacks.openPause(); return; }
     if (!callbacks || !isTouch() || !menu.classList.contains('hidden')) return;
     menuWasPaused = callbacks.isPaused();
     callbacks.pause();
@@ -117,6 +118,7 @@
   document.addEventListener('fullscreenchange', orientation);
   window.OODMobile = {
     isTouch: isTouch,
+    refresh: orientation,
     attach: function (handlers) { callbacks = handlers; orientation(); }
   };
   try { setSize(localStorage.getItem('ood-touch-size-v1')); } catch (e) { setSize(64); }

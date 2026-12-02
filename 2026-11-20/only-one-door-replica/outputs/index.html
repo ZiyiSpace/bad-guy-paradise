@@ -50,7 +50,11 @@
   </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-screen="home">
+  <section id="v2-shell" aria-label="坏蛋乐园">
+    <nav class="v2-nav"><button id="v2-back">返回首页</button><span>坏蛋乐园</span><button id="v2-settings">设置</button></nav>
+    <div id="v2-content"></div>
+  </section>
   <div id="boot-screen" role="status" aria-live="polite">
     <div><h1>坏蛋乐园</h1><p id="boot-message">正在准备关卡…</p><button id="boot-retry" hidden>重新加载</button></div>
   </div>
@@ -80,6 +84,7 @@
           <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
           <span class="desktop-action-label">重开 <kbd>R</kbd></span>
         </button>
+        <button class="hud-btn" id="btn-camera" aria-label="切换全景与近景">全景</button>
         <button class="hud-btn" id="btn-menu" aria-label="打开选关">选关</button>
         <button class="hud-btn" id="btn-ranking" aria-label="打开排行榜">排行榜</button>
         <button class="hud-btn icon" id="btn-mute" aria-label="开关音效" title="音效">
@@ -168,6 +173,7 @@
       <h2 id="rotate-title">把手机横过来</h2>
       <p>左手控制方向，右手跳跃。<br>横屏后即可继续游戏。</p>
       <button class="primary-btn" id="btn-landscape">横屏开始</button>
+      <button class="ghost-btn" id="btn-rotate-home">返回首页</button>
       <p class="rotate-help" id="rotate-help">若画面没有转向，请关闭手机的方向锁定，再横放手机。</p>
     </div>
   </div>
