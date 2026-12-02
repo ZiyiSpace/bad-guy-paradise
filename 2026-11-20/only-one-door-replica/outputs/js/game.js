@@ -129,35 +129,42 @@
     title.textContent = {home:'坏蛋乐园', chapters:'云海之上的旅程', levels:'选择一道门', pause:'歇一会儿', settings:'按你的习惯', victory:'章节通关'}[next];
     content.appendChild(title);
     if (next === 'home') {
-      var sub = document.createElement('p');
-      sub.className = 'v2-subtitle';
-      sub.textContent = '这座钟楼不怀好意';
-      content.appendChild(sub);
-      var tagline = document.createElement('p'); tagline.className = 'v2-tagline';
-      tagline.textContent = '只要走到门前。'; content.appendChild(tagline);
-      var controls = document.createElement('p');
-      controls.className = 'v2-controls';
-      controls.textContent = window.OODMobile.isTouch() ? '左手移动 · 右手跳跃' : '← → / A D 移动 · 空格跳跃 · Esc 暂停';
       var returning = played(), resumeIndex = clamp(save.current, 0, Math.min(save.unlocked, LEVELS.length - 1));
-      var play = action(returning ? '继续游戏' : '开始游戏', function () { enterGame(returning ? resumeIndex : 0); }, true);
-      play.classList.add('v2-start'); content.appendChild(play);
-      var detail = document.createElement('p'); detail.className = 'v2-play-detail';
-      detail.textContent = returning ? '上次关卡 ' + LEVELS[resumeIndex].id + '  ·  已通关 ' + completedCount() + '/' + LEVELS.length : '从第一道门开始你的冒险';
-      content.appendChild(detail);
-      var secondary = document.createElement('div'); secondary.className = 'v2-secondary';
-      if (returning) {
-        var replay = action('从头开始', function () { enterGame(0); });
-        replay.className = 'v2-replay';
-        replay.title = '从 1-1-1 重新挑战，保留已解锁关卡与历史记录';
-        secondary.appendChild(replay);
+      var brand = document.createElement('div'); brand.className = 'home-brand';
+      var sigil = document.createElement('div'); sigil.className = 'home-sigil'; sigil.setAttribute('aria-hidden','true');
+      sigil.innerHTML = '<svg viewBox="0 0 40 40" fill="none"><path d="M9 34V17a11 11 0 0 1 22 0v17M5 34h30M14 34V17a6 6 0 0 1 12 0v17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 2v4M3 12l4 2M37 12l-4 2M22 24h1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+      title.className = 'home-title';
+      var word1 = document.createElement('span'); word1.textContent='坏蛋';
+      var word2 = document.createElement('span'); word2.textContent='乐园';
+      title.replaceChildren(word1,word2);
+      var tagline = document.createElement('p'); tagline.className='home-tagline'; tagline.textContent='只要走到门前。真的。';
+      brand.append(sigil,title,tagline);
+      var actions=document.createElement('div'); actions.className='home-actions';
+      var detail=document.createElement('div'); detail.className='home-journey';
+      var detailLabel=document.createElement('span'); detailLabel.textContent=returning?'冒险进度':'新的冒险';
+      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:'222 道挑战';
+      detail.append(detailLabel,detailValue);
+      var progress=document.createElement('div'); progress.className='home-progress';
+      if(returning){progress.setAttribute('role','progressbar');progress.setAttribute('aria-label','关卡完成进度');progress.setAttribute('aria-valuemin','0');progress.setAttribute('aria-valuemax',String(LEVELS.length));progress.setAttribute('aria-valuenow',String(completedCount()));var fill=document.createElement('span');fill.style.width=(100*completedCount()/LEVELS.length)+'%';progress.appendChild(fill);}
+      var play=action(returning?'继续游戏':'开始游戏',function(){enterGame(returning?resumeIndex:0);},true);
+      play.classList.add('home-play');
+      var playLabel=document.createElement('span');playLabel.textContent=returning?'继续游戏':'开始游戏';
+      var arrow=document.createElement('span');arrow.className='home-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='→';
+      play.replaceChildren(playLabel,arrow);
+      var hint=document.createElement('p');hint.className='home-hint';hint.textContent=returning?'继续挑战 '+LEVELS[resumeIndex].id:'从第一道门开始';
+      var secondary=document.createElement('div');secondary.className='home-secondary';
+      function menuItem(label,icon,handler){
+        var b=action(label,handler);
+        var mark=document.createElement('span');mark.className='home-menu-icon';mark.textContent=icon;mark.setAttribute('aria-hidden','true');
+        var name=document.createElement('span');name.textContent=label;
+        b.replaceChildren(mark,name);return b;
       }
-      secondary.append(action('探索章节', function () { showScreen('chapters'); }), action('排行榜', function () { openFeature('ranking-dialog'); }));
-      content.append(secondary, controls);
-      var brand = document.createElement('div'); brand.className = 'v24-brand';
-      brand.append(title,sub,tagline);
-      var actions = document.createElement('div'); actions.className = 'v24-actions';
-      actions.append(play,detail,secondary,controls);
-      content.replaceChildren(brand,actions);
+      if(returning){var replay=menuItem('从头开始','↺',function(){enterGame(0);});replay.title='保留已解锁关卡和历史记录';secondary.appendChild(replay);}
+      secondary.append(menuItem('选择章节','◇',function(){showScreen('chapters');}),menuItem('排行榜','≡',function(){openFeature('ranking-dialog');}));
+      actions.appendChild(detail);if(returning)actions.appendChild(progress);
+      actions.append(play,hint,secondary);
+      var controls=document.createElement('p');controls.className='home-controls';controls.textContent=window.OODMobile.isTouch()?'左手移动 · 右手跳跃':'方向键 / A D 移动 · 空格跳跃 · Esc 暂停';
+      content.replaceChildren(brand,actions,controls);
     } else if (next === 'chapters') {
       var chapterGrid = document.createElement('div'); chapterGrid.className = 'v2-chapter-grid'; content.appendChild(chapterGrid);
       [1,2,3].forEach(function (chapter) {
@@ -228,7 +235,7 @@
     }
     if (window.OODMobile) window.OODMobile.refresh();
     var first = content.querySelector('button:not(:disabled)');
-    if (first) first.focus({preventScroll:true});
+    if (first && (next !== 'home' || !window.OODMobile.isTouch())) first.focus({preventScroll:true});
   }
   function resumeGame() {
     resetInput();
