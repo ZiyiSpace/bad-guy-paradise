@@ -20,11 +20,12 @@ const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const originalHTML = await fs.readFile(path.join(source, 'index.html'), 'utf8');
 const pattern = /<script\s+src="([^"]+)"\s*><\/script>/g;
 const scripts = [...originalHTML.matchAll(pattern)].map(match => match[1]);
-if (scripts.length !== 67 || new Set(scripts).size !== scripts.length ||
+if (scripts.length !== 68 || new Set(scripts).size !== scripts.length ||
     scripts[0] !== 'js/layout.js' ||
     scripts[1] !== 'js/mobile-ui.js' ||
     scripts[scripts.indexOf('js/levels.js') - 1] !== 'js/open-scenery.js' ||
     scripts[scripts.indexOf('js/render.js') - 1] !== 'js/clockwork-art.js' ||
+    scripts[scripts.indexOf('js/render.js') + 1] !== 'js/pilot-hd.js' ||
     scripts.at(-1) !== 'js/game.js' || scripts.at(-2) !== 'js/shared-board.js' || scripts.at(-3) !== 'js/player-store.js') {
   throw new Error('Unexpected desktop script list or startup order');
 }
@@ -81,7 +82,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v2.4-unified-pilot', source, destination, bundleName, styleName,
+  version: 'v2.5-native-vector-pilot', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false

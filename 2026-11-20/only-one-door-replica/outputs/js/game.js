@@ -672,7 +672,7 @@
     // Fill the view without stretching or a separate dark control strip.
     // The opening rooms share a floor at y=360. Keep controls below the footline.
     var playHeight = height;
-    var viewHeight = close ? (desktop ? 432 : Math.max(210, Math.min(360, height / ratio * 29 / 36))) : 540;
+    var viewHeight = close ? (desktop ? 360 : Math.max(210, Math.min(360, height / ratio * 29 / 36))) : 540;
     var viewWidth = close ? Math.min(960, viewHeight * width / height) : 960;
     if (close && viewWidth === 960) viewHeight = Math.min(540,960 * height / width);
     var controlReserve = desktop ? .25 : Math.min(.38, Math.max(.27,(touchSize + 24) * ratio / height));
@@ -699,8 +699,6 @@
     var s = rt.shakeTime > 0 ? rt.shakePower * Math.min(1, rt.shakeTime / (rt.shakeTotal || 0.4)) : 0;
     var sx = (Math.random() - 0.5) * s;
     var sy = (Math.random() - 0.5) * s;
-    ctx.clearRect(0, 0, 960, 540);
-    RENDER.draw(ctx, rt, rt.time, { shakeX: sx, shakeY: sy, mobileHUD: true });
     var bounds = canvas.getBoundingClientRect();
     var ratio = Math.min(window.devicePixelRatio || 1, 2);
     var width = Math.max(1, Math.round(bounds.width * ratio));
@@ -714,13 +712,21 @@
     var touchSize = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
     var view = fitView(width, height, ratio, touchSize, closeCamera, rt.player.x + rt.player.w / 2, cameraLeft, !mobile);
     cameraLeft = closeCamera ? view.left : null;
-    var matte = displayContext.createLinearGradient(0, 0, 0, height);
-    matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
-    displayContext.fillStyle = matte;
-    displayContext.fillRect(0, 0, width, height);
-    displayContext.imageSmoothingEnabled = true;
-    displayContext.drawImage(sceneCanvas, view.left, view.top, view.viewWidth, view.viewHeight,
-      view.x, view.y, view.drawWidth, view.drawHeight);
+    if (!state.postFinale && window.OODHD && window.OODHD.eligible(rt)) {
+      // Draw vectors and the existing full-size illustrated backdrop directly
+      // into device pixels. No 960x540 raster intermediate in the pilot.
+      window.OODHD.draw(displayContext, rt, view, width, height, ratio, sx, sy);
+    } else {
+      ctx.clearRect(0, 0, 960, 540);
+      RENDER.draw(ctx, rt, rt.time, { shakeX: sx, shakeY: sy, mobileHUD: true });
+      var matte = displayContext.createLinearGradient(0, 0, 0, height);
+      matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
+      displayContext.fillStyle = matte;
+      displayContext.fillRect(0, 0, width, height);
+      displayContext.imageSmoothingEnabled = true;
+      displayContext.drawImage(sceneCanvas, view.left, view.top, view.viewWidth, view.viewHeight,
+        view.x, view.y, view.drawWidth, view.drawHeight);
+    }
     var badge = $('invert-badge');
     if (badge.classList.contains('show') !== !!rt.invert) {
       badge.classList.toggle('show', !!rt.invert);
