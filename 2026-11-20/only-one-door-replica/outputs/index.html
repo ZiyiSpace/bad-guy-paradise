@@ -43,7 +43,7 @@
       slow = setTimeout(function () {
         if (!done) notice('加载比平时慢一些。你可以继续等待，或检查网络后重试。');
       }, 12000);
-      if (navigator.maxTouchPoints > 0 || matchMedia('(pointer: coarse)').matches ||
+      if (matchMedia('(pointer: coarse)').matches ||
           /Android|iPhone|iPad|iPod/.test(navigator.userAgent))
         document.documentElement.classList.add('touch-device');
     })();

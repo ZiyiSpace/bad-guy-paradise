@@ -1042,3 +1042,34 @@ html.touch-device .touch-btn,html.touch-device .touch-btn.jump { touch-action:no
   html.touch-device .touch-btn { width:min(var(--touch-size),58px); height:min(var(--touch-size),58px); }
   html.touch-device .touch-btn.jump { width:min(calc(var(--touch-size) + 10px),68px); height:min(calc(var(--touch-size) + 10px),68px); }
 }
+
+
+/* V2.3: desktop game composition, not a stretched mobile/web dashboard. */
+@media (min-width: 721px) and (pointer: fine) {
+  html:not(.touch-device) body { background:radial-gradient(ellipse at 50% 38%,#283953 0%,#111c30 62%,#0e1727 100%); }
+  html:not(.touch-device) #app { padding:10px 18px; gap:6px; grid-template-rows:auto minmax(0,1fr); align-content:stretch; }
+  html:not(.touch-device) #stage-wrap { align-items:center; justify-content:center; }
+  html:not(.touch-device) #stage { border:0; border-radius:6px; background:#182238; box-shadow:0 12px 40px #080f1c66; }
+  html:not(.touch-device) #game { aspect-ratio:16/9; width:100%; height:auto; }
+  html:not(.touch-device) #hud { min-height:42px; padding:3px 8px; border:0; border-radius:0; background:transparent; box-shadow:none; backdrop-filter:none; }
+  html:not(.touch-device) .level-id { font-size:22px; letter-spacing:.05em; color:#f7dfaf; }
+  html:not(.touch-device) #hud .level-meta { display:flex; font-size:13px; }
+  html:not(.touch-device) .hud-left { align-items:center; gap:12px; }
+  html:not(.touch-device) .hud-btn { padding:7px 12px; font-size:13px; min-height:34px; border-radius:6px; }
+  html:not(.touch-device) .death { padding:5px 9px; border-color:transparent; background:none; }
+  html:not(.touch-device) .death #death-count { font-size:17px; }
+  html:not(.touch-device) .death-label { font-size:11px; }
+  html:not(.touch-device) .caption { top:4%; }
+  html:not(.touch-device) body[data-screen=home] #v2-shell { background:linear-gradient(90deg,#111d35f5 0%,#142742bd 28%,#14274233 57%,#14274200 85%),url('../assets/cloud-clocktower-background-v2.jpg') 70% center/cover; }
+  html:not(.touch-device) body[data-screen=home] #v2-content { width:min(calc(100% - 100px),1160px); margin:0 auto; min-height:calc(100dvh - 90px); display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:12px 0 60px; }
+  html:not(.touch-device) body[data-screen=home] #v2-content h1 { font-size:clamp(54px,7vw,106px); color:#fff0cc; line-height:1.04; letter-spacing:.015em; text-shadow:0 3px #977049,0 8px 32px #101b34; }
+  html:not(.touch-device) body[data-screen=home] .v2-subtitle { font-size:clamp(16px,1.7vw,24px); letter-spacing:.12em; color:#e7c68d; margin:0 0 12px; }
+  html:not(.touch-device) body[data-screen=home] .v2-tagline { font-size:16px; color:#d8d4cb; margin-bottom:28px; }
+  html:not(.touch-device) #v2-content .v2-start { width:300px; min-height:60px; margin-top:0; }
+  html:not(.touch-device) .v2-secondary { width:300px; }
+  html:not(.touch-device) body[data-screen=pause] #v2-content,html:not(.touch-device) body[data-screen=victory] #v2-content { width:min(100% - 60px,420px); margin:clamp(28px,8vh,90px) auto; text-align:center; padding:24px; border:1px solid #e3c39055; background:#142139e8; border-radius:14px; }
+  html:not(.touch-device) body[data-screen=pause] #v2-content > button,html:not(.touch-device) body[data-screen=victory] #v2-content > button { width:100%; min-width:0; }
+}
+.caption .cap-name:empty,.caption .cap-hint:empty { display:none; }
+.caption { pointer-events:none; }
+@media(prefers-reduced-motion:reduce) { .caption { transition:none; } }

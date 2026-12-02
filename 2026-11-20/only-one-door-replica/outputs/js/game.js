@@ -41,7 +41,14 @@
   var importSequence = 0;
   var rankingKind = 'deaths';
   var rankingSequence = 0;
-  var sharedBoard = window.OODSharedBoard.createClient({
+  // The independent Pages playground must never upload to the production board.
+  var previewOnly = /(^|\.)bad-guy-paradise\.pages\.dev$/.test(location.hostname) ||
+    /(^|\.)bad-guy-paradise-preview\.pages\.dev$/.test(location.hostname);
+  var sharedBoard = previewOnly ? {
+    sync: function () { return Promise.resolve({ok:true,localOnly:true}); },
+    status: function () { return {state:'local',message:'试玩版 · 成绩仅保存在本机'}; },
+    leaderboard: function () { return Promise.reject(new Error('试玩版仅使用本机榜')); }
+  } : window.OODSharedBoard.createClient({
     store: playerStore, levelIds: LEVELS.map(function (lv) { return lv.id; }),
     fetch: window.fetch.bind(window), locks: window.navigator.locks,
     endpoint: window.OOD_SHARED_ENDPOINT,
@@ -123,17 +130,15 @@
     $('v2-settings').hidden = next === 'settings';
     $('v2-back').textContent = next === 'settings' ? '返回' : next === 'levels' ? '返回章节' : '返回首页';
     var title = document.createElement('h1');
-    title.textContent = {home:'坏蛋乐园', chapters:'云海之上的旅程', levels:'选择一道门', pause:'歇一会儿', settings:'按你的习惯', victory:'又过一道门'}[next];
+    title.textContent = {home:'坏蛋乐园', chapters:'云海之上的旅程', levels:'选择一道门', pause:'歇一会儿', settings:'按你的习惯', victory:'章节通关'}[next];
     content.appendChild(title);
     if (next === 'home') {
       var sub = document.createElement('p');
       sub.className = 'v2-subtitle';
-      sub.textContent = '奇诡机械童话';
+      sub.textContent = '这座钟楼不怀好意';
       content.appendChild(sub);
-      var kicker = document.createElement('p'); kicker.className = 'v2-kicker'; kicker.textContent = 'CLOCKWORK MISCHIEF';
-      content.insertBefore(kicker, title);
       var tagline = document.createElement('p'); tagline.className = 'v2-tagline';
-      tagline.textContent = '看起来很安全。真的？'; content.appendChild(tagline);
+      tagline.textContent = '只要走到门前。'; content.appendChild(tagline);
       var controls = document.createElement('p');
       controls.className = 'v2-controls';
       controls.textContent = window.OODMobile.isTouch() ? '左手移动 · 右手跳跃' : '← → / A D 移动 · 空格跳跃 · Esc 暂停';
@@ -198,11 +203,10 @@
       content.appendChild(action('选择章节', function () { showScreen('chapters'); }));
       var note = document.createElement('p'); note.textContent = '本次挑战计时继续'; content.appendChild(note);
     } else if (next === 'victory') {
-      var result = challenge && challenge.snapshot();
       var victoryDetail = document.createElement('p'); victoryDetail.className = 'v2-section-detail';
-      victoryDetail.textContent = currentLevel().id + ' 已通关' + (result && result.finished ? ' · ' + result.deaths + ' 次失败 · ' + formatTime(result.timeMs) : '');
+      victoryDetail.textContent = '第' + CH_CN[chapterNo(currentLevel())] + '章完成 · 下一站：' + (['云海钟楼','倒转工坊','奇诡深处'][chapterNo(LEVELS[state.index+1] || currentLevel())-1]);
       content.appendChild(victoryDetail);
-      content.appendChild(action('下一关', function () { enterGame(Math.min(state.index + 1, LEVELS.length - 1)); }, true));
+      content.appendChild(action('进入下一章', function () { enterGame(Math.min(state.index + 1, LEVELS.length - 1)); }, true));
       content.appendChild(action('再挑战一次', function () { enterGame(state.index); }));
       content.appendChild(action('选择章节', function () { showScreen('chapters'); }));
     } else if (next === 'settings') {
@@ -451,10 +455,10 @@
     updateChallengeHUD();
   }
 
-  function showCaption() {
+  function showCaption(kind) {
     var lv = currentLevel();
     if (!lv) return;
-    $('cap-door').textContent = '第' + (CH_CN[chapterNo(lv)] || chapterNo(lv)) + '章 · 第 ' + lv.doorNo + ' 道门 · ' + lv.id;
+    $('cap-door').textContent = kind === 'door' ? '第 ' + lv.doorNo + ' 道门' : '第' + (CH_CN[chapterNo(lv)] || chapterNo(lv)) + '章 · 第 ' + lv.doorNo + ' 道门';
     $('cap-name').textContent = '';
     $('cap-hint').textContent = '';
     var el = $('caption');
@@ -465,7 +469,7 @@
     clearTimeout(state.captionTimer);
     state.captionTimer = setTimeout(function () {
       el.classList.remove('show');
-    }, 1800);
+    }, kind === 'door' ? 800 : 1000);
   }
 
   function resetInput() {
@@ -481,7 +485,7 @@
   }
 
   /* ── 关卡流程 ── */
-  function startLevel(i, keepChallenge) {
+  function startLevel(i, keepChallenge, transition) {
     if (!LEVELS.length) return;
     screenState = 'playing';
     document.body.dataset.screen = 'playing';
@@ -506,7 +510,7 @@
     $('menu').classList.add('hidden');
     $('ending').classList.add('hidden');
     updateHUD();
-    if (!keepChallenge) showCaption();
+    if (!keepChallenge && transition !== 'stage') showCaption(transition);
     else { clearTimeout(state.captionTimer); $('caption').classList.remove('show'); }
     canvas.focus({preventScroll:true});
   }
@@ -578,6 +582,30 @@
     $('caption').classList.remove('show');
   }
 
+  // BEGIN PROGRESSION POLICY
+  function progressionKind(current, next, isFinale) {
+    if (isFinale || !next) return 'finale';
+    if ((current.chapter || 1) !== (next.chapter || 1)) return 'chapter';
+    if (current.doorNo !== next.doorNo) return 'door';
+    return 'stage';
+  }
+  function progressionDelay(kind) {
+    return kind === 'stage' ? .32 : kind === 'door' ? .48 : 1.05;
+  }
+  // END PROGRESSION POLICY
+
+  function advanceImmediately(kind) {
+    // Carry direction only while it is physically held; never auto-jump
+    // into a new room. The next run starts with real movement.
+    var keys = Array.from(heldKeys).filter(function(code){ return inputKey(code) !== 'jump'; });
+    var pointers = Array.from(touchPointers.entries()).filter(function(entry){ return entry[1] !== 'jump'; });
+    startLevel(state.index + 1, false, kind);
+    keys.forEach(function(code){ heldKeys.add(code); });
+    pointers.forEach(function(entry){ touchPointers.set(entry[0],entry[1]); });
+    syncInput();
+    if (state.input.left || state.input.right) { challenge.start(); markPlayed(); }
+  }
+
   function tick(dt) {
     var rt = state.rt;
     if (!rt) return;
@@ -599,7 +627,8 @@
     } else if (rt.status === 'won') {
       countResult(rt);
       if (state.ending) return;
-      if (rt.statusT >= 1.05) {
+      var kind = progressionKind(currentLevel(), LEVELS[state.index + 1], state.postFinale || rt.level.postFinale);
+      if (rt.statusT >= progressionDelay(kind)) {
         if (state.postFinale) {
           if (rt.level.mainlineEnding) {
             state.ending = true;
@@ -620,7 +649,8 @@
           resetInput();
           $('hint').textContent = rt.level.postFinale.mainlineEnding ? '……' :
             rt.level.postFinale.secondFinaleEnding ? '← → 移动 · 空格跳跃' : '走到景色门前。';
-        } else if (state.index + 1 < LEVELS.length) showScreen('victory');
+        } else if (kind === 'stage' || kind === 'door') advanceImmediately(kind);
+        else if (state.index + 1 < LEVELS.length) showScreen('victory');
         else showEnding();
       }
     }
@@ -1200,6 +1230,10 @@
     $('ranking-level').appendChild(option);
   });
   $('ranking-level').addEventListener('change', renderRanking);
+  if (previewOnly) {
+    $('ranking-scope').value = 'local';
+    $('ranking-scope').querySelector('option[value=public]').disabled = true;
+  }
   $('ranking-scope').addEventListener('change', renderRanking);
   $('btn-ranking-refresh').addEventListener('click', async function () {
     await sharedBoard.sync(true);
