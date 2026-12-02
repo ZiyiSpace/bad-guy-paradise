@@ -148,6 +148,12 @@
       detail.textContent = returning ? '上次关卡 ' + LEVELS[resumeIndex].id + '  ·  已通关 ' + completedCount() + '/' + LEVELS.length : '从第一道门开始你的冒险';
       content.appendChild(detail);
       var secondary = document.createElement('div'); secondary.className = 'v2-secondary';
+      if (returning) {
+        var replay = action('从头开始', function () { enterGame(0); });
+        replay.className = 'v2-replay';
+        replay.title = '从 1-1-1 重新挑战，保留已解锁关卡与历史记录';
+        secondary.appendChild(replay);
+      }
       secondary.append(action('探索章节', function () { showScreen('chapters'); }), action('排行榜', function () { openFeature('ranking-dialog'); }));
       content.append(secondary, controls);
       var brand = document.createElement('div'); brand.className = 'v24-brand';

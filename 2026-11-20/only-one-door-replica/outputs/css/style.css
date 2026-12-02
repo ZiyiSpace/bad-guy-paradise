@@ -1111,3 +1111,12 @@ body[data-screen=home] #v2-content { display:grid; grid-template-columns:minmax(
 }
 #btn-camera:not(.hidden) { display:inline-flex; }
 html:not(.touch-device) #hud .hud-right { margin-left:auto; justify-content:flex-end; flex-wrap:nowrap; }
+
+/* V2.6.1: replay is a secondary action, not a destructive save reset. */
+#v2-shell .v24-actions .v2-replay { grid-column:1/-1; }
+@media (orientation:landscape) and (max-height:480px) {
+  .v24-actions .v2-secondary { grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px; }
+  #v2-shell .v24-actions .v2-secondary button { text-align:center; padding-inline:5px; white-space:normal; }
+  #v2-shell .v24-actions .v2-replay { grid-column:1/-1; }
+  .v24-actions .v2-play-detail { margin:5px 0 7px; }
+}
