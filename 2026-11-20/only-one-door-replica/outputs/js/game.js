@@ -61,6 +61,7 @@
   };
   var heldKeys = new Set();
   var touchPointers = new Map();
+  var pendingTouchRetry = false;
 
   /* ── 音效（WebAudio 合成，无外部资源） ── */
   var audio = (function () {
@@ -247,11 +248,13 @@
     var lv = currentLevel();
     if (!lv) return;
     $('level-id').textContent = lv.id;
+    $('mobile-level-id').textContent = lv.id;
     // 不在开局透露关卡主题或机关类型，只报章节和门号
     $('level-name').textContent = '第' + (CH_CN[chapterNo(lv)] || chapterNo(lv)) + '章 · 第 ' + lv.doorNo + ' 道门';
     $('progress').textContent = completedCount() + ' / ' + LEVELS.length;
     var d = save.deaths[lv.id] || 0;
     $('death-count').textContent = d;
+    $('mobile-death-count').textContent = d;
     $('hint').textContent = d > 0 ? '再试一次，慢一点。' : '走到门前。';
     $('invert-badge').classList.toggle('show', !!(state.rt && state.rt.invert));
     $('mute-icon').textContent = save.muted ? '×' : '♪';
@@ -275,12 +278,13 @@
     clearTimeout(state.captionTimer);
     state.captionTimer = setTimeout(function () {
       el.classList.remove('show');
-    }, 2400);
+    }, 1800);
   }
 
   function resetInput() {
     heldKeys.clear();
     touchPointers.clear();
+    pendingTouchRetry = false;
     state.input.left = false;
     state.input.right = false;
     state.input.jump = false;
@@ -385,7 +389,7 @@
 
     if (rt.status === 'dead') {
       countResult(rt);
-      if (!rt.level.retryOnInput && rt.statusT >= 0.72) restartLevel();
+      if ((pendingTouchRetry && rt.statusT >= 0.6) || (!rt.level.retryOnInput && rt.statusT >= 0.72)) restartLevel();
     } else if (rt.status === 'won') {
       countResult(rt);
       if (state.ending) return;
@@ -771,6 +775,10 @@
       function down(e, touchId) {
         e.preventDefault();
         if (state.paused || state.ending || retryFromInput(e)) return;
+        if (state.rt && state.rt.status === 'dead') {
+          if (key === 'jump' && state.rt.level.retryOnInput) pendingTouchRetry = true;
+          return;
+        }
         audio.unlock();
         if (!state.postFinale && state.rt.status === 'playing') challenge.start();
         touchPointers.set(touchId === undefined ? e.pointerId : touchId, key);
@@ -784,12 +792,25 @@
         touchPointers.delete(touchId === undefined ? e.pointerId : touchId);
         syncInput();
       }
+      function slide(id, x, y) {
+        if (key === 'jump' || !touchPointers.has(id)) return;
+        var target = document.elementFromPoint(x, y);
+        var direction = target && target.closest('.touch-pad [data-key]');
+        if (direction && touchPointers.get(id) !== direction.dataset.key) {
+          touchPointers.set(id, direction.dataset.key);
+          syncInput();
+        }
+      }
       if (window.PointerEvent) {
+        btn.addEventListener('pointermove', function (e) { slide(e.pointerId, e.clientX, e.clientY); });
         btn.addEventListener('pointerdown', down);
         btn.addEventListener('pointerup', up);
         btn.addEventListener('pointercancel', up);
         btn.addEventListener('lostpointercapture', up);
       } else {
+        btn.addEventListener('touchmove', function (e) {
+          Array.from(e.changedTouches).forEach(function (t) { slide('touch-' + t.identifier, t.clientX, t.clientY); });
+        }, { passive: true });
         btn.addEventListener('touchstart', function (e) {
           Array.from(e.changedTouches).forEach(function (touch) { down(e, 'touch-' + touch.identifier); });
         }, { passive: false });
@@ -951,7 +972,7 @@
   });
   canvas.addEventListener('pointerdown', function (e) {
     audio.unlock();
-    if (!state.rt || state.rt.level.theme !== 'poki-reference' ||
+    if ((window.OODMobile && window.OODMobile.isTouch()) || !state.rt || state.rt.level.theme !== 'poki-reference' ||
         state.rt.level.mainlineEnding || state.paused) return;
     var bounds = canvas.getBoundingClientRect();
     var x = (e.clientX - bounds.left) * canvas.width / bounds.width;

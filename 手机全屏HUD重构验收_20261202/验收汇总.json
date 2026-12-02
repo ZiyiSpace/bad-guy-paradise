@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-02",
+  "sourceChecks": {
+    "javascriptSyntax": "passed",
+    "diffCheck": "passed",
+    "routeChecks": {
+      "passed": 222,
+      "total": 222
+    }
+  },
+  "mobileViewports": [
+    {
+      "width": 568,
+      "height": 230,
+      "canvas": [0, 0, 568, 230],
+      "overflowX": 0,
+      "overflowY": 0,
+      "topHudOverlap": false,
+      "controlOverlap": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "canvas": [0, 0, 844, 390],
+      "overflowX": 0,
+      "overflowY": 0,
+      "topHudOverlap": false,
+      "controlOverlap": false
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "canvas": [0, 0, 932, 430],
+      "overflowX": 0,
+      "overflowY": 0,
+      "topHudOverlap": false,
+      "controlOverlap": false
+    }
+  ],
+  "touchFeedback": {
+    "leftAndJumpActiveTogether": true,
+    "pressedBackground": "rgba(228, 191, 131, 0.64)",
+    "pressedScale": 0.930158,
+    "releasedTogether": true
+  },
+  "caption": {
+    "configuredMs": 1800,
+    "sourceRuntimeMs": 1811.9,
+    "builtRuntimeMs": 1870.4,
+    "visibleAfterTimeout": false
+  },
+  "portrait": {
+    "viewport": [390, 844],
+    "rotatePromptVisible": true,
+    "gameHidden": true
+  },
+  "desktopRegression": {
+    "touchControlsHidden": true,
+    "mobileStatusHidden": true,
+    "playerXBefore": 582,
+    "playerXAfterRightInput": 619.0416666666656,
+    "inputReleased": true
+  },
+  "build": {
+    "scripts": 67,
+    "files": 9,
+    "bundle": "js/app-55594d54c30133852e1b.js",
+    "levelCount": 222,
+    "mobileFullscreenPassed": true
+  },
+  "publicDeployment": {
+    "deployment": "37553952",
+    "fixedUrl": "https://37553952.only-one-door-ziyi.pages.dev/",
+    "publicUrl": "https://door.ziyi.pp.ua/",
+    "publicFilesMatchedRelease": "7/7",
+    "leaderboardHealth": true,
+    "mobileViewport": [844, 390],
+    "mobileCaptionMs": 1802,
+    "mobileFirstLevelSeconds": 3.658333333333323,
+    "trustedTouchEvents": 16,
+    "mobileBrowserErrors": 0,
+    "desktopKeyboardRegression": true
+  },
+  "status": {
+    "codeComplete": true,
+    "browserTouchSimulationPassed": true,
+    "physicalPhoneVerified": false,
+    "publicSiteUpdated": true
+  }
+}

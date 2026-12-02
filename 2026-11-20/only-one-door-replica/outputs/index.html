@@ -56,6 +56,11 @@
   </div>
   <div id="app">
     <header id="hud">
+      <div class="mobile-status mobile-only" aria-label="当前关卡状态">
+        <span class="mobile-status-level">关卡 <strong id="mobile-level-id">1-1-1</strong></span>
+        <span class="mobile-status-divider" aria-hidden="true"></span>
+        <span class="mobile-status-deaths">死亡 <strong id="mobile-death-count">0</strong></span>
+      </div>
       <div class="hud-left">
         <div class="level-id" id="level-id">1-1-1</div>
         <span id="mobile-save-warning" class="mobile-only save-warning hidden" role="status">未保存</span>
@@ -71,14 +76,21 @@
           <span id="death-count">0</span>
           <span class="death-label">死亡</span>
         </div>
-        <button class="hud-btn" id="btn-restart" aria-label="重开本关">重开 <kbd>R</kbd></button>
+        <button class="hud-btn" id="btn-restart" aria-label="重开本关" title="重开本关">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          <span class="desktop-action-label">重开 <kbd>R</kbd></span>
+        </button>
         <button class="hud-btn" id="btn-menu" aria-label="打开选关">选关</button>
         <button class="hud-btn" id="btn-ranking" aria-label="打开排行榜">排行榜</button>
         <button class="hud-btn icon" id="btn-mute" aria-label="开关音效" title="音效">
           <span id="mute-icon">♪</span>
         </button>
-        <button class="hud-btn mobile-only" id="btn-fullscreen" aria-label="全屏游戏" title="全屏">⛶</button>
-        <button class="hud-btn mobile-only" id="btn-mobile-menu" aria-label="暂停与菜单"><span aria-hidden="true">Ⅱ</span><span class="mobile-menu-label">暂停</span></button>
+        <button class="hud-btn mobile-only" id="btn-fullscreen" aria-label="全屏游戏" title="全屏">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/></svg>
+        </button>
+        <button class="hud-btn mobile-only" id="btn-mobile-menu" aria-label="暂停与菜单" title="暂停">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        </button>
       </div>
     </header>
 

@@ -21,16 +21,18 @@
 
   function fit() {
     queued = false;
+    if (isTouch()) {
+      // Mobile owns the whole viewport. The canvas keeps its 960 x 540
+      // coordinate space while CSS maps the visible surface to the screen.
+      app.style.setProperty('--stage-width', '100vw');
+      lastWidth = window.innerWidth;
+      return;
+    }
     var style = window.getComputedStyle(wrap);
     var availableWidth = wrap.clientWidth -
       parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
     var width = availableWidth;
-    if (isTouch()) {
-      // Mobile uses a fixed HUD row and the remaining stage row. Neither
-      // row depends on canvas width, avoiding a wrap/resize feedback loop.
-      width = Math.min(width, Math.max(0, wrap.clientHeight -
-        parseFloat(style.paddingTop) - parseFloat(style.paddingBottom) - 2) * 16 / 9 + 2);
-    } else if (!portrait.matches && !touchPortrait.matches) {
+    if (!portrait.matches && !touchPortrait.matches) {
       // Size from the app budget, not the stage row itself. Auto-sized rows
       // pack HUD/stage/footer together even when viewport width is limiting.
       var appStyle = window.getComputedStyle(app);
