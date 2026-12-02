@@ -380,6 +380,60 @@
     }
   }
 
+  // BEGIN CLOCKWORK SPRING
+  function springVisual(pad,offset){
+    var c=Math.max(0,Math.min(1,pad.compression||0));
+    var w=pad.barW||pad.w, x=pad.x+(pad.w-w)/2;
+    return {x:x,w:w,y:pad.y,top:pad.y+offset*(1-c),compression:c};
+  }
+  function drawClockworkSpring(ctx,pad,offset,rt,solids){
+    if(!pad.spring||!pad.alive)return;
+    var v=springVisual(pad,offset),x=v.x,y=v.y,w=v.w,top=v.top;
+    if(!(w>0))return;
+    var mid=x+w/2, cap=Math.min(3.2,Math.max(1.8,w*.12));
+    var age=rt.lastBounce&&rt.lastBounce.id===pad.id?rt.time-rt.lastBounce.time:Infinity;
+    var flash=age>=0&&age<.15?1-age/.15:0;
+    ctx.save();
+    // Inset housing only where there really is supporting masonry.
+    // A moving spring can detach from its pedestal: never draw a false floor.
+    var mounts=solids.filter(function(s){return !s.concealed&&s.kind!=='invisible'&&s.kind!=='dot'&&s.y<=y+.05&&s.y+s.h>=y+1&&s.x<x+w&&s.x+s.w>x;});
+    if(mounts.length){
+      ctx.save();ctx.beginPath();mounts.forEach(function(s){ctx.rect(s.x,s.y,s.w,s.h);});ctx.clip();
+      ctx.fillStyle='#202b40';ctx.fillRect(x,y,w,9);
+      ctx.fillStyle='#ad7542';ctx.fillRect(x+1,y+1,Math.max(0,w-2),7);
+      ctx.fillStyle='#465268';ctx.fillRect(x+2,y+2,Math.max(0,w-4),4);
+      ctx.fillStyle='#f7ce8d';
+      ctx.fillRect(x+3,y+3,2,2);ctx.fillRect(x+w-5,y+3,2,2);
+      // Three stamped upward chevrons are decorative, not separate sensors.
+      var size=Math.min(2.1,w/12);
+      ctx.strokeStyle='#f8d69b';ctx.lineWidth=.85;
+      for(var k=-1;k<=1;k++){var cx=mid+k*size*3;ctx.beginPath();ctx.moveTo(cx-size,y+5);ctx.lineTo(cx,y+3);ctx.lineTo(cx+size,y+5);ctx.stroke();}
+      ctx.restore();
+    }
+    // Exposed mechanism stays within the original width and top contact line.
+    var gap=y-top, bottom=Math.max(top+cap,y+1);
+    ctx.fillStyle='#263044';ctx.fillRect(mid-w*.24,top+cap,w*.48,Math.max(0,bottom-top-cap));
+    if(gap>cap+.7){
+      var left=mid-w*.20,right=mid+w*.20,lo=top+cap+.25,hi=y+.4;
+      ctx.beginPath();ctx.moveTo(left,lo);
+      for(var i=1;i<=5;i++)ctx.lineTo(i%2?right:left,lo+(hi-lo)*i/5);
+      ctx.strokeStyle='#e9c58d';ctx.lineWidth=1;ctx.lineJoin='round';ctx.stroke();
+    }
+    ctx.fillStyle='#293144';ctx.fillRect(x,top,w,cap+1);
+    ctx.fillStyle=flash>0?'#ffd994':'#cf6948';ctx.fillRect(x+1,top+.7,Math.max(0,w-2),Math.max(.8,cap-1));
+    ctx.fillStyle='#fff0c4';ctx.fillRect(x+2,top+.7,Math.max(0,w-4),.75);
+    ctx.fillStyle='#744332';ctx.fillRect(x+1,top+cap-.25,Math.max(0,w-2),.8);
+    // A small upward accent only after an actual bounce, no predictive cue.
+    if(flash>0){
+      ctx.globalAlpha*=flash*.75;
+      ctx.strokeStyle='#fff0c5';ctx.lineWidth=1.1;
+      var lift=3+(1-flash)*9;
+      for(var j=-1;j<=1;j++){var bx=mid+j*w*.27;ctx.beginPath();ctx.moveTo(bx,top-lift);ctx.lineTo(bx,top-lift-3);ctx.stroke();}
+    }
+    ctx.restore();
+  }
+  // END CLOCKWORK SPRING
+
   function drawPad(ctx, pad, t) {
     // 伪装成地面的一部分：只是一块略高的钢板，不发光、不脉冲
     ctx.save();
@@ -1344,14 +1398,11 @@
         ART.door(ctx, doorPlatform, t, false);
         ctx.restore();
       }
-      ctx.fillStyle = ART.colors.gold;
+      var springOffset = rt.level.referenceSpringTopOffset === undefined ? -6 :
+        rt.level.referenceSpringTopOffset;
       for (var spring of rt.pads) {
         if (!spring.spring || !spring.alive) continue;
-        var springOffset = rt.level.referenceSpringTopOffset === undefined ? -6 :
-          rt.level.referenceSpringTopOffset;
-        var springTop = spring.y + springOffset * (1 - spring.compression);
-        ctx.fillRect(spring.x + (spring.w - spring.barW) / 2, springTop, spring.barW, 2);
-        ctx.fillRect(spring.x + spring.w / 2 - 4, springTop + 2, 8, spring.y - springTop);
+        drawClockworkSpring(ctx,spring,springOffset,rt,referenceSolids);
       }
       for (var dotPlatform of rt.platforms) {
         if (dotPlatform.kind !== 'dot' || !dotPlatform.alive || !dotPlatform.solid) continue;
@@ -1571,7 +1622,12 @@
     for (var k = 0; k < rt.crushers.length; k++) drawCrusher(ctx, rt.crushers[k]);
     for (var m = 0; m < rt.spikes.length; m++) drawSpike(ctx, rt.spikes[m]);
     for (var n = 0; n < rt.saws.length; n++) drawSaw(ctx, rt.saws[n]);
-    for (var p = 0; p < rt.pads.length; p++) drawPad(ctx, rt.pads[p], t);
+    var padSolids=rt.pads.some(function(p){return p.spring&&p.alive;})?rt.solidPlatforms():[];
+    for (var p = 0; p < rt.pads.length; p++) {
+      var pad=rt.pads[p];
+      if(pad.spring)drawClockworkSpring(ctx,pad,rt.level.referenceSpringTopOffset===undefined?-6:rt.level.referenceSpringTopOffset,rt,padSolids);
+      else drawPad(ctx,pad,t);
+    }
     for (var q = 0; q < rt.portals.length; q++) drawPortal(ctx, rt.portals[q], t);
     for (var r = 0; r < rt.sensors.length; r++) drawSensor(ctx, rt.sensors[r], t);
 
