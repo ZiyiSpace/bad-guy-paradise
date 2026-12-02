@@ -264,23 +264,36 @@
     var master = null;
     var noiseBuf = null;
     var lastPlay = {};
+    var pendingAudio = [], resumePromise = null;
 
     function init() {
       if (AC) return;
       var Ctx = window.AudioContext || window.webkitAudioContext;
       if (!Ctx) return;
-      AC = new Ctx();
+      try { AC = new Ctx(); } catch(e) { AC = null; return; }
       master = AC.createGain();
-      master.gain.value = save.muted ? 0 : 0.22;
+      master.gain.value = save.muted ? 0 : 0.34;
       master.connect(AC.destination);
       var len = Math.floor(AC.sampleRate * 1.0);
       noiseBuf = AC.createBuffer(1, len, AC.sampleRate);
       var data = noiseBuf.getChannelData(0);
       for (var i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
     }
+    function flushAudio() {
+      if (!AC || AC.state !== 'running' || save.muted) return;
+      var now = Date.now(), queued = pendingAudio.splice(0);
+      queued.forEach(function(e) { if (now-e.at <= 400) play(e.name); });
+    }
     function unlock() {
       init();
-      if (AC && AC.state === 'suspended') AC.resume();
+      if (!AC || save.muted) return;
+      if (AC.state === 'running') { flushAudio(); return; }
+      if (AC.state === 'closed' || resumePromise) return;
+      try {
+        // iOS may use "interrupted" instead of "suspended".
+        var result = AC.resume();
+        resumePromise = Promise.resolve(result).then(function(){resumePromise=null;flushAudio();},function(){resumePromise=null;});
+      } catch(e) { resumePromise=null; }
     }
     function tone(freq, dur, type, vol, slideTo, delay) {
       if (!AC || save.muted) return;
@@ -316,21 +329,29 @@
       src.stop(t0 + dur + 0.02);
     }
     function play(name) {
-      if (!AC || save.muted) return;
+      if (save.muted) return;
+      if (!AC || AC.state !== 'running') {
+        // Retain only recent, relevant effects while a trusted input resumes audio.
+        pendingAudio.push({name:name,at:Date.now()});
+        if (pendingAudio.length > 6) pendingAudio.shift();
+        return;
+      }
       var now = AC.currentTime;
       if (lastPlay[name] && now - lastPlay[name] < 0.05) return;
       lastPlay[name] = now;
       switch (name) {
         case 'jump':
-          tone(250, 0.12, 'square', 0.13, 430);
+          tone(280, 0.115, 'triangle', 0.25, 630);
+          tone(620, 0.06, 'sine', 0.09, 920, .025);
           break;
         case 'death':
-          noise(0.36, 0.26, 1100);
-          tone(190, 0.42, 'sawtooth', 0.18, 54);
+          noise(0.24, 0.40, 1800);
+          tone(200, 0.26, 'triangle', 0.34, 45);
+          tone(95, 0.12, 'sine', 0.22, 40, .025);
           break;
         case 'win':
-          [523, 659, 784, 1046].forEach(function (f, i) {
-            tone(f, 0.18, 'triangle', 0.13, null, i * 0.09);
+          [523, 784, 1046].forEach(function (f, i) {
+            tone(f, 0.13, 'triangle', 0.22, null, i * 0.055);
           });
           break;
         case 'spike':
@@ -389,16 +410,20 @@
       }
     }
     function setMuted(m) {
-      if (AC && master) master.gain.value = m ? 0 : 0.22;
+      pendingAudio.length=0;
+      if (AC && master) master.gain.value = m ? 0 : 0.34;
+      if (!m) unlock();
     }
     return { unlock: unlock, play: play, setMuted: setMuted };
   })();
 
   function drainSfx(rt) {
     if (!rt.sfx.length) return;
-    var n = Math.min(4, rt.sfx.length);
-    for (var i = 0; i < n; i++) audio.play(rt.sfx[i]);
-    rt.sfx.length = 0;
+    var events = rt.sfx.splice(0);
+    // Result cues must never be discarded behind a burst of trap sounds.
+    var important = events.filter(function(name){return name==='death'||name==='win';});
+    var ordinary = events.filter(function(name){return name!=='death'&&name!=='win';});
+    Array.from(new Set(important.concat(ordinary))).slice(0,5).forEach(audio.play);
   }
 
   /* ── HUD ── */
@@ -1100,11 +1125,15 @@
   function toggleMute() {
     save.muted = !save.muted;
     audio.setMuted(save.muted);
+    if (!save.muted) audio.play('key');
     persist();
     updateHUD();
   }
 
   /* ── 绑定 ── */
+  document.addEventListener('pointerdown',function(){if(!save.muted) audio.unlock();},{capture:true,passive:true});
+  document.addEventListener('touchend',function(){if(!save.muted) audio.unlock();},{capture:true,passive:true});
+  document.addEventListener('keydown',function(){if(!save.muted) audio.unlock();},{capture:true});
   document.addEventListener('keydown', keyDown, { passive: false });
   document.addEventListener('keyup', keyUp);
   window.addEventListener('blur', function () { resetInput(); if (screenState === 'playing') showScreen('pause'); });

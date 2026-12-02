@@ -4,6 +4,8 @@
 'use strict';
 var W=960,H=540, image=typeof Image!=='undefined'?new Image():null;
 if(image) image.src='assets/cloud-clocktower-background-v2.jpg';
+var knight=typeof Image!=='undefined'?new Image():null;
+if(knight) knight.src='assets/v22/user-knight-actions.webp';
 var reduced=typeof matchMedia==='function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 var visual=new WeakMap(), patterns=new WeakMap(), sceneCaches=new WeakMap();
 function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
@@ -80,40 +82,70 @@ function portal(c,d,rt){
  c.fillStyle='#e9c58b';c.fillRect(1,33,34,3);path(c,'M14 3 L18 0 L22 3 L18 6 Z','#fff1ba','#a87946',.6);
  if(rt.status==='won'){c.globalAlpha*=.65;path(c,'M10 35 V14 Q10 8 18 8 Q26 8 26 14 V35 Z','#fffad5');}c.restore();
 }
-// Continuous joint motion with large, readable shapes instead of tiny raster frames.
+// Original user-supplied art; 8 cells of 64 x 80, body anchor (39,77).
+// BEGIN ACTION POLICY
+function actionFrame(p,rt,landing){
+ if(rt.status==='dead')return 7;
+ if(rt.status==='won')return 0;
+ if(!p.onGround)return p.vy<-45?3:p.vy<65?4:5;
+ if(landing)return 6;
+ if(Math.abs(p.vx||0)>18)return 1+Math.floor(rt.time*10)%2;
+ return 0;
+}
+function deathOrigin(p,view){
+ var x=p.x+p.w/2,y=p.y+p.h/2;
+ var bottom=view.top+view.viewHeight;
+ // A pit can kill below the visible frame. Show the burst at the fall opening
+ // rather than silently drawing offscreen. This is visual only.
+ if(y>bottom-18)y=Math.min(360,bottom-26);
+ return {x:clamp(x,view.left+16,view.left+view.viewWidth-16),
+  y:clamp(y,view.top+16,bottom-16)};
+}
+// END ACTION POLICY
 function actor(c,p,rt){
- var v=visual.get(p);if(!v){v={ground:!!p.onGround,land:-10};visual.set(p,v);}if(p.onGround&&!v.ground)v.land=rt.time;v.ground=!!p.onGround;
- var age=rt.statusT||0,dead=rt.status==='dead',won=rt.status==='won';if(dead&&age>.48)return;
- var run=clamp(Math.abs(p.vx||0)/400,0,1),air=!p.onGround,phase=rt.time*(9+run*7),stride=Math.sin(phase)*run;
- var land=Math.max(0,1-(rt.time-v.land)/.12)*.10,dy=air?0:Math.abs(Math.sin(phase))*run*1.0;
- var h=p.h*1.20,scale=h/36,face=p.face<0?-1:1;
- c.save();c.translate(p.x+p.w/2,p.y+p.h);c.scale(face*scale,scale);c.globalAlpha*=dead?Math.max(0,1-age/.48):won?Math.max(0,1-age/.30):1;
- if(dead){c.translate(0,-Math.sin(Math.min(1,age/.48)*Math.PI)*5);c.rotate(-age*5.8);}if(won)c.scale(1-age*.8,1-age*.8);
- c.lineJoin='round';c.lineCap='round';
- // Small ground-contact shadow, only when feet are actually supported.
- if(!air&&!dead)ellipse(c,0,.1,9.5,1.5,'#10172855');
- function leg(back){var a=(back?-stride:stride),xx=back?-3:3,ankle=air?(back?-5:4):xx+a*6,ay=air?(back?-4:-2):-1-Math.max(0,back?-a:a)*3;
-  line(c,xx,-10,ankle*.7,-5,back?'#27354f':'#34435b',4.7);line(c,ankle*.7,-5,ankle,ay,'#1c293f',4.4);
-  path(c,'M'+(ankle-2.8)+' '+(ay-2)+' Q'+(ankle+2)+' '+(ay-2.6)+' '+(ankle+4)+' '+(ay+.1)+' L'+(ankle+4)+' '+(ay+1)+' H'+(ankle-3)+' Z',back?'#28374d':'#4c5d72','#172237',.75);}
- leg(true);leg(false);
- c.save();c.translate(0,-dy);c.scale(1+land,.98-land);c.translate(0,0);
- // Scarf trails behind; the bright knot is the character's signature.
- var flutter= reduced?0:Math.sin(rt.time*15)*2.1;
- path(c,'M-5 -23 Q-14 '+(-24-flutter)+' -22 '+(-19-flutter-run*3)+' L-18 '+(-14-flutter)+' Q-11 -19 -3 -18 Z',grad(c,-20,-25,-3,-16,[[0,'#ef9264'],[.6,'#b94f3e'],[1,'#7b3440']]),'#733548',.9);
- var armor=grad(c,-8,-24,9,-8,[[0,'#70839d'],[.32,'#425570'],[.7,'#27354f'],[1,'#162339']]);
- path(c,'M-6 -23 Q0 -26 6 -22 L8 -12 Q3 -8 -5 -10 L-8 -15 Z',armor,'#16253a',1.1);
- path(c,'M-5 -14 L5 -14 L4 -10 L-4 -10 Z','#263248','#b39665',.8);
- path(c,'M-8 -20 Q-12 -15 -9 -10 L-5 -11 L-5 -19 Z','#344963','#192a3f',.9);
- var arm=air?-4:stride*3;line(c,6,-20,9+arm,-14,'#243349',5);ellipse(c,9+arm,-13,2.2,2.7,'#af8255');
- // Distinct helmet profile, with cream eye aperture rather than tiny pixels.
- path(c,'M-11 -25 Q-14 -34 -7 -37 Q0 -40 7 -36 Q13 -34 13 -28 L12 -23 Q6 -19 -2 -20 Q-9 -20 -11 -25 Z',grad(c,-10,-37,12,-22,[[0,'#8e9fb1'],[.26,'#526982'],[.6,'#293b56'],[1,'#1a2943']]),'#132037',1.25);
- path(c,'M-9 -32 Q-4 -37 4 -35 L7 -34 Q-2 -35 -8 -30 Z','#c1c3bc77');
- path(c,'M1 -33 Q9 -34 12 -30 L12 -24 Q8 -22 1 -23 Q-1 -27 1 -33 Z','#d7aa64','#745438',.85);
- path(c,'M3 -31 Q8 -32 10 -29 V-25 Q6 -24 3 -25 Z','#fcdfad','#5f4e49',.65);
- ellipse(c,6,-28.1,1.15,1.8,'#202a39');ellipse(c,9,-28.1,.8,1.5,'#202a39');
- path(c,'M-2 -38 Q-1 -42 3 -41 L6 -37 Z','#d1a269','#6d5147',.7);
- path(c,'M-8 -22 Q0 -24 8 -22 L5 -19 Q-2 -18 -8 -20 Z','#c85a42','#733842',.8);ellipse(c,-5,-21,2.1,1.3,'#f5a36e');
- c.restore();c.restore();
+ var v=visual.get(p);if(!v){v={ground:!!p.onGround,land:-10};visual.set(p,v);}
+ if(p.onGround&&!v.ground)v.land=rt.time;v.ground=!!p.onGround;
+ var age=rt.statusT||0,dead=rt.status==='dead',won=rt.status==='won';
+ if(dead&&age>.24)return;
+ if(won&&age>.27)return;
+ var frame=actionFrame(p,rt,rt.time-v.land<.09),scale=p.h*1.22/61;
+ c.save();c.translate(p.x+p.w/2,p.y+p.h);c.scale(p.face<0?-scale:scale,scale);
+ if(dead){c.globalAlpha*=Math.max(0,1-age/.24);c.translate(0,-Math.sin(age/.24*Math.PI)*5);}
+ if(won){c.globalAlpha*=Math.max(0,1-age/.27);c.scale(1-age,1-age);}
+ c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ if(knight&&knight.complete&&knight.naturalWidth===512&&knight.naturalHeight===80){
+  c.drawImage(knight,frame*64,0,64,80,-39,-77,64,80);
+ }else{
+  // Temporary loading fallback: the simple black mascot, never the rejected helmet.
+  var step=(frame===1?-1:frame===2?1:0)*4;
+  path(c,'M-11 -37 Q-3 -43 10 -39 Q15 -38 15 -32 V-20 Q15 -16 10 -16 H-11 Q-15 -16 -15 -22 V-33 Q-15 -37 -11 -37Z','#121723','#070c16',1);
+  ellipse(c,3,-28,2.1,4,'#fff1c8');ellipse(c,10,-28,2.1,4,'#fff1c8');
+  path(c,'M-9 -18 Q-21 -23 -27 -17 L-22 -12 L-26 -7 Q-13 -9 -6 -15Z','#c34b39','#80372f',1);
+  path(c,'M-10 -17 H10 L13 -7 L8 -4 H-8 L-13 -7Z','#151c29','#0d121e',1);
+  line(c,-5,-5,-7+step,-1,'#151c29',5);line(c,5,-5,7-step,-1,'#151c29',5);
+  line(c,-11,-15,-15,-8,'#151c29',4);line(c,11,-15,15,-8,'#151c29',4);
+ }
+ c.restore();
+}
+function deathFeedback(c,rt,view){
+ if(rt.status!=='dead')return;
+ var age=rt.statusT||0;if(age>=.55)return;
+ var o=deathOrigin(rt.player,view),x=o.x,y=o.y,a=age/.55;
+ c.save();
+ // Strong local impact, with no screen shake, camera movement or full-screen flash.
+ c.globalAlpha=Math.max(0,1-age/.30);
+ c.strokeStyle='#ffdf9a';c.lineWidth=2.3*(1-a)+.4;
+ c.beginPath();c.arc(x,y,6+age*85,0,Math.PI*2);c.stroke();
+ c.globalAlpha=Math.max(0,1-a);
+ var colors=['#ff6650','#ffd88d','#fff4d4','#27374f'];
+ for(var i=0;i<18;i++){
+  var angle=i*2.399963, speed=42+rng(i+50)*110;
+  var px=x+Math.cos(angle)*speed*age,py=y+Math.sin(angle)*speed*age+92*age*age;
+  var size=(2+rng(i+99)*3)*(1-a*.8);
+  c.save();c.translate(px,py);c.rotate(angle+age*5);
+  c.fillStyle=colors[i%4];c.fillRect(-size,-size*.6,size*2,size*1.2);c.restore();
+ }
+ c.restore();
 }
 // Static background and settled terrain are cached at the final pixel size.
  // A changing pit is rendered from live collision faces, never a stale snapshot.
@@ -148,6 +180,7 @@ function actor(c,p,rt){
  function draw(c,rt,view,width,height,ratio,sx,sy){
  c.save();c.setTransform(1,0,0,1,0,0);drawScene(c,rt,view,width,height);
  worldTransform(c,view);portal(c,rt.door,rt);actor(c,rt.player,rt);
+ deathFeedback(c,rt,view);
  (rt.particles||[]).forEach(function(p){c.save();c.globalAlpha=clamp(p.life/p.max,0,1);ellipse(c,p.x,p.y,p.r||1,p.r||1,p.color||'#ffe9b3');c.restore();});c.restore();
  c.save();c.setTransform(ratio,0,0,ratio,0,0);var mid=width/ratio/2,top=12;
  for(var i=0;i<5;i++){var x=mid+(i-2)*15;c.fillStyle=i<rt.level.stage?'#f7d798':'#1f304777';c.strokeStyle='#ffedc2';c.lineWidth=1;c.beginPath();c.moveTo(x,top);c.lineTo(x+4,top+4);c.lineTo(x,top+8);c.lineTo(x-4,top+4);c.closePath();c.fill();c.stroke();}
