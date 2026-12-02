@@ -220,6 +220,7 @@
       content.appendChild(action('再挑战一次', function () { enterGame(state.index); }));
       content.appendChild(action('选择章节', function () { showScreen('chapters'); }));
     } else if (next === 'settings') {
+      content.appendChild(action(musicEnabled ? '音乐 · 开启' : '音乐 · 关闭', function () { audio.setMusic(!musicEnabled); showScreen('settings'); }));
       content.appendChild(action(save.muted ? '音效 · 关闭' : '音效 · 开启', function () { toggleMute(); showScreen('settings'); }));
       content.appendChild(action('玩家与存档', function () { openFeature('player-dialog'); }));
       var label = document.createElement('label'); label.textContent = '触控按钮大小';
@@ -258,13 +259,34 @@
   $('btn-camera').classList.add('hidden');
   $('v2-settings').onclick = function () { shellReturn = screenState; showScreen('settings'); };
 
+  // BEGIN CLOCKWORK SCORE
+  var musicScore = [
+    [50,[62,65,69,74,69,65],[74,-1,77,76,74,-1]],
+    [46,[58,62,65,70,65,62],[70,69,-1,65,67,-1]],
+    [48,[60,64,67,72,67,64],[72,-1,76,74,72,-1]],
+    [45,[57,61,64,69,64,61],[69,73,76,-1,73,-1]],
+    [50,[62,65,69,74,69,65],[77,76,74,-1,69,65]],
+    [43,[55,58,62,67,62,58],[67,-1,70,69,67,-1]],
+    [46,[58,62,65,70,65,62],[70,74,77,76,74,70]],
+    [45,[57,61,64,69,64,61],[73,-1,69,64,73,-1]]
+  ];
+  function scoreAt(step) {
+    var n=((step%48)+48)%48, row=musicScore[Math.floor(n/6)], beat=n%6;
+    return {bass:beat===0?row[0]:beat===3?row[0]+7:-1,arp:row[1][beat],melody:row[2][beat],tick:beat===0||beat===3};
+  }
+  // END CLOCKWORK SCORE
+
   /* ── 音效（WebAudio 合成，无外部资源） ── */
+  var musicEnabled = true;
+  try { musicEnabled = storage.getItem('ood-music-v1') !== 'off'; } catch(e) {}
   var audio = (function () {
     var AC = null;
     var master = null;
     var noiseBuf = null;
     var lastPlay = {};
     var pendingAudio = [], resumePromise = null;
+    var musicBus = null, nextNote = 0, scoreStep = 0, musicMode = '', lastPump = -Infinity;
+    var ambience = null, ambienceGain = null;
 
     function init() {
       if (AC) return;
@@ -274,10 +296,58 @@
       master = AC.createGain();
       master.gain.value = save.muted ? 0 : 0.34;
       master.connect(AC.destination);
+      musicBus=AC.createGain(); musicBus.gain.value=0; musicBus.connect(AC.destination);
       var len = Math.floor(AC.sampleRate * 1.0);
       noiseBuf = AC.createBuffer(1, len, AC.sampleRate);
       var data = noiseBuf.getChannelData(0);
       for (var i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+    }
+    function hz(midi){return 440*Math.pow(2,(midi-69)/12);}
+    function musicVoice(midi,t,dur,vol,type){
+      if(midi<0)return;
+      var o=AC.createOscillator(),g=AC.createGain();
+      o.type=type; o.frequency.value=hz(midi);
+      g.gain.setValueAtTime(.0001,t);
+      g.gain.linearRampToValueAtTime(vol,t+.009);
+      g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+      o.connect(g);g.connect(musicBus);o.start(t);o.stop(t+dur+.01);
+      o.onended=function(){o.disconnect();g.disconnect();};
+    }
+    function ensureAmbience(){
+      if(ambience || !noiseBuf)return;
+      ambience=AC.createBufferSource();ambience.buffer=noiseBuf;ambience.loop=true;
+      var low=AC.createBiquadFilter();low.type='lowpass';low.frequency.value=320;
+      ambienceGain=AC.createGain();ambienceGain.gain.value=.035;
+      ambience.connect(low);low.connect(ambienceGain);ambienceGain.connect(musicBus);
+      ambience.start();
+    }
+    function pump(now,mode){
+      if(!AC||AC.state!=='running'||!musicBus)return;
+      var active=musicEnabled&&!document.hidden;
+      var wanted=active?(mode==='playing'?0.31:mode==='pause'?0.09:0.22):0;
+      var modeKey=String(wanted);
+      if(musicMode!==modeKey){
+        musicMode=modeKey;
+        musicBus.gain.cancelScheduledValues(AC.currentTime);
+        musicBus.gain.setTargetAtTime(wanted,AC.currentTime,.08);
+      }
+      if(!active){nextNote=0;return;}
+      if(now-lastPump<60)return;lastPump=now;
+      ensureAmbience();
+      var t=AC.currentTime;
+      if(!nextNote||nextNote<t-.08)nextNote=t+.035;
+      // Schedule a short window against the audio clock, not game time.
+      // Restarting a Runtime cannot restart the tune.
+      var guard=0;
+      while(nextNote<t+.18&&guard++<4){
+        var n=scoreAt(scoreStep++),at=nextNote;
+        musicVoice(n.bass,at,.48,.12,'triangle');
+        musicVoice(n.arp,at,.18,.055,'triangle');
+        musicVoice(n.melody,at,.28,.105,'sine');
+        if(n.melody>=0)musicVoice(n.melody+12,at,.10,.018,'sine');
+        if(n.tick)musicVoice(84,at,.035,.015,'triangle');
+        nextNote+=.225;
+      }
     }
     function flushAudio() {
       if (!AC || AC.state !== 'running' || save.muted) return;
@@ -286,7 +356,7 @@
     }
     function unlock() {
       init();
-      if (!AC || save.muted) return;
+      if (!AC || (save.muted && !musicEnabled)) return;
       if (AC.state === 'running') { flushAudio(); return; }
       if (AC.state === 'closed' || resumePromise) return;
       try {
@@ -340,6 +410,18 @@
       if (lastPlay[name] && now - lastPlay[name] < 0.05) return;
       lastPlay[name] = now;
       switch (name) {
+        case 'step':
+          noise(.036,.075,1050+Math.random()*650);
+          tone(110+Math.random()*32,.047,'sine',.075,65);
+          break;
+        case 'land':
+          noise(.075,.14,1150);
+          tone(125,.085,'triangle',.13,63);
+          break;
+        case 'pit':
+          noise(.15,.26,1550);
+          tone(145,.14,'triangle',.16,58);
+          break;
         case 'jump':
           tone(280, 0.115, 'triangle', 0.25, 630);
           tone(620, 0.06, 'sine', 0.09, 920, .025);
@@ -412,9 +494,9 @@
     function setMuted(m) {
       pendingAudio.length=0;
       if (AC && master) master.gain.value = m ? 0 : 0.34;
-      if (!m) unlock();
     }
-    return { unlock: unlock, play: play, setMuted: setMuted };
+    function setMusic(on){musicEnabled=on;try{storage.setItem('ood-music-v1',on?'on':'off');}catch(e){}if(on)unlock();pump(performance.now(),screenState);}
+    return { unlock: unlock, play: play, setMuted: setMuted, setMusic:setMusic, pump:pump };
   })();
 
   function drainSfx(rt) {
@@ -635,13 +717,38 @@
     if (state.input.left || state.input.right) { challenge.start(); markPlayed(); }
   }
 
+  // Ground travel drives footfalls. State resets with each Runtime, not
+  // with the audio track, and never changes simulation or scoring.
+  var foleyStates=new WeakMap();
+  function foley(rt,before,dt){
+    if(!rt.level||!/^1-1-[1-5]$/.test(rt.level.id)||rt.status!=='playing')return;
+    var p=rt.player, s=foleyStates.get(rt);
+    if(!s){s={distance:0,air:0};foleyStates.set(rt,s);}
+    if(!p.onGround){s.air+=dt;s.distance=0;return;}
+    if(!before.ground&&s.air>.075){audio.play('land');s.distance=0;}
+    s.air=0;
+    var dx=Math.abs(p.x-before.x);
+    if(dx>0&&dx<40&&Math.abs(p.vx||0)>20){
+      s.distance+=dx;
+      if(s.distance>=32){s.distance%=32;audio.play('step');}
+    }else if(Math.abs(p.vx||0)<10)s.distance=0;
+    // Only sound an actual geometry change, never a hidden trap in advance.
+    var faces=rt.solidPlatforms();
+    var area=faces.reduce(function(a,f){return a+(f.concealed?0:f.w*f.h);},0);
+    if(s.area!==undefined&&area<s.area-10&&rt.time-(s.lastPit||-10)>.22){
+      s.lastPit=rt.time;audio.play('pit');
+    }
+    s.area=area;
+  }
   function tick(dt) {
     var rt = state.rt;
     if (!rt) return;
 
     if (rt.status === 'playing') {
+      var before={x:rt.player.x,ground:rt.player.onGround};
       rt.step(dt, state.input);
       drainSfx(rt);
+      foley(rt,before,dt);
       countResult(rt);
       return;
     }
@@ -739,6 +846,7 @@
 
   function frame(now) {
     requestAnimationFrame(frame);
+    audio.pump(now, state.paused&&screenState==='playing'?'pause':screenState);
     if (!state.last) state.last = now;
     var dt = (now - state.last) / 1000;
     state.last = now;
@@ -1125,15 +1233,15 @@
   function toggleMute() {
     save.muted = !save.muted;
     audio.setMuted(save.muted);
-    if (!save.muted) audio.play('key');
+    if (!save.muted) { audio.unlock(); audio.play('key'); }
     persist();
     updateHUD();
   }
 
   /* ── 绑定 ── */
-  document.addEventListener('pointerdown',function(){if(!save.muted) audio.unlock();},{capture:true,passive:true});
-  document.addEventListener('touchend',function(){if(!save.muted) audio.unlock();},{capture:true,passive:true});
-  document.addEventListener('keydown',function(){if(!save.muted) audio.unlock();},{capture:true});
+  document.addEventListener('pointerdown',function(){if(!save.muted||musicEnabled) audio.unlock();},{capture:true,passive:true});
+  document.addEventListener('touchend',function(){if(!save.muted||musicEnabled) audio.unlock();},{capture:true,passive:true});
+  document.addEventListener('keydown',function(){if(!save.muted||musicEnabled) audio.unlock();},{capture:true});
   document.addEventListener('keydown', keyDown, { passive: false });
   document.addEventListener('keyup', keyUp);
   window.addEventListener('blur', function () { resetInput(); if (screenState === 'playing') showScreen('pause'); });
@@ -1141,6 +1249,7 @@
     state.last = 0;
     state.acc = 0;
     if (document.hidden) resetInput();
+    audio.pump(performance.now(),screenState);
   });
 
   $('btn-restart').addEventListener('click', function () {
