@@ -82,10 +82,10 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v3.2-all-rooms-hd', source, destination, bundleName, styleName,
+  version: 'v4.0.0-hell-isolated-baseline', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
-  cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false
+  cloudLeaderboard: false, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false
 };
 await fs.writeFile(destination + '-manifest.json', JSON.stringify(manifest, null, 2));
 console.log(JSON.stringify({ destination, bundleName, scripts: scripts.length,

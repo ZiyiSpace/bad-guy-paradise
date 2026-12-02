@@ -20,7 +20,7 @@
   var playerStore = window.OODPlayerStore.createStore({
     storage: storage, crypto: window.crypto,
     levelIds: LEVELS.map(function (lv) { return lv.id; }),
-    scoreVersion: 'desktop-r122-score-v1'
+    scoreVersion: 'hell-alpha-score-v1'
   });
   function persist() {
     var stored = playerStore.save(save);
@@ -37,22 +37,9 @@
   var importSequence = 0;
   var rankingKind = 'deaths';
   var rankingSequence = 0;
-  // The independent Pages playground must never upload to the production board.
-  var previewOnly = /(^|\.)bad-guy-paradise\.pages\.dev$/.test(location.hostname) ||
-    /(^|\.)bad-guy-paradise-preview\.pages\.dev$/.test(location.hostname);
-  var sharedBoard = previewOnly ? {
-    sync: function () { return Promise.resolve({ok:true,localOnly:true}); },
-    status: function () { return {state:'local',message:'试玩版 · 成绩仅保存在本机'}; },
-    leaderboard: function () { return Promise.reject(new Error('试玩版仅使用本机榜')); }
-  } : window.OODSharedBoard.createClient({
-    store: playerStore, levelIds: LEVELS.map(function (lv) { return lv.id; }),
-    fetch: window.fetch.bind(window), locks: window.navigator.locks,
-    endpoint: window.OOD_SHARED_ENDPOINT,
-    onChange: function (info) {
-      $('ranking-sync-status').textContent = info.message;
-      $('ranking-sync-status').classList.toggle('failed', info.state === 'failed');
-    }
-  });
+  // Hell alpha is local-only on every hostname.
+  var previewOnly = true;
+  var sharedBoard = window.OODSharedBoard.createClient({store:playerStore});
   function syncScores() { return sharedBoard.sync(false); }
   var lastChallengeHUD = 0;
   var state = {
@@ -78,13 +65,13 @@
   function played() {
     var evidence = playedProfiles.has(playerStore.active().id) || save.current > 0 || save.unlocked > 0 ||
       Object.values(save.completed).some(Boolean) || totalDeaths() > 0;
-    try { return evidence || storage.getItem('ood-played-' + playerStore.active().id) === '1'; }
+    try { return evidence || storage.getItem('ood-hell-played-' + playerStore.active().id) === '1'; }
     catch (e) { return evidence; }
   }
   function markPlayed() {
     if (playedProfiles.has(playerStore.active().id)) return;
     playedProfiles.add(playerStore.active().id);
-    try { var key = 'ood-played-' + playerStore.active().id; if (storage.getItem(key) !== '1') storage.setItem(key, '1'); } catch (e) {}
+    try { var key = 'ood-hell-played-' + playerStore.active().id; if (storage.getItem(key) !== '1') storage.setItem(key, '1'); } catch (e) {}
   }
   function action(label, handler, primary) {
     var b = document.createElement('button');
@@ -137,12 +124,12 @@
       var word1 = document.createElement('span'); word1.textContent='坏蛋';
       var word2 = document.createElement('span'); word2.textContent='乐园';
       title.replaceChildren(word1,word2);
-      var tagline = document.createElement('p'); tagline.className='home-tagline'; tagline.textContent='只要走到门前。真的。';
+      var tagline = document.createElement('p'); tagline.className='home-tagline'; tagline.textContent='地狱模式 · 钟楼不再演了。';
       brand.append(sigil,title,tagline);
       var actions=document.createElement('div'); actions.className='home-actions';
       var detail=document.createElement('div'); detail.className='home-journey';
       var detailLabel=document.createElement('span'); detailLabel.textContent=returning?'冒险进度':'新的冒险';
-      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:'222 道挑战';
+      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:LEVELS.length+' 道挑战 · 基线';
       detail.append(detailLabel,detailValue);
       var progress=document.createElement('div'); progress.className='home-progress';
       if(returning){progress.setAttribute('role','progressbar');progress.setAttribute('aria-label','关卡完成进度');progress.setAttribute('aria-valuemin','0');progress.setAttribute('aria-valuemax',String(LEVELS.length));progress.setAttribute('aria-valuenow',String(completedCount()));var fill=document.createElement('span');fill.style.width=(100*completedCount()/LEVELS.length)+'%';progress.appendChild(fill);}
@@ -230,7 +217,7 @@
       var label = document.createElement('label'); label.textContent = '触控按钮大小';
       var slider = document.createElement('input'); slider.type = 'range'; slider.min = 56; slider.max = 88;
       slider.value = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
-      slider.oninput = function () { document.documentElement.style.setProperty('--touch-size', slider.value + 'px'); try { storage.setItem('ood-touch-size-v1', slider.value); } catch(e) {} };
+      slider.oninput = function () { document.documentElement.style.setProperty('--touch-size', slider.value + 'px'); try { storage.setItem('ood-hell-touch-size-v1', slider.value); } catch(e) {} };
       label.appendChild(slider); content.appendChild(label);
     }
     if (window.OODMobile) window.OODMobile.refresh();
@@ -282,7 +269,7 @@
 
   /* ── 音效（WebAudio 合成，无外部资源） ── */
   var musicEnabled = true;
-  try { musicEnabled = storage.getItem('ood-music-v1') !== 'off'; } catch(e) {}
+  try { musicEnabled = storage.getItem('ood-hell-music-v1') !== 'off'; } catch(e) {}
   var audio = (function () {
     var AC = null;
     var master = null;
@@ -499,7 +486,7 @@
       pendingAudio.length=0;
       if (AC && master) master.gain.value = m ? 0 : 0.34;
     }
-    function setMusic(on){musicEnabled=on;try{storage.setItem('ood-music-v1',on?'on':'off');}catch(e){}if(on)unlock();pump(performance.now(),screenState);}
+    function setMusic(on){musicEnabled=on;try{storage.setItem('ood-hell-music-v1',on?'on':'off');}catch(e){}if(on)unlock();pump(performance.now(),screenState);}
     return { unlock: unlock, play: play, setMuted: setMuted, setMusic:setMusic, pump:pump };
   })();
 

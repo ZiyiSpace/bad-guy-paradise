@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#1b2440">
-  <meta name="description" content="坏蛋乐园：奇诡机械童话。使用方向键或 A、D 移动，空格或 W 跳跃，R 重开。">
-  <title>坏蛋乐园 · 奇诡机械童话</title>
+  <meta name="description" content="坏蛋乐园：地狱模式 Alpha。使用方向键或 A、D 移动，空格或 W 跳跃，R 重开。">
+  <title>坏蛋乐园 · 地狱模式 Alpha</title>
   <style>
     #boot-screen { position:fixed;inset:0;z-index:100;background:#fff8e9;color:#273452;display:flex;align-items:center;justify-content:center;text-align:center;font:16px system-ui;padding:24px; }
     #boot-screen.hidden { display:none; }
@@ -253,12 +253,12 @@
   <div id="ranking-dialog" class="feature-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="ranking-title">
     <div class="panel feature-panel ranking-panel">
       <div class="panel-head">
-        <div><div class="eyebrow">所有玩家 · 每关独立</div><h2 id="ranking-title">排行榜</h2></div>
+        <div><div class="eyebrow">地狱模式 · 本机成绩</div><h2 id="ranking-title">排行榜</h2></div>
         <button class="icon-btn" id="btn-close-ranking" aria-label="关闭排行榜">×</button>
       </div>
       <div class="ranking-toolbar">
         <label for="ranking-scope">范围</label>
-        <select id="ranking-scope"><option value="public">公网榜 · 所有玩家</option><option value="local">本机榜 · 此浏览器</option></select>
+        <select id="ranking-scope"><option value="public" disabled>公网榜 · 尚未开放</option><option value="local" selected>本机榜 · 此浏览器</option></select>
         <label for="ranking-level">关卡</label>
         <select id="ranking-level"></select>
         <div class="ranking-tabs" role="tablist" aria-label="排序方式">

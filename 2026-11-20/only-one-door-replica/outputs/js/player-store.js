@@ -6,10 +6,10 @@
 }(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
   'use strict';
 
-  var KEY = 'ood-replica-player-store-v2';
-  var LEGACY_KEY = 'ood-replica-save-v1';
-  var FORMAT = 'only-one-door-player-save';
-  var DEFAULT_VERSION = 'desktop-r122-score-v1';
+  var KEY = 'ood-hell-player-store-v2';
+  var LEGACY_KEY = 'ood-hell-save-v1';
+  var FORMAT = 'bad-guy-paradise-hell-player-save';
+  var DEFAULT_VERSION = 'hell-alpha-score-v1';
   var MAX_BYTES = 2 * 1024 * 1024;
   var MAX_INT = Number.MAX_SAFE_INTEGER;
   var serial = 0;

@@ -100,7 +100,7 @@
   $('btn-mobile-mute').addEventListener('click', function () { callbacks.toggleMute(); refreshMenu(); });
   $('touch-size').addEventListener('input', function () {
     setSize(this.value);
-    try { localStorage.setItem('ood-touch-size-v1', this.value); } catch (e) { /* Session setting still works. */ }
+    try { localStorage.setItem('ood-hell-touch-size-v1', this.value); } catch (e) { /* Session setting still works. */ }
   });
   document.addEventListener('keydown', function (e) {
     if (!menu.classList.contains('hidden')) {
@@ -124,6 +124,6 @@
     refresh: orientation,
     attach: function (handlers) { callbacks = handlers; orientation(); }
   };
-  try { setSize(localStorage.getItem('ood-touch-size-v1')); } catch (e) { setSize(64); }
+  try { setSize(localStorage.getItem('ood-hell-touch-size-v1')); } catch (e) { setSize(64); }
   orientation();
 })();
