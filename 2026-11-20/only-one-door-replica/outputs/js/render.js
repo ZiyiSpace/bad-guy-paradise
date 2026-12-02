@@ -529,7 +529,7 @@
   }
 
   function drawFixedPlayer(ctx, p, gravityAxis, gravityDir, jetpack, rt) {
-    if (ART && ART.pilotKnight && gravityAxis !== 'x' && gravityDir === 1 && !jetpack && ART.pilotKnight(ctx,p,rt)) return;
+    if (root.OODHD && rt && root.OODHD.actor(ctx,p,rt,gravityAxis,gravityDir,jetpack)) return;
     // One pose for idle, sliding, jumping and flight. Only mechanics that
     // change the physical size or gravity direction change its transform.
     var bodyW = p.w, bodyH = p.h;
@@ -1431,8 +1431,11 @@
         ctx.restore();
       }
       }
-      if (rt.status === 'dead' && rt.statusT < .55 && ART.isPilot(ctx)) ART.pilotKnight(ctx,rt.player,rt);
       drawParticles(ctx, rt.particles);
+      if (root.OODHD && !rt.level.mainlineEnding && !rt.level.secondFinaleEnding) {
+        root.OODHD.deathFeedback(ctx,rt,{left:rt.level.horizontalScroll?Math.round(rt.cameraOffsetX/3)*3:0,
+          top:rt.level.verticalScroll?-Math.round(rt.cameraOffsetY/3)*3:0,viewWidth:W,viewHeight:H});
+      }
       ctx.restore();
       if (rt.level.mainlineEnding) return;
       var hud = !opts.mobileHUD && root.OODReferenceHUD &&
@@ -1509,6 +1512,10 @@
       }
     }
     drawParticles(ctx, rt.particles);
+    if(root.OODHD){
+      var left=rt.level.scrollX?Math.max(0,Math.min(rt.width-W,rt.player.x+rt.player.w/2-W*.46)):0;
+      root.OODHD.deathFeedback(ctx,rt,{left:left,top:0,viewWidth:W,viewHeight:H});
+    }
 
     ctx.restore();
 
@@ -1516,7 +1523,7 @@
     drawToast(ctx, rt.toast);
 
     // 死亡红闪
-    if (rt.status === 'dead' && rt.statusT < 0.34) {
+    if (!root.OODHD && rt.status === 'dead' && rt.statusT < 0.34) {
       ctx.fillStyle = 'rgba(220,40,40,' + (0.36 * (1 - rt.statusT / 0.34)) + ')';
       ctx.fillRect(0, 0, W, H);
     }

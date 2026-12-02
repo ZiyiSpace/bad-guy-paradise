@@ -82,7 +82,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v3.0-game-feel-pilot', source, destination, bundleName, styleName,
+  version: 'v3.1-shared-game-feel', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false

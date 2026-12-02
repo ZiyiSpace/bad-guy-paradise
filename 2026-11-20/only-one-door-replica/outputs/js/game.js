@@ -721,31 +721,34 @@
   // with the audio track, and never changes simulation or scoring.
   var foleyStates=new WeakMap();
   function foley(rt,before,dt){
-    if(!rt.level||!/^1-1-[1-5]$/.test(rt.level.id)||rt.status!=='playing')return;
+    if(!rt.level||rt.level.mainlineEnding||rt.level.secondFinaleEnding||rt.status!=='playing')return;
     var p=rt.player, s=foleyStates.get(rt);
-    if(!s){s={distance:0,air:0};foleyStates.set(rt,s);}
+    if(!s){s={distance:0,air:0,lastPitCheck:-10,lastPit:-10};foleyStates.set(rt,s);}
+    // Pit sound is sampled only for actual pit mechanics, independently of
+    // whether the player is airborne. Avoid scanning all solids at 120 Hz.
+    if(rt.pits&&rt.pits.length&&rt.time-s.lastPitCheck>=.075){
+      s.lastPitCheck=rt.time;
+      var area=rt.solidPlatforms().reduce(function(a,f){return a+(f.concealed?0:f.w*f.h);},0);
+      if(s.area!==undefined&&area<s.area-10&&rt.time-s.lastPit>.22){s.lastPit=rt.time;audio.play('pit');}
+      s.area=area;
+    }
+    if(rt.jetpack||rt.playerOrbit||rt.level.gridMovement||rt.portalTransit){s.distance=0;s.air=0;return;}
     if(!p.onGround){s.air+=dt;s.distance=0;return;}
     if(!before.ground&&s.air>.075){audio.play('land');s.distance=0;}
     s.air=0;
-    var dx=Math.abs(p.x-before.x);
-    if(dx>0&&dx<40&&Math.abs(p.vx||0)>20){
+    var horizontal=rt.gravityAxis==='x';
+    var dx=Math.abs(horizontal?p.y-before.y:p.x-before.x),speed=Math.abs(horizontal?p.vy||0:p.vx||0);
+    if(dx>0&&dx<40&&speed>20){
       s.distance+=dx;
       if(s.distance>=32){s.distance%=32;audio.play('step');}
-    }else if(Math.abs(p.vx||0)<10)s.distance=0;
-    // Only sound an actual geometry change, never a hidden trap in advance.
-    var faces=rt.solidPlatforms();
-    var area=faces.reduce(function(a,f){return a+(f.concealed?0:f.w*f.h);},0);
-    if(s.area!==undefined&&area<s.area-10&&rt.time-(s.lastPit||-10)>.22){
-      s.lastPit=rt.time;audio.play('pit');
-    }
-    s.area=area;
+    }else if(speed<10)s.distance=0;
   }
   function tick(dt) {
     var rt = state.rt;
     if (!rt) return;
 
     if (rt.status === 'playing') {
-      var before={x:rt.player.x,ground:rt.player.onGround};
+      var before={x:rt.player.x,y:rt.player.y,ground:rt.player.onGround};
       rt.step(dt, state.input);
       drainSfx(rt);
       foley(rt,before,dt);
@@ -818,7 +821,7 @@
     var bounds = canvas.getBoundingClientRect();
     var mobile = window.OODMobile.isTouch();
     var opening = !state.postFinale && !!(window.OODHD && window.OODHD.eligible(rt));
-    var ratio = opening ? renderRatio(bounds.width,bounds.height,window.devicePixelRatio,mobile) : Math.min(window.devicePixelRatio || 1, 2);
+    var ratio = renderRatio(bounds.width,bounds.height,window.devicePixelRatio,mobile);
     var width = Math.max(1, Math.round(bounds.width * ratio));
     var height = Math.max(1, Math.round(bounds.height * ratio));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
@@ -829,7 +832,7 @@
       window.OODHD.draw(displayContext, rt, view, width, height, ratio, 0, 0);
     } else {
       ctx.clearRect(0, 0, 960, 540);
-      RENDER.draw(ctx, rt, rt.time, { shakeX: sx, shakeY: sy, mobileHUD: true });
+      RENDER.draw(ctx, rt, rt.time, { shakeX: 0, shakeY: 0, mobileHUD: true });
       var matte = displayContext.createLinearGradient(0, 0, 0, height);
       matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
       displayContext.fillStyle = matte;

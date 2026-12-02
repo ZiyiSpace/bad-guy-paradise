@@ -498,6 +498,10 @@
     return entry[key];
   }
   function fillStone(ctx, isQuiet) {
+    var calm = isQuiet === undefined ? quiet(ctx) : isQuiet;
+    // Shared cached material for open rooms. Dense rooms retain their
+    // deliberately quieter low-contrast surface for hazard readability.
+    if(!calm && root.OODHD){ctx.fillStyle=root.OODHD.masonry(ctx)||C.stone;return;}
     var img = pilot(ctx) && asset('stone');
     if (img) {
       if (!patterns.has(ctx)) patterns.set(ctx,Object.create(null));
@@ -533,6 +537,7 @@
     }
     ctx.fillStyle = calm ? '#eee4cd40' : '#fff2d080'; ctx.fillRect(x, capY, w, Math.min(1, cap));
     ctx.fillStyle = '#b18b6555'; ctx.fillRect(x, capY + cap - 2, w, 2);
+    if(!bottomTrim&&h>cap+4){var shadow=ctx.createLinearGradient(0,capY+cap,0,capY+cap+18);shadow.addColorStop(0,'#101b375e');shadow.addColorStop(1,'#101b3700');ctx.fillStyle=shadow;ctx.fillRect(x,capY+cap,w,Math.min(18,h-cap));}
     ctx.strokeStyle = '#8d745f85'; ctx.lineWidth = 1;
     for (var tile = Math.floor(x / 76) * 76; !calm && tile < x + w; tile += 76) {
       line(ctx, [[tile, capY + 1], [tile + 1, capY + cap - 1]], '#99795988', 1);
@@ -615,6 +620,9 @@
   }
   function door(ctx, d, time, won) {
     if (d.hidden || d.alpha !== undefined && d.alpha <= 0.015) return;
+    if(root.OODHD&&d.w>=12&&d.h>=20&&d.w/d.h>=.4&&d.w/d.h<=1.5){
+      root.OODHD.doorLight(ctx,d,{time:time});root.OODHD.portal(ctx,d,{time:time,status:won?'won':'playing'});return;
+    }
     ctx.save();
     ctx.globalAlpha *= d.alpha === undefined ? 1 : d.alpha;
     var x = d.x, y = d.y, w = d.w, h = d.h, trim = Math.min(4, w / 6);

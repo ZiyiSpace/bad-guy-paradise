@@ -7,7 +7,7 @@ if(image) image.src='assets/cloud-clocktower-background-v2.jpg';
 var knight=typeof Image!=='undefined'?new Image():null;
 if(knight) knight.src='assets/v22/user-knight-actions.webp';
 var reduced=typeof matchMedia==='function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-var visual=new WeakMap(), patterns=new WeakMap(), sceneCaches=new WeakMap();
+var visual=new WeakMap(), patterns=new WeakMap(), sceneCaches=new WeakMap(), stoneTile=null;
 function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
 function eligible(rt){return !!(rt&&rt.level&&/^1-1-[1-5]$/.test(rt.level.id)&&!rt.portalTransit&&rt.gravityAxis!=='x'&&rt.gravityDir!==-1);}
 function rng(n){n=Math.sin(n*127.1+311.7)*43758.5453;return n-Math.floor(n);}
@@ -43,6 +43,7 @@ function background(c,view,t){
 // Cache one high-density, seamless stone tile. Geometry still lives in world units.
 function masonry(c){
  if(patterns.has(c))return patterns.get(c);
+ if(!stoneTile){
  var tile=document.createElement('canvas');tile.width=480;tile.height=288;var b=tile.getContext('2d');b.scale(3,3);
  b.fillStyle='#202b44';b.fillRect(0,0,160,96);
  for(var r=0;r<4;r++)for(var k=-1;k<5;k++){
@@ -53,7 +54,8 @@ function masonry(c){
   if(v>.68){line(b,x+7,y+10,x+17,y+9,'#a6b2c318',.8);line(b,x+28,y+22,x+30,y+17,'#101b303c',.9);}
  }
  for(var q=0;q<540;q++){b.fillStyle=q%2?'#b8cae018':'#14203622';b.fillRect(rng(q+100)*160,rng(q+1700)*96,.4+rng(q)*.5,.5);}
- var p=c.createPattern(tile,'repeat');if(p&&p.setTransform)p.setTransform(new DOMMatrix().scale(1/3));patterns.set(c,p);return p;
+ stoneTile=tile;}
+ var p=c.createPattern(stoneTile,'repeat');if(p&&p.setTransform&&typeof DOMMatrix!=='undefined')p.setTransform(new DOMMatrix().scale(1/3));patterns.set(c,p);return p;
 }
 // Return only exposed intervals on each face; touching rectangles don't create false ledges.
 function exposed(face,all,side){
@@ -110,23 +112,30 @@ function actionFrame(p,rt,landing){
 }
 function deathOrigin(p,view){
  var x=p.x+p.w/2,y=p.y+p.h/2;
- var bottom=view.top+view.viewHeight;
- // A pit can kill below the visible frame. Show the burst at the fall opening
- // rather than silently drawing offscreen. This is visual only.
- if(y>bottom-18)y=Math.min(360,bottom-26);
- return {x:clamp(x,view.left+16,view.left+view.viewWidth-16),
-  y:clamp(y,view.top+16,bottom-16)};
+ var right=view.left+view.viewWidth,bottom=view.top+view.viewHeight;
+ // Anchor at the actual visible exit edge, never at a hard-coded ground y.
+ // Visible impacts keep their real position; an offscreen impact is projected
+ // to the nearest boundary with a small inset so part of the burst stays visible.
+ return {x:clamp(x,view.left+6,right-6),y:clamp(y,view.top+6,bottom-6),
+  edgeX:x<view.left?1:x>right?-1:0,edgeY:y<view.top?1:y>bottom?-1:0};
 }
 // END ACTION POLICY
-function actor(c,p,rt){
+function actor(c,p,rt,gravityAxis,gravityDir){
  var v=visual.get(p);if(!v){v={ground:!!p.onGround,land:-10};visual.set(p,v);}
  if(p.onGround&&!v.ground)v.land=rt.time;v.ground=!!p.onGround;
  var age=rt.statusT||0,dead=rt.status==='dead',won=rt.status==='won';
  if(dead&&age>.09)return;
  if(won&&age>.27)return;
- var frame=actionFrame(p,rt,rt.time-v.land<.09),scale=p.h*1.22/61;
- if(!dead&&!won&&p.onGround){ellipse(c,p.x+p.w/2,p.y+p.h+.65,9,2.2,'#111a2f77');}
- c.save();c.translate(p.x+p.w/2,p.y+p.h);c.scale(p.face<0?-scale:scale,scale);
+ var horizontal=gravityAxis==='x',dir=gravityDir===-1?-1:1;
+ var bodyH=horizontal?p.w:p.h,bodyW=horizontal?p.h:p.w;
+ var local=horizontal?{onGround:p.onGround,vx:(p.vy||0),vy:(p.vx||0)*dir}:{onGround:p.onGround,vx:p.vx,vy:(p.vy||0)*dir};
+ var frame=actionFrame(local,rt,rt.time-v.land<.09),scale=bodyH*1.22/61;
+ // Preserve the established foot anchor under horizontal/inverted gravity.
+ c.save();c.translate(p.x+p.w/2,p.y+p.h/2);
+ if(horizontal)c.rotate(-dir*Math.PI/2);else c.scale(1,dir);
+ c.translate(0,bodyH/2);
+ if(!dead&&!won&&p.onGround)ellipse(c,0,.65,Math.min(9,bodyW*.75),2.2,'#111a2f77');
+ c.scale(p.face<0?-scale:scale,scale);
  if(dead){c.scale(1+age*3,1-age*3);}
  if(won){c.globalAlpha*=Math.max(0,1-age/.27);c.scale(1-age,1-age);}
  if(!dead&&!won&&p.onGround){var squash=Math.max(0,1-(rt.time-v.land)/.095)*.09;c.scale(1+squash,1-squash);}
@@ -148,7 +157,7 @@ function actor(c,p,rt){
 function deathFeedback(c,rt,view){
  if(rt.status!=='dead')return;
  var age=rt.statusT||0;if(age>=.56)return;
- var o=deathOrigin(rt.player,view),x=o.x,y=o.y,t=Math.max(0,age-.035),a=age/.56;
+ var o=deathOrigin(rt.deathVisual||rt.player,view),x=o.x,y=o.y,t=Math.max(0,age-.035),a=age/.56;
  var opacity=Math.min(1,(1-a)*2.0),impact=Math.max(0,1-age/.13);
  c.save();
  if(impact>0){
@@ -166,7 +175,7 @@ function deathFeedback(c,rt,view){
   for(var i=0;i<12;i++){
    var col=i%3,row=Math.floor(i/3),sx=8+col*17,sy=8+row*16;
    var ang=Math.atan2(row-1.7,col-1)+(.5-rng(i+210))*.8,vel=54+rng(i+71)*106;
-   var px=x+(col-1)*8+Math.cos(ang)*vel*t,py=y+(row-1.5)*7+Math.sin(ang)*vel*t+100*t*t;
+   var px=x+(col-1)*8+Math.cos(ang)*vel*t+o.edgeX*75*t,py=y+(row-1.5)*7+Math.sin(ang)*vel*t+100*t*t+o.edgeY*95*t;
    c.save();c.translate(px,py);c.rotate((rng(i+4)-.5)*t*13);
    if(ready)c.drawImage(knight,sx,sy,17,16,-5,-5,10,10);
    else{c.fillStyle=['#202a40','#ce4a37','#f1cc8a'][i%3];c.fillRect(-4,-4,8,8);}
@@ -175,7 +184,7 @@ function deathFeedback(c,rt,view){
  }
  for(var j=0;j<(reduced?5:14);j++){
   var theta=j*2.399963,dist=(65+rng(j+11)*90)*t;
-  c.save();c.translate(x+Math.cos(theta)*dist,y+Math.sin(theta)*dist+70*t*t);c.rotate(theta+t*4);
+  c.save();c.translate(x+Math.cos(theta)*dist+o.edgeX*75*t,y+Math.sin(theta)*dist+70*t*t+o.edgeY*95*t);c.rotate(theta+t*4);
   c.fillStyle=['#e65f42','#ffe0a0','#22304a','#fff4d8'][j%4];
   var size=(3+rng(j+20)*3)*(1-a*.65);
   c.beginPath();c.moveTo(-size,-size*.5);c.lineTo(size,-size*.8);c.lineTo(size*.5,size);c.closePath();c.fill();c.restore();
@@ -230,5 +239,13 @@ function doorLight(c,d,rt){
  if(rt.status==='dead'&&rt.statusT>=.6){c.font='600 13px system-ui';c.textAlign='center';c.fillStyle='#ffefcc';c.strokeStyle='#19263d';c.lineWidth=3;var msg='按方向键或跳跃重试';c.strokeText(msg,mid,top+32);c.fillText(msg,mid,top+32);}
  c.restore();
 }
-root.OODHD={eligible:eligible,draw:draw,exposed:exposed};
+function sharedActor(c,p,rt,axis,dir,jetpack){
+ // Special compact or jetpack bodies retain their established exact silhouette.
+ var h=axis==='x'?p.w:p.h,w=axis==='x'?p.h:p.w;
+ if(jetpack||h<20||w<10||w/h>1.25||w/h<.24)return false;
+ if(!knight||!knight.complete||knight.naturalWidth!==512||knight.naturalHeight!==80)return false;
+ actor(c,p,rt,axis,dir);return true;
+}
+root.OODHD={eligible:eligible,draw:draw,exposed:exposed,actor:sharedActor,
+ deathFeedback:deathFeedback,deathOrigin:deathOrigin,masonry:masonry,portal:portal,doorLight:doorLight};
 })(typeof globalThis!=='undefined'?globalThis:this);

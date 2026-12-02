@@ -2970,6 +2970,8 @@
     this.status = 'dead';
     this.statusT = 0;
     this.deathCause = cause || 'trap';
+    // Visual snapshot only: the dying actor may be a secondary body.
+    this.deathVisual = {x:this.player.x,y:this.player.y,w:this.player.w,h:this.player.h,face:this.player.face};
     this.spawnDeath();
     this.play('death');
     this.addShake(11, 0.45);
