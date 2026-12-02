@@ -15,7 +15,7 @@
   // Generated sprite crops, enabled only for the first five reviewed rooms.
   var pilotScenes = new WeakMap(), pilotAssets = Object.create(null);
   if (typeof Image !== 'undefined') {
-    ['knight','stone','edge','portal','banner'].forEach(function(name) {
+    ['knight','stone','edge','portal','banner','knight-actions'].forEach(function(name) {
       var img = new Image(); img.src = 'assets/v22/' + name + '.webp'; pilotAssets[name] = img;
     });
   }
@@ -23,15 +23,38 @@
   function asset(name) {
     var img = pilotAssets[name]; return img && img.complete && img.naturalWidth ? img : null;
   }
-  function pilotKnight(ctx,p) {
+  // BEGIN POSE POLICY
+  function poseFrame(p, state, time, statusT, landing) {
+    if (state === 'dead') return 7;
+    if (state === 'won') return 0;
+    if (!p.onGround) return p.vy < -15 ? 3 : p.vy < 80 ? 4 : 5;
+    if (landing) return 6;
+    if (Math.abs(p.vx || 0) > 24) return 1 + (Math.floor(time * 10) % 2);
+    return 0;
+  }
+  // END POSE POLICY
+  var actorVisuals = new WeakMap();
+  function pilotKnight(ctx,p,rt) {
+    var sheet = pilot(ctx) && asset('knight-actions');
     var img = pilot(ctx) && asset('knight');
-    if (!img || p.h < 20 || p.w < 10) return false;
-    // Keep the foot anchor exactly at the physical sole; scarf is decorative.
-    var h = p.h, w = Math.min(h * img.naturalWidth / img.naturalHeight, p.w + 10);
-    ctx.save(); ctx.translate(p.x + p.w/2, p.y + p.h);
+    if ((!sheet && !img) || p.h < 20 || p.w < 10) return false;
+    var time = rt ? rt.time : 0, state = rt ? rt.status : 'playing', statusT = rt ? rt.statusT : 0;
+    var visual = actorVisuals.get(p);
+    if (!visual) { visual = {ground:!!p.onGround, landedAt:-10}; actorVisuals.set(p,visual); }
+    if (p.onGround && !visual.ground) visual.landedAt = time;
+    visual.ground = !!p.onGround;
+    var frame = poseFrame(p,state,time,statusT,time - visual.landedAt < .085);
+    var h = p.h * 1.08, w = Math.min(h, p.w + 18);
+    var fade = state === 'dead' ? Math.max(0,1-statusT/.55) : state === 'won' ? Math.max(0,1-statusT/.28) : 1;
+    ctx.save(); ctx.translate(p.x + p.w/2,p.y+p.h);
     if (p.face < 0) ctx.scale(-1,1);
-    ctx.imageSmoothingEnabled = true;
-    ctx.drawImage(img, -w/2, -h, w, h); ctx.restore(); return true;
+    ctx.imageSmoothingEnabled = true; ctx.globalAlpha *= fade;
+    if (state === 'won') ctx.scale(1-statusT*.6,1-statusT*.6);
+    if (sheet) {
+      // Frames use a common 32x36 cell and identical baseline.
+      ctx.drawImage(sheet,frame*32,0,32,36,-w/2,-h,w,h);
+    } else if(img) ctx.drawImage(img,-w/2,-h,w,h);
+    ctx.restore(); return true;
   }
   if (typeof Image !== 'undefined') {
     var suppliedBackground = new Image();
@@ -394,23 +417,30 @@
     line(ctx, [[x - 2, ly + 10], [x - 2, ly + 34]], '#7b8199', 2);
     ctx.fillStyle = '#8c91a7'; ctx.fillRect(x - 14, ly + 35, 28, 4);
   }
+  // BEGIN DECORATION CLIP
+  function decorationFaces(rt,id) {
+    return rt.solidPlatforms().filter(function(p) {
+      return p.id === id && !p.concealed && p.kind !== 'invisible' && p.w > 0 && p.h > 0;
+    });
+  }
+  // END DECORATION CLIP
   function decorations(ctx, rt, time) {
     var style = profile(rt.level);
     style.decorations.forEach(function (detail) {
       var solid = rt.platforms.find(function (p) { return p.id === detail.id; });
-      if (!solid || !solid.alive || solid.concealed || solid.alpha <= 0.02) return;
+      if (!solid || !solid.alive || !solid.solid || solid.falling || solid.concealed || solid.alpha <= 0.12) return;
+      var faces = decorationFaces(rt,detail.id);
+      if (!faces.length || detail.kind === 'gear') return;
       var h = rt.level.referencePlatformHeights && rt.level.referencePlatformHeights[solid.id];
       h = h === undefined ? solid.h : h;
       if (solid.w < 80 || h < 65) return;
       ctx.save(); ctx.globalAlpha *= solid.alpha === undefined ? 1 : solid.alpha;
+      ctx.beginPath(); faces.forEach(function(face){ctx.rect(face.x,face.y,face.w,face.h);}); ctx.clip();
       ctx.beginPath(); ctx.rect(solid.x + 5, solid.y + 12, solid.w - 10, h - 12); ctx.clip();
       var x = solid.x + Math.min(detail.dx, solid.w * 0.55), y = solid.y + detail.dy;
-      if (detail.kind === 'banner') {
-        banner(ctx, x - 19, solid.y + 10, 38, Math.min(94, h - 18), time * 0.3);
-      } else {
-        var r = Math.min(62, solid.w * 0.24, h * 0.45);
-        gear(ctx, x, y, r, (style.seed % 12) * 0.12, '#6c7390', '#a4937b');
-      }
+      var flag = pilot(ctx) && asset('banner');
+      if (flag) ctx.drawImage(flag,x-19,solid.y+10,38,Math.min(52,h-18));
+      else banner(ctx, x - 19, solid.y + 10, 38, Math.min(94, h - 18), time * 0.3);
       ctx.restore();
     });
   }
@@ -566,23 +596,7 @@
       var image = canvas(w, h), p = image.getContext('2d');
       if (type === 'stone') {
         fillStone(p, calm); p.fillRect(0, 0, w, h);
-        if (!calm && w >= 140 && h >= 85) {
-          var maskData = m.getImageData(0, 0, w, h).data, details = 0;
-          // Find an opaque material face, rather than attaching decoration to
-          // the bounding rectangle of a measured irregular silhouette.
-          for (var ax = 50; ax < w - 24 && details < 2; ax += Math.max(150, Math.floor(w / 4))) {
-            for (var ay = 8; ay < h - 80; ay += 12) {
-              var opaque = true;
-              for (var yy = 0; yy <= 76 && opaque; yy += 4)
-                for (var xx = -19; xx <= 19; xx += 4)
-                  if (maskData[((ay + yy) * w + ax + xx) * 4 + 3] < 250) { opaque = false; break; }
-              if (!opaque) continue;
-              if (details === 0) banner(p, ax - 18, ay + 2, 36, 72, 0);
-              else gear(p, ax, ay + 44, 34, 0.3, '#6b7490', '#b09d80');
-              details++; break;
-            }
-          }
-        }
+        // No decoration baked into collision masks; dynamic geometry is authoritative.
         var edge = canvas(w, h), e = edge.getContext('2d');
         e.drawImage(mask, 0, 0);
         e.globalCompositeOperation = 'destination-out'; e.drawImage(mask, 0, h < 12 ? 2 : calm ? 3 : 5);

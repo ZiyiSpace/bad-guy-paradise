@@ -1073,3 +1073,41 @@ html.touch-device .touch-btn,html.touch-device .touch-btn.jump { touch-action:no
 .caption .cap-name:empty,.caption .cap-hint:empty { display:none; }
 .caption { pointer-events:none; }
 @media(prefers-reduced-motion:reduce) { .caption { transition:none; } }
+
+
+/* V2.4: a real title screen. The scene owns the center; actions hug the edge. */
+body[data-screen=home] #v2-content { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,auto); align-items:center; gap:24px; }
+.v24-brand { min-width:0; }
+.v24-actions { width:100%; min-width:0; }
+#v2-content .v24-actions .v2-start { width:100%; min-width:0; }
+.v24-actions .v2-secondary { width:100%; display:grid; grid-template-columns:1fr; gap:8px; }
+#v2-shell .v24-actions .v2-secondary button { text-align:left; background:#15243bd9; border-color:#d8bd8a55; }
+#v2-shell .v24-actions .v2-secondary button:hover { background:#32435d; }
+@media (orientation:landscape) and (min-width:721px) {
+  body[data-screen=home] #v2-shell,html:not(.touch-device) body[data-screen=home] #v2-shell {
+    background:linear-gradient(90deg,#121f36db 0%,#16263c2b 32%,transparent 55%,#101b30c7 80%,#111b2ef5 100%),url('../assets/cloud-clocktower-background-v2.jpg') 55% center/cover;
+  }
+  body[data-screen=home] #v2-content,html:not(.touch-device) body[data-screen=home] #v2-content {
+    display:grid; grid-template-columns:minmax(0,1fr) min(21vw,310px); width:100%; padding:0 3.5vw 4vh; min-height:calc(100dvh - 72px); margin:0; align-items:center; justify-content:normal;
+  }
+  body[data-screen=home] .v24-brand { align-self:start; padding-top:clamp(28px,10vh,120px); max-width:48vw; }
+  body[data-screen=home] #v2-content h1,html:not(.touch-device) body[data-screen=home] #v2-content h1 { font-size:clamp(36px,6.2vw,100px); white-space:nowrap; }
+  .v24-actions { justify-self:end; align-self:end; padding-bottom:clamp(16px,9vh,92px); }
+  .v24-actions .v2-controls { text-align:right; line-height:1.55; }
+  #v2-content .v24-actions .v2-start { min-height:54px; margin:0 0 8px; text-align:left; padding-inline:18px; }
+  #v2-content .v24-actions .v2-start::after { content:'›'; float:right; }
+  .v24-actions .v2-play-detail { font-size:12px; }
+}
+@media (orientation:landscape) and (max-height:480px) and (min-width:721px) {
+  body[data-screen=home] #v2-content,html:not(.touch-device) body[data-screen=home] #v2-content { min-height:calc(100dvh - 52px); grid-template-columns:minmax(0,1fr) min(26vw,260px); padding-bottom:12px; }
+  .v24-actions { padding-bottom:0; }
+  #v2-content .v24-actions .v2-start { min-height:42px; font-size:17px; }
+  body[data-screen=home] .v24-brand { padding-top:20px; }
+}
+@media (orientation:portrait), (max-width:720px) {
+  body[data-screen=home] #v2-content { display:flex; flex-direction:column; align-items:stretch; gap:10px; }
+  .v24-actions { max-width:340px; }
+  .v24-actions .v2-secondary { grid-template-columns:1fr 1fr; }
+}
+#btn-camera:not(.hidden) { display:inline-flex; }
+html:not(.touch-device) #hud .hud-right { margin-left:auto; justify-content:flex-end; flex-wrap:nowrap; }

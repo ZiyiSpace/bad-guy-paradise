@@ -68,7 +68,7 @@ sourceFiles['css/style.css'] = { sha256: sha(styleBytes), bytes: styleBytes.leng
 await write(styleName, styleBytes);
 for (const name of ['assets/floor-texture-v01.png', 'assets/wall-texture-v01.png',
   'assets/cloud-clocktower-background.png', 'assets/cloud-clocktower-background-v2.jpg',
-  ...['knight','stone','edge','portal','banner'].map(name => 'assets/v22/' + name + '.webp')]) {
+  ...['knight','stone','edge','portal','banner','knight-actions'].map(name => 'assets/v22/' + name + '.webp')]) {
   const bytes = await fs.readFile(path.join(source, name));
   sourceFiles[name] = { sha256: sha(bytes), bytes: bytes.length };
   await write(name, bytes);
@@ -81,7 +81,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v2.2-art-pilot', source, destination, bundleName, styleName,
+  version: 'v2.4-unified-pilot', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false

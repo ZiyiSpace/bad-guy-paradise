@@ -151,6 +151,11 @@
       var secondary = document.createElement('div'); secondary.className = 'v2-secondary';
       secondary.append(action('探索章节', function () { showScreen('chapters'); }), action('排行榜', function () { openFeature('ranking-dialog'); }));
       content.append(secondary, controls);
+      var brand = document.createElement('div'); brand.className = 'v24-brand';
+      brand.append(title,sub,tagline);
+      var actions = document.createElement('div'); actions.className = 'v24-actions';
+      actions.append(play,detail,secondary,controls);
+      content.replaceChildren(brand,actions);
     } else if (next === 'chapters') {
       var chapterGrid = document.createElement('div'); chapterGrid.className = 'v2-chapter-grid'; content.appendChild(chapterGrid);
       [1,2,3].forEach(function (chapter) {
@@ -663,14 +668,14 @@
   // Pure view fit: world units never change; the destination always uses one
   // uniform scale. Only the five explicitly reviewed opening layouts can crop.
   // BEGIN VIEW FIT
-  function fitView(width, height, ratio, touchSize, close, playerX, previousLeft) {
+  function fitView(width, height, ratio, touchSize, close, playerX, previousLeft, desktop) {
     // Fill the view without stretching or a separate dark control strip.
     // The opening rooms share a floor at y=360. Keep controls below the footline.
     var playHeight = height;
-    var viewHeight = close ? Math.max(210, Math.min(360, height / ratio * 29 / 36)) : 540;
+    var viewHeight = close ? (desktop ? 432 : Math.max(210, Math.min(360, height / ratio * 29 / 36))) : 540;
     var viewWidth = close ? Math.min(960, viewHeight * width / height) : 960;
     if (close && viewWidth === 960) viewHeight = Math.min(540,960 * height / width);
-    var controlReserve = Math.min(.38, Math.max(.27,(touchSize + 24) * ratio / height));
+    var controlReserve = desktop ? .25 : Math.min(.38, Math.max(.27,(touchSize + 24) * ratio / height));
     var top = close ? Math.max(0,Math.min(540-viewHeight,360-viewHeight*(1-controlReserve))) : 0;
     var left = 0;
     if (close) {
@@ -702,12 +707,12 @@
     var height = Math.max(1, Math.round(bounds.height * ratio));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
     var mobile = window.OODMobile.isTouch();
-    var eligible = mobile && closeCameraEligible(rt);
+    var eligible = closeCameraEligible(rt);
     var cameraButton = $('btn-camera');
     cameraButton.classList.toggle('hidden', !eligible);
     var closeCamera = eligible && !overview;
     var touchSize = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
-    var view = fitView(width, height, ratio, touchSize, closeCamera, rt.player.x + rt.player.w / 2, cameraLeft);
+    var view = fitView(width, height, ratio, touchSize, closeCamera, rt.player.x + rt.player.w / 2, cameraLeft, !mobile);
     cameraLeft = closeCamera ? view.left : null;
     var matte = displayContext.createLinearGradient(0, 0, 0, height);
     matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
