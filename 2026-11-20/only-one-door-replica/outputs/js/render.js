@@ -829,7 +829,7 @@
 
   function draw(ctx, rt, t, opts) {
     opts = opts || {};
-    if (ART) ART.scene(ctx, rt.level);
+    if (ART) ART.scene(ctx, rt.level, ctx.getTransform());
     var shake = rt.shakeTime > 0 ? rt.shakePower * Math.min(1, rt.shakeTime / (rt.shakeTotal || 0.4)) : 0;
     var sx = opts.shakeX !== undefined ? opts.shakeX : (Math.random() - 0.5) * shake;
     var sy = opts.shakeY !== undefined ? opts.shakeY : (Math.random() - 0.5) * shake;
@@ -1534,6 +1534,22 @@
     }
   }
 
-  root.OODRender = { draw: draw, W: W, H: H };
+  // BEGIN HD PRESENTATION
+  function drawHD(ctx, rt, t, view, width, height) {
+    ctx.save();
+    try {
+      ctx.setTransform(1,0,0,1,0,0);
+      ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+      var matte=ctx.createLinearGradient(0,0,0,height);
+      matte.addColorStop(0,'#31486c');matte.addColorStop(.63,'#253651');matte.addColorStop(1,'#121c30');
+      ctx.fillStyle=matte;ctx.fillRect(0,0,width,height);
+      ctx.beginPath();ctx.rect(view.x,view.y,view.drawWidth,view.drawHeight);ctx.clip();
+      ctx.translate(view.x,view.y);ctx.scale(view.scale,view.scale);ctx.translate(-view.left,-view.top);
+      ctx.imageSmoothingEnabled=true;
+      draw(ctx,rt,t,{shakeX:0,shakeY:0,mobileHUD:true});
+    } finally {ctx.restore();}
+  }
+  // END HD PRESENTATION
+  root.OODRender = { draw: draw, drawHD:drawHD, W: W, H: H };
   loadTextures();
 })(typeof globalThis !== 'undefined' ? globalThis : this);

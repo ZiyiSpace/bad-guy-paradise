@@ -4,9 +4,6 @@
 
   var canvas = document.getElementById('game');
   var displayContext = canvas.getContext('2d');
-  var sceneCanvas = document.createElement('canvas');
-  sceneCanvas.width = 960; sceneCanvas.height = 540;
-  var ctx = sceneCanvas.getContext('2d');
   var lastPaint = -Infinity;
   var STEP = 1 / 120;
   var LEVELS = window.LEVELS || [];
@@ -815,9 +812,6 @@
   function draw() {
     var rt = state.rt;
     if (!rt) return;
-    var s = rt.shakeTime > 0 ? rt.shakePower * Math.min(1, rt.shakeTime / (rt.shakeTotal || 0.4)) : 0;
-    var sx = (Math.random() - 0.5) * s;
-    var sy = (Math.random() - 0.5) * s;
     var bounds = canvas.getBoundingClientRect();
     var mobile = window.OODMobile.isTouch();
     var opening = !state.postFinale && !!(window.OODHD && window.OODHD.eligible(rt));
@@ -831,15 +825,8 @@
       // into device pixels. No 960x540 raster intermediate in the pilot.
       window.OODHD.draw(displayContext, rt, view, width, height, ratio, 0, 0);
     } else {
-      ctx.clearRect(0, 0, 960, 540);
-      RENDER.draw(ctx, rt, rt.time, { shakeX: 0, shakeY: 0, mobileHUD: true });
-      var matte = displayContext.createLinearGradient(0, 0, 0, height);
-      matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
-      displayContext.fillStyle = matte;
-      displayContext.fillRect(0, 0, width, height);
-      displayContext.imageSmoothingEnabled = true;
-      displayContext.drawImage(sceneCanvas, view.left, view.top, view.viewWidth, view.viewHeight,
-        view.x, view.y, view.drawWidth, view.drawHeight);
+      // All remaining rooms, including finales, paint directly in display pixels.
+      RENDER.drawHD(displayContext, rt, rt.time, view, width, height);
     }
     var badge = $('invert-badge');
     if (badge.classList.contains('show') !== !!rt.invert) {

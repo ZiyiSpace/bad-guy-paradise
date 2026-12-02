@@ -10,7 +10,8 @@
   };
   var bricks = Object.create(null), patterns = new WeakMap(), pixelCache = new WeakMap();
   var profiles = new WeakMap(), scenes = new WeakMap();
-  var backgrounds = new Map(), BACKGROUND_LIMIT = 4;
+  var backgrounds = new Map(), BACKGROUND_LIMIT = 2;
+  var screenTransforms=new WeakMap(), maskLRU=new Map(), maskPixels=0, MASK_BUDGET=6000000;
   var backgroundImage = null;
   // Generated sprite crops, enabled only for the first five reviewed rooms.
   var pilotScenes = new WeakMap(), pilotAssets = Object.create(null);
@@ -150,7 +151,10 @@
     profiles.set(level, result);
     return result;
   }
-  function scene(ctx, level) { scenes.set(ctx, profile(level)); pilotScenes.set(ctx, /^1-1-[1-5]$/.test(level.id || '')); }
+  function scene(ctx, level, base) {
+    scenes.set(ctx, profile(level)); pilotScenes.set(ctx, /^1-1-[1-5]$/.test(level.id || ''));
+    if(base)screenTransforms.set(ctx,base);
+  }
   function quiet(ctx) { return !!(scenes.get(ctx) && scenes.get(ctx).quiet); }
 
   function canvas(w, h) {
@@ -314,32 +318,46 @@
     windowLight(ctx, -73, 265, 15, 30); windowLight(ctx, 59, 265, 15, 30);
     ctx.restore();
   }
+  // BEGIN CACHE DENSITY
+  function cacheDensity(scale,w,h,maxPixels){
+    var requested=Math.min(2,Math.max(1,Math.ceil(scale*2)/2));
+    return Math.min(requested,Math.sqrt(maxPixels/Math.max(1,w*h)));
+  }
+  // END CACHE DENSITY
+  function scaledCanvas(w,h,density){
+    var a=canvas(Math.max(1,Math.floor(w*density)),Math.max(1,Math.floor(h*density)));
+    var c=a.getContext('2d');c.scale(a.width/w,a.height/h);return a;
+  }
   function drawBackground(ctx, rt, time) {
     scene(ctx, rt.level);
+    var base=screenTransforms.get(ctx)||ctx.getTransform();
+    var density=cacheDensity(Math.hypot(base.a,base.b),W+96,H+96,1800000);
     var style = profile(rt.level), built = backgrounds.get(rt.level);
-    if (!built) {
-      built = composeBackground(style);
-      backgrounds.set(rt.level, built);
-      if (backgrounds.size > BACKGROUND_LIMIT) backgrounds.delete(backgrounds.keys().next().value);
+    if (!built || built.density!==density) {
+      built = composeBackground(style,density);
+      built.density=density;
     }
+    backgrounds.delete(rt.level);backgrounds.set(rt.level,built);
+    if(backgrounds.size>BACKGROUND_LIMIT)backgrounds.delete(backgrounds.keys().next().value);
     ctx.save();
     // Background coordinates are screen-space. Only independent scenery moves
     // with the camera; overscan exceeds its bounded parallax in both axes.
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.drawImage(built.sky, 0, 0);
+    // Screen-space logical coordinates still need the device transform.
+    ctx.setTransform(base.a,base.b,base.c,base.d,base.e,base.f);
+    ctx.drawImage(built.sky, 0, 0,W,H);
     var px = reduced ? 0 : Math.tanh((rt.cameraOffsetX || 0) / 1600) * 24;
     var py = reduced ? 0 : Math.tanh((rt.cameraOffsetY || 0) / 1000) * 20;
-    ctx.drawImage(built.landscape, -48 - px, -48 + py);
-    ctx.drawImage(built.clouds, -48 - px * 0.35, -48 + py * 0.35);
+    ctx.drawImage(built.landscape, -48 - px, -48 + py,W+96,H+96);
+    ctx.drawImage(built.clouds, -48 - px * 0.35, -48 + py * 0.35,W+96,H+96);
     ctx.restore();
   }
-  function composeBackground(style) {
-    var sky = canvas(W, H), s = sky.getContext('2d');
+  function composeBackground(style,density) {
+    var sky = scaledCanvas(W,H,density), s = sky.getContext('2d');
     var g = s.createLinearGradient(0, 0, 0, H);
     g.addColorStop(0, style.family === 'flight' ? '#6b88b2' : '#7899c8');
     g.addColorStop(0.62, '#b4c5d9'); g.addColorStop(1, '#f3e3cb');
     s.fillStyle = g; s.fillRect(0, 0, W, H);
-    var landscape = canvas(W + 96, H + 96), b = landscape.getContext('2d');
+    var landscape = scaledCanvas(W+96,H+96,density), b = landscape.getContext('2d');
     var mist = style.quiet || style.family === 'vertical';
     var illustrated = !!backgroundImage;
     if (backgroundImage && illustrated) {
@@ -347,16 +365,16 @@
       // screenshot. Cover fitting is uniform; per-level zoom/mirror/anchor
       // keep architectural proportions while creating different compositions.
       var zoom = 1.02 + (style.seed % 4) * 0.035;
-      var scale = Math.max(landscape.width / backgroundImage.naturalWidth,
-        landscape.height / backgroundImage.naturalHeight) * zoom;
+      var scale = Math.max((W+96) / backgroundImage.naturalWidth,
+        (H+96) / backgroundImage.naturalHeight) * zoom;
       var dw = backgroundImage.naturalWidth * scale, dh = backgroundImage.naturalHeight * scale;
       var anchor = style.focal / W;
-      var x = (landscape.width - dw) * (0.22 + anchor * 0.56);
-      var y = (landscape.height - dh) * (style.family === 'terraces' ? 0.7 : 0.36);
+      var x = (W+96 - dw) * (0.22 + anchor * 0.56);
+      var y = (H+96 - dh) * (style.family === 'terraces' ? 0.7 : 0.36);
       b.save(); b.globalAlpha = style.family === 'flight' ? 0.28 :
         style.quiet ? 0.26 : style.family === 'vertical' ? 0.48 : 0.86;
       b.imageSmoothingEnabled = true; b.imageSmoothingQuality = 'high';
-      if (style.seed % 2) { b.translate(landscape.width, 0); b.scale(-1, 1); }
+      if (style.seed % 2) { b.translate(W+96, 0); b.scale(-1, 1); }
       b.drawImage(backgroundImage, x, y, dw, dh); b.restore();
     }
     if (!illustrated || !backgroundImage) {
@@ -378,7 +396,7 @@
       b.fillStyle = '#d2c8b6'; b.fillRect(bx - 3, by - 3, 181, 4);
       b.restore();
     }
-    var clouds = canvas(W + 96, H + 96), c = clouds.getContext('2d');
+    var clouds = scaledCanvas(W+96,H+96,density), c = clouds.getContext('2d');
     c.translate(48, 48);
     var cg = c.createLinearGradient(0, style.horizon - 70, 0, H + 48);
     cg.addColorStop(0, '#f5e6d100'); cg.addColorStop(1, mist ? '#f3e9daaa' : '#fff0d755');
@@ -465,7 +483,8 @@
     var key = (isQuiet === undefined ? quiet(ctx) : isQuiet) ? 'quiet' : 'open';
     var brick = bricks[key];
     if (!brick) {
-      brick = bricks[key] = canvas(144, 96);
+      var d=typeof DOMMatrix!=='undefined'&&typeof CanvasPattern!=='undefined'&&CanvasPattern.prototype.setTransform?2:1;
+      brick = bricks[key] = scaledCanvas(144,96,d);
       var b = brick.getContext('2d');
       b.fillStyle = key === 'quiet' ? '#333f5d' : '#303b59'; b.fillRect(0, 0, 144, 96);
       var swatches = key === 'quiet' ? ['#394563', '#3b4765', '#374361', '#3c4865', '#394563', '#3a4664'] :
@@ -494,7 +513,10 @@
     }
     if (!patterns.has(ctx)) patterns.set(ctx, Object.create(null));
     var entry = patterns.get(ctx);
-    if (!entry[key]) entry[key] = ctx.createPattern(brick, 'repeat');
+    if (!entry[key]) {
+      entry[key]=ctx.createPattern(brick,'repeat');
+      if(entry[key]&&entry[key].setTransform&&brick.width!==144)entry[key].setTransform(new DOMMatrix().scale(144/brick.width));
+    }
     return entry[key];
   }
   function fillStone(ctx, isQuiet) {
@@ -579,7 +601,9 @@
   function pixels(ctx, bands, x, y, type, original) {
     if (!bands || !bands.length) return;
     var calm = quiet(ctx);
-    var key = type + original.background + original.solid + (calm ? ':quiet' : ':open');
+    var tr=ctx.getTransform(),scale=Math.hypot(tr.a,tr.b);
+    var requested=Math.min(2,Math.max(1,Math.ceil(scale*2)/2));
+    var key = type + original.background + original.solid + (calm ? ':quiet' : ':open')+':'+requested;
     var entries = pixelCache.get(bands);
     if (!entries) { entries = Object.create(null); pixelCache.set(bands, entries); }
     var asset = entries[key];
@@ -591,32 +615,39 @@
       });
       left = Math.floor(left); top = Math.floor(top);
       var w = Math.max(1, Math.ceil(right) - left), h = Math.max(1, Math.ceil(bottom) - top);
-      var mask = canvas(w, h), m = mask.getContext('2d');
+      var density=cacheDensity(requested,w,h,1500000);
+      var mask = scaledCanvas(w,h,density), m = mask.getContext('2d');
       bands.forEach(function (b) {
         var a = coverage(b[4], original);
         // Explicit background bands erase earlier pixels. Blend colors retain their measured coverage.
         m.clearRect(b[0] - left, b[1] - top, b[2], b[3]);
         if (a > 0) { m.fillStyle = 'rgba(255,255,255,' + a + ')'; m.fillRect(b[0] - left, b[1] - top, b[2], b[3]); }
       });
-      var image = canvas(w, h), p = image.getContext('2d');
+      var image = scaledCanvas(w,h,density), p = image.getContext('2d');
       if (type === 'stone') {
         fillStone(p, calm); p.fillRect(0, 0, w, h);
         // No decoration baked into collision masks; dynamic geometry is authoritative.
-        var edge = canvas(w, h), e = edge.getContext('2d');
-        e.drawImage(mask, 0, 0);
-        e.globalCompositeOperation = 'destination-out'; e.drawImage(mask, 0, h < 12 ? 2 : calm ? 3 : 5);
+        var edge = scaledCanvas(w,h,density), e = edge.getContext('2d');
+        e.drawImage(mask, 0, 0,w,h);
+        e.globalCompositeOperation = 'destination-out'; e.drawImage(mask, 0, h < 12 ? 2 : calm ? 3 : 5,w,h);
         e.globalCompositeOperation = 'source-in'; e.fillStyle = calm ? '#c5b69b' : C.edge; e.fillRect(0, 0, w, h);
-        p.globalCompositeOperation = 'source-over'; p.drawImage(edge, 0, 0);
+        p.globalCompositeOperation = 'source-over'; p.drawImage(edge, 0, 0,w,h);
         // Apply measured alpha once, after material and highlights. Drawing a
         // second edge over an already masked image thickened blended contours.
-        p.globalCompositeOperation = 'destination-in'; p.drawImage(mask, 0, 0);
+        p.globalCompositeOperation = 'destination-in'; p.drawImage(mask, 0, 0,w,h);
       } else {
         p.fillStyle = type === 'danger' ? C.danger : C.gold; p.fillRect(0, 0, w, h);
-        p.globalCompositeOperation = 'destination-in'; p.drawImage(mask, 0, 0);
+        p.globalCompositeOperation = 'destination-in'; p.drawImage(mask, 0, 0,w,h);
       }
-      asset = entries[key] = { image: image, x: left, y: top };
+      asset = entries[key] = { image: image, x: left, y: top,w:w,h:h,owner:entries,key:key,cost:image.width*image.height };
+      maskPixels+=asset.cost;
     }
-    ctx.drawImage(asset.image, x + asset.x, y + asset.y);
+    maskLRU.delete(asset);maskLRU.set(asset,true);
+    while(maskPixels>MASK_BUDGET&&maskLRU.size>1){
+      var old=maskLRU.keys().next().value;maskLRU.delete(old);maskPixels-=old.cost;
+      if(old.owner[old.key]===old)delete old.owner[old.key];
+    }
+    ctx.drawImage(asset.image, x + asset.x, y + asset.y,asset.w,asset.h);
   }
   function door(ctx, d, time, won) {
     if (d.hidden || d.alpha !== undefined && d.alpha <= 0.015) return;
