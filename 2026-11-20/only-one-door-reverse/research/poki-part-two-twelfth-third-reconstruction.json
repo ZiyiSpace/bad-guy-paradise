@@ -1,0 +1,48 @@
+{
+  "reconstruction_revision": "twelfth-third-20261126-r1",
+  "source_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3"
+  ],
+  "replica_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": "poki-live/twelfth-third/poki2-twelfth3-native-around-r3.json",
+  "source_successor": "poki-live/twelfth-third/successor-fourth-native.png",
+  "observed_mechanics": [
+    "Solid T requires an outside flight path over the top teeth.",
+    "Descending to the right approach makes the door retreat through the stem to the left.",
+    "A delayed saw emerges near the right ledge, grows, travels right then upward, crosses left over the T, then descends toward the left ledge.",
+    "Turn immediately after relocation, return above the T and descend left, then enter the relocated door ahead of the saw."
+  ],
+  "first_round": {
+    "browser": "poki-twelfth-third/browser-twelfth-third.json",
+    "main": "won",
+    "wrong_door": "saw",
+    "idle": "stable",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "source": "R1 right-door pursuit dies; R3 relocation turn and upper return wins.",
+    "local": "Same wrong-door route dies; relocated-door route wins.",
+    "controller": "A simple height relay hit top teeth; velocity-braking observation follows the source flight strategy.",
+    "initial_solid_mask_different_pixels": 0
+  },
+  "second_round": {
+    "browser": "poki-twelfth-third/browser-twelfth-third-round2.json",
+    "continuous_successor": "2-12-4",
+    "continuous_stages": 3,
+    "native": "poki-twelfth-third/native-twelfth-third.json",
+    "native_solid_stem_underside_thrust_release_R": true,
+    "full_routes": "222/222"
+  },
+  "pending": [
+    "Continue twelfth group and all remaining mainline",
+    "Exact door trigger/wipe, saw growth/path/speeds/waits, thrust/collisions",
+    "Smoke/actor, full HUD/map, phone and prior source/exactness gaps"
+  ]
+}

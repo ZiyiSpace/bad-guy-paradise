@@ -1,0 +1,12 @@
+if(state==='start'){send('right',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+3){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.w<35&&pl.x<120&&pl.y>350){
+capture('initial');send('right',true);mark('safe-left');}
+if(state==='safe-left'&&pl&&pl.w<35&&pl.x>=180){
+release();capture('safe-left-wait');mark('wait-big-circle');}
+if(state==='wait-big-circle'&&centerObstacleBottom>=375){
+capture('maximum-size');mark('wait-retract');}
+if(state==='wait-retract'&&centerObstacleBottom<210){
+send('right',true);capture('circle-retracted');mark('run-exit');}
+if(state==='run-exit'&&!pl){release();capture('door-entry');mark('transition');}
+if(state==='transition'&&progress[2]){capture('third-stage');mark('successor');stop=true;}

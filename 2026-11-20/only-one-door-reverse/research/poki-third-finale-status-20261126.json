@@ -1,0 +1,55 @@
+{
+  "source": {
+    "result": "Third horn door continuously passed and next ordinary door entered. This is not the end of the mainline.",
+    "browser": {"space":17,"source":"p1","local":"p5","guide":"p3"},
+    "current": "Ordinary3-9 stages1 and2 SOURCE AND LOCAL WON; thirdSOURCEWON via r5 plus last-button-continuation-r1. P1 stage4 PAUSED differentgeometryconfirmed, alive/deadnotestablished (tinyblackfragments), inspectbeforeR. Nextreconstructlocal3-9-3; P5current3-9-2 native12.9667s9/9trusted, belowroof intact/retracted0differences. P3guide700. See poki-third-ninth-status-20261126.json. Thirdhorn facts below remain valid historical completed evidence.",
+    "nativeLadderProof": "poki-live/third-finale/poki3-finale-ending-ladder-1795810561110.json",
+    "nativeFinalJumpProof": "poki-live/third-finale/poki3-finale-final-jump-1795810720301.json",
+    "nextEntryProof": "poki-live/third-finale/source-next-door-1795810843822.png",
+    "endingRoute": "Ladder native Space pulses until actorY<=185, then Right+Space until world2342; releaseSpace, keepRight to2455, release and settle. Jump over the lethal first door2406..2442. Walk low corridor, stop3132/coast3152, nativeRight+Space crosses pit3162..3198 and teeth3198..3234 into door3234..3270.",
+    "rejected": [
+      "Exiting ladder atY255 and stopping2378 lands into false door and dies.",
+      "Landing2359/coasting2375 then floor-walking into first door dies.",
+      "Timer1ms between source circle observations produced a983ms gap and missed a whole jump. Probe now uses continuousrAF for sampleMs1; subsequent circle replays passed twice."
+    ]
+  },
+  "local": {
+    "implementation": "../only-one-door-replica/outputs/js/part-three-finale.js",
+    "replacement": "Measured geometry3372 wide replaces old invented3650-wide layout through replacePartThreeFinale.",
+    "physics": "180run,420jump,1800gravity,450maxfall,10800accel,1080friction; falling ball separately240initialVy/180gravity/.4restitution/1tangentRetention. Source first jump actually begins near240 due native input delay. Exact collision and timing pending.",
+    "sourceJumpFit": "Native final jump pixel feet t.025...398: gravity1701.031, jump422.401, RMSE.5374px. Supports1800/420. Do not change to3200/565 to pass the ring; that hypothesis was rejected by calculation.",
+    "verified": [
+      "Browser6/6 trusted native Right/Space/R, alive jump, reset to78/295.",
+      "Frozen source ramp vs actual browser ramp:110862 region pixels,78819 solid pixels each,0 differing solid pixels. Captured tests/3-8-final-native-initial.png and poki-third-finale-ramp-pixels.json."
+    ],
+    "notVerified": "Full route now passes. exactFidelityVerified remains false: moving masks, ball timing, full actor animation, ladder placement and phone still require comparisons.",
+    "currentVerification": {
+      "native": "../only-one-door-replica/tests/poki-third-finale-native-route-1795813884749.json",
+      "result": "Won39.458333s,40/40 trusted native key events. Screenshot3-8-final-native-route-1795813884749-end.png inspected.",
+      "runtime": "../only-one-door-replica/tests/poki-third-finale-current-verification.json",
+      "checks": "30/60/120Hz win39.325s, reset, first/final door negatives, harmless floor/star versus old lethal assumptions, other-star and idle real stair teeth remain lethal. Prior first-finale,3-7-1 and3-6-3 regressions pass."
+    },
+    "tests": "tests/poki-third-finale-fidelity.js --probe; --probe reports failure without changing assertions. Default must actually win all30/60/120Hz cases plus reset/false-door/no-final-jump comparisons.",
+    "resolvedFailure": "Source collision probe1795812897220: fall-10..12 visually passes ring-1 center while alive; idle884/Y403 for18rAF(.6s) overlaps visible floor teeth while alive. Only those contacts are nonlethal. Source actor motion height24/Y-2 retained in air; physical width12 retained for hazards. This fixes real stair jumps while stationary landing on first-step teeth still dies.",
+    "changes": "Ring speed-.5 fits new continuous angles; route dwell.45 and visual-to-physical takeoff710. Lift108px/s toY216 then240px/s to108; roof appears once near actorY180 and retracts after.9s, rather than globalblink. Upper pusher1614/0/36/72 lowers15 then moves to2118 at340px/s after1.55s; gate shrinks36 and actor physically pushed off beam. Center ladder to2302 before climb, then native exit bypasses false door. Current native route and runtime checks pass."
+  },
+  "nativeRingComparison": {
+    "proof": "poki-live/third-finale/poki3-finale-ring-visible-1795810527197.json",
+    "records": [
+      {"at":4073,"x":692,"y":43,"stars":[[756.5,163.5],[834.5,184.5],[684.5,202.5],[854,334.5],[699.5,352.5],[780.5,376.5]]},
+      {"at":4172,"x":706,"y":41},
+      {"at":4637,"x":723,"y":185,"stars":[[806.5,169.5],[724,171],[668.5,229.5],[869.5,307.5],[812.5,367.5],[728.5,370.5]]},
+      {"at":5037,"x":796,"y":364},
+      {"at":5438,"x":870,"y":401},
+      {"at":5779,"x":918,"y":403}
+    ],
+    "warning": "Source13rAF hold was~.433real sec, but native physics/cap support and pixel body differ from the local model; simply changing local wait or angularspeed[-.45,-.55] and phase[-143,-141] did not fix it."
+  },
+  "remainingTask": [
+    "Local horn door full route and native win DONE; moving/actor/ball/ladder pixel fidelity comparisons remain.",
+    "Continue actual source3-9..remaining mainline and reconstruct actual successors/count.",
+    "Third3-7 moving masks and earlier collisions/timing pending.",
+    "Second horn-door roof/approximate tail pending.",
+    "Phone and full mainline acceptance pending; do not declare complete or finish browser space early."
+  ]
+}

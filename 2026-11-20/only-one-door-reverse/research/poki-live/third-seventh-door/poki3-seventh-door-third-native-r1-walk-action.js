@@ -1,0 +1,13 @@
+if(state==='start'){
+  release();capture('entry');mark('gap-seventh-third-walk');
+}
+if(state==='gap-seventh-third-walk'&&pl&&pl.w<=24&&pl.h<=35){
+  send('right',pl.x<890);
+  if(pl.x>=890){release();capture('door-contact');}
+}
+if((!pl||pl.w>24||pl.h>35)&&stateAge()>500&&state!=='gap-seventh-third-absent'){
+  release();capture('absent');mark('gap-seventh-third-absent');
+}
+if(state==='gap-seventh-third-absent'&&stateAge()>700){
+  release();capture('absent-settled');stop=true;
+}

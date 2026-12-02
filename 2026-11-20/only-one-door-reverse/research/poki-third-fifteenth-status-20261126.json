@@ -1,0 +1,43 @@
+{
+  "scope": "Chapter 3 door 15, five guide-derived local rooms",
+  "playableUrl": "http://127.0.0.1:8775/",
+  "localNativeAllFiveWon": true,
+  "originalNativeEquivalenceVerified": false,
+  "exactFidelityVerified": false,
+  "phoneVerified": false,
+  "firstRound": "../only-one-door-replica/tests/poki-third-fifteenth-first-round.json",
+  "secondRound": "../only-one-door-replica/tests/poki-third-fifteenth-second-round.json",
+  "independentComparison": {
+    "visibleReference": "193 video frames at half-second intervals, poki-live/third-fifteenth/detail-log.json",
+    "motion": "poki-live/third-fifteenth/player-track.json",
+    "geometry": "Extracted 11 stair collision bands and 44-vertex falling-door contour, measured-geometry.json",
+    "routeAlternatives": "../only-one-door-replica/tests/poki-third-fifteenth-search.json",
+    "bladeComparison": "Compared assemblies of 1/4/6/8 blade contours, scales, positions and angles against visible 1372 frame. Best visible cropped-mask IoU 0.8437; this is not a full fidelity score.",
+    "corrections": "Ceiling parking avoids travelling rods; source-like instantaneous first door swap replaces collision during interpolation; miniature exit hitbox scales with door size; upper-right stair entrance avoids late blades; falling door returns before the actor passes its support."
+  },
+  "nativeEvidence": [
+    "poki-third-fifteenth-1-native-1795839729842.json",
+    "poki-third-fifteenth-2-native-1795839741397.json",
+    "poki-third-fifteenth-3-native-1795839753534.json",
+    "poki-third-fifteenth-4-native-1795840044811.json",
+    "poki-third-fifteenth-5-native-1795839806633.json"
+  ],
+  "validation": "All five native browser routes won with trusted key events. Current 15 frame-rate routes, 5 unsafe controls, reset and small-door checks, and 25 prior routes passed.",
+  "sourceRevisit": {
+    "taskSpaceId": 23,
+    "page": "p3",
+    "loaded": true,
+    "visibleState": "Chapter-one first room. Native right key moved the actor from CSS x358 to x689 over 60 rendered frames. Two native map-button clicks did not change the screen; no cause established.",
+    "progress": "Chapter-three access and restored source progress have not been established.",
+    "inputRestrictions": "Native mouse and keyboard only; observe DOM and canvas pixels, no engine/storage extraction, ad/progress bypass, Skip or injected input filtering."
+  },
+  "phoneCheck": "adb devices -l has no connected physical device.",
+  "pending": [
+    "Original native control and precise trap triggers remain unverified.",
+    "Third room invisible wall extents are inferred from visible actor plateaus.",
+    "Fourth room size/speed timeline and unlock gating are inferred; local proof uses an upper entrance rather than confirming the guide's lower stair route.",
+    "Fifth door-return timing and bag motion require source calibration.",
+    "Exact fidelity and physical phone verification remain outstanding."
+  ],
+  "next": "Complete all five door-16 rooms, including the long vertical final route and mainline ending, then continue original fidelity and physical device verification."
+}

@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-25",
+  "stage": {
+    "id": "2-2-5",
+    "name": "运箱填坑后传回顶层，再抢跑下楼",
+    "original_success_observed": true,
+    "original_success_recording_complete": true,
+    "replica_rebuilt": true,
+    "replica_browser_success": true,
+    "ready_for_1_to_1": false,
+    "geometry": {
+      "spawn": [
+        870,
+        42,
+        12,
+        30
+      ],
+      "door": [
+        858,
+        396,
+        36,
+        36
+      ],
+      "top_box": [
+        750,
+        36,
+        36,
+        36
+      ],
+      "shelf_backbone": [
+        606,
+        0,
+        36,
+        324
+      ],
+      "ceiling": [
+        642,
+        0,
+        288,
+        36
+      ],
+      "shelves": [
+        [
+          750,
+          72,
+          180,
+          36
+        ],
+        [
+          642,
+          144,
+          180,
+          36
+        ],
+        [
+          750,
+          216,
+          180,
+          36
+        ],
+        [
+          606,
+          288,
+          216,
+          36
+        ],
+        [
+          642,
+          360,
+          288,
+          36
+        ]
+      ],
+      "pit": [
+        672,
+        432,
+        48,
+        36
+      ],
+      "spiral": [
+        822,
+        396,
+        36,
+        36
+      ],
+      "measurement_resolution": 3
+    },
+    "solution": "左推顶箱落第二架，走到左侧并等箱落稳；右推落第三架，右跳越箱并落地再左推落第四架。右推落末架，右跳越箱并落地再左推到地面。站到箱左侧后右推填672..720坑，右行触822附近螺旋，传回顶层。坑仍填好、箱和螺旋消失，立即左下到第二架，再交错右、左、右、左下楼；越出台阶后在下落中尽早折返，落底即右跑进门。原作连续记录真实回到紫色主地图。",
+    "mechanic": "单箱逐层侧推填坑，方形螺旋只用一次并传回顶层，保持已填坑和追击齿轮进度。第二次不需要新箱，返程必须赶在持续向右推进并变大的五个竖列齿轮前通过。",
+    "pending": "源作回图与当前本地浏览器主路已证实，精确箱体重力/空中摩擦、填坑对齐与触发、齿轮出现/增长/移速、螺旋显露的精确条件、传送动画和控制时窗仍为重建；初态掩码不代表精确1:1或手机验证。",
+    "evidence": [
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-0-cycle-1-top.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-1-cycle-1-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-2-cycle-1-third-box-right.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-3-cycle-1-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-4-cycle-1-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-5-cycle-1-bottom-box-left.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-6-cycle-1-before-spiral.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-7-cycle-1-contact-result.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-8-cycle-1-after-contact.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-9-cycle-2-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-10-cycle-2-third-box-right.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-11-cycle-2-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-12-cycle-2-early-particles.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-13-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-1-box-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-2-third-box-right.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-3-box-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-4-box-on-bottom.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-5-early-particles.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-6-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-1-box-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-2-third-box-right.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-3-box-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-4-last-box-right-grounded.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-5-box-on-bottom.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-6-pit-filled-before-portal.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-7-portal-transfer.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-8-returned-top-without-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-9-empty-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-10-empty-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-11-empty-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-12-empty-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-13-early-particles.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-14-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-1-box-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-2-third-box-right.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-3-box-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-4-last-box-right-grounded.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-5-box-on-bottom.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-6-pit-filled-before-portal.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-7-portal-transfer.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-8-returned-top-without-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-9-empty-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-10-empty-third-descent.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-11-empty-fourth-descent.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-12-empty-last-descent.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-13-empty-bottom-descent.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-14-final.png"
+    ],
+    "browser": "../../only-one-door-replica/tests/poki-part-two-fifth-browser.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-fifth-retry.json",
+    "pixels": "poki-part-two-fifth-pixels.json",
+    "source_state_label_correction": "早期把螺旋扩散标成death、把返程误称第二次运箱；原始动作标签保留。连续记录中坑保留、顶层无箱、螺旋消失、最终主地图推翻这两个解释。最后脚本仍标empty-floor-to-door，因为人物进门时已消失；结果以真实回图判定。"
+  },
+  "counts": {
+    "canonical_source_and_local_routes": 89,
+    "reference_implementations": 90,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "quality": {
+    "first_round": "原作连续填坑/传送/返程实玩及本地完整路线，发现空中折返漏箱和箱体下落差异并修订。",
+    "comparison": "普通失败/传送两种解释用连续保留状态区分；地面再推与空中折返对照；原作PNG与当前浏览器初态掩码独立比较。",
+    "second_round": "当前浏览器主路won、漏箱spike、传送后停留saw、R恢复通过；222/222路线、首关六项与shared fidelity回归通过。",
+    "remaining": "源作回图与当前本地浏览器主路已证实，精确箱体重力/空中摩擦、填坑对齐与触发、齿轮出现/增长/移速、螺旋显露的精确条件、传送动画和控制时窗仍为重建；初态掩码不代表精确1:1或手机验证。 后续主线、Balls首关、16-1连续来源、地图脸/总数与手机仍待完成。"
+  },
+  "next_source_entry": {
+    "id": "2-3-1",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "remaining": "继续紫色地图第三门，先实玩主路、机关和错路再替换旧模板；随后继续所有主线。"
+  }
+}

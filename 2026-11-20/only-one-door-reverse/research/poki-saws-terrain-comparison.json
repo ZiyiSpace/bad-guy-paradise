@@ -1,0 +1,140 @@
+{
+  "method": "Exact brown terrain masks, observed source vs current browser screenshots. Fixed exclusions omit HUD, players, doors, and variable saw poses.",
+  "results": [
+    {
+      "id": "1-11-1",
+      "source": "poki11-1-first-crossing-0-approach-running-saw.png",
+      "local": "1-11-1-saws-start.png",
+      "compared_pixels": 413280,
+      "differing_brown_pixels": 60,
+      "mismatch_bounds": [
+        0,
+        539,
+        959,
+        539
+      ],
+      "excluded_rectangles": [
+        [
+          30,
+          320,
+          930,
+          360
+        ]
+      ],
+      "overlay": "poki-saws-1-11-1-terrain-difference.png"
+    },
+    {
+      "id": "1-11-2",
+      "source": "poki11-2-double-crossing-0-approach.png",
+      "local": "1-11-2-saws-start.png",
+      "compared_pixels": 413280,
+      "differing_brown_pixels": 276,
+      "mismatch_bounds": [
+        0,
+        360,
+        959,
+        539
+      ],
+      "excluded_rectangles": [
+        [
+          30,
+          320,
+          930,
+          360
+        ]
+      ],
+      "overlay": "poki-saws-1-11-2-terrain-difference.png"
+    },
+    {
+      "id": "1-11-3",
+      "source": "poki11-3-continuous-top-route-0-left-approach.png",
+      "local": "1-11-3-saws-start.png",
+      "compared_pixels": 397245,
+      "differing_brown_pixels": 960,
+      "mismatch_bounds": [
+        0,
+        539,
+        959,
+        539
+      ],
+      "excluded_rectangles": [
+        [
+          35,
+          245,
+          170,
+          288
+        ],
+        [
+          330,
+          145,
+          640,
+          288
+        ],
+        [
+          850,
+          250,
+          900,
+          288
+        ]
+      ],
+      "overlay": "poki-saws-1-11-3-terrain-difference.png"
+    },
+    {
+      "id": "1-11-4",
+      "source": "poki11-4-idle-saw-positions-0-saw-positions-observed.png",
+      "local": "1-11-4-saws-start.png",
+      "compared_pixels": 435780,
+      "differing_brown_pixels": 2303,
+      "mismatch_bounds": [
+        0,
+        72,
+        959,
+        539
+      ],
+      "excluded_rectangles": [
+        [
+          125,
+          110,
+          225,
+          180
+        ],
+        [
+          125,
+          310,
+          225,
+          375
+        ]
+      ],
+      "overlay": "poki-saws-1-11-4-terrain-difference.png"
+    },
+    {
+      "id": "1-11-5",
+      "source": "poki11-5-upper-to-lower-transfer-0-approach-edge.png",
+      "local": "1-11-5-saws-start.png",
+      "compared_pixels": 443865,
+      "differing_brown_pixels": 798,
+      "mismatch_bounds": [
+        0,
+        144,
+        959,
+        539
+      ],
+      "excluded_rectangles": [
+        [
+          125,
+          105,
+          210,
+          144
+        ],
+        [
+          850,
+          390,
+          900,
+          432
+        ]
+      ],
+      "overlay": "poki-saws-1-11-5-terrain-difference.png"
+    }
+  ],
+  "caveat": "Terrain comparisons are not whole-game fidelity scores and do not verify trigger or collision edges."
+}

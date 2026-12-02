@@ -1,0 +1,9 @@
+if(state==='start'){send('jump',true);mark('ready');}
+if(state==='ready'&&stateAge()>250){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.x<120&&pl.y>250&&pl.w<32){capture('initial');send('right',true);mark('run');}
+if(state==='run'){
+send('jump',count%8<4);
+if(door&&door.x<100){release();send('left',true);mark('return-left');capture('door-changed');}
+}
+if(state==='return-left'&&pl&&pl.x<105){release();mark('exit-transition');capture('exit-transition');}
+if(state==='exit-transition'&&stateAge()>1800){capture('next-stage-initial');stop=true;}

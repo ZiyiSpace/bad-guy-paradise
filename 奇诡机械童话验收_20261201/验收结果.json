@@ -1,0 +1,57 @@
+{
+  "baselineFiles": 69,
+  "changedExistingFiles": [
+    "index.html",
+    "css/style.css",
+    "js/render.js"
+  ],
+  "unchangedGameplayAndDataFiles": true,
+  "routeLogsIdentical": true,
+  "browserLevels": 222,
+  "browserRoutePasses": 222,
+  "drawSamples": 585,
+  "drawMutations": 0,
+  "emptyFrames": 0,
+  "measuredMasks": 342,
+  "maskDifferences": 0,
+  "endingFrames": 14,
+  "endingMutations": 0,
+  "ui": {
+    "identitySurvived": true,
+    "progressSurvived": true,
+    "recordsSurvived": true,
+    "endpoint": "http://127.0.0.1:8780/test-api",
+    "exportValid": true,
+    "tabs": [
+      {
+        "text": "死亡次数",
+        "selected": "false"
+      },
+      {
+        "text": "通关时间",
+        "selected": "true"
+      }
+    ],
+    "menuButtons": 222,
+    "localRows": 1,
+    "errors": []
+  },
+  "responsive": {
+    "viewport": 390,
+    "overflow": false,
+    "canvasWidth": 368,
+    "canvasHeight": 207,
+    "ratio": 1.7777777777777777,
+    "touchVisible": false
+  },
+  "scoreIsolation": {
+    "apiHealthy": true,
+    "testScorePublished": false
+  },
+  "shake": {
+    "levels": 222,
+    "checked": 888,
+    "failed": [],
+    "errors": []
+  }
+}

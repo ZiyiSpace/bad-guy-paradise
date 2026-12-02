@@ -1,0 +1,28 @@
+if(state==='start'){
+ if(prompt>30){send('up',true);mark('ready');}
+ else if(pl&&pl.x<100&&pl.y>=216&&pl.y<=228){mark('prepare');}
+ else{send('left',true);mark('reset-via-death');}
+}
+if(state==='reset-via-death'&&prompt>30){release();send('up',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+4){release();mark('prepare');}
+if(state==='prepare'&&count>=arrivalFrame+20){capture('retry-idle');send('right',true);mark('first-button-approach');}
+if(state==='first-button-approach'&&pl&&pl.x>=216&&pl.w<32){release();send('up',true);mark('first-flip');capture('first-flip');}
+if(state==='first-flip'&&count>=arrivalFrame+4){send('up',false);mark('first-button-wait');}
+if(state==='first-button-wait'&&pl&&pl.y>=285&&pl.y<=294&&pl.w<32&&count>=arrivalFrame+20){
+ capture('first-button-contact');mark('first-button-settle');}
+if(state==='first-button-settle'&&count>=arrivalFrame+3){
+send('right',true);send('up',true);mark('second-flip-moving');}
+if(state==='second-flip-moving'&&count>=arrivalFrame+4){send('up',false);mark('middle-button-align');}
+if(state==='middle-button-align'&&pl&&pl.x>=330&&pl.w<32){send('right',false);mark('middle-button-land');}
+if(state==='middle-button-land'&&pl&&pl.y>=201&&pl.y<=222&&pl.w<32){
+ capture('middle-button-contact');mark('middle-button-settle');}
+if(state==='middle-button-settle'&&count>=arrivalFrame+3){
+ send('up',true);send('right',true);mark('third-flip-moving');}
+if(state==='third-flip-moving'&&count>=arrivalFrame+4){send('up',false);mark('right-under-beam');}
+if(state==='right-under-beam'&&pl&&pl.x>=828&&pl.w<32){
+ release();mark('third-button-land');capture('third-button-align');}
+if(state==='third-button-land'&&pl&&pl.y>=285&&pl.y<=294&&pl.w<32){
+ capture('third-button-contact');mark('third-button-settle');}
+if(state==='third-button-settle'&&count>=arrivalFrame+3){send('up',true);mark('fourth-flip');}
+if(state==='fourth-flip'&&count>=arrivalFrame+4){send('up',false);send('right',true);mark('exit-approach');}
+if(state==='exit-approach'&&count>=arrivalFrame+110){release();capture('exit-result');stop=true;}

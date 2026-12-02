@@ -1,0 +1,539 @@
+{
+  "state": "entry",
+  "records": [
+    {
+      "frame": 1,
+      "at": 63,
+      "state": "start",
+      "player": {
+        "x": 222,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              570,
+              606
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 144,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              681,
+              690
+            ],
+            [
+              693,
+              699
+            ],
+            [
+              702,
+              711
+            ],
+            [
+              717,
+              726
+            ],
+            [
+              729,
+              735
+            ],
+            [
+              738,
+              747
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 180,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 216,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 240,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 252,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 264,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 270,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 276,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 279,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 282,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 285,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 288,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 324,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ],
+            [
+              786,
+              858
+            ]
+          ]
+        },
+        {
+          "y": 360,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              102,
+              147
+            ],
+            [
+              753,
+              759
+            ],
+            [
+              762,
+              771
+            ],
+            [
+              774,
+              783
+            ]
+          ]
+        },
+        {
+          "y": 384,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              102,
+              147
+            ],
+            [
+              399,
+              417
+            ]
+          ]
+        },
+        {
+          "y": 396,
+          "ranges": [
+            [
+              0,
+              786
+            ],
+            [
+              858,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 432,
+          "ranges": [
+            [
+              0,
+              138
+            ]
+          ]
+        },
+        {
+          "y": 468,
+          "ranges": [
+            [
+              0,
+              138
+            ]
+          ]
+        },
+        {
+          "y": 504,
+          "ranges": [
+            [
+              0,
+              138
+            ]
+          ]
+        }
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": null
+    }
+  ],
+  "images": [
+    {
+      "state": "entry-wait",
+      "frame": 1,
+      "file": "poki2-final-second-arena-retry-r92-0-entry-wait.png"
+    },
+    {
+      "state": "finale-entry",
+      "frame": 1,
+      "file": "poki2-final-second-arena-retry-r92-1-finale-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 8863324.799999997
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 8863332.200000003
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 8863339.200000003
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 8863391.5
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 8863398.799999997
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 8863404.200000003
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 8863324.700000003,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 8863332.200000003,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 8863339.200000003,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 8863391.5,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 8863398.799999997,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 8863404.200000003,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": true,
+    "resetDomKey": true,
+    "solidRgb": [
+      20,
+      6,
+      45
+    ],
+    "every": 8,
+    "duration": 12000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      108,
+      144,
+      180,
+      216,
+      240,
+      252,
+      264,
+      270,
+      276,
+      279,
+      282,
+      285,
+      288,
+      324,
+      360,
+      384,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/thirteenth-part-two/",
+    "allowTopLeftActor": true,
+    "allowTopRightActor": true,
+    "tag": "poki2-final-second-arena-retry-r92",
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-second-finale-observe.js",
+    "directDomKeys": true,
+    "pauseAfter": true,
+    "nativeCdp": true,
+    "nativeJump": true,
+    "nativeBridge": true,
+    "keyHeartbeat": true,
+    "retryKey": false,
+    "shortRetry": true
+  },
+  "method": "Ordinary window keyboard events, visible canvas sampling; no engine state."
+}

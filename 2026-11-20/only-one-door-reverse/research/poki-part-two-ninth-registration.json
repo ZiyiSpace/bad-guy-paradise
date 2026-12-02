@@ -1,0 +1,98 @@
+{
+  "counts": {
+    "canonical": 124,
+    "reference": 125,
+    "local_routes": 222
+  },
+  "active": "2-10-1",
+  "ready_for_1_to_1": false,
+  "evidence": {
+    "main": "poki-part-two-stair-browser-current-main.json",
+    "initial_two": "poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "poki-part-two-stair-browser-continuous.json",
+    "pixels": "poki-part-two-stair-comparison.json",
+    "regression": "poki-part-two-stair-all-routes.log"
+  },
+  "build_hashes": {
+    "outputs/js/core.js": "381bd8f74e414eb8630d96823ffb633c9396fc9b21c8e75463acfbc739764c64",
+    "outputs/js/render.js": "bfe422c61da30131eee5d3289c78c6cde668ec2b40057b5df87aea773cb360f4",
+    "outputs/js/levels.js": "43677a41cd940fa0a40fb9b3100b4c9d309e002489f150bf86f2d681b6ca1e68",
+    "outputs/js/part-two-stairs.js": "8c648530e5e975aef319e45d13bc1cf1794fd9c1ba530a173b7408b522f16a7b",
+    "outputs/js/part-two-stair-pixels.js": "c05193a8b88f25c20d8d4d12265ccaafeed8fbf35c3d1fd18db5cf83c9380472",
+    "outputs/index.html": "b4209e1e660c44c74cf716b158cd1bb1532e35f7033dfac3304f828b1cee4846"
+  },
+  "source_files_hashed": 200,
+  "wiki_links_checked": 436,
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-1",
+      "variant": "top-walk",
+      "end": "dead",
+      "cause": "fall"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-3",
+      "variant": "straight",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-3",
+      "variant": "early-final",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-4",
+      "variant": "no-hurdle",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-4",
+      "variant": "bar-idle",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-5",
+      "variant": "left-upper",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-5",
+      "variant": "early-saw",
+      "end": "dead",
+      "cause": "saw"
+    },
+    {
+      "id": "2-9-5",
+      "variant": "held-jump",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft-right",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "top-teeth",
+      "end": "dead",
+      "cause": "spike"
+    }
+  ],
+  "explicit_fidelity_gap": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。"
+}

@@ -1,0 +1,10 @@
+if(count===1){release();mark('settle');}
+if(state==='settle'&&count-arrivalFrame>8){send('jump',true);send('right',true);mark('fresh-right-jump');}
+if(state==='fresh-right-jump'){
+ send('right',true);
+ if(count-arrivalFrame>3)send('jump',false);
+ if(pl&&pl.w<30&&pl.x>=405){release();mark('returned-stair');}
+}
+if(state==='returned-stair'&&count-arrivalFrame>20){release();mark('return-result');stop=true;}
+if(missing>8){release();mark('death');stop=true;}
+if(count%8===0)capture('frame-'+count);

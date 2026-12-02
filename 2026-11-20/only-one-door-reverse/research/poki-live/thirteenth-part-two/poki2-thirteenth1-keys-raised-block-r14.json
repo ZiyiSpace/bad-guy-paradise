@@ -1,0 +1,194 @@
+{
+  "state": "actor-lost",
+  "records": [
+    {
+      "frame": 1,
+      "at": 13.799999997019768,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": [
+            [
+              774,
+              777
+            ],
+            [
+              801,
+              804
+            ]
+          ]
+        },
+        {
+          "y": 264,
+          "ranges": [
+            [
+              771,
+              774
+            ],
+            [
+              801,
+              807
+            ]
+          ]
+        },
+        {
+          "y": 270,
+          "ranges": [
+            [
+              771,
+              774
+            ],
+            [
+              801,
+              807
+            ]
+          ]
+        },
+        {
+          "y": 276,
+          "ranges": [
+            [
+              771,
+              777
+            ],
+            [
+              801,
+              807
+            ]
+          ]
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": null
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki2-thirteenth1-keys-raised-block-r14-0-entry.png"
+    },
+    {
+      "state": "actor-lost",
+      "frame": 1,
+      "file": "poki2-thirteenth1-keys-raised-block-r14-1-actor-lost.png"
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": true,
+    "resetDomKey": false,
+    "solidRgb": [
+      52,
+      1,
+      58
+    ],
+    "every": 10,
+    "duration": 18000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      108,
+      144,
+      180,
+      216,
+      240,
+      252,
+      264,
+      270,
+      276,
+      279,
+      282,
+      285,
+      288,
+      324,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/thirteenth-part-two/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "tag": "poki2-thirteenth1-keys-raised-block-r14",
+    "directDomKeys": true,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-thirteenth-controller.js"
+  },
+  "method": "Ordinary window keyboard events, visible canvas sampling; no engine state."
+}

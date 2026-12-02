@@ -1,0 +1,289 @@
+{
+  "source_passed": true,
+  "single_continuous_recording": true,
+  "ready_for_1_to_1": false,
+  "route": "poki-live/twelfth-second/poki2-twelfth2-native-dynamic-r11.json",
+  "successor": "poki-live/twelfth-second/successor-third-native.png",
+  "geometry": {
+    "spawn": [
+      81,
+      150
+    ],
+    "spawn_island": [
+      66,
+      180,
+      36,
+      36
+    ],
+    "column_initial": [
+      462,
+      0,
+      36,
+      108
+    ],
+    "column_final_bottom": 396,
+    "floor": [
+      0,
+      432,
+      960,
+      108
+    ],
+    "bottom_teeth": [
+      0,
+      420,
+      960,
+      12
+    ],
+    "cage_outer": [
+      822,
+      108,
+      138,
+      108
+    ],
+    "cage_channel": [
+      822,
+      144,
+      108,
+      36
+    ],
+    "door": [
+      894,
+      144,
+      36,
+      36
+    ],
+    "gate_bar_sample_ranges_y177": [
+      [
+        822,
+        831
+      ],
+      [
+        837,
+        846
+      ],
+      [
+        852,
+        861
+      ],
+      [
+        870,
+        879
+      ],
+      [
+        885,
+        894
+      ]
+    ],
+    "note": "Visible canonical pixel measurements/samples; source resampling, exact timing and collision not fully verified."
+  },
+  "mechanics": [
+    "First movement removes the spawn island and starts the hanging column extending.",
+    "Five gate bars open after successive buttons. First four sides are left/right/left/right.",
+    "The fifth initially appears on the left, then relocates to the right as the player approaches below the column.",
+    "Buttons and pressed nubs move down with the extending column; later buttons appear above earlier ones.",
+    "Descend just below the current column end, then hold thrust against its underside while crossing.",
+    "On final relocation, turn immediately before finishing the left crossing, climb on the right, press fifth and enter the open cage."
+  ],
+  "capture_reliability": [
+    "R7 temporarily loses held-right response after viewport change; not a reliable solution attempt.",
+    "R10 shows approximately one-second sampling gaps and is not reliable motion evidence.",
+    "R11 uses native key refresh and a1470x764 DPR1 browser viewport in the same invocation; normal source pass confirmed by successor native screen.",
+    "No source engine/storage APIs, direct navigation to game internals or game Skip>> were used."
+  ],
+  "snapshots": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "column_bottom_sample": 108,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 81,
+        "y": 150,
+        "w": 9,
+        "h": 30
+      },
+      "recorded_wall_ms": 880
+    },
+    {
+      "state": "left-button-1-pressed",
+      "frame": 75,
+      "column_bottom_sample": 165,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 414,
+        "y": 132,
+        "w": 30,
+        "h": 45
+      },
+      "recorded_wall_ms": 5301.199999988079
+    },
+    {
+      "state": "under-column-1",
+      "frame": 117,
+      "column_bottom_sample": 198,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 513,
+        "y": 141,
+        "w": 18,
+        "h": 30
+      },
+      "recorded_wall_ms": 6726.5999999940395
+    },
+    {
+      "state": "right-button-2-pressed",
+      "frame": 123,
+      "column_bottom_sample": 201,
+      "active_buttons_sample": {
+        "left": {
+          "minY": 105,
+          "maxY": 114
+        },
+        "right": null
+      },
+      "player": {
+        "x": 501,
+        "y": 108,
+        "w": 15,
+        "h": 27
+      },
+      "recorded_wall_ms": 6934.5999999940395
+    },
+    {
+      "state": "under-column-2",
+      "frame": 159,
+      "column_bottom_sample": 228,
+      "active_buttons_sample": {
+        "left": {
+          "minY": 135,
+          "maxY": 141
+        },
+        "right": null
+      },
+      "player": {
+        "x": 438,
+        "y": 222,
+        "w": 18,
+        "h": 27
+      },
+      "recorded_wall_ms": 8184.399999991059
+    },
+    {
+      "state": "left-button-3-pressed",
+      "frame": 170,
+      "column_bottom_sample": 237,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 447,
+        "y": 147,
+        "w": 15,
+        "h": 27
+      },
+      "recorded_wall_ms": 8560.59999999404
+    },
+    {
+      "state": "under-column-3",
+      "frame": 217,
+      "column_bottom_sample": 273,
+      "active_buttons_sample": {
+        "left": null,
+        "right": {
+          "minY": 141,
+          "maxY": 150
+        }
+      },
+      "player": {
+        "x": 507,
+        "y": 261,
+        "w": 18,
+        "h": 30
+      },
+      "recorded_wall_ms": 10159.89999999106
+    },
+    {
+      "state": "right-button-4-pressed",
+      "frame": 233,
+      "column_bottom_sample": 285,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 501,
+        "y": 165,
+        "w": 15,
+        "h": 27
+      },
+      "recorded_wall_ms": 10701.09999999404
+    },
+    {
+      "state": "final-button-relocation-turn",
+      "frame": 285,
+      "column_bottom_sample": 324,
+      "active_buttons_sample": {
+        "left": null,
+        "right": {
+          "minY": 156,
+          "maxY": 165
+        }
+      },
+      "player": {
+        "x": 459,
+        "y": 330,
+        "w": 21,
+        "h": 39
+      },
+      "recorded_wall_ms": 12475.89999999106
+    },
+    {
+      "state": "right-button-5-pressed",
+      "frame": 318,
+      "column_bottom_sample": 348,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": {
+        "x": 501,
+        "y": 192,
+        "w": 15,
+        "h": 45
+      },
+      "recorded_wall_ms": 13592.5
+    },
+    {
+      "state": "door-disappear",
+      "frame": 408,
+      "column_bottom_sample": 396,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": null,
+      "recorded_wall_ms": 17618.29999999702
+    },
+    {
+      "state": "successor",
+      "frame": 441,
+      "column_bottom_sample": 396,
+      "active_buttons_sample": {
+        "left": null,
+        "right": null
+      },
+      "player": null,
+      "recorded_wall_ms": 18743.5
+    }
+  ]
+}

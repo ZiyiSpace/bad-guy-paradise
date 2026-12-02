@@ -1,0 +1,49 @@
+{
+  "reconstruction_revision": "twelfth-second-20261126-r1",
+  "source_passed": [
+    "2-12-1",
+    "2-12-2"
+  ],
+  "replica_passed": [
+    "2-12-1",
+    "2-12-2"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": "poki-live/twelfth-second/poki2-twelfth2-native-dynamic-r11.json",
+  "source_successor": "poki-live/twelfth-second/successor-third-native.png",
+  "observed_mechanics": [
+    "First movement removes the spawn island and starts the hanging column extending.",
+    "Five gate bars open after successive buttons. First four sides are left/right/left/right.",
+    "The fifth initially appears on the left, then relocates to the right as the player approaches below the column.",
+    "Buttons and pressed nubs move down with the extending column; later buttons appear above earlier ones.",
+    "Descend just below the current column end, then hold thrust against its underside while crossing.",
+    "On final relocation, turn immediately before finishing the left crossing, climb on the right, press fifth and enter the open cage."
+  ],
+  "first_round": {
+    "browser": "poki-twelfth-second/browser-twelfth-second.json",
+    "main": "won",
+    "straight": "spike",
+    "idle": "stable",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "source": "R11 final-button relocation requires immediate turn back to the right; continuing left misses the final gate opening.",
+    "local": "Correct relocation turn wins; returning to the original left button does not win.",
+    "geometry_correction": "Source initial solid mask exposed a108-pixel mismatch: third gate bar is855..861, not852..861. Corrected and rechecked.",
+    "initial_solid_mask_different_pixels": 0
+  },
+  "second_round": {
+    "browser": "poki-twelfth-second/browser-twelfth-second-round2.json",
+    "current_main": "won",
+    "continuous_successor": "2-12-3",
+    "continuous_stages": 2,
+    "native": "poki-twelfth-second/native-twelfth-second.json",
+    "native_hold_release_input_geometry_R": true,
+    "full_routes": "222/222"
+  },
+  "pending": [
+    "Continue twelfth group and all remaining mainline",
+    "Exact column speed, button/relocation triggers, gate/collision geometry and timings",
+    "Smoke/actor, full HUD/map, phone and prior source/exactness gaps"
+  ]
+}

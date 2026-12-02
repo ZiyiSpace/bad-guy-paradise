@@ -1,0 +1,84 @@
+{
+  "done": false,
+  "state": "wait-last",
+  "frameNo": 86,
+  "records": [
+    {
+      "tag": "follow-first-left",
+      "at": 546.2999999523163,
+      "player": {
+        "x": 121,
+        "y": 185,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-0.png"
+    },
+    {
+      "tag": "first-spring-position",
+      "at": 762,
+      "player": {
+        "x": 86,
+        "y": 282,
+        "w": 19,
+        "h": 25
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-1.png"
+    },
+    {
+      "tag": "first-bounce-24",
+      "at": 911.6999998092651,
+      "player": {
+        "x": 75,
+        "y": 349,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-2.png"
+    },
+    {
+      "tag": "accelerate-as-first-spring-compresses",
+      "at": 915.2999999523163,
+      "player": {
+        "x": 75,
+        "y": 349,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-3.png"
+    },
+    {
+      "tag": "steps-48",
+      "at": 1729.6999998092651,
+      "player": {
+        "x": 224,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-4.png"
+    },
+    {
+      "tag": "steps-72",
+      "at": 2529.5,
+      "player": {
+        "x": 368,
+        "y": 127,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-5.png"
+    },
+    {
+      "tag": "second-step-safe",
+      "at": 3012.2999999523163,
+      "player": {
+        "x": 457,
+        "y": 185,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-controller-1795517069872-6.png"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+if(state==='start'){release();capture('entry');mark('gap-top');}
+if(pl&&pl.w<=45&&pl.h>=18&&pl.h<=45){
+  const lane=state.startsWith('gap-top')?'top':state.startsWith('gap-middle')?'middle':'bottom';
+  const foot=lane==='top'?108:lane==='middle'?252:396;
+  const toRight=lane!=='middle';
+  const danger=rowMasks.find(r=>r.y===foot-12)?.ranges.some(r=>
+    r[1]-r[0]>=6&&r[1]-r[0]<=60&&
+    (toRight?r[0]>pl.x+12&&r[0]<pl.x+70:r[1]<pl.x&&r[1]>pl.x-70));
+  const highDanger=rowMasks.find(r=>r.y===foot-36)?.ranges.some(r=>
+    r[1]-r[0]>=6&&r[1]-r[0]<=60&&
+    (toRight?r[0]>pl.x+12&&r[0]<pl.x+70:r[1]<pl.x&&r[1]>pl.x-70));
+  const nearby=y=>rowMasks.find(r=>r.y===y)?.ranges.some(r=>
+    r[1]-r[0]>=6&&r[1]-r[0]<=60&&
+    (toRight?r[0]>pl.x&&r[0]<pl.x+140:r[1]<pl.x&&r[1]>pl.x-140));
+  if(state==='gap-'+lane+'-wait'){
+    const candidates=[foot-72,foot-36,foot-12].flatMap(y=>
+      (rowMasks.find(r=>r.y===y)?.ranges||[]).filter(r=>
+        r[1]-r[0]>=6&&r[1]-r[0]<=60&&
+        (toRight?r[0]>pl.x&&r[0]<pl.x+140:r[1]<pl.x+20&&r[1]>pl.x-140)))
+      .map(r=>(r[0]+r[1])/2).sort((a,b)=>Math.abs(a-pl.x)-Math.abs(b-pl.x));
+    send('jump',false);
+    if(candidates.length)steer(candidates[0]+(toRight?-84:72));
+    else release();
+    if(!nearby(foot-36)&&!nearby(foot-12)&&nearby(foot-72)){
+      release();capture(lane+'-gear-high-clear');mark('gap-'+lane);
+    }
+  }else if(state==='gap-'+lane&&highDanger&&!danger){
+    release();capture(lane+'-gear-high-wait');mark('gap-'+lane+'-wait');
+  }else
+  if(state==='gap-top'||state==='gap-top-jump'){
+    send('right',true);send('left',false);
+    if(state==='gap-top'&&danger){send('jump',true);capture('top-gear-jump');mark('gap-top-jump');}
+    if(state==='gap-top-jump'){
+      send('jump',stateAge()<150);
+      if(stateAge()>500&&pl.y>=foot-33)mark('gap-top');
+    }
+    if(pl.y>=210){release();capture('middle-landing');mark('gap-middle');}
+  }else if(state==='gap-middle'||state==='gap-middle-jump'){
+    send('left',true);send('right',false);
+    if(state==='gap-middle'&&danger){send('jump',true);capture('middle-gear-jump');mark('gap-middle-jump');}
+    if(state==='gap-middle-jump'){
+      send('jump',stateAge()<150);
+      if(stateAge()>500&&pl.y>=foot-33)mark('gap-middle');
+    }
+    if(pl.y>=350){release();capture('bottom-landing');mark('gap-bottom');}
+  }else if(state==='gap-bottom'||state==='gap-bottom-jump'){
+    send('right',true);send('left',false);
+    if(state==='gap-bottom'&&danger){send('jump',true);capture('bottom-gear-jump');mark('gap-bottom-jump');}
+    if(state==='gap-bottom-jump'){
+      send('jump',stateAge()<150);
+      if(stateAge()>500&&pl.y>=foot-33)mark('gap-bottom');
+    }
+    if(door&&pl.x>=door.x-10){release();capture('door-contact');mark('gap-door-wait');}
+  }else if(state==='gap-door-wait'){
+    release();if(stateAge()>800){capture('door-result');stop=true;}
+  }
+}
+if(pl&&pl.w>45){release();capture('death-particles');stop=true;}
+if(!pl&&stateAge()>1000){release();capture('death-or-transition');stop=true;}

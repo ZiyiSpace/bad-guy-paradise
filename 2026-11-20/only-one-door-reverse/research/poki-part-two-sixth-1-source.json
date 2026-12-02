@@ -1,0 +1,69 @@
+{
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard events and visible canvas pixels; no engine or storage inspection.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "single_route_capture": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "reference_colors": {
+    "background": "#c6bd79",
+    "solid": "#24717e"
+  },
+  "timing": "Capture cadence is not native game timing. Trigger thresholds and motion rates require reconstruction and later calibration.",
+  "id": "2-6-1",
+  "name": "触发成排落物，退到左边等碎裂后过门",
+  "initial_spawn": [
+    78,
+    330,
+    12,
+    30
+  ],
+  "initial_door": [
+    858,
+    324,
+    36,
+    36
+  ],
+  "initial_floor": [
+    0,
+    360,
+    960,
+    180
+  ],
+  "initial_image": "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-1-initial.png",
+  "source_run": "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge.json",
+  "success_image": "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-33-second-stage.png",
+  "original_solution": [
+    "R重置后向右走到画面中部约408，触发升台及成排下落物。",
+    "立即折返最左侧约30，等待下落物碎裂与碎片消失。",
+    "再向右走到右门；原作自动进入第二关，第二进度格填实。"
+  ],
+  "observations": [
+    "本次首关初态只有360高地面、左出生点与右门。",
+    "在约408触发时228处72宽小台已从地面冒出，最终停在261，厚18。",
+    "11只罐/袋形物在约108,180,252,324,396,468,540,612,684,756,828列下降，后碎裂消失。",
+    "直跑、门前起跳与返回升台柱的尝试均失败，失败探索仍留/tmp。",
+    "在276..291停留5800ms，以及在264..276来回持续输入都没有触发升台；不能按首次输入后定时触发替代位置条件。",
+    "成功路线在最左侧等候；升台仍留在228,261，未观察到第二个悬空平台。",
+    "公开移动版录像中两个悬空平台属于版本差异证据，不能覆盖当前Poki单平台初态/终态。"
+  ],
+  "evidence": [
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge.json",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-1-initial.png",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-3-rain-trigger.png",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-18-rain-cleared.png",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-left-refuge-33-second-stage.png",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-platform-idle.json",
+    "poki-live/part-two-sixth-door-raw/poki2-sixth1-platform-oscillate.json"
+  ],
+  "replica_success_recording_complete": true,
+  "pending": "第六门前两关原作与本地通关及连续衔接已通过；落物时速、碎片轨迹、触发边界与精确碰撞仍是重建参数。角色剪影、HUD、地图脸、真实总数和手机未通过精确1:1；继续第六门第三关及后续主线，最后补第五关单段来源、Balls首关和16-1连续来源。",
+  "browser": "../../only-one-door-replica/tests/poki-part-two-falling-browser-main.json",
+  "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-falling-retry-negative.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-browser-continuous.json",
+  "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-comparison.json"
+}

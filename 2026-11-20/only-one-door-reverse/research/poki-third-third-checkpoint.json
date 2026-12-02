@@ -1,0 +1,17 @@
+{
+  "active": "3-1-4",
+  "phase": "third-source-and-local-native-pass",
+  "source": "p1 PLAYING3-1-4; four filled progress squares confirmed by third-fourth/source-entry-after-third-r3.png",
+  "source_run": "poki-live/third-third/poki3-third-continuous-r3.json",
+  "source_trusted": 32,
+  "source_inputs": 32,
+  "source_action_error": null,
+  "local": "../only-one-door-replica/tests/poki-third-third-browser.json; won/completed with15/15 trusted native inputs; 30/60/120 display group checks pass; straight-run saw negative and orbit reset pass",
+  "reference_complete": false,
+  "pending": [
+    "Static visual comparison",
+    "Exact angular and expansion timing",
+    "3-1-4..5 and remaining third-map doors",
+    "Prior exactness and phone verification"
+  ]
+}

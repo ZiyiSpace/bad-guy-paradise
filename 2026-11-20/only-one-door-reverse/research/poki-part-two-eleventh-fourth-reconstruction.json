@@ -1,0 +1,65 @@
+{
+  "reconstruction_revision": "eleventh-fourth-20261126-r1",
+  "implemented_rooms": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4"
+  ],
+  "source_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4"
+  ],
+  "replica_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "segments": [
+      "poki-live/eleventh-fourth/poki2-eleventh4-native-banks-route-r11.json",
+      "poki-live/eleventh-fourth/poki2-eleventh4-native-banks-route-r13.json",
+      "poki-live/eleventh-fourth/poki2-eleventh4-native-banks-route-r14.json"
+    ],
+    "single_continuous_recording": false,
+    "successor": "2-11-5",
+    "successor_native": "poki-live/eleventh-fourth/successor-fifth-native.png",
+    "note": "R14 reaches the door at frame220, actor disappears beside it, then a new single-row platform room appears. The controller failed to identify the transitioning HUD and continued input into the successor; its later death belongs to that new room. Native successor screenshot shows five filled HUD boxes. No game Skip>> control was activated."
+  },
+  "observed_mechanics": {
+    "floor_geometry": "Upper base180 with high ledges144, lower base360 with high ledges324; four spike crossings in each corridor.",
+    "spike_cycle": "Lower full-retraction edges observed roughly2.4s apart. Full-on spans roughly1.08s and off spans roughly1.32s; reset phase remains reconstructed.",
+    "upper_pillar": "The initial390..426 high pillar moves left to354..390 at roughly225px/s as the player approaches from the right.",
+    "lower_trap": "Near480 on the lower corridor, the354..498 spike bank ceases appearing, the498 pillar sprouts teeth, and a new step rises in the588 region. Exact activation threshold and a few pixels of final position remain uncertain.",
+    "solution": "Cross the upper banks after full retraction, use the shifted pillar, fall through the left gap, cross the first lower bank, wait near480 in the cleared bank, leap past the trapped pillar onto the right low floor, then climb the new step and continue to the door."
+  },
+  "first_round": {
+    "browser": "poki-eleventh-fourth/browser-fourth-first.json",
+    "end": "won",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "early_tip_test": "Tip-row disappearance was too early: lower portions of a retracting spike remained dangerous. Full interior disappearance near the floor was used instead.",
+    "fixed_pillar_failure": "Landing at408 failed because the pillar shifted left to354. Landing at372 passed.",
+    "trap_pillar_failure": "Standing on the498 pillar failed. Waiting near480 in the now-cleared bank and jumping past it passed to the new step.",
+    "input_method": "Native browser keys replace synthetic events for the final source route. Direction changes release held keys before pressing the new keys. Native and synthetic capture artifacts are kept distinct."
+  },
+  "second_round": {
+    "browser": "poki-eleventh-fourth/browser-fourth-round.json",
+    "continuous_four_room_successor": "2-11-5",
+    "left_straight": "Dies on spikes; cannot pass without timing and jumping",
+    "native": "poki-eleventh-fourth/native-fourth.json",
+    "native_left_jump_reset_and_idle_spike_cycle": true
+  },
+  "pending": [
+    "Continue fifth room and all remaining mainline",
+    "Fourth-room source passage needs one uninterrupted recording",
+    "Exact trigger/reset phase, geometry, physical timing and collision",
+    "Dynamic appearance, door/actor, HUD/map and phone",
+    "All earlier source-capture and exactness gaps remain"
+  ]
+}

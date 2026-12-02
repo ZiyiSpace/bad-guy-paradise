@@ -1,0 +1,46 @@
+{
+  "reconstruction_revision": "twelfth-fifth-20261126-r1",
+  "source_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4",
+    "2-12-5"
+  ],
+  "replica_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4",
+    "2-12-5"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": "poki-live/twelfth-fifth/poki2-twelfth5-native-maze-switch-r26.json",
+  "source_postcondition": "poki-live/twelfth-fifth/fifth-success-map-native.png",
+  "first_round": {
+    "browser": "poki-twelfth-fifth/evidence/browser-twelfth-fifth-round1.json",
+    "main": "won",
+    "direct_corridor": "projectile",
+    "wrong_maze": "saw"
+  },
+  "comparison": {
+    "method": "Original visible sequence versus current browser routes, native control and independent PNG masks.",
+    "revision": "Initial middle teeth appear only after gap crossing; correct HUD boundary63 excludes UI from terrain mask.",
+    "initial_solid_different_pixels": 0,
+    "compared_pixels": 450720,
+    "limit": "Initial wall, ledge and middle-platform mask only; dynamics, saws and HUD not compared."
+  },
+  "second_round": {
+    "browser": "poki-twelfth-fifth/evidence/browser-twelfth-fifth-round2.json",
+    "continuous_stages": 5,
+    "continuous_successor": "2-13-1",
+    "native": "poki-twelfth-fifth/evidence/native-twelfth-fifth.json",
+    "current_routes": "222/222",
+    "camera_reset": 0
+  },
+  "pending": [
+    "All remaining original mainline including third map",
+    "Exact thrust/braking, triggers, saw growth/speed, projectile timings/collisions and camera",
+    "Dynamic/complete pixels, actor/smoke/HUD/map, phone and prior source-recording gaps"
+  ]
+}

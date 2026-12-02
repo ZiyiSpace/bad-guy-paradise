@@ -1,0 +1,522 @@
+{
+  "id": "2-8-2",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "single_capture_complete": false,
+  "method": "Visible keyboard, independent PNG tip removals and three-box successor.",
+  "recording_segments": [
+    "poki2-eighth2-lowest-tip",
+    "poki2-eighth2-five-tips"
+  ],
+  "successor": "poki2-eighth3-independent-idle.json",
+  "observed": [
+    "Initial automatic bounce rises only36 pixels.",
+    "Held jump does not change the initial bounce height.",
+    "Rightmost lowest ceiling tip increases bounce height; remaining tips follow left,right,left,right.",
+    "All five tips disappear after contact; increasing bounce reaches central ceiling door.",
+    "Three-box successor has descending roof teeth and seven raised floor buttons."
+  ],
+  "detector_revision": "Earlier last-row sampling used blended edge pixels and falsely skipped left tip. Raw failure retained; current probe samples six pixels above tip bottom and requires proximity.",
+  "files": [
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip.json",
+      "sha256": "0177a882cabf7134fbe0f52a7b4cb0d7e9594fdbca5a0d953b0ecfffad9d30fa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-action.js",
+      "sha256": "1769a4c7db12e842d4fdacdb1f68317524ee6532db965a148b541f6d0f7991fd"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-0-initial.png",
+      "sha256": "d5c02f7b48138ef3552443c885fb6eb26b2eb4e2e7b5bd8f1a53510d34fd8ba4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-1-frame-18.png",
+      "sha256": "ce78d0d8aa1644e8a38664333ac4d25173c6fc6dea74e18700dfc1161cdc0a10"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-2-frame-36.png",
+      "sha256": "519706f2249da5cd2503f3c268798e86ddfb4e87c69c49c6074b7f4bed01b602"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-3-frame-54.png",
+      "sha256": "183fa451874f5a9b010f012cb0a7ec450ce4992b28ea38ab01a36b8245617691"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-4-frame-72.png",
+      "sha256": "1e2a9837fcaa7abe8ec66544d2c0e4bfa3edead171f144fc7c03530d2acd888c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-5-frame-90.png",
+      "sha256": "6f1572f5b3753f68837590b276042331013c313d4bc6048d3df1d9443b7f26e9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-6-frame-108.png",
+      "sha256": "a586764017c7997d1beaa1cc840c73a59a0d0d67aa6cf14192aa32524cbea5de"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-7-right-target.png",
+      "sha256": "70eb1e933eda04adbee4a9c2660fdddb354ad94104c2420f156f21e4b4782316"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-8-frame-126.png",
+      "sha256": "37f17a8a09de868323a33823529b9b0d6f9a2847e7c08485966c234724f4c569"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-9-frame-144.png",
+      "sha256": "20cb88f1caba048ec1a9c765a7941172d13abfac7b82013ac4b5340d1967667b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-10-frame-162.png",
+      "sha256": "20cb88f1caba048ec1a9c765a7941172d13abfac7b82013ac4b5340d1967667b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-11-frame-180.png",
+      "sha256": "b31e7f28ab3d0187a6176564ec846e92f21422982a03ec2b3e3b77c1261ed4be"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-lowest-tip-12-final.png",
+      "sha256": "d43b09393e3736d6f0dc3ffb028613bf25112342579c619f040ce827574efd66"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips.json",
+      "sha256": "705c5a383d2b7a78303f657a61fb59a43821dd1bed6594d20a52532eb07e8af6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-action.js",
+      "sha256": "a4db6b18595125dc8db63ffc371e6f2583818c01e9aad0dd852cb7b27159e95c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-0-initial.png",
+      "sha256": "193f146e57618af46815def92691c3f914577cbfd741c6d1931f9ac875a42a01"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-1-tip-0-removed.png",
+      "sha256": "5098ba1a336f16ade505793b38657b99d73558540cb2e66f678162e1dbe6fbb2"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-2-frame-30.png",
+      "sha256": "90c130a11305de1a2ca558f342c6e7678b29cf3cd4fa8b4263ff07a55928d695"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-3-frame-60.png",
+      "sha256": "82869082df4a6b759283cc1942e8974eb6845d673e12e3eb3b5f53fa08b21007"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-4-frame-90.png",
+      "sha256": "3c3fefcfaba8c7411714107d46287ec296f0f6098825b45f6e25c0e1904387fd"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-5-frame-120.png",
+      "sha256": "e45560ac6122b6cf455dfc8e75c024de69a2cb0c8449bc07a8971e1173c784b6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-6-tip-1-removed.png",
+      "sha256": "41977ff642867a286b6110775b4dbba484e95e2f76a04c43fec3dbcc12cd7c52"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-7-frame-150.png",
+      "sha256": "2055eb19a5bfd16831d6cbfefd755a48f4af36f43b707978882568ea41ce15fe"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-8-frame-180.png",
+      "sha256": "dd7de3669459e41ec9b0b79568b9f1f9cc21cc23fa4ddc12ce81c0f7ebca7915"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-9-frame-210.png",
+      "sha256": "c4b116ec37424e4e0391a786c51ec15de22ee4e5331eb011149293bd24542a0d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-10-frame-240.png",
+      "sha256": "029c69b9e98bd0385b866797aaa0f711b2866bd90df6b5428f73cf475eb18036"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-11-tip-2-removed.png",
+      "sha256": "75452c9ce4e730e60594c5808986160fda99e48dafb3ee7b254b14b9b079fe41"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-12-frame-270.png",
+      "sha256": "c95b74ecb58a80bfa7f32c04eaf67912510be49dfd2074ae793f9fe521335d64"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-13-frame-300.png",
+      "sha256": "02862118d36aa337818628144216091e1339b1dcf670895aec9564b86ea057bb"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-14-tip-3-removed.png",
+      "sha256": "58e3e342f38f97024393bf04467b8ffd28aa9256a478c20e0ddbb5e706ca7165"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-15-frame-330.png",
+      "sha256": "568358c6a9aff14a50ece2f0e7ac0649c14e17710cb0dcc9e75c34f93a1423c6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-16-frame-360.png",
+      "sha256": "7dd0ec0f5f161912d9be18e5174e1710ef54221ac332e8af92d71739c46d0a17"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-17-tip-4-removed.png",
+      "sha256": "b63d8e12bc0114212c6e4dea4d529a2b8368180595bd81a0d7b3155504bd3ca4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-18-frame-390.png",
+      "sha256": "65deb281f479fa607950b92b46e949f3a738f7dfb2f51c9ef6696a0fa1c96b86"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-19-high-door-approach.png",
+      "sha256": "9209d373619d46f16fd7d60b05c3bb9c10c5aa35944b7c0686eb04f4f0023494"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-20-frame-420.png",
+      "sha256": "47cb151a632ff71d38aad3a8361cc16c047255243f4e016cc2eac80fa80529c0"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-21-frame-450.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-22-frame-480.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-23-frame-510.png",
+      "sha256": "ea5365d11c71500921e219883c54e2dc6f1f9dba7fd3fab004190fc549e3b11f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-24-third-progress.png",
+      "sha256": "c06652e52da500457f50423b094f301a1491dbc0067e7bc8366f19216c6cc868"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-25-frame-540.png",
+      "sha256": "cf021512b80e3ec08146181240ed2c9302d6933aa19f6af11cdd787b7b943e9d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-26-third-stage-entry.png",
+      "sha256": "da1d8fbc3def6df8daf7f2552d2f8548589e492cc57cf23d2c8d2f5ed7ad9146"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-five-tips-27-final.png",
+      "sha256": "da1d8fbc3def6df8daf7f2552d2f8548589e492cc57cf23d2c8d2f5ed7ad9146"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling.json",
+      "sha256": "3125c631b795464d702c227a2b8bf77b9bf5720d6ea34afac0004489a22161e6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-action.js",
+      "sha256": "c1f568619be6bece6dc58feef94d184f6cd51976ff3f0202ae4bb9631516392a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-0-initial.png",
+      "sha256": "5358904b861dc732e7d4f1a36e1367b53ca93cbcb2335676485653e9071af3d2"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-1-frame-18.png",
+      "sha256": "02f37123fc6e85e4baa61b929e165a18175ee6c07e12570422c445d2aac1b222"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-2-frame-36.png",
+      "sha256": "24bf10892ec65983b7d7ae6af177b7eb5adc953323d31b993b115385299e8402"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-3-left-target.png",
+      "sha256": "b61ec516377cd1831d84196f439077b55453dc7fa8adda84c5081b7f36f59588"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-4-frame-54.png",
+      "sha256": "96aa93aaca55d360e75efbb01f7e13a4025287ca35d4b9bf7eefd24409d84800"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-5-frame-72.png",
+      "sha256": "9475e7e9344dcab6ef8d9aac192b64f0d5867f2fffbcb0950c7b911f9f2d2f05"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-6-frame-90.png",
+      "sha256": "49d44501368047748625324f35c901252b250a05661d4cd49b004599a6886f7b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-7-frame-108.png",
+      "sha256": "d887ddda206f1add150037b651a74d2c56254c4ebfcc37331c510b4eac70aa02"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-8-frame-126.png",
+      "sha256": "d2ad93e59f5bb6f5b2bae866cf4bcfdf992fe69c223f67e74d06facb9a5e3e5a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-9-contact-result.png",
+      "sha256": "b5d09e42b5683bfa3a600e48ea44e6c31ea8d97b9711a524c2547bbcda7fe45d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-left-ceiling-10-final.png",
+      "sha256": "b5d09e42b5683bfa3a600e48ea44e6c31ea8d97b9711a524c2547bbcda7fe45d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe.json",
+      "sha256": "c11dc3f09d4295bcad96b333729b31a64753608ec2bb3d588612352fce234f18"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-action.js",
+      "sha256": "cf312301aa681956cdf31e5303a0274e80dc56aea8eda14f7111605314b9d6d8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-0-initial.png",
+      "sha256": "a8a7e6f90878c6f242a301cd200a0f9d82aeb4c348dd90c7dfc5a69906e34e98"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-1-frame-12.png",
+      "sha256": "d887ddda206f1add150037b651a74d2c56254c4ebfcc37331c510b4eac70aa02"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-2-frame-24.png",
+      "sha256": "d887ddda206f1add150037b651a74d2c56254c4ebfcc37331c510b4eac70aa02"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-3-frame-36.png",
+      "sha256": "d887ddda206f1add150037b651a74d2c56254c4ebfcc37331c510b4eac70aa02"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-4-jump-down.png",
+      "sha256": "49d44501368047748625324f35c901252b250a05661d4cd49b004599a6886f7b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-5-frame-48.png",
+      "sha256": "df20f858f20030c7a5b595df6bc54d031de87381ef3548a823b7f83787723e06"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-6-frame-60.png",
+      "sha256": "96aa93aaca55d360e75efbb01f7e13a4025287ca35d4b9bf7eefd24409d84800"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-7-frame-72.png",
+      "sha256": "df68450b0145e165f8f2c5d4f52e56794922b20b322fd4d7f05b0734944f9893"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-8-frame-84.png",
+      "sha256": "da282203bffc0620da7b13b794d1307c2baf3954446b77101e1c9ce192be886c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-9-frame-96.png",
+      "sha256": "d5c02f7b48138ef3552443c885fb6eb26b2eb4e2e7b5bd8f1a53510d34fd8ba4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-10-jump-up.png",
+      "sha256": "d5c02f7b48138ef3552443c885fb6eb26b2eb4e2e7b5bd8f1a53510d34fd8ba4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-11-frame-108.png",
+      "sha256": "fd9edbd8597d2160647538da845d03cd83a4b08c23df99eb805261d2c5f01b12"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-12-frame-120.png",
+      "sha256": "cee6cd0e3b3431084e8c914dad0cd3ce8a9e6deb11bd777fbff7dec671e04a4a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-13-frame-132.png",
+      "sha256": "69cd6cba9e34dc2abf300904ff597882d3e8820f045c69fe95dc2ee538a56147"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-14-complete.png",
+      "sha256": "cee6cd0e3b3431084e8c914dad0cd3ce8a9e6deb11bd777fbff7dec671e04a4a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-jump-key-probe-15-final.png",
+      "sha256": "cee6cd0e3b3431084e8c914dad0cd3ce8a9e6deb11bd777fbff7dec671e04a4a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence.json",
+      "sha256": "33ef0a5b2345ae9d57fb4d246bfd4f31d7490736266aa0faea9d6c6b563755d0"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-action.js",
+      "sha256": "353454522c91b15680fcb956033b7dbd676934f13e7579c53b3978884d94e601"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-0-initial.png",
+      "sha256": "d43b09393e3736d6f0dc3ffb028613bf25112342579c619f040ce827574efd66"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-1-tip-0-removed.png",
+      "sha256": "d43b09393e3736d6f0dc3ffb028613bf25112342579c619f040ce827574efd66"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-2-tip-1-removed.png",
+      "sha256": "49ab0d8ba9bea52cbc6aa0a97c2385a25c534fa20e748fd71a715a926998fe37"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-3-frame-48.png",
+      "sha256": "2a1a4b5d298a700814d1a3f0505dd56859dd65afd3b6cf5b8de5c9066d4f2379"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-4-frame-72.png",
+      "sha256": "b05edc3fa8ab448e6685d3fe9912b7044ca1a83ace6393b82ca8316316168d09"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-5-frame-96.png",
+      "sha256": "f4bddb571ab0cba802c3ba8ab5cada5bf83b9d5a452ac1dc54cc610546d3b9f0"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-6-frame-120.png",
+      "sha256": "88a5799c05bda1528f8c91883f583aac11a5a9e04ce581eecb600ef7eaf81f39"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-7-frame-144.png",
+      "sha256": "93b11bda14f29c50a4033c4cc1e809df8c8fb4d8ae50382b2edbe6d550169bc0"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-8-frame-168.png",
+      "sha256": "5b085ca9ab712044c3fd299185ca007b337d51d3a1ccb52f3655d3d60d65c29c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-9-frame-192.png",
+      "sha256": "98044beef1c24d52069cdff039fe8059f13e1ebc201fe20003380bf41ea06b10"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-10-frame-216.png",
+      "sha256": "f579e6ec4a2d93f0b82ebc822b685c7772160d3a91f609a8d06d09d5ba0c8b84"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-11-frame-240.png",
+      "sha256": "2ff49c694effba2735224a9470cdf241a4e32be42f5393465310e80676a1c9c9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-12-frame-264.png",
+      "sha256": "1b5e85020ed62a3275fd55ad498736efab14c98d9a4abd74c7dc5b5ec9b0134f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-13-frame-288.png",
+      "sha256": "5c646cbe8d5998ac23bb70d3dcebcf9d2543adb91651dc203532f069a6756043"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-14-frame-312.png",
+      "sha256": "7b0d92d6390773acce6a01a7cd70f50493d141ce595e35343e9db2d5ba04e82d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-15-frame-336.png",
+      "sha256": "5b5899672e961c7df9b854f696ab4a8fa795251caa974364066c6624c9482fad"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-16-frame-360.png",
+      "sha256": "170ba53851ae6d315615c60f8ff47321c428da17e9c13112b5b232c6f4d00a80"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-17-frame-384.png",
+      "sha256": "15bc4ceddf9ee63b2af0331345b3ed9a57cb88ef5a3a79eb857e751c358a5e24"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-18-frame-408.png",
+      "sha256": "b2432d5799c07ba54f52bd85f31ffc644d573bc5add4d56226b92d3f224aea25"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-19-frame-432.png",
+      "sha256": "e5e2b918b6c06e65334c89c2d908deeec22091b84103f8c17752f1189a7de809"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-20-frame-456.png",
+      "sha256": "d668c8c00574566651270de15041b5d984f7dd33f18e50a2b2d3da5a5633dda4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-21-frame-480.png",
+      "sha256": "805f26be57382ac0c8a7a2e08de7410dfd6e8018100f0298b0146636229b359b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-22-frame-504.png",
+      "sha256": "6b01c526b17da4113a952a61e1b676b51fff64141f933fbf5e05470b54da5459"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-23-frame-528.png",
+      "sha256": "3ced36814e87fe1b84bff2c81eb43431fd8812faa11ef93ab53917862cc16c93"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-24-frame-552.png",
+      "sha256": "3422185861c1a970c758bde001af21770ce4d4807eb03ea6e325971fb51e44e4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-25-frame-576.png",
+      "sha256": "65638d60bee62b856755f7e6a0acc5a13696d60ec2629f6a57e2e1ee2a6b4998"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-26-frame-600.png",
+      "sha256": "1a5cfd6abdfda02a0d59420f1db25dd2c454800cd2d9b2a0c9391beb6ab40ac8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-27-frame-624.png",
+      "sha256": "dd7d058abc5f12791a8b94b723aa4648ef02e49d65c3ab4dcc38e0628ec4a893"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-28-frame-648.png",
+      "sha256": "4edf3df028d8239120f176273188176d8ceef282797eae1aa75af64c5cbb580e"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-29-frame-672.png",
+      "sha256": "3923307c3e78a85113d0e86a51e35119150f9f51ea5310a72ee2b5b3e56c67cb"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-30-frame-696.png",
+      "sha256": "e89afa08566a867254b3f816ff4e9ac141753070d2f40d322769d9898bbbe00d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-31-frame-720.png",
+      "sha256": "6410448bac12ec06b0922eedbbdc5f32f156e280e912ed94413781804f1fc5ca"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-32-frame-744.png",
+      "sha256": "5a811e9938df6615ecf92635a538cac1a7fb9d9fc941ccf5bcc6a1a45072bb64"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-33-frame-768.png",
+      "sha256": "5e59a3469176d44ae00f568ab3054ed5e69bc8f4f3f4b50c9048471d9c48b4dc"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth2-stepped-sequence-34-final.png",
+      "sha256": "2dd5bee67643d746720a290bda3c14a3d43dd5f65c9a9fd75b5d0c07c3a68d2d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle.json",
+      "sha256": "f394b133eb56bce46fe2102ba79190309abc48dde99f3c616fdabf1f06425014"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-action.js",
+      "sha256": "fd787b076e3f37ebb9c390b6ba076278c7c0d95af30ce08fb2c0a2b0407d6a7c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-0-released-entry.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-1-frame-18.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-2-frame-36.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-3-frame-54.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-4-frame-72.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-5-neutral-complete.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth3-independent-idle-6-final.png",
+      "sha256": "24480c85395475f4537ba9415836c329461eb912f24e787184f406ed282f2eaa"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "pending": "第八组前三关原作过门、本地浏览器主路与三关连续进入第四关通过，初始蓝色地形像素匹配。第一关本地直走在末坑坠落、提前过末柱后未入门，原作失败位置/死法不同；具体时序和碰撞仍有差距。第一、二关原作单段、第三关第六触点后完整弹跳、动态原生像素、HUD、门/角色轮廓与手机待核，精确1:1未通过。第四原作尚未过门。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-bounce-comparison.json"
+  },
+  "original_success_observed": true
+}

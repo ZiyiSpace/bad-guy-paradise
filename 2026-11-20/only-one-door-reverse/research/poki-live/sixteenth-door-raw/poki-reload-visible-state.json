@@ -1,0 +1,351 @@
+{
+  "state": "observe",
+  "records": [
+    {
+      "frame": 1,
+      "at": 804.3000000007451,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 54,
+          "h": 0
+        },
+        {
+          "x": 120,
+          "y": 318,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 123,
+          "y": 279,
+          "w": 3,
+          "h": 42
+        },
+        {
+          "x": 126,
+          "y": 276,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 129,
+          "y": 255,
+          "w": 6,
+          "h": 18
+        },
+        {
+          "x": 135,
+          "y": 252,
+          "w": 3,
+          "h": 18
+        },
+        {
+          "x": 138,
+          "y": 252,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 141,
+          "y": 318,
+          "w": 9,
+          "h": 6
+        },
+        {
+          "x": 150,
+          "y": 318,
+          "w": 6,
+          "h": 3
+        },
+        {
+          "x": 156,
+          "y": 318,
+          "w": 3,
+          "h": 6
+        },
+        {
+          "x": 159,
+          "y": 318,
+          "w": 6,
+          "h": 3
+        },
+        {
+          "x": 165,
+          "y": 252,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 168,
+          "y": 252,
+          "w": 6,
+          "h": 18
+        },
+        {
+          "x": 174,
+          "y": 255,
+          "w": 3,
+          "h": 18
+        },
+        {
+          "x": 177,
+          "y": 258,
+          "w": 3,
+          "h": 21
+        },
+        {
+          "x": 180,
+          "y": 276,
+          "w": 3,
+          "h": 48
+        },
+        {
+          "x": 183,
+          "y": 279,
+          "w": 3,
+          "h": 42
+        },
+        {
+          "x": 186,
+          "y": 318,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 189,
+          "y": 324,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 192,
+          "y": 318,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 195,
+          "y": 540,
+          "w": 699,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.200000001117587,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 1800.800000000745,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.400000000372529,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 1807.4000000003725,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.700000001117587,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 1816.199999999255,
+      "state": "observe",
+      "blank": true
+    },
+    {
+      "frame": 5,
+      "at": 1822.0999999996275,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.199999999254942,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 1831.5,
+      "state": "observe",
+      "blank": true
+    },
+    {
+      "frame": 7,
+      "at": 2830.9000000003725,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.5,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 8,
+      "at": 2839.300000000745,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 9,
+      "at": 2846.199999999255,
+      "state": "observe",
+      "blank": true
+    },
+    {
+      "frame": 10,
+      "at": 3857.699999999255,
+      "state": "observe",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 540,
+          "w": 828,
+          "h": 0
+        }
+      ],
+      "door": null,
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.399999998509884,
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "initial",
+      "frame": 1,
+      "file": "poki-reload-visible-state-0-initial.png"
+    },
+    {
+      "state": "final",
+      "frame": 10,
+      "file": "poki-reload-visible-state-1-final.png"
+    }
+  ]
+}

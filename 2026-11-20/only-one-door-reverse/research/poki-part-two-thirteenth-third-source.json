@@ -1,0 +1,46 @@
+{
+  "id": "2-13-3",
+  "reference": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-26",
+  "method": "Ordinary keyboard inputs and visible canvas pixels only. Walkthrough frames supplied a candidate route; passage was subsequently confirmed in the specified source build.",
+  "success": "poki-live/thirteenth-part-two/poki2-thirteenth3-clear-then-run-r43.json",
+  "successor": "poki-live/thirteenth-part-two/poki2-thirteenth3-successor-r44-1-fourth-entry.png",
+  "complete_from_spawn": true,
+  "spawn": [42, 330],
+  "door": [894, 324, 36, 36],
+  "floor": [0, 360, 960, 36],
+  "initial_tooth": [474, 348, 12, 12],
+  "observed": [
+    "The first tooth starts moving left near player x318. Its sampled travel agrees with approximately112.5px/s.",
+    "It reaches x150, pauses briefly and retracts. Successful source play retreats to x51 and returns right when it disappears.",
+    "A later tooth enters from the left edge and moves right at approximately270px/s. Ordinary180px/s right movement reaches the door before it catches the player.",
+    "Head bumps reveal36px ceiling blocks at y288. Source examples include cells66,210,246,282,318,354 and390, sometimes adjacent cells.",
+    "The jump near x51 in R43 is stopped by a ceiling cell66..102; this source route succeeds while remaining near the floor.",
+    "At x888 the player disappears into the door animation. R44 subsequently confirms player150/78 and four filled progress blocks in the fourth room."
+  ],
+  "reference_comparison": {
+    "walkthrough": "https://www.bilibili.com/video/BV1wuMQ6qEec/?t=1348",
+    "role": "Candidate route only; its version differs from the current Poki build.",
+    "floor_pixels": "../../only-one-door-replica/tests/poki-thirteenth/evidence/third-comparison.json",
+    "floor_compared": 34560,
+    "floor_different": 0
+  },
+  "local": {
+    "module": "../../only-one-door-replica/outputs/js/part-two-teeth.js",
+    "first_round": "../../only-one-door-replica/tests/poki-thirteenth/evidence/browser-third-first-round-clean.json",
+    "second_round": "../../only-one-door-replica/tests/poki-thirteenth/evidence/browser-third-second-round.json",
+    "passed": ["Third-room door passage", "Continuous first-three-room passage to2-13-4", "Straight-run spike death", "Late-jump ceiling reveal then spike death", "Late-return chase death", "R resets revealed tiles and events"],
+    "regressions": "Current production code passes222/222 Node routes and existing fidelity checks.",
+    "test_correction": "An initial run received unintended left/right/jump inputs. Scoped input filtering is now installed on the agent-owned local test page. A separate four-second phase timeout cut off the full-width return; it is now six seconds, with the same won-state acceptance requirement."
+  },
+  "unverified": [
+    "The full concealed-ceiling layout is provisional; R30 becomes airborne without revealing a block, then dies. That unobstructed early jump is not explained by the current continuous concealed row.",
+    "Exact trigger, pause, retract and chase timing",
+    "Physics, collision, actor, door and HUD",
+    "Native trusted full route",
+    "Phone",
+    "Earlier second-room floating teeth and uniform2px mountain geometry gap"
+  ],
+  "ready_for_1_to_1": false,
+  "next": "Fourth source room, then fifth and the remaining mainline including the third map."
+}

@@ -1,0 +1,25 @@
+if(state==='start'){
+  release();window.__secondDoorTerrain='';capture('entry');mark('gap-forward');
+}
+const signature=JSON.stringify(rowMasks.filter(r=>r.y>=288));
+if(signature!==window.__secondDoorTerrain){
+  window.__secondDoorTerrain=signature;capture('terrain-changed');
+}
+if(state==='gap-forward'&&pl&&pl.w<=45){
+  send('right',true);send('left',false);send('jump',false);
+  if(((pl.x>=582&&pl.x<606)||(pl.x>=690&&pl.x<714))&&pl.y>=330){
+    send('jump',true);capture('shaft-jump');mark('gap-jump');
+  }
+  if(pl.y>390){release();capture('dropped');mark('gap-fall-watch');}
+}
+if(state==='gap-jump'&&pl&&pl.w<=45){
+  send('right',true);send('left',false);send('jump',stateAge()<450);
+  if(pl.y>=330&&stateAge()>350){send('jump',false);mark('gap-forward');}
+}
+if(state==='gap-fall-watch'&&stateAge()>1200){release();capture('fall-result');stop=true;}
+if(pl&&pl.w>45){release();capture('death-particles');stop=true;}
+if(!pl&&state==='gap-forward'&&records.at(-2)?.player?.x>700){
+  release();capture('door-entered');mark('gap-door-wait');
+}
+if(state==='gap-door-wait'&&stateAge()>1600){release();capture('door-result');stop=true;}
+if(!pl&&state!=='gap-door-wait'&&stateAge()>600){release();capture('actor-absent');stop=true;}

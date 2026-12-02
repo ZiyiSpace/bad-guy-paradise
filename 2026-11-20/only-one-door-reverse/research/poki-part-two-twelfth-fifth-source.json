@@ -1,0 +1,358 @@
+{
+  "id": "2-12-5",
+  "source_passed": true,
+  "single_capture_passage": true,
+  "ready_for_1_to_1": false,
+  "replica_reconstructed": true,
+  "recording": "poki-live/twelfth-fifth/poki2-twelfth5-native-maze-switch-r26.json",
+  "postcondition": "poki-live/twelfth-fifth/fifth-success-map-native.png",
+  "method": "Ordinary trusted ArrowUp/direction input and visible canvas pixels; no source engine, storage, resource or Skip access.",
+  "geometry": {
+    "spawn": [
+      42,
+      402
+    ],
+    "left_wall": [
+      0,
+      0,
+      30,
+      540
+    ],
+    "right_wall": [
+      930,
+      0,
+      30,
+      540
+    ],
+    "spawn_ledge": [
+      0,
+      432,
+      66,
+      36
+    ],
+    "middle_left": [
+      0,
+      252,
+      462,
+      72
+    ],
+    "middle_right": [
+      498,
+      252,
+      462,
+      72
+    ],
+    "middle_gap": [
+      462,
+      498
+    ],
+    "top_saw_centers": [
+      192,
+      264,
+      336,
+      408,
+      480,
+      552,
+      624,
+      696,
+      768
+    ],
+    "top_saw_y": 18,
+    "top_saw_radius_estimate": 36,
+    "door": "hidden",
+    "second_saw_row_world_y": -234,
+    "second_saw_centers": [
+      66,
+      138,
+      210,
+      282,
+      678,
+      750,
+      822,
+      894
+    ],
+    "second_row_gap": [
+      318,
+      642
+    ],
+    "camera": "Visible scene movement; world y estimates use the middle bar and saw row as markers.",
+    "second_row_closed_centers": [
+      228,
+      300,
+      372,
+      444,
+      516,
+      588,
+      660,
+      732
+    ],
+    "upper_button_block": [
+      462,
+      -432,
+      36,
+      36
+    ],
+    "upper_button_cap": [
+      468,
+      -447,
+      24,
+      15
+    ],
+    "upper_bar": [
+      0,
+      -576,
+      960,
+      36
+    ],
+    "upper_bar_after_button_right_edge": 858,
+    "upper_bar_teeth": [
+      30,
+      -588,
+      900,
+      12
+    ],
+    "upper_roof": [
+      0,
+      -720,
+      960,
+      36
+    ],
+    "second_bar_left_opening": [
+      30,
+      102
+    ],
+    "second_floating_button_block": [
+      462,
+      -828,
+      36,
+      36
+    ],
+    "upper_corridor_two_shot_bands": [
+      [
+        -678,
+        -651
+      ],
+      [
+        -642,
+        -615
+      ]
+    ],
+    "upper_corridor_floor_teeth_top": -588,
+    "estimated_camera_focus_y": 255,
+    "estimated_camera_follow_rate": 3.6,
+    "middle_teeth_y": 240,
+    "maze_side_walls": [
+      426,
+      534
+    ],
+    "maze_baffles": [
+      [
+        426,
+        -1080,
+        72,
+        36
+      ],
+      [
+        462,
+        -1188,
+        72,
+        36
+      ],
+      [
+        426,
+        -1296,
+        72,
+        36
+      ],
+      [
+        462,
+        -1404,
+        72,
+        36
+      ]
+    ],
+    "maze_entrance_gate": [
+      498,
+      -1080,
+      36,
+      36
+    ],
+    "second_maze_baffle_after_trigger": [
+      462,
+      -1296,
+      72,
+      36
+    ],
+    "final_chamber": [
+      354,
+      -1476,
+      180,
+      72
+    ],
+    "final_door": [
+      390,
+      -1440,
+      36,
+      36
+    ],
+    "camera_max_observed": 1512,
+    "maze_chaser": {
+      "x": 480,
+      "radius_estimate": 72,
+      "vertical_speed_estimate": 90
+    }
+  },
+  "milestones": [
+    {
+      "state": "fifth-entry",
+      "frame": 1,
+      "file": "poki2-twelfth5-native-maze-switch-r26-0-fifth-entry.png"
+    },
+    {
+      "state": "below-middle-gap",
+      "frame": 94,
+      "file": "poki2-twelfth5-native-maze-switch-r26-5-below-middle-gap.png"
+    },
+    {
+      "state": "through-gap",
+      "frame": 117,
+      "file": "poki2-twelfth5-native-maze-switch-r26-7-through-gap.png"
+    },
+    {
+      "state": "left-of-saw-row",
+      "frame": 196,
+      "file": "poki2-twelfth5-native-maze-switch-r26-12-left-of-saw-row.png"
+    },
+    {
+      "state": "above-first-saw-row",
+      "frame": 235,
+      "file": "poki2-twelfth5-native-maze-switch-r26-15-above-first-saw-row.png"
+    },
+    {
+      "state": "upper-gap-closed",
+      "frame": 318,
+      "file": "poki2-twelfth5-native-maze-switch-r26-20-upper-gap-closed.png"
+    },
+    {
+      "state": "left-of-closed-upper-row",
+      "frame": 395,
+      "file": "poki2-twelfth5-native-maze-switch-r26-25-left-of-closed-upper-row.png"
+    },
+    {
+      "state": "above-second-saw-row",
+      "frame": 424,
+      "file": "poki2-twelfth5-native-maze-switch-r26-28-above-second-saw-row.png"
+    },
+    {
+      "state": "left-of-upper-button",
+      "frame": 496,
+      "file": "poki2-twelfth5-native-maze-switch-r26-32-left-of-upper-button.png"
+    },
+    {
+      "state": "above-upper-button",
+      "frame": 522,
+      "file": "poki2-twelfth5-native-maze-switch-r26-35-above-upper-button.png"
+    },
+    {
+      "state": "upper-button-depressed",
+      "frame": 536,
+      "file": "poki2-twelfth5-native-maze-switch-r26-36-upper-button-depressed.png"
+    },
+    {
+      "state": "after-upper-button",
+      "frame": 542,
+      "file": "poki2-twelfth5-native-maze-switch-r26-38-after-upper-button.png"
+    },
+    {
+      "state": "right-of-open-upper-bar",
+      "frame": 639,
+      "file": "poki2-twelfth5-native-maze-switch-r26-43-right-of-open-upper-bar.png"
+    },
+    {
+      "state": "above-open-upper-bar",
+      "frame": 648,
+      "file": "poki2-twelfth5-native-maze-switch-r26-45-above-open-upper-bar.png"
+    },
+    {
+      "state": "upper-cannon-baited",
+      "frame": 669,
+      "file": "poki2-twelfth5-native-maze-switch-r26-47-upper-cannon-baited.png"
+    },
+    {
+      "state": "returned-to-right-opening",
+      "frame": 688,
+      "file": "poki2-twelfth5-native-maze-switch-r26-49-returned-to-right-opening.png"
+    },
+    {
+      "state": "right-cannon-wave-passed",
+      "frame": 811,
+      "file": "poki2-twelfth5-native-maze-switch-r26-56-right-cannon-wave-passed.png"
+    },
+    {
+      "state": "return-after-wave",
+      "frame": 838,
+      "file": "poki2-twelfth5-native-maze-switch-r26-58-return-after-wave.png"
+    },
+    {
+      "state": "left-of-second-upper-bar",
+      "frame": 1026,
+      "file": "poki2-twelfth5-native-maze-switch-r26-69-left-of-second-upper-bar.png"
+    },
+    {
+      "state": "above-second-button",
+      "frame": 1046,
+      "file": "poki2-twelfth5-native-maze-switch-r26-71-above-second-button.png"
+    },
+    {
+      "state": "above-second-button-left",
+      "frame": 1128,
+      "file": "poki2-twelfth5-native-maze-switch-r26-76-above-second-button-left.png"
+    },
+    {
+      "state": "upper-button-depressed",
+      "frame": 1150,
+      "file": "poki2-twelfth5-native-maze-switch-r26-78-upper-button-depressed.png"
+    },
+    {
+      "state": "after-upper-button",
+      "frame": 1156,
+      "file": "poki2-twelfth5-native-maze-switch-r26-79-after-upper-button.png"
+    },
+    {
+      "state": "above-maze-first-baffle",
+      "frame": 1192,
+      "file": "poki2-twelfth5-native-maze-switch-r26-82-above-maze-first-baffle.png"
+    },
+    {
+      "state": "maze-first-landing-layout",
+      "frame": 1208,
+      "file": "poki2-twelfth5-native-maze-switch-r26-84-maze-first-landing-layout.png"
+    },
+    {
+      "state": "maze-baffle-1-cleared",
+      "frame": 1228,
+      "file": "poki2-twelfth5-native-maze-switch-r26-86-maze-baffle-1-cleared.png"
+    },
+    {
+      "state": "second-maze-baffle-switched",
+      "frame": 1232,
+      "file": "poki2-twelfth5-native-maze-switch-r26-87-second-maze-baffle-switched.png"
+    },
+    {
+      "state": "final-door-chamber",
+      "frame": 1267,
+      "file": "poki2-twelfth5-native-maze-switch-r26-90-final-door-chamber.png"
+    },
+    {
+      "state": "actor-lost",
+      "frame": 1278,
+      "file": "poki2-twelfth5-native-maze-switch-r26-91-actor-lost.png"
+    }
+  ],
+  "raw_label_correction": "Actor-lost at1278 follows contact with the visible grey door. A later independent native screenshot shows the main map.",
+  "first_round": "Direct corridor flight hits two shots. Baiting then dropping below their lane permits crossing.",
+  "comparison": "R25 alternating baffles fails; R26 observes the second baffle moving right, then returns left and passes.",
+  "second_round": "Uninterrupted native R26 door contact and independently captured returned map.",
+  "pending": "Exact motions/timings/collisions, HUD/map/actor and phone; remaining mainline.",
+  "local_evidence": "poki-part-two-twelfth-fifth-reconstruction.json"
+}

@@ -1,0 +1,336 @@
+{
+  "id": "2-10-1",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "recording_complete": true,
+  "method": "Ordinary keyboard/mouse and visible canvas pixels only; independent successor PNG.",
+  "observed": "One continuous reset-to-successor recording passed the two outbound openings, fleeing door, new return opening and shifted first opening. Repeated ordinary direction keydown events preserved keyboard focus. Independent native second-room screenshot confirms two filled progress boxes and live inverted actor.",
+  "route": "From81/324 walk right; late jump210..246 and498..570; reverse at actor774 after door moves right; left jump642..678 then498..570; left jump shifted174..210; walk left into relocated door.",
+  "successor": "2-10-2",
+  "native_size": [
+    1672,
+    940
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2.json",
+      "sha256": "2175050e8260c3bf6db5cb2ede78004004f7dc67c1b27c32d441ce955a74b61a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-action.js",
+      "sha256": "8db9221bb254a63f2c217ca4c6f424c099582e1b64556a84c7da50fef6f45739"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-0-frame-12.png",
+      "sha256": "e604ff7078ee249a8aab1eb52e926b810182ba80bf91f285512c6de0d818533e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-1-frame-24.png",
+      "sha256": "bf9fe822a78307a4da857b98ae0028d89f968c5bf4e467af34dabf704ae3bff8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-2-reset-entry.png",
+      "sha256": "bf9fe822a78307a4da857b98ae0028d89f968c5bf4e467af34dabf704ae3bff8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-3-frame-36.png",
+      "sha256": "ec83ce00e2f763b41de76259c7a1af760204cb70eeafac3e7d3c0be2ec4d52c9"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-4-jump-210.png",
+      "sha256": "ddb43caf5ede5f0bdd78d672b619a571f925456527645e6693f3db84bfcb1725"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-5-frame-48.png",
+      "sha256": "ff95e6f7f037f35cbd13345e430ff2e4cfdd2ae5f3b0d9201c8d8c5b7e31b105"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-6-frame-60.png",
+      "sha256": "486a9697ac3431b8e018ac6d9bc5243c07dcf5076e030f768fb70476f8b567bc"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-7-frame-72.png",
+      "sha256": "94a3ac14fa56da36572d7bf2e26afdbafa326135ce8ac493089b52db671e6866"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-8-frame-84.png",
+      "sha256": "8d8750517ecf9230ac69d3960ba379d6f77e3e00cf1fa25f45dd1ae09ad7a81d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-9-jump-498.png",
+      "sha256": "50f9ec465474eb033dba1c6ca53414aac467ab562429dc6396e8f48d0a64c4ef"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-10-frame-96.png",
+      "sha256": "2a765c207218b104bb66ff7828a7a407f57369ecb3e02fcd5413c21df7678b45"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-11-frame-108.png",
+      "sha256": "8ed91380b772835025eea026ecbbb72d53a359816f0fa6e353fd0cb713ad130e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-12-frame-132.png",
+      "sha256": "7de0bc95289ea8d99015b2591a2db0c960c0d9d786453cddba80a67e1e037c67"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-13-frame-144.png",
+      "sha256": "7ad1ae2982f1e783da05cf9de520da8879853e1036a08f78ecfa95bba4d19115"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-14-door-flee.png",
+      "sha256": "9c29b8782abd9f67f112e33dc44ecc3d1785aba2c0edf42ebd83eba80c4a39e1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-15-frame-156.png",
+      "sha256": "25349afb4c248cc9511bf393cfb8587db719b0317fe7b05c311a06f091dde01b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-16-jump-642.png",
+      "sha256": "9b13e4162de1a09b07f8cdb60e29cdac353881df86f5ccf06bc44bf70b7be7ac"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-17-frame-168.png",
+      "sha256": "1848ded3410d9baec9becc1ee83d3b7de009d5d82c6bb5cdfd92f9f5bde267e0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-18-jump-498.png",
+      "sha256": "6d087fb95dfe3ee7dd36e6323c0bc284c36e3c5eae8aaf74ae0be165b2d4b4db"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-19-frame-180.png",
+      "sha256": "46839a0439c0523001249a5a2d2a7bdc842ade155fc46503f2fdae2645c0d871"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-20-frame-192.png",
+      "sha256": "dd1fba548e61e6ec101e3bb95fa03c5051d728036f391eaaabf19d7a1c822d98"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-21-frame-204.png",
+      "sha256": "21f0bff6fa7107db72274fdbf0176c0c6c580e5b265dfea8759dee58d852890d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-22-frame-216.png",
+      "sha256": "b9c60d59ed49a9d8e2fd493e40e41d950bcf3bdd0dd2f91d62a475690259afb0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-full-return-r2-23-final.png",
+      "sha256": "78a4fb489a19d7f93d3b6462c57ce0e26632a49b083786d96dca1de8f4f6bc9b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment.json",
+      "sha256": "35fd3f9d81f83b87d773a09b379be224f425d7112240aecf0992be627ea1e16b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-action.js",
+      "sha256": "469b3e932962916aef2734ab3e2719705aa828b447ed77719393b2de6c94aac6"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-0-continuation-entry.png",
+      "sha256": "479bd60353b26beb4cea1f614e2092d31f074090621157cabbb48723fa6bf542"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-1-jump-174.png",
+      "sha256": "fb56b40bdc7f37307d0029cfc44c81b9bef96ba66a4452f1cbbddbc50a77acb3"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-2-frame-12.png",
+      "sha256": "95a782eb661c227447d9e0ec8745cee0493e81e54eccf6b27b429567c9085c50"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-3-frame-24.png",
+      "sha256": "71ee22fec0efe9b03820c572df4ab6677f0babf633ba693664ab00a55456cc9d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-4-frame-36.png",
+      "sha256": "a9b2da94eac9f8dd858cf50a13310112be55145c7313ec652b217362c31e6325"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-5-frame-48.png",
+      "sha256": "7c7b7bdba71f15e611de4bd23e9331f12445fe3000c22c614ddd7629d3b2233d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-6-frame-60.png",
+      "sha256": "48e460b710bb922a7490bd70d830a2ce2110bca04abe82abe4bc5284f1929c6c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-7-frame-72.png",
+      "sha256": "3bc0140ff824feb007171c549db3be3ba332d101ffae6cdce41ba6871aa26f8b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-8-frame-84.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-9-frame-96.png",
+      "sha256": "2967dd6946fb2c7385f133b96154171d4357fcb00c779f37e47456f091d0da2c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-10-frame-108.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-11-frame-120.png",
+      "sha256": "7c8b4448e19d319ed724c9421deebaafb86ba870b4e9715156bfaf1ff76d4a44"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-12-frame-132.png",
+      "sha256": "7c8b4448e19d319ed724c9421deebaafb86ba870b4e9715156bfaf1ff76d4a44"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-13-frame-144.png",
+      "sha256": "7c8b4448e19d319ed724c9421deebaafb86ba870b4e9715156bfaf1ff76d4a44"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-14-frame-156.png",
+      "sha256": "7c8b4448e19d319ed724c9421deebaafb86ba870b4e9715156bfaf1ff76d4a44"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-focused-final-segment-15-final.png",
+      "sha256": "7c8b4448e19d319ed724c9421deebaafb86ba870b4e9715156bfaf1ff76d4a44"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-independent-successor-native.png",
+      "sha256": "aa7819ac0093a3f1246cc7e09160eddb83d52c38483239edbc5c97caba5a3de1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-independent-successor-960.png",
+      "sha256": "20f032d4a4a51373dbff6d6940a789c8d2b2f345620ddebd7f2a4de7b4dfde64"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3.json",
+      "sha256": "6bbd7fec595974100d34652dc5eaa727da63976c09707eaa0c1bbb2fda7222b7"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-action.js",
+      "sha256": "434f009432bb2bc08b03308928839169d3cd87f4a8ea526696290cc149051106"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-0-frame-18.png",
+      "sha256": "9afe95265a9848c7f2bf084df05db2e6e8ffb800d4a7755e161204a85cacb305"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-1-reset-entry.png",
+      "sha256": "9afe95265a9848c7f2bf084df05db2e6e8ffb800d4a7755e161204a85cacb305"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-2-frame-36.png",
+      "sha256": "5e8e349937c25868bf139e2e41d1d25b5abd2e8c621de97753fbe6422fab0e33"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-3-jump-210.png",
+      "sha256": "f909747043dfc463ffcf386512661e6528f19aeeafadec41a0b559c63579bd78"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-4-frame-54.png",
+      "sha256": "85763ac98529490ee58e1eb209bd85e0ecbcd8f67688160a46b18167df39e56a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-5-frame-72.png",
+      "sha256": "eebceb926f90e7102185b5c361055e117e3280dce3edd570679d8dc47191b589"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-6-jump-498.png",
+      "sha256": "074df801aeae71be7dd65eec02baefe6f021d26bb74e0e06730d2cfef59c650e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-7-frame-90.png",
+      "sha256": "3468cb0f72a40e27f1a979deffbd22e6fac96f1f20b706f65ae0c0d3fe1f00c1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-8-frame-108.png",
+      "sha256": "2d6a6913883f6c3149b98061a6469d7654aff36005a946a2b0e283a4edaacbf5"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-9-frame-126.png",
+      "sha256": "ac916e8fee8bded1f5d72f2892f686e96f9ba538d99b496b2e4c348c82e82dcf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-10-door-flee.png",
+      "sha256": "fe8eb37e36ea19bcdfc04a95048a369806a4922d275d98d35ac5c5faad02b815"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-11-frame-144.png",
+      "sha256": "8e7a8aed4088b5d032e51b3a97759200d1bae8a53b7b07382a80f1cada7560e6"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-12-jump-642.png",
+      "sha256": "04f026dfb5c508080ad625d75354ca27d6e426e52f51457d46344c3848ddd5b8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-13-frame-162.png",
+      "sha256": "7d7fc6e23a40bfc711700ad845f94b5396fb7d0188d9df023aefa4a673024e36"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-14-jump-498.png",
+      "sha256": "c624a4d37985920b960c96f15a9ab99e0e65d25e3771569233d69fc87b18ad21"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-15-frame-180.png",
+      "sha256": "8705173ae2ccc1847d23c6382a117d5ccdbfc38791b5f4f353633de9f9a2a051"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-16-frame-198.png",
+      "sha256": "7b0fb235e127f42beed1c883fec58d83f738b6b8317234f758aac60035162cbf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-17-frame-216.png",
+      "sha256": "6a114663d767680a9c5d3799f1c46dff0e47d811ddc2be9defc0beec90f8ab00"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-18-jump-174.png",
+      "sha256": "f4ee8aeb51810fa12793cff53a8c19c9de5f20130e3f23b17f318f0586f00267"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-19-frame-234.png",
+      "sha256": "9437dc1967e08b150ed47cd4e37441e857bcfeb527646c54d39f198b82cacc40"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-20-frame-252.png",
+      "sha256": "c1f8ddc3e15dfc398f0c121f9ad6d499c8312a1cdaae195fa3fb1ffa3dc3b35a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-21-frame-270.png",
+      "sha256": "6be8e468ac6b30e2543e80fdab322f985bdf643ee80397dc742aebc6c137a9b0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-22-frame-288.png",
+      "sha256": "0e5ed97c11fde831cdaf1791c9daf7aca51809fb84510596e33957a21d3e552d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-23-frame-306.png",
+      "sha256": "b45553fac8de33930489276c3d41afd525d6fcbf72865a6074dcd8d0c435c143"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-24-frame-324.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-25-frame-342.png",
+      "sha256": "5a8c76a9cc50066510efdb0ba9c97b5148fcf3d1f47d8199ba89f30d3d6f9869"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-26-frame-360.png",
+      "sha256": "c41c126240f01448a77c6ece533e745aa35374d2a8a95c423b46e76bf33428be"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-27-next-room.png",
+      "sha256": "18dc0573e173d245f8607e84b46c7fdf5fa964b700e54da615190f96b75ed5e4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-28-final.png",
+      "sha256": "18dc0573e173d245f8607e84b46c7fdf5fa964b700e54da615190f96b75ed5e4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-independent-successor-native.png",
+      "sha256": "bde25f92e3322676d98e65c2430c8aed255c4316207e34bfc7bfd42155239e12"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-single-r3-independent-successor-960.png",
+      "sha256": "38a2a0a09473b34c59f2a9db86ce05a099aa782fdff52fdc74fb6e6c8105bcef"
+    }
+  ],
+  "limits": "The primary replay is a single continuous capture. Older segmented evidence is retained without modifying frozen files. Original physical coordinates, exact timings/collision, local tenth rebuild, native dynamic RGB, HUD and phone remain unverified.",
+  "previous_recording_complete": false,
+  "replica_evidence": "poki-part-two-tenth-reconstruction.json"
+}

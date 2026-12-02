@@ -1,0 +1,1510 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 14.224999999999833,
+  "phase": 20,
+  "level": "3-16-4",
+  "player": {
+    "x": 462,
+    "y": 65.625,
+    "w": 12,
+    "h": 29,
+    "vx": 144,
+    "vy": 375,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 4.9250000000000345
+    },
+    {
+      "fired": true,
+      "at": 8.950000000000133
+    },
+    {
+      "fired": true,
+      "at": 11.133333333333342
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 1.441666666666664,
+      "player": {
+        "x": 472,
+        "y": 943,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 0
+        },
+        {
+          "id": "transfer-1",
+          "uses": 0
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 2.291666666666661,
+      "player": {
+        "x": 331.22499999999997,
+        "y": 943,
+        "w": 12,
+        "h": 29,
+        "vx": -27,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 0
+        },
+        {
+          "id": "transfer-1",
+          "uses": 0
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 2.6583333333333266,
+      "player": {
+        "x": 618,
+        "y": 718.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 45,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 0
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 3.0416666666666585,
+      "player": {
+        "x": 618,
+        "y": 745,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 0
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "time": 3.408333333333324,
+      "player": {
+        "x": 330,
+        "y": 645.5,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "time": 3.799999999999989,
+      "player": {
+        "x": 330,
+        "y": 673,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-ladder-6",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 0
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "time": 4.166666666666663,
+      "player": {
+        "x": 618,
+        "y": 573.5,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "time": 4.550000000000016,
+      "player": {
+        "x": 618,
+        "y": 601,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-8",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 0
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 8,
+      "time": 4.9250000000000345,
+      "player": {
+        "x": 330,
+        "y": 527.625,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 15,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "time": 6.941666666666801,
+      "player": {
+        "x": 330,
+        "y": 529,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-ladder-10",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 0
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 10,
+      "time": 7.458333333333494,
+      "player": {
+        "x": 618,
+        "y": 393.5,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 11,
+      "time": 7.825000000000179,
+      "player": {
+        "x": 618,
+        "y": 421,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-13",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 0
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 12,
+      "time": 8.191666666666842,
+      "player": {
+        "x": 330,
+        "y": 321.5,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 13,
+      "time": 8.575000000000154,
+      "player": {
+        "x": 330,
+        "y": 349,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-ladder-15",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 0
+        }
+      ]
+    },
+    {
+      "phase": 14,
+      "time": 8.966666666666798,
+      "player": {
+        "x": 618,
+        "y": 313,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-16",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "phase": 15,
+      "time": 9.341666666666777,
+      "player": {
+        "x": 618,
+        "y": 313,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-16",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "phase": 16,
+      "time": 9.40833333333344,
+      "player": {
+        "x": 618,
+        "y": 313,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-ladder-16",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "phase": 17,
+      "time": 11.025000000000015,
+      "player": {
+        "x": 335.625,
+        "y": 313,
+        "w": 12,
+        "h": 29,
+        "vx": -54,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-ladder-16",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "phase": 18,
+      "time": 12.79166666666658,
+      "player": {
+        "x": 334.5,
+        "y": -11,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-ladder-25",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    },
+    {
+      "phase": 19,
+      "time": 13.674999999999864,
+      "player": {
+        "x": 364.5,
+        "y": -11,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-crown",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true
+      ],
+      "portals": [
+        {
+          "id": "transfer-0",
+          "uses": 1
+        },
+        {
+          "id": "transfer-1",
+          "uses": 1
+        },
+        {
+          "id": "transfer-2",
+          "uses": 1
+        },
+        {
+          "id": "transfer-3",
+          "uses": 1
+        },
+        {
+          "id": "transfer-4",
+          "uses": 1
+        },
+        {
+          "id": "transfer-5",
+          "uses": 1
+        },
+        {
+          "id": "transfer-6",
+          "uses": 1
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 2668.9000000003725,
+      "gameTime": 1.441666666666664,
+      "phase": 1
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 3383.100000000559,
+      "gameTime": 2.149999999999995,
+      "phase": 1
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 3517.4000000003725,
+      "gameTime": 2.291666666666661,
+      "phase": 2
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 3553.7999999998137,
+      "gameTime": 2.3249999999999944,
+      "phase": 2
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 4269.9000000003725,
+      "gameTime": 3.0416666666666585,
+      "phase": 4
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 4300.600000000559,
+      "gameTime": 3.0749999999999917,
+      "phase": 4
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 5034.299999999814,
+      "gameTime": 3.799999999999989,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 5073.200000000186,
+      "gameTime": 3.8333333333333224,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 5785.100000000559,
+      "gameTime": 4.550000000000016,
+      "phase": 8
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 5819.700000000186,
+      "gameTime": 4.5916666666666845,
+      "phase": 8
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 8169.200000000186,
+      "gameTime": 6.941666666666801,
+      "phase": 10
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 8201.400000000373,
+      "gameTime": 6.975000000000136,
+      "phase": 10
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 9050.299999999814,
+      "gameTime": 7.825000000000179,
+      "phase": 12
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 9083.900000000373,
+      "gameTime": 7.858333333333514,
+      "phase": 12
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 9802.5,
+      "gameTime": 8.575000000000154,
+      "phase": 14
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 9835.900000000373,
+      "gameTime": 8.608333333333485,
+      "phase": 14
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 10633.400000000373,
+      "gameTime": 9.40833333333344,
+      "phase": 17
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 12133.700000000186,
+      "gameTime": 10.908333333333355,
+      "phase": 17
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 12250.600000000559,
+      "gameTime": 11.025000000000015,
+      "phase": 18
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 12266.400000000373,
+      "gameTime": 11.033333333333347,
+      "phase": 18
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 12732.100000000559,
+      "gameTime": 11.50833333333332,
+      "phase": 18
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 12766.100000000559,
+      "gameTime": 11.541666666666652,
+      "phase": 18
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 13217.299999999814,
+      "gameTime": 11.983333333333293,
+      "phase": 18
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 13251.299999999814,
+      "gameTime": 12.024999999999958,
+      "phase": 18
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 14018.700000000186,
+      "gameTime": 12.79166666666658,
+      "phase": 19
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 14025.900000000373,
+      "gameTime": 12.79166666666658,
+      "phase": 19
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 14050.200000000186,
+      "gameTime": 12.824999999999912,
+      "phase": 19
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 14116.400000000373,
+      "gameTime": 12.883333333333242,
+      "phase": 19
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 14901.100000000559,
+      "gameTime": 13.674999999999864,
+      "phase": 20
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 15418.200000000186,
+      "gameTime": 14.191666666666501,
+      "phase": 20
+    }
+  ],
+  "method": "Continuous game animation and trusted native keyboard. Selected fourth room once; fifth room and ending entered through ordinary game transitions. No manual physics steps, progress bypass or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "continuous-3-16-4-1795889169592.png"
+}

@@ -1,0 +1,9 @@
+if(state==='start'){capture('initial');send('right',true);mark('first-edge');}
+if(state==='first-edge'&&pl&&pl.x>=255){send('jump',true);capture('first-gap-jump');mark('jumping');}
+if(state==='jumping'&&count>=arrivalFrame+14){send('jump',false);mark('forward');}
+if(state==='forward'&&pl&&pl.y===222&&pl.x>290){send('jump',true);capture('next-jump');mark('jumping');}
+if(!['start','transition'].includes(state)){
+ if(pl&&pl.w>65){release();capture('collision');mark('death');stop=true;}
+ if(!pl&&lastSeen){release();capture('player-disappeared');mark(lastSeen.x>730?'transition':'death');if(state==='death')stop=true;}
+}
+if(state==='transition'&&stateAge()>4000){capture('successor');mark('successor-observe');stop=true;}

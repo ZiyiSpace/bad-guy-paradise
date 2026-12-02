@@ -1,0 +1,13 @@
+if(state==='start'){send('retry',true);mark('reset');}
+if(state==='reset'&&stateAge()>90){send('retry',false);mark('ready');}
+if(state==='ready'&&stateAge()>800&&pl&&pl.x<100){capture('initial');send('right',true);mark('bridge');}
+if(['bridge','hop','square','exit-hop','to-door'].includes(state)&&count%12===0){send('right',false);send('right',true);}
+if(state==='bridge'&&pl&&pl.x>=285){send('jump',true);capture('bridge-tip-hop');mark('hop');}
+if(state==='hop'&&stateAge()>300){send('jump',false);mark('square');}
+if(state==='square'&&pl&&pl.x>=633){send('jump',true);capture('late-tip-hop');mark('exit-hop');}
+if(state==='exit-hop'&&stateAge()>450){send('jump',false);mark('to-door');}
+if(state==='to-door'&&pl&&pl.x>=846&&pl.w<30){capture('door-approach');mark('enter-door');}
+if(state==='enter-door'&&(!pl||pl.w>40)){release();capture('transition');mark('settle');}
+if(state==='settle'&&stateAge()>2000){capture('successor');stop=true;}
+if(['bridge','hop','square','exit-hop','to-door'].includes(state)&&(!pl||pl.y>480||pl.w>60)){release();capture('failed');mark('failure');}
+if(state==='failure'&&stateAge()>1500){capture('stable-failure');stop=true;}

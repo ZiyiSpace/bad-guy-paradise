@@ -1,0 +1,110 @@
+{
+  "method": "Least-squares parabola of visible airborne foot Y against player X. Second spring is a separate check.",
+  "source": "poki-live/seventh-door-raw/poki7-observation-1795516097903.json",
+  "comparison": {
+    "previous_physics": {
+      "run_speed": 400,
+      "gravity": 3200,
+      "curvature_g_over_2v2": 0.01
+    },
+    "current_spring_door_physics": {
+      "run_speed": 360,
+      "gravity": 7000,
+      "jump_speed": 800,
+      "spring_power": 1440,
+      "curvature_g_over_2v2": 0.02700617283950617
+    }
+  },
+  "fits": [
+    {
+      "tags": [
+        "poki7-1-run-11",
+        "poki7-1-run-12",
+        "poki7-1-run-13",
+        "poki7-1-run-14",
+        "poki7-1-run-15"
+      ],
+      "points": [
+        [
+          263,
+          343
+        ],
+        [
+          281,
+          309
+        ],
+        [
+          308,
+          291
+        ],
+        [
+          339,
+          319
+        ],
+        [
+          357,
+          359
+        ]
+      ],
+      "quadratic_coefficients": [
+        0.027053386277588895,
+        -16.60227715641977,
+        2838.117052180432
+      ],
+      "rendered_apex": [
+        306.84286591828885,
+        290.97190045764137
+      ],
+      "maximum_pixel_residual": 0.052699439076604904,
+      "gravity_if_run_speed_is_360": 7012.237723151042
+    },
+    {
+      "tags": [
+        "poki7-1-run-21",
+        "poki7-1-run-22",
+        "poki7-1-run-23",
+        "poki7-1-run-24",
+        "poki7-1-run-25",
+        "poki7-1-run-26"
+      ],
+      "points": [
+        [
+          464,
+          384
+        ],
+        [
+          507,
+          299
+        ],
+        [
+          527,
+          291
+        ],
+        [
+          543,
+          302
+        ],
+        [
+          567,
+          344
+        ],
+        [
+          586,
+          389
+        ]
+      ],
+      "quadratic_coefficients": [
+        0.02552091645909216,
+        -26.732958898137046,
+        7293.033931927049
+      ],
+      "rendered_apex": [
+        523.746060236271,
+        292.3929812483284
+      ],
+      "maximum_pixel_residual": 3.859851799576063,
+      "gravity_if_run_speed_is_360": 6615.021546196688
+    }
+  ],
+  "limits": "Relative curvature is source-measured. Absolute speed, game-time step, sprite collider, compression and trigger windows are not calibrated. This does not prove a separate spring gravity formula."
+}

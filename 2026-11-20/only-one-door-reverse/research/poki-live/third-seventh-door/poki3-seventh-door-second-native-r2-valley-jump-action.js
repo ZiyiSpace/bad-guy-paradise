@@ -1,0 +1,20 @@
+if(state==='start'){
+  release();capture('entry');mark('gap-seventh-second-walk');
+}
+if(state==='gap-seventh-second-walk'&&pl&&pl.w<=24&&pl.h<=35){
+  send('right',pl.x<546);
+  if(pl.x>=546){release();capture('valley-jump');mark('gap-seventh-second-jump');}
+}
+if(state==='gap-seventh-second-jump'&&pl&&pl.w<=24&&pl.h<=35){
+  send('right',true);send('jump',true);
+  if(pl.x>=654){send('jump',false);capture('valley-crossed');mark('gap-seventh-second-exit');}
+}
+if(state==='gap-seventh-second-exit'&&pl&&pl.w<=24&&pl.h<=35){
+  send('right',pl.x<890);
+}
+if((!pl||pl.w>24||pl.h>35)&&stateAge()>500&&state!=='gap-seventh-second-absent'){
+  release();capture('absent');mark('gap-seventh-second-absent');
+}
+if(state==='gap-seventh-second-absent'&&stateAge()>700){
+  release();capture('absent-settled');stop=true;
+}

@@ -1,0 +1,336 @@
+{
+  "state": "no-player",
+  "records": [
+    {
+      "frame": 1,
+      "at": 24.200000047683716,
+      "state": "start",
+      "player": {
+        "x": 35,
+        "y": 188,
+        "w": 11,
+        "h": 100
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1012.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 46,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 3,
+      "at": 1028.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 53,
+        "y": 188,
+        "w": 11,
+        "h": 100
+      }
+    },
+    {
+      "frame": 4,
+      "at": 1042.2000000476837,
+      "state": "bounce-right",
+      "player": {
+        "x": 54,
+        "y": 188,
+        "w": 16,
+        "h": 100
+      }
+    },
+    {
+      "frame": 5,
+      "at": 1057,
+      "state": "bounce-right",
+      "player": {
+        "x": 57,
+        "y": 188,
+        "w": 16,
+        "h": 100
+      }
+    },
+    {
+      "frame": 6,
+      "at": 1092.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 61,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 7,
+      "at": 1119.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 67,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 8,
+      "at": 1155.1000001430511,
+      "state": "bounce-right",
+      "player": {
+        "x": 73,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 9,
+      "at": 1191.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 79,
+        "y": 181,
+        "w": 15,
+        "h": 99
+      }
+    },
+    {
+      "frame": 10,
+      "at": 1226.3000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 89,
+        "y": 188,
+        "w": 11,
+        "h": 100
+      }
+    },
+    {
+      "frame": 11,
+      "at": 1259.9000000953674,
+      "state": "bounce-right",
+      "player": {
+        "x": 94,
+        "y": 188,
+        "w": 15,
+        "h": 100
+      }
+    },
+    {
+      "frame": 12,
+      "at": 1296.5,
+      "state": "bounce-right",
+      "player": {
+        "x": 100,
+        "y": 188,
+        "w": 15,
+        "h": 100
+      }
+    },
+    {
+      "frame": 13,
+      "at": 1325.8000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 104,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 14,
+      "at": 1355.8000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 110,
+        "y": 181,
+        "w": 20,
+        "h": 84
+      }
+    },
+    {
+      "frame": 15,
+      "at": 1392.9000000953674,
+      "state": "bounce-right",
+      "player": {
+        "x": 116,
+        "y": 181,
+        "w": 15,
+        "h": 99
+      }
+    },
+    {
+      "frame": 16,
+      "at": 1422.6000001430511,
+      "state": "bounce-right",
+      "player": {
+        "x": 122,
+        "y": 181,
+        "w": 15,
+        "h": 99
+      }
+    },
+    {
+      "frame": 17,
+      "at": 1456.8000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 132,
+        "y": 188,
+        "w": 11,
+        "h": 100
+      }
+    },
+    {
+      "frame": 18,
+      "at": 1490,
+      "state": "bounce-right",
+      "player": {
+        "x": 131,
+        "y": 211,
+        "w": 22,
+        "h": 35
+      }
+    },
+    {
+      "frame": 19,
+      "at": 1524.3000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 116,
+        "y": 196,
+        "w": 55,
+        "h": 69
+      }
+    },
+    {
+      "frame": 20,
+      "at": 1557.2000000476837,
+      "state": "bounce-right",
+      "player": {
+        "x": 98,
+        "y": 181,
+        "w": 88,
+        "h": 102
+      }
+    },
+    {
+      "frame": 21,
+      "at": 1592.3000001907349,
+      "state": "bounce-right",
+      "player": {
+        "x": 89,
+        "y": 187,
+        "w": 120,
+        "h": 98
+      }
+    },
+    {
+      "frame": 22,
+      "at": 1621.4000000953674,
+      "state": "bounce-right",
+      "player": null
+    },
+    {
+      "frame": 23,
+      "at": 1656.9000000953674,
+      "state": "bounce-right",
+      "player": null
+    },
+    {
+      "frame": 24,
+      "at": 1687.8000001907349,
+      "state": "bounce-right",
+      "player": null
+    },
+    {
+      "frame": 25,
+      "at": 1723.1000001430511,
+      "state": "bounce-right",
+      "player": null
+    },
+    {
+      "frame": 26,
+      "at": 1755.4000000953674,
+      "state": "bounce-right",
+      "player": null
+    }
+  ],
+  "images": [
+    {
+      "state": "shape-1-11x100",
+      "file": "poki9-1-bounce-right-0-shape-1-11x100.png"
+    },
+    {
+      "state": "bounce-right",
+      "file": "poki9-1-bounce-right-1-bounce-right.png"
+    },
+    {
+      "state": "shape-2-20x84",
+      "file": "poki9-1-bounce-right-2-shape-2-20x84.png"
+    },
+    {
+      "state": "shape-3-11x100",
+      "file": "poki9-1-bounce-right-3-shape-3-11x100.png"
+    },
+    {
+      "state": "shape-4-16x100",
+      "file": "poki9-1-bounce-right-4-shape-4-16x100.png"
+    },
+    {
+      "state": "shape-6-20x84",
+      "file": "poki9-1-bounce-right-5-shape-6-20x84.png"
+    },
+    {
+      "state": "shape-9-15x99",
+      "file": "poki9-1-bounce-right-6-shape-9-15x99.png"
+    },
+    {
+      "state": "shape-10-11x100",
+      "file": "poki9-1-bounce-right-7-shape-10-11x100.png"
+    },
+    {
+      "state": "shape-11-15x100",
+      "file": "poki9-1-bounce-right-8-shape-11-15x100.png"
+    },
+    {
+      "state": "shape-13-20x84",
+      "file": "poki9-1-bounce-right-9-shape-13-20x84.png"
+    },
+    {
+      "state": "shape-15-15x99",
+      "file": "poki9-1-bounce-right-10-shape-15-15x99.png"
+    },
+    {
+      "state": "shape-17-11x100",
+      "file": "poki9-1-bounce-right-11-shape-17-11x100.png"
+    },
+    {
+      "state": "shape-18-22x35",
+      "file": "poki9-1-bounce-right-12-shape-18-22x35.png"
+    },
+    {
+      "state": "shape-19-55x69",
+      "file": "poki9-1-bounce-right-13-shape-19-55x69.png"
+    },
+    {
+      "state": "shape-20-88x102",
+      "file": "poki9-1-bounce-right-14-shape-20-88x102.png"
+    },
+    {
+      "state": "shape-21-120x98",
+      "file": "poki9-1-bounce-right-15-shape-21-120x98.png"
+    },
+    {
+      "state": "no-player",
+      "file": "poki9-1-bounce-right-16-no-player.png"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "2-7-4",
+  "name": "追踪弹丸、右侧弹板与上行短跳",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "single_capture_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "source_captures": [
+    "poki2-seventh4-stair-route2"
+  ],
+  "successor_capture": "poki2-seventh5-independent-entry",
+  "successor": "2-7-5",
+  "method": "Ordinary held R and visible keyboard route, independent successor and Pillow PNG checks.",
+  "capture_detector_note": "Raw exit record says lost-actor: its HUD exclusion hides actors left of135 above90. Last unmasked actor is138,78, followed by distinct fifth-stage geometry and five filled boxes. Retained raw records remain unchanged.",
+  "geometry": {
+    "coordinate_system": "960x540 sampled visible pixels; exact native masks pending",
+    "spawn_visible_after_R": [
+      330,
+      366,
+      12,
+      30
+    ],
+    "bottom_floor": [
+      0,
+      396,
+      960,
+      36
+    ],
+    "upper_main_platform": [
+      66,
+      324,
+      684,
+      36
+    ],
+    "initial_right_lower_visual_wall": [
+      714,
+      360,
+      36,
+      36
+    ],
+    "door_grey": [
+      108,
+      78,
+      27,
+      30
+    ],
+    "one_way_pad_bands": [
+      72,
+      108,
+      144,
+      180,
+      216,
+      252
+    ],
+    "right_launch_pads": [
+      [
+        786,
+        390,
+        36
+      ],
+      [
+        858,
+        282,
+        36
+      ]
+    ]
+  },
+  "observations": [
+    "Touching the lower button early launches a rightward blue projectile; waiting, retreating left or running right after that early touch dies.",
+    "The large blue column at death is a projectile impact effect, not a rising lift.",
+    "From R, running directly right passes the lower visual wall and reaches the right launch pads before the projectile.",
+    "The right pads launch the actor much higher than the ordinary short jumps used on upper one-way footholds.",
+    "A continuous leftward sweep walks off the upper footholds and falls; the successful route uses distinct jump presses.",
+    "From the right144 pad, jump to the108 band near660; approach618, jump left and land on the252 pad near477.",
+    "Move near405, then jump separately onto216,180 and144 bands; jump right near435 onto108, then left to the72 band.",
+    "Move to the left edge near327, jump to225 on144; move to183 and jump left into the upper-left door.",
+    "Independent fifth-stage pixels contain a raised central door enclosure, isolated launch pads, a432 floor and five filled progress boxes."
+  ],
+  "original_solution": [
+    "Run directly right to the launch pads, turn left when the far-right launch reaches about171 or higher.",
+    "Jump from750 toward660 on the high-right platform; approach618 and jump left toward477, landing on the252 pad.",
+    "Move to405 and use separate short jumps up216,180,144; jump right to435 on108 and left to360 on72.",
+    "Approach327, jump left to225 on144; approach183 and jump left into the door."
+  ],
+  "limits": "Exact automatic-shot trigger, wall removal timing, projectile steering, launch impulses and native collision remain unisolated. Fifth entry366,402 may retain exit input and is not yet a spawn specification. Local replica and phone verification pending.",
+  "files": [
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2.json",
+      "sha256": "8d20920c255a036e0f0b991dd81e6283c2068a2276a9ad608e7b1c4fc08b8d41"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-action.js",
+      "sha256": "1880aad7009a6c93c6c7200dee5346490726b7cb017b9b60aad998f6661a05cc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-0-initial.png",
+      "sha256": "5ccf3a8000cb760bc8cbd8ac777a29de2f3c70634a0e3a35e4dbf51055a5afaa"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-1-frame-54.png",
+      "sha256": "48893c9952f8dd0db5fc541c04f3cf2d15eb6b8edb03310f4df6c01b45525b57"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-2-frame-72.png",
+      "sha256": "a2f4e16838b8f00c3fcd0aec1609c6df28be4bf11d4c76b9702856c309450bc8"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-3-frame-90.png",
+      "sha256": "874b415f401fb6408b00e892f7bec7cb8696a9db97f0838e1fb3f2f005e415c4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-4-frame-108.png",
+      "sha256": "47b615ac9a7b09652e2dc3659e958b88a8f9c0f3e020dfc71b8d85163ea676a7"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-5-upper-right-turn.png",
+      "sha256": "bd4f14c5d9f39071bdb2f638407daaeeb9d875c898b8c78e15eaf30a8ee2bdf6"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-6-frame-126.png",
+      "sha256": "da07f217ca7182a3791398278a529b29e45e5695f8e8699d8417a30fc034af53"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-7-to-high-right-jump.png",
+      "sha256": "171ae4bbed470c008f75ac117ae21f53e5ce73b7a633450534700fa0f310ec4a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-8-frame-144.png",
+      "sha256": "7e61bc516fb83bf937409dad0affd7067dd4e921eacb19d4d24911ee2561d1f7"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-9-high-right-position.png",
+      "sha256": "4b438fb867d3b62cfb61c20f0c4622d11bdac8c5c2c3d9bb2f394ce8e8315593"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-10-frame-162.png",
+      "sha256": "579c1006d120e5647a8f6ecdb77700b6b53a66bac4d35c8e993d016cb0ed019c"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-11-to-middle-high-jump.png",
+      "sha256": "668bd0f8d326d54d7b04fa95561f51bc52b4e410dbec63c9ff9e7dcadd02127c"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-12-frame-180.png",
+      "sha256": "937998a48cb5ac1713f61f63f7e95c6b7081e954692e48ea2832dd90da816bae"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-13-middle-high-position.png",
+      "sha256": "7ad063ea182a672e5baafc789ef0b2b7161be65b0a01cc2b4153231d62e70c7f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-14-lower-middle-landed.png",
+      "sha256": "9502b17b6843fca39720ed6e9365e4f348b71bf7a92633f9a08ab0095c00c495"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-15-frame-198.png",
+      "sha256": "a71254e7fe704cb654dc6d83a24667883bdf94b5332496c78f4be3adfed15d5d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-16-stair-216-jump.png",
+      "sha256": "99807fb340a747b9f692a5d5751340691341c0f54531ac6adcccd7c8cdd2cf41"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-17-frame-216.png",
+      "sha256": "5c191f44a0402674159553052426ec133d4b1dfd263f491eaec30fd9a3d7f662"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-18-stair-180-jump.png",
+      "sha256": "858d4a5f73f4e1041d33045ca3ca3d7f169d86410d01cdfad4054670ec41b7cb"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-19-frame-234.png",
+      "sha256": "07bec33971760307396867e2da388ac6474069d2e7dadf67df80e6e90b8b11a6"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-20-stair-144-jump.png",
+      "sha256": "2e9c547080fb605a8d5aeece8d576b19b9a01b35b6da18f008894b6e331328fd"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-21-frame-252.png",
+      "sha256": "1eda8dc984aad669e9353e3c7d0405fdf5ec039e2389e3aad81dbf23c7b0d7d8"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-22-stair-108-jump.png",
+      "sha256": "7c6b68ab2b6b30d50eed5ed358827dcf5ae37a789ee857b768faf8376a46d3df"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-23-frame-270.png",
+      "sha256": "4e008bfc743c01f1318a46b8575575e51bb031fc532f69f6a55f05671514d947"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-24-to-high-left-jump.png",
+      "sha256": "b196728fcb28a38435d6476f9f2cf1b32de96449ff11403ea67735be1b9b9651"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-25-frame-288.png",
+      "sha256": "54bfdfe2ec937b61489d210c1139e17e46f72a5ace4cedf28f2c9f115e953d83"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-26-high-left-position.png",
+      "sha256": "bde843b399ac900e3e35427f50ecc74905b5222c47d26dbd63e677b749026254"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-27-frame-306.png",
+      "sha256": "e4cf35c3cb1fa8b0c4117e9c1773ec8727514e17f2bac85bcf002180ec1e875d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-28-to-left-pad-jump.png",
+      "sha256": "05a5159531f56d88901f9a9391aadbcc4d9d477aa7d379e63e78c460a259e8ba"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-29-frame-324.png",
+      "sha256": "9b56c58813b01969ece349354bd93b6a01cc73035892db227b2d398efd3254fc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-30-left-pad-position.png",
+      "sha256": "c93ffbafe8493b5f95814a8e4719eb6f47a9774b7db0bcae93c42e05580d0da6"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-31-frame-342.png",
+      "sha256": "849bf90de6ed08bc1c93ecbfc53b1a144638a613f6e96c4783456a8fb2177cbe"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-32-to-door-jump.png",
+      "sha256": "419cf8148fbd476938048008e41f81ae29330c8b08e76f885448b0a6531f08b3"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-33-lost-actor.png",
+      "sha256": "ab5803ee8aa44a585b085662a1c19fd4b6f7ffa97a11a5335cbf6a89e31a45d4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh4-stair-route2-34-final.png",
+      "sha256": "ab5803ee8aa44a585b085662a1c19fd4b6f7ffa97a11a5335cbf6a89e31a45d4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry.json",
+      "sha256": "b0abfa3a9f463c08ed1f646d018ca9325e701da26149997528543dd1cfb7572f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry-action.js",
+      "sha256": "83ac8a5127a3742a755c0daa95868989f0279391f984b043562d25cc157635e0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry-0-frame-8.png",
+      "sha256": "9ba5ce53645e6c7ad5322475740a719405b915c8ea0debd1b59114eb5db4b636"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry-1-frame-16.png",
+      "sha256": "9ba5ce53645e6c7ad5322475740a719405b915c8ea0debd1b59114eb5db4b636"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry-2-independent-entry.png",
+      "sha256": "9ba5ce53645e6c7ad5322475740a719405b915c8ea0debd1b59114eb5db4b636"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-independent-entry-3-final.png",
+      "sha256": "9ba5ce53645e6c7ad5322475740a719405b915c8ea0debd1b59114eb5db4b636"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/seventh-upper-visible-capture-v3.mjs",
+      "sha256": "01f6eb488c434cf1b854f2a0d3d73cca5d81eed711bb9df0fa7813717b7a6434"
+    }
+  ],
+  "replica_passed": true,
+  "replica_success_recording_complete": true,
+  "pending": "第七组五关原作通过、本地浏览器主路和五关连续链通过；初始蓝色地形像素核对通过。第一关用独立后继确认通过，第五关出口为两段无重置续接；整组原作单段、射击时序和转向、精确碰撞、动态原生像素、门/角色轮廓、HUD、手机仍待核，精确1:1未通过。继续第八组与主线余关。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-projectile-comparison.json"
+  }
+}

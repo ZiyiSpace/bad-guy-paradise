@@ -1,0 +1,49 @@
+{
+  "reconstruction_revision": "twelfth-fourth-20261126-r1",
+  "source_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4"
+  ],
+  "replica_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": "poki-live/twelfth-fourth/poki2-twelfth4-native-return-dive-r13.json",
+  "source_successor": "poki-live/twelfth-fifth/initial-native.png",
+  "observed_mechanics": [
+    "Top first, right second, optional slowdown decoy, underside fourth, right fifth.",
+    "Decoy remains raised while the necessary sequence reveals the door.",
+    "Left homing projectile intercepts a fixed high return; timed dive permits escape.",
+    "Hidden left exit slides right to x30/y180."
+  ],
+  "first_round": {
+    "browser": "poki-twelfth-fourth/evidence/browser-twelfth-fourth-round1.json",
+    "main": "won",
+    "high_return": "projectile",
+    "decoy": "slower x and thrust"
+  },
+  "comparison": {
+    "source": "Native R13 bypass plus return dive passes; R12 high return fails.",
+    "local": "Same required button sequence and dive passes; high return dies.",
+    "initial_solid_mask_different_pixels": 0,
+    "mask_pixels": 455850
+  },
+  "second_round": {
+    "browser": "poki-twelfth-fourth/evidence/browser-twelfth-fourth-round2.json",
+    "continuous_successor": "2-12-5",
+    "continuous_stages": 4,
+    "native": "poki-twelfth-fourth/evidence/native-twelfth-fourth.json",
+    "native_trusted_keys_thrust_release_R": true,
+    "full_routes": "222/222"
+  },
+  "pending": [
+    "Continue source fifth and all remaining mainline",
+    "Exact button delays, slowdown, homing speed/turn/collision and door motion",
+    "Actor/smoke/HUD/map, phone and prior source/exactness gaps"
+  ]
+}

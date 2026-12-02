@@ -1,0 +1,814 @@
+{
+  "version": "r129-mobile-landscape",
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/outputs/",
+  "destination": "/Users/bytedance/.trae-cn/task-checkpoints/mobile-ui-20261202/release-final",
+  "bundleName": "js/app-497d8fcc25d1d0f5adc5.js",
+  "styleName": "css/style-a8a62dfae4331ca8de98.css",
+  "sourceFiles": {
+    "js/layout.js": {
+      "sha256": "d376713155bdbc8f0919324926e03e8864578ff2a69dc52ba16aa001c015c6e5",
+      "bytes": 2659
+    },
+    "js/mobile-ui.js": {
+      "sha256": "f55d5f68d0aaf0a2787a3fcbfec39608f6957571e0ee884d8b2f2fc87ce7dc48",
+      "bytes": 6200
+    },
+    "js/finale.js": {
+      "sha256": "9803f46cac1e39a3ba65cc90ee1d3e2cfc4a4933490ed1283335597a1877db1d",
+      "bytes": 16804
+    },
+    "js/balls.js": {
+      "sha256": "124840e8d610cbb2ff5d861c72d99e9d9be4b6ca14bc4fa1b332a7cdd3066cdf",
+      "bytes": 10261
+    },
+    "js/shapes.js": {
+      "sha256": "fb90b58986097fe4632a6f4667c56e87d0ff4569d86c863b2b11aabe3151d032",
+      "bytes": 12124
+    },
+    "js/part-two-shapes.js": {
+      "sha256": "c4c529a19fb4c0168bc8342e8fb68bae1f5663a68dab6cd93497daa1c2c534dc",
+      "bytes": 18818
+    },
+    "js/part-two-tunnels.js": {
+      "sha256": "31a3022180c4a84326d3a203a637682236fe0413d9ce05e50c7ff502c242d5e4",
+      "bytes": 14255
+    },
+    "js/part-two-rotations.js": {
+      "sha256": "18f1a31533fda20bdbe29bd7c7f6f822a89fb8264c75a29efea70ca3d26e3c4c",
+      "bytes": 13408
+    },
+    "js/part-two-grid-geometry.js": {
+      "sha256": "c52b025f4ebd8c3bc467b315af3ecf32d7c654872a82257b1910d640ca5b3491",
+      "bytes": 9438
+    },
+    "js/part-two-grid.js": {
+      "sha256": "2b1ac9f7e956e13ab0519c1be3d28d8db0d7b944ce7f38d4ac3a8468ca3b0623",
+      "bytes": 11714
+    },
+    "js/part-two-falling.js": {
+      "sha256": "a16ec2754e850563252a4495edd42c986cc19544b81eb3c9b4ddb47660b692e4",
+      "bytes": 14773
+    },
+    "js/part-two-projectile-pixels.js": {
+      "sha256": "395a19792213babc6783025b4b17dbf5c7b975352dc3c521c3631811f0f368dd",
+      "bytes": 13062
+    },
+    "js/part-two-projectiles.js": {
+      "sha256": "19d606c618c64c47c7269eef61c113d2b1bde52f4eb3e68cf02036ec6bdfcfbe",
+      "bytes": 11293
+    },
+    "js/projectiles.js": {
+      "sha256": "f81277e19aa67248b34c500410ec86ff4ac616b6d31c05cb98942f509a1b61a8",
+      "bytes": 4892
+    },
+    "js/part-two-bounce-pixels.js": {
+      "sha256": "19c1d75563c0a9d21acf6dc39a34c507b0f929ed3467b8c62eeea8238c20495c",
+      "bytes": 25694
+    },
+    "js/part-two-bounces.js": {
+      "sha256": "16cdc6fb4f107ee3dc9d860c3d1876350f34f861fe4d1779967968e6cd4db2b2",
+      "bytes": 10499
+    },
+    "js/part-two-stair-pixels.js": {
+      "sha256": "c05193a8b88f25c20d8d4d12265ccaafeed8fbf35c3d1fd18db5cf83c9380472",
+      "bytes": 35143
+    },
+    "js/part-two-stairs.js": {
+      "sha256": "8c648530e5e975aef319e45d13bc1cf1794fd9c1ba530a173b7408b522f16a7b",
+      "bytes": 9152
+    },
+    "js/part-two-inverted.js": {
+      "sha256": "cd1e49f7a1ec6af25ea1a56cd6dbbfc0d1b323130937ec5d196267e217696c4e",
+      "bytes": 8742
+    },
+    "js/part-two-corridors.js": {
+      "sha256": "e5199446bdae527a7722de93cf82781fbd0add0d614f4b07a17bcea98276ba69",
+      "bytes": 13819
+    },
+    "js/part-two-jetpacks.js": {
+      "sha256": "b68c947fb62b131386c5a809a4b657bdbf85ffc554d5d9e6ef8248481b16a0e2",
+      "bytes": 19340
+    },
+    "js/part-two-teeth.js": {
+      "sha256": "ae4873849431d592f50f8d36f6fd24a6dad18e3fb7461fba1438e905e58c5aa7",
+      "bytes": 17798
+    },
+    "js/part-two-finale-pixels.js": {
+      "sha256": "30b6d9df36d31f01f3632d4c35705c5692e8dbb345469d04855d52141f48bb81",
+      "bytes": 3470
+    },
+    "js/part-two-finale.js": {
+      "sha256": "e672f0e6cb49781b8900b76ae6dcf8374c098b95d1ff93ee1cdc839b26c1b399",
+      "bytes": 20486
+    },
+    "js/part-three-finale-pixels.js": {
+      "sha256": "6b4836bb8dc34dec20263311623d6c283607d91dd7577a9573ba50e8dbb2f975",
+      "bytes": 9328
+    },
+    "js/part-three-finale.js": {
+      "sha256": "cbe0c2ecce915a3289a13d9d6f7ff3f45390e451721331d78d4946fc19697f77",
+      "bytes": 10136
+    },
+    "js/part-three-tenth.js": {
+      "sha256": "1d2f4d5cf9dd966f4aed587f1d6253b54ce08a6baf44c967c15215a9a3abd9c1",
+      "bytes": 30221
+    },
+    "js/part-three-eleventh.js": {
+      "sha256": "c4f27ef44a1b84a1341a2d90690b6e10e89899049e7d965a496ddc6f10f71290",
+      "bytes": 21592
+    },
+    "js/part-three-twelfth.js": {
+      "sha256": "48efc8a91d40a3c584604681b152f89ae38eab8870c51381459469252a08e1f6",
+      "bytes": 15377
+    },
+    "js/part-three-thirteenth-geometry.js": {
+      "sha256": "4a964af86559ef8b053962ea1c35bf27c672f2e43305d681c3e64d0f65fcf1b9",
+      "bytes": 6507
+    },
+    "js/part-three-thirteenth.js": {
+      "sha256": "ad5b74a564139ea8e7ec81f7d670216076be5e651e3480c8b05456bdc00974fd",
+      "bytes": 12970
+    },
+    "js/part-three-fourteenth-geometry.js": {
+      "sha256": "5f73e52c60019ff85bf16181994992c2d1615be6584cc8b421e4530b710b8816",
+      "bytes": 12950
+    },
+    "js/part-three-fourteenth.js": {
+      "sha256": "098e40e5de043a9ab892ef08ff4f0ffd97a36aee2f3756f2754bf980d90a8111",
+      "bytes": 10091
+    },
+    "js/part-three-fifteenth-geometry.js": {
+      "sha256": "e7368fede86ccafd73f6919c6ef03dadf2a82c557fab3f8ab977d23047df1e4b",
+      "bytes": 15336
+    },
+    "js/part-three-fifteenth.js": {
+      "sha256": "a331c7962743782ec8c4bcca896407fcaa0c3fbd9fd961e23bcd20f76bff6100",
+      "bytes": 13121
+    },
+    "js/part-three-sixteenth.js": {
+      "sha256": "5694662a128394097ca96a2e8253ed9681ffc1ad597019afcf05733cff0e3b61",
+      "bytes": 27547
+    },
+    "js/part-three-ninth-first-pixels.js": {
+      "sha256": "a4a891723b637218fa1fd27b574b817cbcb1863e8eb8fe9b0155b4f3e8e2ae25",
+      "bytes": 974
+    },
+    "js/part-three-ninth-second-pixels.js": {
+      "sha256": "48cd3fe24b547f9fd556ff6574d42668a0d231315973cb9a843679c255febbd7",
+      "bytes": 868
+    },
+    "js/part-three-ninth-third-pixels.js": {
+      "sha256": "931b0c98fd9b7d4229ca0d02e034c57db2ba8032ef4931330166907ae72d054b",
+      "bytes": 1339
+    },
+    "js/part-three-ninth-fourth-pixels.js": {
+      "sha256": "7c8f38e6218953ecf0e9d6e3242ed3c62b3809484cb149dede9d228169a6992a",
+      "bytes": 2226
+    },
+    "js/part-three-ninth-fifth-pixels.js": {
+      "sha256": "7d15d6ed3910de7a91d5cdd733e8d67cceda7022ddd2ac5634039953f5a8300c",
+      "bytes": 9338
+    },
+    "js/part-three-third-door-pixels.js": {
+      "sha256": "3ac69654880af5e4cddbcf4082ab7625d9781195a062394316b53fc80a75c92d",
+      "bytes": 2231
+    },
+    "js/part-three-fourth-door-pixels.js": {
+      "sha256": "229d3ae5451e611e504f88eab986bd2f973c945cbfbb81aeec56ad6161bfbb30",
+      "bytes": 4988
+    },
+    "js/part-three-fourth-door-second-pixels.js": {
+      "sha256": "a459a544dd152918793c934f7452b8c4b975050df87513a0d73ae769851835d2",
+      "bytes": 17773
+    },
+    "js/part-three-sixth-door-fifth-pixels.js": {
+      "sha256": "c72e975fdb8761462ff20f3eeec280306446e355d27043249852ed16fb1c43dc",
+      "bytes": 2146
+    },
+    "js/part-three-seventh-door-first-pixels.js": {
+      "sha256": "5e7f991249a66f4d9182049cc2986a261b0c7a138163f38d9049007bc585fe23",
+      "bytes": 3696
+    },
+    "js/part-three-seventh-door-second-pixels.js": {
+      "sha256": "779dd19cf98098f57f8ed64aff022fcc2229ebbdf032b543c3232b774bcfae88",
+      "bytes": 45054
+    },
+    "js/part-three-seventh-door-third-pixels.js": {
+      "sha256": "e1ec7f7f6cee606991d9ff70f21685414b2322ff3d737f6def3cf2d2c88d1837",
+      "bytes": 24286
+    },
+    "js/part-three-seventh-door-fourth-pixels.js": {
+      "sha256": "f8e87c66c091c1a731ed4d16bf6a334fa6065a0876a6f3f153a558eaf96e652a",
+      "bytes": 36679
+    },
+    "js/part-three-seventh-door-fifth-pixels.js": {
+      "sha256": "bdeab0238aa4cf49f6f91c5cdbb6b8dfeb3ca2e76da72f9254714a8f43d5e8f9",
+      "bytes": 69288
+    },
+    "js/part-three-fourth-door-third-pixels.js": {
+      "sha256": "5b2fe05a73ab2f7ff03b57c11eca6fca0031e516775d50a159b3b48036b2144c",
+      "bytes": 1333
+    },
+    "js/part-three-fourth-door-fourth-pixels.js": {
+      "sha256": "07f3697097c68a7372f89b136109b9f790b8c9b78e94ad3e421bad005ba85e2c",
+      "bytes": 1959
+    },
+    "js/part-three-fourth-door-fifth-pixels.js": {
+      "sha256": "f27ec694f655e169d26dd197778a1aa2e1c8346317190bbe1a6a55b7cc8d6f99",
+      "bytes": 5779
+    },
+    "js/part-two-finale-ending-pixels.js": {
+      "sha256": "a6ba46d19d0560d9e8399d106c7ead58ae1998389ba1c9d43bbecdce2522fc30",
+      "bytes": 14371
+    },
+    "js/part-two-finale-return-pixels.js": {
+      "sha256": "e3dfbbb13c85f510a5e4462d34e02689accb005a789008899bdaa7599054d32d",
+      "bytes": 2874
+    },
+    "js/part-two-finale-ending.js": {
+      "sha256": "f2549a173ee93779ca0ea34aafc0300b0f125211808f37f231d457930705a82a",
+      "bytes": 2166
+    },
+    "js/open-scenery.js": {
+      "sha256": "eb31bee453be9d1153c434a529398848b2e1d68060789eaa94484c733887e760",
+      "bytes": 8941
+    },
+    "js/levels.js": {
+      "sha256": "c210410403f5e90a39103419c5561258c06fff3ccb4c7f1dcab1f2cc6389f6d4",
+      "bytes": 344577
+    },
+    "js/core.js": {
+      "sha256": "7f0e4a6cb7eaea592b610821301a42f49eeab2c89f1cff0c33f9d3a00499df98",
+      "bytes": 124251
+    },
+    "js/mainline-ending-pixels.js": {
+      "sha256": "687a84374dcf7d15a512bff9f7e6f0d466a78fd6d3c7106d2afc110e31e2a241",
+      "bytes": 6496
+    },
+    "js/mainline-ending-scenery.js": {
+      "sha256": "9729ccdbbfae60173facab7530225545d0f80cb37a35ca5bb30468e74993cdc6",
+      "bytes": 81666
+    },
+    "js/reference-hud-pixels.js": {
+      "sha256": "26544aa32caed845da0667c02a24f7ccb7540ebb15c2da31d6bed1beac9d5bc8",
+      "bytes": 1474
+    },
+    "js/clockwork-art.js": {
+      "sha256": "1a05b6fb640abe7b73a52758ffd4b0ebc8917327d7fa7378583172bb91ae5071",
+      "bytes": 30750
+    },
+    "js/render.js": {
+      "sha256": "24f15e3f857ff0acd92b89a0356baefdf2dabd51fb6f772a347e49e6194f07ec",
+      "bytes": 63217
+    },
+    "js/player-store.js": {
+      "sha256": "285c02415253a29f70baf8b58636e9aac54303cc3ab9f86d5607d1b130476fc3",
+      "bytes": 32242
+    },
+    "js/shared-board.js": {
+      "sha256": "da3169b975ee91170801a871665b69dc3f11f03593fcced3ee0b58d81029835c",
+      "bytes": 4529
+    },
+    "js/game.js": {
+      "sha256": "5f743182f9d635a915048359b93a43009872c41c95952ee7c07059c776c4009a",
+      "bytes": 37475
+    },
+    "css/style.css": {
+      "sha256": "a8a62dfae4331ca8de98502718383699ecd10a9544d34b99463a710cc9f4f352",
+      "bytes": 28311
+    },
+    "assets/floor-texture-v01.png": {
+      "sha256": "5a4be8060473bdba38d0ef62f582775b045002310de7a0fdbdf74046e79fb36c",
+      "bytes": 443925
+    },
+    "assets/wall-texture-v01.png": {
+      "sha256": "a8ea4779047c231035ab6c1a21317b8814a0a1f17ace5221c94d60612565955d",
+      "bytes": 1974280
+    },
+    "assets/cloud-clocktower-background.png": {
+      "sha256": "70991e9f2d7da98413e4791f8295c39a8df605f0ec8ba5bff22e5ea6c20b131d",
+      "bytes": 1766171
+    },
+    "assets/cloud-clocktower-background-v2.jpg": {
+      "sha256": "b0a32809befec2bdb8f865b8c05ef7105a42e8e9f02befd440f5df61a8cb2512",
+      "bytes": 269311
+    }
+  },
+  "segments": [
+    {
+      "name": "js/layout.js",
+      "offset": 0,
+      "bytes": 2659,
+      "sha256": "d376713155bdbc8f0919324926e03e8864578ff2a69dc52ba16aa001c015c6e5"
+    },
+    {
+      "name": "js/mobile-ui.js",
+      "offset": 2662,
+      "bytes": 6200,
+      "sha256": "f55d5f68d0aaf0a2787a3fcbfec39608f6957571e0ee884d8b2f2fc87ce7dc48"
+    },
+    {
+      "name": "js/finale.js",
+      "offset": 8865,
+      "bytes": 16804,
+      "sha256": "9803f46cac1e39a3ba65cc90ee1d3e2cfc4a4933490ed1283335597a1877db1d"
+    },
+    {
+      "name": "js/balls.js",
+      "offset": 25672,
+      "bytes": 10261,
+      "sha256": "124840e8d610cbb2ff5d861c72d99e9d9be4b6ca14bc4fa1b332a7cdd3066cdf"
+    },
+    {
+      "name": "js/shapes.js",
+      "offset": 35936,
+      "bytes": 12124,
+      "sha256": "fb90b58986097fe4632a6f4667c56e87d0ff4569d86c863b2b11aabe3151d032"
+    },
+    {
+      "name": "js/part-two-shapes.js",
+      "offset": 48063,
+      "bytes": 18818,
+      "sha256": "c4c529a19fb4c0168bc8342e8fb68bae1f5663a68dab6cd93497daa1c2c534dc"
+    },
+    {
+      "name": "js/part-two-tunnels.js",
+      "offset": 66884,
+      "bytes": 14255,
+      "sha256": "31a3022180c4a84326d3a203a637682236fe0413d9ce05e50c7ff502c242d5e4"
+    },
+    {
+      "name": "js/part-two-rotations.js",
+      "offset": 81142,
+      "bytes": 13408,
+      "sha256": "18f1a31533fda20bdbe29bd7c7f6f822a89fb8264c75a29efea70ca3d26e3c4c"
+    },
+    {
+      "name": "js/part-two-grid-geometry.js",
+      "offset": 94553,
+      "bytes": 9438,
+      "sha256": "c52b025f4ebd8c3bc467b315af3ecf32d7c654872a82257b1910d640ca5b3491"
+    },
+    {
+      "name": "js/part-two-grid.js",
+      "offset": 103994,
+      "bytes": 11714,
+      "sha256": "2b1ac9f7e956e13ab0519c1be3d28d8db0d7b944ce7f38d4ac3a8468ca3b0623"
+    },
+    {
+      "name": "js/part-two-falling.js",
+      "offset": 115711,
+      "bytes": 14773,
+      "sha256": "a16ec2754e850563252a4495edd42c986cc19544b81eb3c9b4ddb47660b692e4"
+    },
+    {
+      "name": "js/part-two-projectile-pixels.js",
+      "offset": 130487,
+      "bytes": 13062,
+      "sha256": "395a19792213babc6783025b4b17dbf5c7b975352dc3c521c3631811f0f368dd"
+    },
+    {
+      "name": "js/part-two-projectiles.js",
+      "offset": 143552,
+      "bytes": 11293,
+      "sha256": "19d606c618c64c47c7269eef61c113d2b1bde52f4eb3e68cf02036ec6bdfcfbe"
+    },
+    {
+      "name": "js/projectiles.js",
+      "offset": 154848,
+      "bytes": 4892,
+      "sha256": "f81277e19aa67248b34c500410ec86ff4ac616b6d31c05cb98942f509a1b61a8"
+    },
+    {
+      "name": "js/part-two-bounce-pixels.js",
+      "offset": 159743,
+      "bytes": 25694,
+      "sha256": "19c1d75563c0a9d21acf6dc39a34c507b0f929ed3467b8c62eeea8238c20495c"
+    },
+    {
+      "name": "js/part-two-bounces.js",
+      "offset": 185440,
+      "bytes": 10499,
+      "sha256": "16cdc6fb4f107ee3dc9d860c3d1876350f34f861fe4d1779967968e6cd4db2b2"
+    },
+    {
+      "name": "js/part-two-stair-pixels.js",
+      "offset": 195942,
+      "bytes": 35143,
+      "sha256": "c05193a8b88f25c20d8d4d12265ccaafeed8fbf35c3d1fd18db5cf83c9380472"
+    },
+    {
+      "name": "js/part-two-stairs.js",
+      "offset": 231088,
+      "bytes": 9152,
+      "sha256": "8c648530e5e975aef319e45d13bc1cf1794fd9c1ba530a173b7408b522f16a7b"
+    },
+    {
+      "name": "js/part-two-inverted.js",
+      "offset": 240243,
+      "bytes": 8742,
+      "sha256": "cd1e49f7a1ec6af25ea1a56cd6dbbfc0d1b323130937ec5d196267e217696c4e"
+    },
+    {
+      "name": "js/part-two-corridors.js",
+      "offset": 248988,
+      "bytes": 13819,
+      "sha256": "e5199446bdae527a7722de93cf82781fbd0add0d614f4b07a17bcea98276ba69"
+    },
+    {
+      "name": "js/part-two-jetpacks.js",
+      "offset": 262810,
+      "bytes": 19340,
+      "sha256": "b68c947fb62b131386c5a809a4b657bdbf85ffc554d5d9e6ef8248481b16a0e2"
+    },
+    {
+      "name": "js/part-two-teeth.js",
+      "offset": 282153,
+      "bytes": 17798,
+      "sha256": "ae4873849431d592f50f8d36f6fd24a6dad18e3fb7461fba1438e905e58c5aa7"
+    },
+    {
+      "name": "js/part-two-finale-pixels.js",
+      "offset": 299954,
+      "bytes": 3470,
+      "sha256": "30b6d9df36d31f01f3632d4c35705c5692e8dbb345469d04855d52141f48bb81"
+    },
+    {
+      "name": "js/part-two-finale.js",
+      "offset": 303427,
+      "bytes": 20486,
+      "sha256": "e672f0e6cb49781b8900b76ae6dcf8374c098b95d1ff93ee1cdc839b26c1b399"
+    },
+    {
+      "name": "js/part-three-finale-pixels.js",
+      "offset": 323916,
+      "bytes": 9328,
+      "sha256": "6b4836bb8dc34dec20263311623d6c283607d91dd7577a9573ba50e8dbb2f975"
+    },
+    {
+      "name": "js/part-three-finale.js",
+      "offset": 333247,
+      "bytes": 10136,
+      "sha256": "cbe0c2ecce915a3289a13d9d6f7ff3f45390e451721331d78d4946fc19697f77"
+    },
+    {
+      "name": "js/part-three-tenth.js",
+      "offset": 343386,
+      "bytes": 30221,
+      "sha256": "1d2f4d5cf9dd966f4aed587f1d6253b54ce08a6baf44c967c15215a9a3abd9c1"
+    },
+    {
+      "name": "js/part-three-eleventh.js",
+      "offset": 373610,
+      "bytes": 21592,
+      "sha256": "c4f27ef44a1b84a1341a2d90690b6e10e89899049e7d965a496ddc6f10f71290"
+    },
+    {
+      "name": "js/part-three-twelfth.js",
+      "offset": 395205,
+      "bytes": 15377,
+      "sha256": "48efc8a91d40a3c584604681b152f89ae38eab8870c51381459469252a08e1f6"
+    },
+    {
+      "name": "js/part-three-thirteenth-geometry.js",
+      "offset": 410585,
+      "bytes": 6507,
+      "sha256": "4a964af86559ef8b053962ea1c35bf27c672f2e43305d681c3e64d0f65fcf1b9"
+    },
+    {
+      "name": "js/part-three-thirteenth.js",
+      "offset": 417095,
+      "bytes": 12970,
+      "sha256": "ad5b74a564139ea8e7ec81f7d670216076be5e651e3480c8b05456bdc00974fd"
+    },
+    {
+      "name": "js/part-three-fourteenth-geometry.js",
+      "offset": 430068,
+      "bytes": 12950,
+      "sha256": "5f73e52c60019ff85bf16181994992c2d1615be6584cc8b421e4530b710b8816"
+    },
+    {
+      "name": "js/part-three-fourteenth.js",
+      "offset": 443021,
+      "bytes": 10091,
+      "sha256": "098e40e5de043a9ab892ef08ff4f0ffd97a36aee2f3756f2754bf980d90a8111"
+    },
+    {
+      "name": "js/part-three-fifteenth-geometry.js",
+      "offset": 453115,
+      "bytes": 15336,
+      "sha256": "e7368fede86ccafd73f6919c6ef03dadf2a82c557fab3f8ab977d23047df1e4b"
+    },
+    {
+      "name": "js/part-three-fifteenth.js",
+      "offset": 468454,
+      "bytes": 13121,
+      "sha256": "a331c7962743782ec8c4bcca896407fcaa0c3fbd9fd961e23bcd20f76bff6100"
+    },
+    {
+      "name": "js/part-three-sixteenth.js",
+      "offset": 481578,
+      "bytes": 27547,
+      "sha256": "5694662a128394097ca96a2e8253ed9681ffc1ad597019afcf05733cff0e3b61"
+    },
+    {
+      "name": "js/part-three-ninth-first-pixels.js",
+      "offset": 509128,
+      "bytes": 974,
+      "sha256": "a4a891723b637218fa1fd27b574b817cbcb1863e8eb8fe9b0155b4f3e8e2ae25"
+    },
+    {
+      "name": "js/part-three-ninth-second-pixels.js",
+      "offset": 510105,
+      "bytes": 868,
+      "sha256": "48cd3fe24b547f9fd556ff6574d42668a0d231315973cb9a843679c255febbd7"
+    },
+    {
+      "name": "js/part-three-ninth-third-pixels.js",
+      "offset": 510976,
+      "bytes": 1339,
+      "sha256": "931b0c98fd9b7d4229ca0d02e034c57db2ba8032ef4931330166907ae72d054b"
+    },
+    {
+      "name": "js/part-three-ninth-fourth-pixels.js",
+      "offset": 512318,
+      "bytes": 2226,
+      "sha256": "7c8f38e6218953ecf0e9d6e3242ed3c62b3809484cb149dede9d228169a6992a"
+    },
+    {
+      "name": "js/part-three-ninth-fifth-pixels.js",
+      "offset": 514547,
+      "bytes": 9338,
+      "sha256": "7d15d6ed3910de7a91d5cdd733e8d67cceda7022ddd2ac5634039953f5a8300c"
+    },
+    {
+      "name": "js/part-three-third-door-pixels.js",
+      "offset": 523888,
+      "bytes": 2231,
+      "sha256": "3ac69654880af5e4cddbcf4082ab7625d9781195a062394316b53fc80a75c92d"
+    },
+    {
+      "name": "js/part-three-fourth-door-pixels.js",
+      "offset": 526122,
+      "bytes": 4988,
+      "sha256": "229d3ae5451e611e504f88eab986bd2f973c945cbfbb81aeec56ad6161bfbb30"
+    },
+    {
+      "name": "js/part-three-fourth-door-second-pixels.js",
+      "offset": 531113,
+      "bytes": 17773,
+      "sha256": "a459a544dd152918793c934f7452b8c4b975050df87513a0d73ae769851835d2"
+    },
+    {
+      "name": "js/part-three-sixth-door-fifth-pixels.js",
+      "offset": 548889,
+      "bytes": 2146,
+      "sha256": "c72e975fdb8761462ff20f3eeec280306446e355d27043249852ed16fb1c43dc"
+    },
+    {
+      "name": "js/part-three-seventh-door-first-pixels.js",
+      "offset": 551038,
+      "bytes": 3696,
+      "sha256": "5e7f991249a66f4d9182049cc2986a261b0c7a138163f38d9049007bc585fe23"
+    },
+    {
+      "name": "js/part-three-seventh-door-second-pixels.js",
+      "offset": 554737,
+      "bytes": 45054,
+      "sha256": "779dd19cf98098f57f8ed64aff022fcc2229ebbdf032b543c3232b774bcfae88"
+    },
+    {
+      "name": "js/part-three-seventh-door-third-pixels.js",
+      "offset": 599794,
+      "bytes": 24286,
+      "sha256": "e1ec7f7f6cee606991d9ff70f21685414b2322ff3d737f6def3cf2d2c88d1837"
+    },
+    {
+      "name": "js/part-three-seventh-door-fourth-pixels.js",
+      "offset": 624083,
+      "bytes": 36679,
+      "sha256": "f8e87c66c091c1a731ed4d16bf6a334fa6065a0876a6f3f153a558eaf96e652a"
+    },
+    {
+      "name": "js/part-three-seventh-door-fifth-pixels.js",
+      "offset": 660765,
+      "bytes": 69288,
+      "sha256": "bdeab0238aa4cf49f6f91c5cdbb6b8dfeb3ca2e76da72f9254714a8f43d5e8f9"
+    },
+    {
+      "name": "js/part-three-fourth-door-third-pixels.js",
+      "offset": 730056,
+      "bytes": 1333,
+      "sha256": "5b2fe05a73ab2f7ff03b57c11eca6fca0031e516775d50a159b3b48036b2144c"
+    },
+    {
+      "name": "js/part-three-fourth-door-fourth-pixels.js",
+      "offset": 731392,
+      "bytes": 1959,
+      "sha256": "07f3697097c68a7372f89b136109b9f790b8c9b78e94ad3e421bad005ba85e2c"
+    },
+    {
+      "name": "js/part-three-fourth-door-fifth-pixels.js",
+      "offset": 733354,
+      "bytes": 5779,
+      "sha256": "f27ec694f655e169d26dd197778a1aa2e1c8346317190bbe1a6a55b7cc8d6f99"
+    },
+    {
+      "name": "js/part-two-finale-ending-pixels.js",
+      "offset": 739136,
+      "bytes": 14371,
+      "sha256": "a6ba46d19d0560d9e8399d106c7ead58ae1998389ba1c9d43bbecdce2522fc30"
+    },
+    {
+      "name": "js/part-two-finale-return-pixels.js",
+      "offset": 753510,
+      "bytes": 2874,
+      "sha256": "e3dfbbb13c85f510a5e4462d34e02689accb005a789008899bdaa7599054d32d"
+    },
+    {
+      "name": "js/part-two-finale-ending.js",
+      "offset": 756387,
+      "bytes": 2166,
+      "sha256": "f2549a173ee93779ca0ea34aafc0300b0f125211808f37f231d457930705a82a"
+    },
+    {
+      "name": "js/open-scenery.js",
+      "offset": 758556,
+      "bytes": 8941,
+      "sha256": "eb31bee453be9d1153c434a529398848b2e1d68060789eaa94484c733887e760"
+    },
+    {
+      "name": "js/levels.js",
+      "offset": 767500,
+      "bytes": 344577,
+      "sha256": "c210410403f5e90a39103419c5561258c06fff3ccb4c7f1dcab1f2cc6389f6d4"
+    },
+    {
+      "name": "js/core.js",
+      "offset": 1112080,
+      "bytes": 124251,
+      "sha256": "7f0e4a6cb7eaea592b610821301a42f49eeab2c89f1cff0c33f9d3a00499df98"
+    },
+    {
+      "name": "js/mainline-ending-pixels.js",
+      "offset": 1236334,
+      "bytes": 6496,
+      "sha256": "687a84374dcf7d15a512bff9f7e6f0d466a78fd6d3c7106d2afc110e31e2a241"
+    },
+    {
+      "name": "js/mainline-ending-scenery.js",
+      "offset": 1242833,
+      "bytes": 81666,
+      "sha256": "9729ccdbbfae60173facab7530225545d0f80cb37a35ca5bb30468e74993cdc6"
+    },
+    {
+      "name": "js/reference-hud-pixels.js",
+      "offset": 1324502,
+      "bytes": 1474,
+      "sha256": "26544aa32caed845da0667c02a24f7ccb7540ebb15c2da31d6bed1beac9d5bc8"
+    },
+    {
+      "name": "js/clockwork-art.js",
+      "offset": 1325979,
+      "bytes": 30750,
+      "sha256": "1a05b6fb640abe7b73a52758ffd4b0ebc8917327d7fa7378583172bb91ae5071"
+    },
+    {
+      "name": "js/render.js",
+      "offset": 1356732,
+      "bytes": 63217,
+      "sha256": "24f15e3f857ff0acd92b89a0356baefdf2dabd51fb6f772a347e49e6194f07ec"
+    },
+    {
+      "name": "js/player-store.js",
+      "offset": 1419952,
+      "bytes": 32242,
+      "sha256": "285c02415253a29f70baf8b58636e9aac54303cc3ab9f86d5607d1b130476fc3"
+    },
+    {
+      "name": "js/shared-board.js",
+      "offset": 1452197,
+      "bytes": 4529,
+      "sha256": "da3169b975ee91170801a871665b69dc3f11f03593fcced3ee0b58d81029835c"
+    },
+    {
+      "name": "js/game.js",
+      "offset": 1456729,
+      "bytes": 37475,
+      "sha256": "5f743182f9d635a915048359b93a43009872c41c95952ee7c07059c776c4009a"
+    }
+  ],
+  "published": {
+    "index.html": {
+      "sha256": "608735be1a9aac6fa708b86f302db0521d9a50bdad23aaf3aa2f30122f40e802",
+      "bytes": 15523
+    },
+    "js/app-497d8fcc25d1d0f5adc5.js": {
+      "sha256": "497d8fcc25d1d0f5adc58300aaf23451ebcc72074303815a5319441f0babcf83",
+      "bytes": 1494207
+    },
+    "_headers": {
+      "sha256": "6dd777a60bbdd168fc2dc21984830ed9dc0d71e0cf1778bfc19f953736d1cae0",
+      "bytes": 153
+    },
+    "css/style-a8a62dfae4331ca8de98.css": {
+      "sha256": "a8a62dfae4331ca8de98502718383699ecd10a9544d34b99463a710cc9f4f352",
+      "bytes": 28311
+    },
+    "assets/floor-texture-v01.png": {
+      "sha256": "5a4be8060473bdba38d0ef62f582775b045002310de7a0fdbdf74046e79fb36c",
+      "bytes": 443925
+    },
+    "assets/wall-texture-v01.png": {
+      "sha256": "a8ea4779047c231035ab6c1a21317b8814a0a1f17ace5221c94d60612565955d",
+      "bytes": 1974280
+    },
+    "assets/cloud-clocktower-background.png": {
+      "sha256": "70991e9f2d7da98413e4791f8295c39a8df605f0ec8ba5bff22e5ea6c20b131d",
+      "bytes": 1766171
+    },
+    "assets/cloud-clocktower-background-v2.jpg": {
+      "sha256": "b0a32809befec2bdb8f865b8c05ef7105a42e8e9f02befd440f5df61a8cb2512",
+      "bytes": 269311
+    },
+    "404.html": {
+      "sha256": "2cf45a8c38b7166d74734e069204a3af65d6c14ce78ab6aa2a255368130c06ee",
+      "bytes": 147
+    }
+  },
+  "scriptOrder": [
+    "js/layout.js",
+    "js/mobile-ui.js",
+    "js/finale.js",
+    "js/balls.js",
+    "js/shapes.js",
+    "js/part-two-shapes.js",
+    "js/part-two-tunnels.js",
+    "js/part-two-rotations.js",
+    "js/part-two-grid-geometry.js",
+    "js/part-two-grid.js",
+    "js/part-two-falling.js",
+    "js/part-two-projectile-pixels.js",
+    "js/part-two-projectiles.js",
+    "js/projectiles.js",
+    "js/part-two-bounce-pixels.js",
+    "js/part-two-bounces.js",
+    "js/part-two-stair-pixels.js",
+    "js/part-two-stairs.js",
+    "js/part-two-inverted.js",
+    "js/part-two-corridors.js",
+    "js/part-two-jetpacks.js",
+    "js/part-two-teeth.js",
+    "js/part-two-finale-pixels.js",
+    "js/part-two-finale.js",
+    "js/part-three-finale-pixels.js",
+    "js/part-three-finale.js",
+    "js/part-three-tenth.js",
+    "js/part-three-eleventh.js",
+    "js/part-three-twelfth.js",
+    "js/part-three-thirteenth-geometry.js",
+    "js/part-three-thirteenth.js",
+    "js/part-three-fourteenth-geometry.js",
+    "js/part-three-fourteenth.js",
+    "js/part-three-fifteenth-geometry.js",
+    "js/part-three-fifteenth.js",
+    "js/part-three-sixteenth.js",
+    "js/part-three-ninth-first-pixels.js",
+    "js/part-three-ninth-second-pixels.js",
+    "js/part-three-ninth-third-pixels.js",
+    "js/part-three-ninth-fourth-pixels.js",
+    "js/part-three-ninth-fifth-pixels.js",
+    "js/part-three-third-door-pixels.js",
+    "js/part-three-fourth-door-pixels.js",
+    "js/part-three-fourth-door-second-pixels.js",
+    "js/part-three-sixth-door-fifth-pixels.js",
+    "js/part-three-seventh-door-first-pixels.js",
+    "js/part-three-seventh-door-second-pixels.js",
+    "js/part-three-seventh-door-third-pixels.js",
+    "js/part-three-seventh-door-fourth-pixels.js",
+    "js/part-three-seventh-door-fifth-pixels.js",
+    "js/part-three-fourth-door-third-pixels.js",
+    "js/part-three-fourth-door-fourth-pixels.js",
+    "js/part-three-fourth-door-fifth-pixels.js",
+    "js/part-two-finale-ending-pixels.js",
+    "js/part-two-finale-return-pixels.js",
+    "js/part-two-finale-ending.js",
+    "js/open-scenery.js",
+    "js/levels.js",
+    "js/core.js",
+    "js/mainline-ending-pixels.js",
+    "js/mainline-ending-scenery.js",
+    "js/reference-hud-pixels.js",
+    "js/clockwork-art.js",
+    "js/render.js",
+    "js/player-store.js",
+    "js/shared-board.js",
+    "js/game.js"
+  ],
+  "unchangedSourceBytesInBundle": true,
+  "localLeaderboard": true,
+  "cloudLeaderboard": true,
+  "cloudProgress": false,
+  "fullFrameFidelityVerified": false,
+  "phoneVerified": false
+}

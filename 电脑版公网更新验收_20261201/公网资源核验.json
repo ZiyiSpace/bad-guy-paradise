@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "resources": 6,
+  "rows": [
+    {
+      "name": "index.html",
+      "status": 200,
+      "bytes": 10093,
+      "sha256": "4c6c22c5a13dc2ba58c35b60fbc493b991e8694a43ddda5b37a01f6550d1af60",
+      "expected": "4c6c22c5a13dc2ba58c35b60fbc493b991e8694a43ddda5b37a01f6550d1af60",
+      "matched": true
+    },
+    {
+      "name": "js/app-1f0ac8c4e69c66e74bdb.js",
+      "status": 200,
+      "bytes": 1486038,
+      "sha256": "1f0ac8c4e69c66e74bdb5bb92be1304346a729d1ca59a3c9682f5e3390791917",
+      "expected": "1f0ac8c4e69c66e74bdb5bb92be1304346a729d1ca59a3c9682f5e3390791917",
+      "matched": true
+    },
+    {
+      "name": "css/style-b79e78d670aa721319be.css",
+      "status": 200,
+      "bytes": 20148,
+      "sha256": "b79e78d670aa721319be5d3b4466d6cf538c0a7ed311bd34195890c072dc37e7",
+      "expected": "b79e78d670aa721319be5d3b4466d6cf538c0a7ed311bd34195890c072dc37e7",
+      "matched": true
+    },
+    {
+      "name": "assets/floor-texture-v01.png",
+      "status": 200,
+      "bytes": 443925,
+      "sha256": "5a4be8060473bdba38d0ef62f582775b045002310de7a0fdbdf74046e79fb36c",
+      "expected": "5a4be8060473bdba38d0ef62f582775b045002310de7a0fdbdf74046e79fb36c",
+      "matched": true
+    },
+    {
+      "name": "assets/wall-texture-v01.png",
+      "status": 200,
+      "bytes": 1974280,
+      "sha256": "a8ea4779047c231035ab6c1a21317b8814a0a1f17ace5221c94d60612565955d",
+      "expected": "a8ea4779047c231035ab6c1a21317b8814a0a1f17ace5221c94d60612565955d",
+      "matched": true
+    },
+    {
+      "name": "assets/cloud-clocktower-background.png",
+      "status": 200,
+      "bytes": 1766171,
+      "sha256": "70991e9f2d7da98413e4791f8295c39a8df605f0ec8ba5bff22e5ea6c20b131d",
+      "expected": "70991e9f2d7da98413e4791f8295c39a8df605f0ec8ba5bff22e5ea6c20b131d",
+      "matched": true
+    }
+  ],
+  "health": {
+    "status": 200,
+    "ok": true
+  }
+}

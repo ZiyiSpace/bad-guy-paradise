@@ -1,0 +1,17 @@
+if(count===1){release();mark('ready');}
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x>460&&pl.x<500&&pl.y===43){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>250){send('right',true);mark('first-right-button');}
+if(state==='first-right-button')send('right',true);
+if(state==='first-right-button'&&pl&&pl.w<30&&pl.x>=910&&pl.y>=145){release();send('left',true);mark('second-left-button');}
+if(state==='second-left-button')send('left',true);
+if(state==='second-left-button'&&pl&&pl.w<30&&pl.x<=35&&pl.y>=217){release();send('right',true);mark('third-right-button');}
+if(state==='third-right-button')send('right',true);
+if(state==='third-right-button'&&pl&&pl.w<30&&pl.x>=910&&pl.y>=289){release();send('left',true);mark('fourth-left-button');}
+if(state==='fourth-left-button')send('left',true);
+if(state==='fourth-left-button'&&pl&&pl.w<30&&pl.x<=35&&pl.y>=361){release();mark('fourth-button-result');}
+if(state==='fourth-button-result'&&stateAge()>1500){release();mark('probe-end');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

@@ -1,0 +1,3343 @@
+{
+  "state": "failed",
+  "records": [
+    {
+      "frame": 1,
+      "at": 45.39999985694885,
+      "state": "start",
+      "player": {
+        "x": 142,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 504,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 2,
+      "at": 75.39999985694885,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 145,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 509,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 3,
+      "at": 106.29999995231628,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 150,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 515,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 4,
+      "at": 139,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 156,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 520,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 5,
+      "at": 169.59999990463257,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 162,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 526,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 6,
+      "at": 220.19999980926514,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 175,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 533,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 7,
+      "at": 258.09999990463257,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 181,
+        "y": 331,
+        "w": 12,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 539,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 8,
+      "at": 288,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 185,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 544,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 9,
+      "at": 320.39999985694885,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 189,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 550,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 10,
+      "at": 358.2999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 195,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 556,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 11,
+      "at": 386.59999990463257,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 201,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 560,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 12,
+      "at": 419.89999985694885,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 207,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 566,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 13,
+      "at": 454,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 218,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 571,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 14,
+      "at": 487,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 224,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 577,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 15,
+      "at": 521.6999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 228,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 582,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 16,
+      "at": 555.1999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 232,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 588,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 17,
+      "at": 588.8999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 238,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 593,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 18,
+      "at": 605.3999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 241,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 596,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 19,
+      "at": 621.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 244,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 598,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 20,
+      "at": 656.0999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 250,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 604,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 21,
+      "at": 690.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 261,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 610,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 22,
+      "at": 723.3999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 265,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 614,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 23,
+      "at": 759.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 271,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 620,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 24,
+      "at": 790.8999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 274,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 625,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 25,
+      "at": 825.1999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 280,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 631,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 26,
+      "at": 856.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 286,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 637,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 27,
+      "at": 890.1999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 293,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 641,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 28,
+      "at": 925.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 303,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 647,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 29,
+      "at": 957.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 307,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 652,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 30,
+      "at": 991.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 313,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 658,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 31,
+      "at": 1023.0999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 317,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 659,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 32,
+      "at": 1057.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 323,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 654,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 33,
+      "at": 1088.6999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 329,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 649,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 34,
+      "at": 1123.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 335,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 643,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 35,
+      "at": 1157.3999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 346,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 639,
+        "y": 342,
+        "w": 35,
+        "h": 18
+      }
+    },
+    {
+      "frame": 36,
+      "at": 1191.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 350,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 633,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 37,
+      "at": 1226.0999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 354,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 627,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 38,
+      "at": 1257.3999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 360,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 622,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 39,
+      "at": 1289.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 366,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 616,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 40,
+      "at": 1322.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 372,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 611,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 41,
+      "at": 1355.6999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 378,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 606,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 42,
+      "at": 1389.2999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 389,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 600,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 43,
+      "at": 1419.7999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 393,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 595,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 44,
+      "at": 1455.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 396,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 590,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 45,
+      "at": 1506,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 406,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 581,
+        "y": 341,
+        "w": 38,
+        "h": 19
+      }
+    },
+    {
+      "frame": 46,
+      "at": 1540.2999999523163,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 412,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 576,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 47,
+      "at": 1574.1999998092651,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 418,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 570,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 48,
+      "at": 1607.8999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 428,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 565,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 49,
+      "at": 1640.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 432,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 560,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 50,
+      "at": 1673.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 438,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 555,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 51,
+      "at": 1707.5,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 442,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 549,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 52,
+      "at": 1740.5999999046326,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 448,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 544,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 53,
+      "at": 1771.8999998569489,
+      "state": "approach-running-saw",
+      "player": {
+        "x": 455,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 538,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 54,
+      "at": 1812.2999999523163,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 461,
+        "y": 331,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 533,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 55,
+      "at": 1836.8999998569489,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 467,
+        "y": 319,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 527,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 56,
+      "at": 1870.7999999523163,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 473,
+        "y": 309,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 522,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 57,
+      "at": 1905.0999999046326,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 479,
+        "y": 301,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 517,
+        "y": 342,
+        "w": 35,
+        "h": 18
+      }
+    },
+    {
+      "frame": 58,
+      "at": 1937.3999998569489,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 485,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 511,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 59,
+      "at": 1971.1999998092651,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 491,
+        "y": 291,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 505,
+        "y": 341,
+        "w": 38,
+        "h": 19
+      }
+    },
+    {
+      "frame": 60,
+      "at": 2006.1999998092651,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 497,
+        "y": 288,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 61,
+      "at": 2039.5,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 503,
+        "y": 288,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 62,
+      "at": 2072.699999809265,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 509,
+        "y": 290,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 63,
+      "at": 2106.7999999523163,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 516,
+        "y": 294,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 501,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 64,
+      "at": 2139.399999856949,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 522,
+        "y": 299,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 65,
+      "at": 2171,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 528,
+        "y": 307,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 501,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 66,
+      "at": 2209.2999999523163,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 534,
+        "y": 317,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 67,
+      "at": 2241.0999999046326,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 540,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 68,
+      "at": 2274.399999856949,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 548,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 69,
+      "at": 2305.699999809265,
+      "state": "jumping-over-saw",
+      "player": {
+        "x": 552,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 70,
+      "at": 2342.0999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 558,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 71,
+      "at": 2379.199999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 564,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 72,
+      "at": 2403.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 570,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 501,
+        "y": 342,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 73,
+      "at": 2437.199999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 581,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 501,
+        "y": 341,
+        "w": 36,
+        "h": 19
+      }
+    },
+    {
+      "frame": 74,
+      "at": 2471.0999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 584,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 75,
+      "at": 2504.199999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 591,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 76,
+      "at": 2538,
+      "state": "saw-crossed",
+      "player": {
+        "x": 595,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 500,
+        "y": 341,
+        "w": 37,
+        "h": 19
+      }
+    },
+    {
+      "frame": 77,
+      "at": 2575,
+      "state": "saw-crossed",
+      "player": {
+        "x": 601,
+        "y": 329,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 498,
+        "y": 339,
+        "w": 41,
+        "h": 21
+      }
+    },
+    {
+      "frame": 78,
+      "at": 2606,
+      "state": "saw-crossed",
+      "player": {
+        "x": 607,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 497,
+        "y": 337,
+        "w": 45,
+        "h": 23
+      }
+    },
+    {
+      "frame": 79,
+      "at": 2657.899999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 620,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 494,
+        "y": 335,
+        "w": 50,
+        "h": 25
+      }
+    },
+    {
+      "frame": 80,
+      "at": 2690,
+      "state": "saw-crossed",
+      "player": {
+        "x": 626,
+        "y": 331,
+        "w": 12,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 492,
+        "y": 332,
+        "w": 55,
+        "h": 28
+      }
+    },
+    {
+      "frame": 81,
+      "at": 2722.2999999523163,
+      "state": "saw-crossed",
+      "player": {
+        "x": 631,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 488,
+        "y": 330,
+        "w": 60,
+        "h": 30
+      }
+    },
+    {
+      "frame": 82,
+      "at": 2757.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 634,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 487,
+        "y": 327,
+        "w": 64,
+        "h": 33
+      }
+    },
+    {
+      "frame": 83,
+      "at": 2791.899999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 640,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 484,
+        "y": 325,
+        "w": 69,
+        "h": 35
+      }
+    },
+    {
+      "frame": 84,
+      "at": 2825.699999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 646,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 482,
+        "y": 323,
+        "w": 73,
+        "h": 37
+      }
+    },
+    {
+      "frame": 85,
+      "at": 2857.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 652,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 481,
+        "y": 322,
+        "w": 76,
+        "h": 38
+      }
+    },
+    {
+      "frame": 86,
+      "at": 2892.399999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 663,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 482,
+        "y": 323,
+        "w": 73,
+        "h": 37
+      }
+    },
+    {
+      "frame": 87,
+      "at": 2924.899999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 667,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 483,
+        "y": 323,
+        "w": 72,
+        "h": 37
+      }
+    },
+    {
+      "frame": 88,
+      "at": 2958.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 673,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 482,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 89,
+      "at": 2990.899999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 677,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 481,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 90,
+      "at": 3026.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 683,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 491,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 91,
+      "at": 3058.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 689,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 502,
+        "y": 321,
+        "w": 75,
+        "h": 39
+      }
+    },
+    {
+      "frame": 92,
+      "at": 3087.2999999523163,
+      "state": "saw-crossed",
+      "player": {
+        "x": 695,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 512,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 93,
+      "at": 3120.699999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 706,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 522,
+        "y": 322,
+        "w": 74,
+        "h": 38
+      }
+    },
+    {
+      "frame": 94,
+      "at": 3154.7999999523163,
+      "state": "saw-crossed",
+      "player": {
+        "x": 710,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 534,
+        "y": 324,
+        "w": 72,
+        "h": 36
+      }
+    },
+    {
+      "frame": 95,
+      "at": 3188.7999999523163,
+      "state": "saw-crossed",
+      "player": {
+        "x": 716,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 544,
+        "y": 322,
+        "w": 74,
+        "h": 38
+      }
+    },
+    {
+      "frame": 96,
+      "at": 3222.899999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 719,
+        "y": 329,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 553,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 97,
+      "at": 3257.0999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 726,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 564,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 98,
+      "at": 3292.7999999523163,
+      "state": "saw-crossed",
+      "player": {
+        "x": 732,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 574,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 99,
+      "at": 3323.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 738,
+        "y": 329,
+        "w": 15,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 583,
+        "y": 322,
+        "w": 76,
+        "h": 38
+      }
+    },
+    {
+      "frame": 100,
+      "at": 3358.399999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 748,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 594,
+        "y": 322,
+        "w": 76,
+        "h": 38
+      }
+    },
+    {
+      "frame": 101,
+      "at": 3390.5999999046326,
+      "state": "saw-crossed",
+      "player": {
+        "x": 753,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 605,
+        "y": 323,
+        "w": 73,
+        "h": 37
+      }
+    },
+    {
+      "frame": 102,
+      "at": 3425.699999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 756,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 617,
+        "y": 323,
+        "w": 72,
+        "h": 37
+      }
+    },
+    {
+      "frame": 103,
+      "at": 3457,
+      "state": "saw-crossed",
+      "player": {
+        "x": 762,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 625,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 104,
+      "at": 3492.199999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 768,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 635,
+        "y": 322,
+        "w": 76,
+        "h": 38
+      }
+    },
+    {
+      "frame": 105,
+      "at": 3524.399999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 774,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 645,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 106,
+      "at": 3558.199999809265,
+      "state": "saw-crossed",
+      "player": {
+        "x": 780,
+        "y": 329,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 656,
+        "y": 322,
+        "w": 76,
+        "h": 38
+      }
+    },
+    {
+      "frame": 107,
+      "at": 3589.399999856949,
+      "state": "saw-crossed",
+      "player": {
+        "x": 791,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 666,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 108,
+      "at": 3622,
+      "state": "door-approach",
+      "player": {
+        "x": 795,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 676,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 109,
+      "at": 3655.5,
+      "state": "door-approach",
+      "player": {
+        "x": 799,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 688,
+        "y": 324,
+        "w": 72,
+        "h": 36
+      }
+    },
+    {
+      "frame": 110,
+      "at": 3688.7999999523163,
+      "state": "door-approach",
+      "player": {
+        "x": 805,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 699,
+        "y": 322,
+        "w": 73,
+        "h": 38
+      }
+    },
+    {
+      "frame": 111,
+      "at": 3722.699999809265,
+      "state": "door-approach",
+      "player": {
+        "x": 811,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 707,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 112,
+      "at": 3758.899999856949,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 718,
+        "y": 322,
+        "w": 75,
+        "h": 38
+      }
+    },
+    {
+      "frame": 113,
+      "at": 3797.199999809265,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 730,
+        "y": 322,
+        "w": 70,
+        "h": 38
+      }
+    },
+    {
+      "frame": 114,
+      "at": 3820.7999999523163,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 75,
+        "y": 321,
+        "w": 725,
+        "h": 39
+      }
+    },
+    {
+      "frame": 115,
+      "at": 3853.5,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 748,
+        "y": 321,
+        "w": 52,
+        "h": 39
+      }
+    },
+    {
+      "frame": 116,
+      "at": 3887,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 759,
+        "y": 323,
+        "w": 41,
+        "h": 37
+      }
+    },
+    {
+      "frame": 117,
+      "at": 3920,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 771,
+        "y": 323,
+        "w": 29,
+        "h": 37
+      }
+    },
+    {
+      "frame": 118,
+      "at": 3954,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 75,
+        "y": 326,
+        "w": 725,
+        "h": 34
+      }
+    },
+    {
+      "frame": 119,
+      "at": 3987.899999856949,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 791,
+        "y": 337,
+        "w": 9,
+        "h": 23
+      }
+    },
+    {
+      "frame": 120,
+      "at": 4022,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 75,
+        "y": 359,
+        "w": 725,
+        "h": 1
+      }
+    },
+    {
+      "frame": 121,
+      "at": 4072.399999856949,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": null
+    },
+    {
+      "frame": 122,
+      "at": 4106.799999952316,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 75,
+        "y": 359,
+        "w": 725,
+        "h": 1
+      }
+    },
+    {
+      "frame": 123,
+      "at": 4143.599999904633,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": null
+    },
+    {
+      "frame": 124,
+      "at": 4176.799999952316,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": null
+    },
+    {
+      "frame": 125,
+      "at": 4209.5,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": null
+    },
+    {
+      "frame": 126,
+      "at": 4242.099999904633,
+      "state": "door-approach",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sawPixels": null
+    }
+  ],
+  "images": [
+    {
+      "state": "approach-running-saw",
+      "file": "poki11-1-first-crossing-0-approach-running-saw.png"
+    },
+    {
+      "state": "jumping-over-saw",
+      "file": "poki11-1-first-crossing-1-jumping-over-saw.png"
+    },
+    {
+      "state": "saw-crossed",
+      "file": "poki11-1-first-crossing-2-saw-crossed.png"
+    },
+    {
+      "state": "door-approach",
+      "file": "poki11-1-first-crossing-3-door-approach.png"
+    },
+    {
+      "state": "failed",
+      "file": "poki11-1-first-crossing-4-failed.png"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "verified_frozen_files": 302,
+  "results": [
+    {
+      "source": "poki2-sixth4-fourth-column-clear-0-initial.png",
+      "region": [
+        66,
+        300,
+        840,
+        540
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "source": "poki2-sixth4-fourth-column-clear-20-third-cleared-before-button.png",
+      "region": [
+        630,
+        375,
+        690,
+        396
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "source": "poki2-sixth4-fourth-column-clear-29-frame-475.png",
+      "region": [
+        102,
+        360,
+        138,
+        396
+      ],
+      "solid_mask_differences": 0
+    }
+  ],
+  "pot_source": "poki2-sixth4-fourth-column-clear-7-first-low.png",
+  "pot_teal_bounds": [
+    180,
+    300,
+    27,
+    36
+  ],
+  "pot_bands_relative_teal": [
+    [
+      0,
+      0,
+      27,
+      6
+    ],
+    [
+      3,
+      6,
+      18,
+      3
+    ],
+    [
+      3,
+      9,
+      21,
+      3
+    ],
+    [
+      0,
+      12,
+      27,
+      18
+    ],
+    [
+      3,
+      30,
+      21,
+      3
+    ],
+    [
+      9,
+      33,
+      9,
+      3
+    ]
+  ],
+  "limit": "Measured static/translated outlines only; no native motion or exact collision claim."
+}

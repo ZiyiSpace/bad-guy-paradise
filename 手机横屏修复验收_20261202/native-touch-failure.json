@@ -1,0 +1,49 @@
+{
+  "error": "Error: page.waitForFunction timed out after 4000ms on page p4; last URL was \"http://127.0.0.1:8780/\"; last title was \"坏蛋乐园 · 奇诡机械童话\".",
+  "rows": [
+    {
+      "label": "death and touch retry",
+      "status": "playing",
+      "x": 150
+    },
+    {
+      "label": "two fingers",
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": true
+      },
+      "active": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "label": "release jump retains direction",
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    }
+  ],
+  "state": {
+    "rt": {
+      "id": "1-1-1",
+      "status": "playing",
+      "time": 5.608333333333402,
+      "x": 760.0000000000016,
+      "y": 331,
+      "cause": ""
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "errors": []
+  }
+}

@@ -1,0 +1,9 @@
+if(state==='start'){send('retry',true);mark('prepare');}
+if(state==='prepare'&&stateAge()>100){send('retry',false);mark('ready');}
+if(state==='ready'&&pl&&pl.w<30&&pl.h<45&&stateAge()>800){capture('initial');send('right',true);mark('trigger');}
+if(state==='trigger'&&pl&&pl.w<30&&pl.x>=120){release();capture('stop-walking');mark('ride');}
+if(state==='ride'&&pl&&pl.w<30&&pl.h<45&&pl.x>=651){capture('before-lower-right-gear');send('right',true);send('jump',true);mark('hop');}
+if(state==='hop'&&stateAge()>470){release();capture('after-hop');mark('ride-after-hop');}
+if(['ride','hop','ride-after-hop'].includes(state)&&pl&&pl.w>70&&pl.h>60){release();mark('death-animation');capture('death-animation');}
+if(state==='death-animation'&&stateAge()>1500){capture('stable-failure');stop=true;}
+if(state==='ride-after-hop'&&stateAge()>12000){release();capture('route-final');stop=true;}

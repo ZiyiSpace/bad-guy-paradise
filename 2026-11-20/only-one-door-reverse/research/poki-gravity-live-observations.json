@@ -1,0 +1,853 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "method": "Normal keyboard/pointer input and visible Canvas pixels only; original engine/state/level APIs not read.",
+  "status": "original-five-main-routes-and-current-local-browser-verified; exact-fidelity-and-branches-pending",
+  "ready_for_1_to_1": false,
+  "local_reconstruction_verified": true,
+  "stages": [
+    {
+      "id": "1-13-1",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "geometry": {
+        "idle_black_player": {
+          "x": 43,
+          "y": 331,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 324,
+          "w": 36,
+          "h": 36
+        },
+        "walls": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 30,
+            "h": 540
+          },
+          {
+            "x": 930,
+            "y": 0,
+            "w": 30,
+            "h": 540
+          }
+        ],
+        "floor_platforms": [
+          [
+            30,
+            360,
+            108,
+            36
+          ],
+          [
+            210,
+            360,
+            108,
+            36
+          ],
+          [
+            426,
+            360,
+            108,
+            36
+          ],
+          [
+            642,
+            360,
+            108,
+            36
+          ],
+          [
+            822,
+            360,
+            108,
+            36
+          ]
+        ],
+        "ceiling_platforms": [
+          [
+            138,
+            0,
+            108,
+            36
+          ],
+          [
+            282,
+            0,
+            180,
+            36
+          ],
+          [
+            498,
+            0,
+            180,
+            36
+          ],
+          [
+            714,
+            0,
+            216,
+            36
+          ]
+        ],
+        "moving_ceiling_stub": {
+          "x": 822,
+          "y": 36,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Jump changes vertical gravity rather than applying the previous replica's fixed-position gravity event.",
+        "Walking without flipping falls through the first floor gap.",
+        "Floor block 426..534 descends/disappears after being used; screenshots capture its top leaving y360 before the whole block vanishes.",
+        "Approaching/contacting the final ceiling stub makes it move left and push the player toward the ceiling gap; at controlled-route frame180 its visible interval is740..774 rather than822..856.",
+        "An airborne jump before the final ceiling is not immediately accepted. That trial reaches the underside of the stub at y72, crosses to the right ceiling, and survives there; a further grounded flip drops into the exit."
+      ],
+      "solution": "Alternate controlled ceiling/floor landings at x215,280,420,490,630,700. On the last ascent approach the stub from below, cross to the right side, then flip from the right ceiling and drop through the door.",
+      "evidence": {
+        "initial": [
+          "poki13-1-walk-probe-0-initial.png"
+        ],
+        "failure": [
+          "poki13-1-walk-probe.json",
+          "poki13-1-controlled-landing-route.json",
+          "poki13-1-controlled-landing-route-16-frame-180.png"
+        ],
+        "success": [
+          "poki13-1-air-flip-before-block.json",
+          "poki13-1-final-grounded-flip.json"
+        ],
+        "successor": [
+          "poki13-2-initial-confirmation.json",
+          "poki13-2-initial-confirmation-final.png"
+        ]
+      },
+      "pending": [
+        "Gravity constants, release/grounding/coyote rules, platform trigger boundaries, block acceleration and end points, hidden HUD geometry, all optional branches."
+      ],
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/thirteenth-door-raw/poki13-1-walk-probe-0-initial.png",
+        "poki-live/thirteenth-door-raw/poki13-1-walk-probe.json",
+        "poki-live/thirteenth-door-raw/poki13-1-controlled-landing-route.json",
+        "poki-live/thirteenth-door-raw/poki13-1-controlled-landing-route-16-frame-180.png",
+        "poki-live/thirteenth-door-raw/poki13-1-air-flip-before-block.json",
+        "poki-live/thirteenth-door-raw/poki13-1-final-grounded-flip.json",
+        "poki-live/thirteenth-door-raw/poki13-2-initial-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-2-initial-confirmation-final.png",
+        "../../only-one-door-replica/tests/1-13-1-gravity-start.png",
+        "../../only-one-door-replica/tests/1-13-1-gravity-event-0.png",
+        "../../only-one-door-replica/tests/1-13-1-gravity-event-1.png",
+        "../../only-one-door-replica/tests/poki-gravity-browser.json",
+        "../../only-one-door-replica/tests/poki-gravity-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-gravity-routes-final.log",
+        "poki-gravity-physics-comparison.json",
+        "poki-gravity-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器主路线、12组错路/重开检查、源轨迹和五幅初始地形对照；非全支路精确1:1。"
+    },
+    {
+      "id": "1-13-2",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "geometry": {
+        "idle_black_player": {
+          "x": 43,
+          "y": 331,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 876,
+          "y": 324,
+          "w": 36,
+          "h": 36
+        },
+        "walls": [
+          [
+            0,
+            0,
+            30,
+            540
+          ],
+          [
+            930,
+            0,
+            30,
+            540
+          ]
+        ],
+        "initial_ceiling": [
+          30,
+          0,
+          900,
+          36
+        ],
+        "ceiling_extensions": [
+          [
+            66,
+            36,
+            108,
+            36
+          ],
+          [
+            246,
+            36,
+            108,
+            36
+          ],
+          [
+            426,
+            36,
+            108,
+            36
+          ],
+          [
+            606,
+            36,
+            108,
+            36
+          ]
+        ],
+        "floor": [
+          30,
+          360,
+          900,
+          180
+        ],
+        "floor_posts": [
+          [
+            102,
+            288,
+            36,
+            72
+          ],
+          [
+            282,
+            288,
+            36,
+            72
+          ],
+          [
+            462,
+            288,
+            36,
+            72
+          ],
+          [
+            642,
+            288,
+            36,
+            72
+          ],
+          [
+            822,
+            288,
+            36,
+            72
+          ]
+        ],
+        "left_inset": [
+          30,
+          288,
+          36,
+          36
+        ],
+        "observed_late_pit": [
+          714,
+          360,
+          72,
+          180
+        ],
+        "observed_reduced_second_ceiling": [
+          282,
+          36,
+          36,
+          36
+        ]
+      },
+      "mechanic": [
+        "The second lower ceiling extension shrinks from246..354 to282..318, and the continuous top ceiling is withdrawn.",
+        "Later the right ceiling disappears while a floor pit opens at714..786.",
+        "Stopping the last downward route at x760 falls into that new pit.",
+        "Dropping after stopping at ceiling x708 reaches the footing near x805 but cannot climb the last post.",
+        "Running along the fourth ceiling to x714 and flipping while preserving rightward speed clears the last post: successful trial frames39..46 show landing at y259 on the post and walking/falling into the door.",
+        "Final-edge visible descent rises briefly before dropping. Comparing ordinary local input with no impulse and 565/800/880/1120 selects 800; the source collision/grace remains provisional."
+      ],
+      "solution": "Use ceiling landings x145,296,505, then the fourth ceiling; alternate with floor landings x220,400,580. Run toward the right edge of the fourth ceiling and flip while moving right, land on the final post, then walk off into the door.",
+      "evidence": {
+        "initial": [
+          "poki13-2-initial-confirmation-final.png"
+        ],
+        "failure": [
+          "poki13-2-ready-gated-columns-route.json",
+          "poki13-2-shrinking-ceiling-route.json",
+          "poki13-2-shrinking-ceiling-route-14-frame-150.png",
+          "poki13-2-last-pillar-crossing-route.json"
+        ],
+        "success": [
+          "poki13-2-full-speed-last-drop.json",
+          "poki13-2-full-speed-last-drop-6-frame-40.png"
+        ],
+        "successor": [
+          "poki13-3-initial-confirmation.json",
+          "poki13-3-initial-confirmation-final.png"
+        ]
+      },
+      "pending": [
+        "Exact withdrawal/shrink/pit trigger order and rates, final edge grounding rules, all optional branches."
+      ],
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/thirteenth-door-raw/poki13-2-initial-confirmation-final.png",
+        "poki-live/thirteenth-door-raw/poki13-2-ready-gated-columns-route.json",
+        "poki-live/thirteenth-door-raw/poki13-2-shrinking-ceiling-route.json",
+        "poki-live/thirteenth-door-raw/poki13-2-shrinking-ceiling-route-14-frame-150.png",
+        "poki-live/thirteenth-door-raw/poki13-2-last-pillar-crossing-route.json",
+        "poki-live/thirteenth-door-raw/poki13-2-full-speed-last-drop.json",
+        "poki-live/thirteenth-door-raw/poki13-2-full-speed-last-drop-6-frame-40.png",
+        "poki-live/thirteenth-door-raw/poki13-3-initial-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-3-initial-confirmation-final.png",
+        "../../only-one-door-replica/tests/1-13-2-gravity-start.png",
+        "../../only-one-door-replica/tests/1-13-2-gravity-event-0.png",
+        "../../only-one-door-replica/tests/1-13-2-gravity-event-1.png",
+        "../../only-one-door-replica/tests/poki-gravity-browser.json",
+        "../../only-one-door-replica/tests/poki-gravity-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-gravity-routes-final.log",
+        "poki-gravity-physics-comparison.json",
+        "poki-gravity-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器主路线、12组错路/重开检查、源轨迹和五幅初始地形对照；非全支路精确1:1。"
+    },
+    {
+      "id": "1-13-3",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "geometry": {
+        "idle_black_player": {
+          "x": 43,
+          "y": 367,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 360,
+          "w": 36,
+          "h": 36
+        },
+        "left_wall": [
+          0,
+          0,
+          30,
+          540
+        ],
+        "start_ledge": [
+          30,
+          396,
+          36,
+          36
+        ],
+        "upper_platforms": [
+          [
+            66,
+            36,
+            108,
+            36
+          ],
+          [
+            282,
+            36,
+            108,
+            36
+          ],
+          [
+            498,
+            36,
+            108,
+            36
+          ],
+          [
+            714,
+            36,
+            108,
+            36
+          ]
+        ],
+        "lower_platforms": [
+          [
+            174,
+            432,
+            108,
+            36
+          ],
+          [
+            390,
+            432,
+            108,
+            36
+          ],
+          [
+            606,
+            432,
+            108,
+            36
+          ]
+        ],
+        "door_base": [
+          858,
+          396,
+          36,
+          36
+        ],
+        "right_wall": null
+      },
+      "mechanic": [
+        "The final upper platform descends and carries the upside-down player.",
+        "The door/base also rises continuously after the final approach/contact; sampled grey door pixels move y365 atframe140 to355 at160,303 at180,257 at200,210 at220,121 at260 and32 at300 in the ride-down trial.",
+        "Jumping from that last platform changes gravity to the right; the body rotates to a roughly25x20 running silhouette, then accelerates right.",
+        "An early rightward launch misses above the rising door, and a late launch at player y287 misses below it.",
+        "Launching with the player near y228 while releasing left/right intercepts the moving door; the successor visibly has four filled progress squares."
+      ],
+      "solution": "Flip between x125 upper,230 lower,338 upper,448 lower,555 upper,660 lower. Ride the last upper platform at x796 until visible player top is near228, then jump and release directional input to fall right into the rising door.",
+      "evidence": {
+        "initial": [
+          "poki13-3-initial-confirmation-final.png"
+        ],
+        "failure": [
+          "poki13-3-floating-stairs-route.json",
+          "poki13-3-native-retry-falling-ceiling-route.json",
+          "poki13-3-ride-down-horizontal-gravity-route.json"
+        ],
+        "success": [
+          "poki13-3-grounded-entry-door-interception.json",
+          "poki13-3-grounded-entry-door-interception-18-down-4.png"
+        ],
+        "successor": [
+          "poki13-4-initial-confirmation.json",
+          "poki13-4-initial-confirmation-final.png"
+        ]
+      },
+      "pending": [
+        "Exact horizontal control mapping, source collider rotation/anchor, carry velocity, platform and door start/rates, all optional branches."
+      ],
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/thirteenth-door-raw/poki13-3-initial-confirmation-final.png",
+        "poki-live/thirteenth-door-raw/poki13-3-floating-stairs-route.json",
+        "poki-live/thirteenth-door-raw/poki13-3-native-retry-falling-ceiling-route.json",
+        "poki-live/thirteenth-door-raw/poki13-3-ride-down-horizontal-gravity-route.json",
+        "poki-live/thirteenth-door-raw/poki13-3-grounded-entry-door-interception.json",
+        "poki-live/thirteenth-door-raw/poki13-3-grounded-entry-door-interception-18-down-4.png",
+        "poki-live/thirteenth-door-raw/poki13-4-initial-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-4-initial-confirmation-final.png",
+        "../../only-one-door-replica/tests/1-13-3-gravity-start.png",
+        "../../only-one-door-replica/tests/1-13-3-gravity-event-0.png",
+        "../../only-one-door-replica/tests/1-13-3-gravity-horizontal.png",
+        "../../only-one-door-replica/tests/poki-gravity-browser.json",
+        "../../only-one-door-replica/tests/poki-gravity-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-gravity-routes-final.log",
+        "poki-gravity-physics-comparison.json",
+        "poki-gravity-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器主路线、12组错路/重开检查、源轨迹和五幅初始地形对照；非全支路精确1:1。"
+    },
+    {
+      "id": "1-13-4",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "geometry": {
+        "idle_black_player": {
+          "x": 475,
+          "y": 475,
+          "w": 10,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 360,
+          "w": 36,
+          "h": 36
+        },
+        "walls": [
+          [
+            0,
+            0,
+            30,
+            540
+          ],
+          [
+            930,
+            0,
+            30,
+            540
+          ]
+        ],
+        "left_ledge": [
+          30,
+          396,
+          144,
+          36
+        ],
+        "right_ledge": [
+          786,
+          396,
+          144,
+          36
+        ],
+        "middle_upper": [
+          318,
+          432,
+          288,
+          36
+        ],
+        "middle_lower": [
+          318,
+          504,
+          288,
+          36
+        ],
+        "initial_upper_left": [
+          138,
+          0,
+          108,
+          36
+        ],
+        "left_wall_round_object": {
+          "x": 30,
+          "y": 198,
+          "r": 12
+        },
+        "late_new_upper_center": [
+          462,
+          0,
+          36,
+          36
+        ],
+        "late_new_upper_right": [
+          678,
+          0,
+          108,
+          36
+        ],
+        "late_new_center_round_object": {
+          "x": 480,
+          "y": 36,
+          "r": 12
+        },
+        "observed_hidden_left_ceiling": [
+          30,
+          0,
+          36,
+          36
+        ],
+        "hidden_left_ceiling_initially_visible": false
+      },
+      "mechanic": [
+        "First jump flips upward, enabling travel beneath the middle upper block, out its left end, and onto the upper-left block.",
+        "A concealed toothed block at x210..246 extends below the upper-left block, later descends to the left ledge; aiming x202 can hit it, x166/174 avoids that observed failure.",
+        "Upper-left -> left ledge -> upper-left works with vertical flips; trying to flip from black-player x168 at the ledge edge had no effect, whereas moving to x135 before flipping succeeded.",
+        "The left wall round object visibly shrinks during the leftward rising path, and new center/right ceiling pieces appear later. Causality and exact activation still need verification.",
+        "Wide HUD exclusion erroneously labelled the live black player at x35/y36 as missing. With hudOnlyProgress enabled the visible black player is10x29.",
+        "Moving right from that leftmost ceiling reaches a visible gap at66..138 and falls upward into a failure. Earlier native W/Space/ArrowUp trials did not reverse gravity, but a fresh DOM W edge after a350ms grounded wait does reverse it; the prior absence of response is not a source mechanic.",
+        "The complete route returns from the leftmost ceiling down to the left ledge, flips back to the original upper-left ceiling, then crosses via the middle platform and the newly visible center/right ceilings.",
+        "After the center-ceiling approach, the round/short center piece extends into a toothed block beneath the ceiling. The successful sequence avoids the descending blocks and reaches the right door.",
+        "The complete-route exit is independently confirmed by the new fifth-stage layout and five filled progress squares."
+      ],
+      "solution": "From the central lower spawn flip to upper-left x166, down to left ledge x125, up along the left wall to the hidden ceiling x34. Flip down again to the left ledge, then up to the original upper-left x196. Drop onto the middle upper block atx400, up to center ceiling x479, down to middlex560, up to right ceiling x730, then down/right through the door.",
+      "evidence": {
+        "initial": [
+          "poki13-4-initial-confirmation-final.png"
+        ],
+        "verified_prefix": [
+          "poki13-4-avoid-ceiling-spike-second-flip.json",
+          "poki13-4-third-flip-away-from-edge.json",
+          "poki13-4-continuous-left-wall-button-route.json"
+        ],
+        "partial_and_failure": [
+          "poki13-4-ready-pulsed-wall-button-route.json",
+          "poki13-4-native-space-visible-state-final.png",
+          "poki13-4-hud-player-recovery.json",
+          "poki13-4-hud-aware-expanded-route.json"
+        ],
+        "corrected_input_and_comparison": [
+          "poki13-4-clean-ready-upper-left.json",
+          "poki13-4-delayed-grounded-wall-flip.json",
+          "poki13-4-delayed-grounded-wall-flip-8-delayed-flip.png"
+        ],
+        "success": [
+          "poki13-4-wall-return-central-ceiling-route.json",
+          "poki13-4-wall-return-central-ceiling-route-28-exit-transition.png"
+        ],
+        "successor": [
+          "poki13-5-independent-successor-confirmation.json",
+          "poki13-5-independent-successor-confirmation-final.png"
+        ]
+      },
+      "pending": [
+        "Exact wall-button activation versus travel/time, initial hidden HUD geometry, toothed-block activation boundaries, fall/end rates, source grounding/coyote rules and optional branches."
+      ],
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/thirteenth-door-raw/poki13-4-initial-confirmation-final.png",
+        "poki-live/thirteenth-door-raw/poki13-4-avoid-ceiling-spike-second-flip.json",
+        "poki-live/thirteenth-door-raw/poki13-4-third-flip-away-from-edge.json",
+        "poki-live/thirteenth-door-raw/poki13-4-continuous-left-wall-button-route.json",
+        "poki-live/thirteenth-door-raw/poki13-4-ready-pulsed-wall-button-route.json",
+        "poki-live/thirteenth-door-raw/poki13-4-native-space-visible-state-final.png",
+        "poki-live/thirteenth-door-raw/poki13-4-hud-player-recovery.json",
+        "poki-live/thirteenth-door-raw/poki13-4-hud-aware-expanded-route.json",
+        "poki-live/thirteenth-door-raw/poki13-4-clean-ready-upper-left.json",
+        "poki-live/thirteenth-door-raw/poki13-4-delayed-grounded-wall-flip.json",
+        "poki-live/thirteenth-door-raw/poki13-4-delayed-grounded-wall-flip-8-delayed-flip.png",
+        "poki-live/thirteenth-door-raw/poki13-4-wall-return-central-ceiling-route.json",
+        "poki-live/thirteenth-door-raw/poki13-4-wall-return-central-ceiling-route-28-exit-transition.png",
+        "poki-live/thirteenth-door-raw/poki13-5-independent-successor-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-5-independent-successor-confirmation-final.png",
+        "../../only-one-door-replica/tests/1-13-4-gravity-start.png",
+        "../../only-one-door-replica/tests/1-13-4-gravity-event-0.png",
+        "../../only-one-door-replica/tests/1-13-4-gravity-button-left-button.png",
+        "../../only-one-door-replica/tests/1-13-4-gravity-button-center-button.png",
+        "../../only-one-door-replica/tests/poki-gravity-browser.json",
+        "../../only-one-door-replica/tests/poki-gravity-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-gravity-routes-final.log",
+        "poki-gravity-physics-comparison.json",
+        "poki-gravity-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器主路线、12组错路/重开检查、源轨迹和五幅初始地形对照；非全支路精确1:1。"
+    },
+    {
+      "id": "1-13-5",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "geometry": {
+        "idle_black_player": {
+          "x": 79,
+          "y": 367,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 66,
+          "y": 144,
+          "w": 36,
+          "h": 36
+        },
+        "walls": [
+          [
+            0,
+            0,
+            30,
+            540
+          ],
+          [
+            930,
+            0,
+            30,
+            540
+          ]
+        ],
+        "initial_ceiling": [
+          30,
+          0,
+          900,
+          72
+        ],
+        "ceiling_extensions": [
+          [
+            318,
+            72,
+            36,
+            36
+          ],
+          [
+            534,
+            72,
+            36,
+            36
+          ],
+          [
+            750,
+            72,
+            36,
+            36
+          ]
+        ],
+        "middle_block": [
+          30,
+          180,
+          792,
+          108
+        ],
+        "upper_floor_posts": [
+          [
+            210,
+            144,
+            36,
+            36
+          ],
+          [
+            426,
+            144,
+            36,
+            36
+          ],
+          [
+            642,
+            144,
+            36,
+            36
+          ]
+        ],
+        "lower_floor": [
+          30,
+          396,
+          900,
+          144
+        ],
+        "lower_saws": [
+          {
+            "x": 264,
+            "y": 396,
+            "r": 18
+          },
+          {
+            "x": 480,
+            "y": 396,
+            "r": 18
+          },
+          {
+            "x": 696,
+            "y": 396,
+            "r": 18
+          }
+        ],
+        "middle_underside_saws": [
+          {
+            "x": 372,
+            "y": 288,
+            "r": 18
+          },
+          {
+            "x": 588,
+            "y": 288,
+            "r": 18
+          },
+          {
+            "x": 804,
+            "y": 288,
+            "r": 18
+          }
+        ],
+        "late_ceiling_hole": {
+          "early_visible_span": [
+            857,
+            882
+          ],
+          "later_visible_span": [
+            857,
+            930
+          ],
+          "vertical_span": [
+            0,
+            72
+          ],
+          "note": "Raster spans; exact opening trigger and target/collider still pending."
+        },
+        "upper_pursuit_saw": {
+          "observed_radius": 54,
+          "observed_center_y": 126,
+          "motion": "right-to-left; later center_y152 near the exit"
+        },
+        "late_door_approach_pit": [
+          102,
+          180,
+          72,
+          72
+        ]
+      },
+      "mechanic": [
+        "The six half-embedded wheels are lethal; alternating floor/ceiling flips clears them. An early first downward launch lands on the lower wheel264 and dies.",
+        "A hole opens through the right ceiling. Ascending atx891 misses the ceiling and dies above it; ascending nearerx834 reaches the remaining solid ceiling aty72.",
+        "In the upper corridor a large saw moves from right to left, catching a return route with waits. Continuous left movement and early upward flips before the floor posts can stay ahead.",
+        "A concealed pit opens at102..174 in the upper floor, down toy252. Dropping from the last ceiling nearx179 falls into it and leaves the player blocked below the door.",
+        "Dropping too late nearx110 loses the pursuit margin. The successful current route flips nearx145 while preserving leftward movement and reaches the door left of the pit.",
+        "The successful route is confirmed independently by the completed map with the next door highlighted and press-space prompt; the map also shows the current menu labels Editor Beta and Infinite Levels."
+      ],
+      "solution": "Lower route: flip up and walk ceiling tox280, down tox330, prepare floorx409, up tox500, down tox570, prepare floorx621, up tox740, down/right tox875. Rise nearx834 to the upper right ceiling, avoiding the new hole. Return left continuously, alternating floor targets755/530/314 with ceiling targets615/397/145; flip down near145 and preserve leftward speed into the door.",
+      "evidence": {
+        "initial": [
+          "poki13-5-independent-successor-confirmation.json",
+          "poki13-5-independent-successor-confirmation-final.png"
+        ],
+        "failure": [
+          "poki13-5-corridor-controlled-flips.json",
+          "poki13-5-corridor-forward-grounded-launches.json",
+          "poki13-5-upper-corridor-left-return.json",
+          "poki13-5-continuous-left-return-pursuit-route.json",
+          "poki13-5-continuous-left-return-pursuit-route-40-frame-280.png",
+          "poki13-5-late-door-drop-avoiding-hidden-pit.json"
+        ],
+        "success": [
+          "poki13-5-early-rise-before-upper-pillars.json",
+          "poki13-5-early-rise-before-upper-pillars-41-exit-transition.png"
+        ],
+        "successor": [
+          "poki13-5-completed-map-independent-confirmation.json",
+          "poki13-5-completed-map-independent-confirmation-final.png"
+        ]
+      },
+      "pending": [
+        "Exact hole and pit activation boundaries, pursuit spawn/start/acceleration and terminal path, source collider/flip buffer/coyote and physics constants, optional routes."
+      ],
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "local_evidence": [
+        "poki-live/thirteenth-door-raw/poki13-5-independent-successor-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-5-independent-successor-confirmation-final.png",
+        "poki-live/thirteenth-door-raw/poki13-5-corridor-controlled-flips.json",
+        "poki-live/thirteenth-door-raw/poki13-5-corridor-forward-grounded-launches.json",
+        "poki-live/thirteenth-door-raw/poki13-5-upper-corridor-left-return.json",
+        "poki-live/thirteenth-door-raw/poki13-5-continuous-left-return-pursuit-route.json",
+        "poki-live/thirteenth-door-raw/poki13-5-continuous-left-return-pursuit-route-40-frame-280.png",
+        "poki-live/thirteenth-door-raw/poki13-5-late-door-drop-avoiding-hidden-pit.json",
+        "poki-live/thirteenth-door-raw/poki13-5-early-rise-before-upper-pillars.json",
+        "poki-live/thirteenth-door-raw/poki13-5-early-rise-before-upper-pillars-41-exit-transition.png",
+        "poki-live/thirteenth-door-raw/poki13-5-completed-map-independent-confirmation.json",
+        "poki-live/thirteenth-door-raw/poki13-5-completed-map-independent-confirmation-final.png",
+        "../../only-one-door-replica/tests/1-13-5-gravity-start.png",
+        "../../only-one-door-replica/tests/1-13-5-gravity-event-0.png",
+        "../../only-one-door-replica/tests/1-13-5-gravity-event-1.png",
+        "../../only-one-door-replica/tests/1-13-5-gravity-event-2.png",
+        "../../only-one-door-replica/tests/poki-gravity-browser.json",
+        "../../only-one-door-replica/tests/poki-gravity-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-gravity-routes-final.log",
+        "poki-gravity-physics-comparison.json",
+        "poki-gravity-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器主路线、12组错路/重开检查、源轨迹和五幅初始地形对照；非全支路精确1:1。"
+    }
+  ],
+  "quality": {
+    "first_round": "五关执行路线、浏览器主路线和错路检查。",
+    "comparison": "普通翻转4000/8000/12000与边缘0/565/800/880/1120冲量对照，五幅地形RGB mask。",
+    "revisions": "源图纠正左凸台高度/隐藏左顶台；移动承载浮点侧撞与坑底被拉回坑口修复；追锯同时左移下降。",
+    "second_round": "当前五关浏览器过门、12组主路线/错路/重开、222路线与旧飞鸟/载锯回归。"
+  }
+}

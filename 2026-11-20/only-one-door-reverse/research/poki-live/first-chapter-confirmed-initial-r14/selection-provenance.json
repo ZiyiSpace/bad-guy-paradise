@@ -1,0 +1,314 @@
+{
+  "method": "Selection by observed transition, earliest complete actor and unchanged room, before replica comparison. Adjacent samples retained. Spawn clock and trusted input equivalence are not certified.",
+  "rows": [
+    {
+      "id": "1-1-2",
+      "directory": "first-chapter-state-entry-dense",
+      "time": 17,
+      "adjacent": [
+        16.875,
+        17.125,
+        17.25
+      ],
+      "observation": "1-2 caption, flat room, actor at left spawn before movement at 17.375.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-1-2-video-initial-candidate.png",
+      "sha256": "c5b106bc1059ed965163b6b0af358b2de3861ef570729b22e7ce12a28c0dcbb5",
+      "presentedMediaTime": 17,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-1-3",
+      "directory": "first-chapter-state-entry-dense",
+      "time": 23.25,
+      "adjacent": [
+        23.125,
+        23.375
+      ],
+      "observation": "Particles become a complete actor at left spawn. 1-3 caption appears next; right pit has not moved.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-1-3-video-initial-candidate.png",
+      "sha256": "528ad36fee92931776e3f3c4cdc76bd1dc8a6594a4659967e594a6a890df7492",
+      "presentedMediaTime": 23.233312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-1-4",
+      "directory": "first-chapter-state-entry-dense",
+      "time": 29.25,
+      "adjacent": [
+        29,
+        29.125,
+        29.375,
+        29.5
+      ],
+      "observation": "1-4 caption and actor remains stationary on unopened floor across adjacent frames.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-1-4-video-initial-candidate.png",
+      "sha256": "5b8c8f954350f356802e7b8cdd54f44c77bfcc181a30ba7ec1a1cf286c6146a0",
+      "presentedMediaTime": 29.233312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-1-5",
+      "directory": "first-chapter-state-entry-dense",
+      "time": 37.625,
+      "adjacent": [
+        37.375,
+        37.5,
+        37.75
+      ],
+      "observation": "1-5 caption, first complete actor and still-flat floor before left pit growth.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-1-5-video-initial-candidate.png",
+      "sha256": "4b1d56f902ee4acc4eee98ad27ab0a6914c4e5a00e892c2cbd46b034e961f2d1",
+      "presentedMediaTime": 37.6,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-8-4",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 388.7,
+      "adjacent": [
+        388.6,
+        388.65,
+        388.75,
+        388.8
+      ],
+      "observation": "Particles become complete standing actor, unchanged left portal and intact floor; 8-4 caption follows.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-8-4-video-initial-candidate.png",
+      "sha256": "87d4170eac920499704dc477a070058d3b270714bead742623ee9c7e2e46ae34",
+      "presentedMediaTime": 388.7,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-9-1",
+      "directory": "first-chapter-state-entry-dense",
+      "time": 423.25,
+      "adjacent": [
+        422.75,
+        423,
+        423.5,
+        423.75
+      ],
+      "observation": "9-1 caption, stationary small actor before resizing and motion.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-9-1-video-initial-candidate.png",
+      "sha256": "6fb06960f26f264939492a662ef3f8aa7ec2de6dd7cb0aa7f1a9346fcebff1fa",
+      "presentedMediaTime": 423.233312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-10-3",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 516.6,
+      "adjacent": [
+        516.55,
+        516.65,
+        516.7
+      ],
+      "observation": "10-3 caption and actor at top corridor start; door is already moving slightly, so exact initial door time is unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-10-3-video-initial-candidate.png",
+      "sha256": "18a2ff7f3b2c0a079e0aeb6535b998ee97941fca5dbb430cc77f47c1d09434a7",
+      "presentedMediaTime": 516.6,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-10-4",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 538.15,
+      "adjacent": [
+        538.05,
+        538.1,
+        538.2
+      ],
+      "observation": "10-4 caption, complete actor at upper left, before edge fall and door bounce.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-10-4-video-initial-candidate.png",
+      "sha256": "306d44e51042599b9531a53821f5a654ce9a8f5ba212e2fbb7351c030a557b08",
+      "presentedMediaTime": 538.133312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-10-5",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 547.95,
+      "adjacent": [
+        547.85,
+        547.9,
+        548
+      ],
+      "observation": "Standing actor on left, controlled door on right, untouched central spike; 10-5 caption follows.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-10-5-video-initial-candidate.png",
+      "sha256": "6065525d675d55616196d966920f5afa0693daca7528c1ee5c1ab70c8d627008",
+      "presentedMediaTime": 547.933312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-11-1",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 570.2,
+      "adjacent": [
+        570.1,
+        570.15,
+        570.25
+      ],
+      "observation": "11-1 caption and first complete actor on left. Saw has autonomous motion, so its zero-time phase remains unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-11-1-video-initial-candidate.png",
+      "sha256": "4c91911bafc16bdfe8baea6d05010736773bbf4a73d051a355c1ee6442a5228c",
+      "presentedMediaTime": 570.2,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-11-2",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 577.05,
+      "adjacent": [
+        576.95,
+        577,
+        577.1,
+        577.15
+      ],
+      "observation": "11-2 caption and stationary complete actor. Autonomous saw phase remains unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-11-2-video-initial-candidate.png",
+      "sha256": "38bb31ee25a46f5bf535242d5d6c9ffb38ca0de3704fb5b486e026278832f9be",
+      "presentedMediaTime": 577.033312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-11-3",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 590.45,
+      "adjacent": [
+        590.3,
+        590.35,
+        590.4,
+        590.5
+      ],
+      "observation": "11-3 caption and clean room after transition, actor at left gap edge; autonomous saw phase unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-11-3-video-initial-candidate.png",
+      "sha256": "5078324e40dfd1cbd0acd77339a587d2c078fd450d4012ae502d73dec3cc7b1e",
+      "presentedMediaTime": 590.433312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-11-4",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 597.95,
+      "adjacent": [
+        597.85,
+        597.9,
+        598
+      ],
+      "observation": "11-4 caption and stationary actor on upper left shelf before dropping into ladder maze.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-11-4-video-initial-candidate.png",
+      "sha256": "1ae5c55b3531f44e204aa886fedcf51d62a6062500797738c7900c0b805532fd",
+      "presentedMediaTime": 597.933312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-12-5",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 702.7,
+      "adjacent": [
+        702.6,
+        702.65,
+        702.75
+      ],
+      "observation": "12-5 caption and first complete jetpack actor at left low shelf; vertical startup is in progress and exact actor birth phase is unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-12-5-video-initial-candidate.png",
+      "sha256": "41d141f2f67a6cec2df07db922b7f7e8a0a7dc0d85356cde9d6f22d587514612",
+      "presentedMediaTime": 702.7,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-13-5",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 802.6,
+      "adjacent": [
+        802.5,
+        802.65,
+        802.7
+      ],
+      "observation": "13-5 caption, standing actor left and original round hazards at floor and ceiling before pursuit.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-13-5-video-initial-candidate.png",
+      "sha256": "d4ef25404947840a8157ec3a3bd3878fe0d0ec20629fc8ed92921e6bfb3715db",
+      "presentedMediaTime": 802.6,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-14-2",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 833.25,
+      "adjacent": [
+        833.1,
+        833.15,
+        833.2,
+        833.3,
+        833.35
+      ],
+      "observation": "14-2 caption, stationary actor at left shelf and untriggered central column.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-14-2-video-initial-candidate.png",
+      "sha256": "3e75c288011cfe29c26a169dba1815cbbbe4d82939b74bf46f27254eac113bf4",
+      "presentedMediaTime": 833.233312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-14-3",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 857.55,
+      "adjacent": [
+        857.4,
+        857.45,
+        857.5,
+        857.6
+      ],
+      "observation": "First complete stationary actor at upper left and unchanged three floors; 14-3 caption in subsequent dense sample.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-14-3-video-initial-candidate.png",
+      "sha256": "1387d7b4875fb29175c043f619bb465d0b3463dc7083cbb119317298432f726d",
+      "presentedMediaTime": 857.533312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-14-4",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 885.4,
+      "adjacent": [
+        885.25,
+        885.3,
+        885.35,
+        885.45,
+        885.5
+      ],
+      "observation": "Standing actor on central top block, original door on lower block; 14-4 caption follows.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-14-4-video-initial-candidate.png",
+      "sha256": "303854c603029d87d6348089c9dcdf117a5ecfe89d12fa4fcd65e193df243847",
+      "presentedMediaTime": 885.4,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-14-5",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 904.05,
+      "adjacent": [
+        903.95,
+        904,
+        904.1
+      ],
+      "observation": "14-5 caption, standing actor on upper right column before descent and platform changes.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-14-5-video-initial-candidate.png",
+      "sha256": "4c50911f3165cf297d7b0fd8936d1ccbd48a993c4b9c8bebb31c9629dbffc709",
+      "presentedMediaTime": 904.033312,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    },
+    {
+      "id": "1-16-4",
+      "directory": "first-chapter-state-spawn-refine",
+      "time": 1090.3,
+      "adjacent": [
+        1090.25,
+        1090.35,
+        1090.4
+      ],
+      "observation": "16-4 caption and first complete actor at left floor. Immediate movement and saw startup mean exact zero-input birth clock is unaligned.",
+      "copiedSource": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/first-chapter-confirmed-initial-r14/1-16-4-video-initial-candidate.png",
+      "sha256": "a9af4e693d96600623b293f4036b774212de68e6dbb34135f97aa2759b1787d4",
+      "presentedMediaTime": 1090.3,
+      "sourceVideo": "https://www.bilibili.com/video/BV1gzGA64EvM/"
+    }
+  ]
+}

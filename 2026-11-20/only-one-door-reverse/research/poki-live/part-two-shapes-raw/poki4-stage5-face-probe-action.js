@@ -1,0 +1,33 @@
+if(state==='start'){
+  window.dispatchEvent(new KeyboardEvent('keydown',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));mark('retry');
+}
+if(state==='retry'&&stateAge()>100){
+  window.dispatchEvent(new KeyboardEvent('keyup',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));mark('ready');
+}
+if(state==='ready'&&stateAge()>1000){capture('stable-original-initial');send('left',true);mark('push-top-left');}
+if(state==='push-top-left'&&pl&&pl.x<=651&&pl.y>=111){
+  release();capture('on-second-shelf');mark('second-shelf-settle');
+}
+if(state==='second-shelf-settle'&&stateAge()>500){send('right',true);mark('push-second-right');}
+if(state==='push-second-right'&&pl&&pl.x>=852&&pl.y>=183){release();capture('box-dropped-to-third-shelf');mark('third-settle');}
+if(state==='third-settle'&&stateAge()>350){send('right',true);send('jump',true);mark('cross-box-right');}
+if(state==='cross-box-right'&&stateAge()>180){send('jump',false);mark('cross-box-right-arrive');}
+if(state==='cross-box-right-arrive'&&pl&&pl.x>=909){release();capture('right-side-of-box');mark('right-settle');}
+if(state==='right-settle'&&stateAge()>350){send('left',true);mark('push-third-left');}
+if(state==='push-third-left'&&pl&&pl.x<=744&&pl.y>=252){release();capture('box-dropped-to-fourth-shelf');mark('fourth-settle');}
+if(state==='fourth-settle'&&stateAge()>350){send('right',true);mark('push-fourth-right');}
+if(state==='push-fourth-right'&&pl&&pl.x>=852&&pl.y>=327){release();capture('box-dropped-to-last-shelf');mark('last-settle');}
+if(state==='last-settle'&&stateAge()>350){send('right',true);send('jump',true);mark('cross-last-box-right');}
+if(state==='cross-last-box-right'&&stateAge()>180){send('jump',false);mark('last-right-arrive');}
+if(state==='last-right-arrive'&&pl&&pl.x>=909){release();capture('right-side-last-box');mark('last-right-settle');}
+if(state==='last-right-settle'&&stateAge()>350){send('left',true);mark('push-last-left');}
+if(state==='push-last-left'&&pl&&pl.x<=624&&pl.y>=399){release();capture('box-on-bottom-floor');mark('bottom-settle');}
+if(state==='bottom-settle'&&stateAge()>350){send('left',true);send('jump',true);mark('cross-bottom-box');}
+if(state==='cross-bottom-box'&&stateAge()>180){send('jump',false);mark('bottom-left-arrive');}
+if(state==='bottom-left-arrive'&&pl&&pl.x<=537){release();capture('left-side-bottom-box');mark('bottom-left-settle');}
+if(state==='bottom-left-settle'&&stateAge()>350){send('right',true);mark('push-to-pit');}
+if(state==='push-to-pit'&&pl&&pl.x>=780&&pl.y>=396){
+  release();capture('before-door-face');mark('bait-face');
+}
+if(state==='bait-face'&&stateAge()>1600){capture('face-wait-response');stop=true;}
+if(pl&&(pl.w>50||pl.h>70)&&!['retry','ready','door-transition'].includes(state)){release();capture('death-particles');stop=true;}

@@ -1,0 +1,14 @@
+if(state==='start'){send('up',true);mark('ready');}
+if(state==='ready'&&stateAge()>180){release();mark('prepare');}
+if(state==='prepare'&&stateAge()>700&&pl&&pl.x<100&&pl.y>=360&&pl.y<=372&&pl.w<32){
+capture('retry-idle');send('right',true);mark('first-dot-approach');}
+if(state==='first-dot-approach'&&pl&&pl.x>=48&&pl.y>=360&&pl.y<=372&&pl.w<32){
+send('up',true);mark('first-dot-jump');capture('first-dot-jump');}
+if(state==='first-dot-jump'&&pl&&pl.x>=114&&pl.w<32){release();mark('first-dot-land');capture('first-dot-stop');}
+if(state==='first-dot-land'&&stateAge()>120&&pl&&pl.y>=363&&pl.y<=372&&pl.w<32){
+send('right',true);send('up',true);mark('second-dot-jump');capture('second-dot-jump');}
+if(state==='second-dot-jump'&&pl&&pl.x>=180&&pl.w<32){release();mark('second-dot-land');capture('second-dot-stop');}
+if(state==='second-dot-land'&&stateAge()>120&&pl&&pl.y>=363&&pl.y<=372&&pl.w<32){
+send('right',true);send('up',true);mark('third-dot-jump');capture('third-dot-jump');}
+if(state==='third-dot-jump'&&pl&&pl.x>=246&&pl.w<32){release();mark('lift-inspection');capture('on-lift');}
+if(state==='lift-inspection'&&stateAge()>3000){capture('lift-later');stop=true;}

@@ -1,0 +1,20 @@
+if(count===1)mark('ready');
+if(state==='ready'){
+ if(pl&&pl.w>=10&&pl.w<25&&pl.h>=24&&pl.y>=473&&pl.y<=477){
+  release();send('jump',true);mark('up-from-middle');
+ }else send('right',true);
+}
+if(state==='up-from-middle'){
+ steer(174);
+ if(count-arrivalFrame===4)send('jump',false);
+ if(count-arrivalFrame>8&&pl&&pl.w<16&&pl.h>=27&&pl.y<=40&&pl.x>140&&pl.x<240){
+  release();send('jump',true);mark('second-flip');
+ }
+}
+if(state==='second-flip'){
+ if(count-arrivalFrame===4)send('jump',false);
+ if(count-arrivalFrame%4===0)images.push({state:'second-'+(count-arrivalFrame),pixels:ctx.getImageData(0,0,960,540)});
+ if(count-arrivalFrame===30){release();mark('second-probe-end');stop=true;}
+}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(count===160){release();mark('route-end');stop=true;}

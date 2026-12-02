@@ -1,0 +1,31 @@
+{
+  "scope": "Poki Level Devil third chapter twelfth door, five local reconstructed rooms",
+  "localSolutionVerified": true,
+  "originalSolutionVerified": false,
+  "exactFidelityVerified": false,
+  "physicalPhoneVerified": false,
+  "reference": "poki-live/third-twelfth/guide-twelfth-937.png through guide-twelfth-1047.png",
+  "pixelEvidence": "poki-live/third-twelfth/visible-block-positions.json",
+  "sourceColors": {"background": "#706f7a", "solid": "#672222"},
+  "native": [
+    {"stage": 1, "seconds": 11.641666666666646, "trustedEvents": 22, "file": "poki-third-twelfth-1-native-1795832594858.json"},
+    {"stage": 2, "seconds": 9.81666666666675, "trustedEvents": 90, "file": "poki-third-twelfth-2-native-1795832604701.json"},
+    {"stage": 3, "seconds": 4.016666666666656, "trustedEvents": 16, "file": "poki-third-twelfth-3-native-1795831978686.json"},
+    {"stage": 4, "seconds": 30.26666666666559, "trustedEvents": 184, "file": "poki-third-twelfth-4-native-1795832634977.json"},
+    {"stage": 5, "seconds": 36.041666666665265, "trustedEvents": 194, "file": "poki-third-twelfth-5-native-1795832041590.json"}
+  ],
+  "secondRound": {
+    "file": "../../only-one-door-replica/tests/poki-third-twelfth-second-round.json",
+    "passed": ["all five routes at 30/60/120 input updates", "all five no-jump counterexamples", "independent two-axis anchored growth", "reset and level-data isolation", "seven previous room regressions"]
+  },
+  "comparisonAndFixes": [
+    "Compared visible component displacement with input-linked movement hypotheses. Stage five has 108/108/54 px/s movement; stage one/two/four contact and autonomous drift remain provisional.",
+    "Compared fixed-centre jumps with body-edge and delayed horizontal movement. Final routes clear shelf undersides before moving sideways to the higher shelves.",
+    "Direct coarse physics steps skipped narrow shelf entry windows. Twelfth rooms opt into 1/120 maximum physics substeps, matching the browser's existing fixed physics step.",
+    "Second room exit was caught by the dotted ladder at 120 input updates; the route now clears its horizontal bounds before dropping.",
+    "Compared finished local screenshots with guide frames and restored the first upper corridor right wall and fourth ceiling."
+  ],
+  "remaining": ["original native trigger equivalence", "companion drift/contact/jump rules", "exact trap phase and outline", "physical phone"],
+  "sourceCurrent": "Visible Poki canvas shows the chapter map with a dim overlay and spinner; no reload, skip or hidden-state inspection was used.",
+  "androidDevices": []
+}

@@ -1,0 +1,229 @@
+{
+  "state": "death",
+  "records": [
+    {
+      "frame": 1,
+      "at": 56.799999952316284,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 117.40000009536743,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 154,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 201.5,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 252.09999990463257,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 310.2000000476837,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "at": 346.7999999523163,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "at": 371.7000000476837,
+      "state": "left-return",
+      "player": null,
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "regions": [
+        {
+          "x": 30,
+          "y": 216,
+          "w": 827,
+          "h": 72,
+          "cx": 438.9899694149374,
+          "cy": 268.80889268918344,
+          "total": 30407
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "left-return",
+      "file": "poki14-1-upper-return-input-clean-0-left-return.png"
+    },
+    {
+      "state": "death",
+      "file": "poki14-1-upper-return-input-clean-1-death.png"
+    }
+  ]
+}

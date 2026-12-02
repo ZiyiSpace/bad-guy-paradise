@@ -1,0 +1,183 @@
+{
+  "id": "2-10-3",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "recording_complete": true,
+  "method": "Ordinary keyboard/mouse and visible canvas pixels only; independent successor PNG.",
+  "observed": "Step-end saws emerge after the actor advances. Short landing pauses passed four descending underside steps. A small saw traversed under the long bar and was jumped twice; a large bottom saw appeared and a separate hanging saw descended in the roof opening. The actor went around the right bar end, rose to the upper ceiling and entered the leftward door. Independent four-progress live scene confirms room4.",
+  "route": "Jump90/144,126/180,162/216,198/252 with short35ms landing pauses; run right, use visible264-row saw pixels to jump when approaching; pass two small-saw encounters; hold882 beyond the right end to rise to108; walk left into660 door.",
+  "successor": "2-10-4",
+  "native_size": [
+    1672,
+    940
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row.json",
+      "sha256": "977928552b5409509890b346d756e51e79caf0e5d2d71e90053f7c86ac5b25e6"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-action.js",
+      "sha256": "a709f53d444b0798978d24430dcb7f34976e7c7ea59c36a3d8916569aa5315f3"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-0-entry.png",
+      "sha256": "f6738e4ef4ddd21f285cb0fb7cc3153695f490798c087ce2448e0f8b03b812d4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-1-frame-12.png",
+      "sha256": "dc1ba4571e78417f1cc281d6c708937f8b32b8a15e17d23039a6f8228321c0b1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-2-frame-24.png",
+      "sha256": "27c70449a51563d7fd7471b49060258472b9e5ed99591e800c9d694710db0e3e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-3-reset-entry.png",
+      "sha256": "0e0543a4cf0c1ebf543d531ea695291a8ec6dce46bc27a2df21acd0b40bef80e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-4-frame-36.png",
+      "sha256": "d26fe1d29f7c9d3f3b0768b0c8c65b9888d7f8835d2f837bdb69e0c42ab45728"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-5-step-0.png",
+      "sha256": "511153743fe59e7268994858dc1eec2b17bb95aefea4b4f7a3e047634be5e41f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-6-frame-48.png",
+      "sha256": "10ff622e68fb2b3e03e83781d2c4aa5f3f59fd719e7019bd1e84d82ab7ee172e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-7-step-1.png",
+      "sha256": "0cd00748c2dff84ae71cf1680287498e5d3393de9bf81e46e4889a21423c8af4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-8-frame-60.png",
+      "sha256": "541df90f01762c18b81206480d6f869b231625e8af21933292037c506aaf31dd"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-9-step-2.png",
+      "sha256": "2cbe2aff839be2e9059831c49d5be0cb90ea41fac5fd705e6b9cb58d7d21b44b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-10-frame-72.png",
+      "sha256": "9590270d3f964132392370e78177318768273c5e548085856f33b0cbfba46d19"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-11-step-3.png",
+      "sha256": "1d537d000c85f13205a162a155022309d37dc59b3b99571026f660287b794ea4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-12-frame-84.png",
+      "sha256": "682fed7ec79a74cdc3be393cba8d4cbe2205228f8c32db772a42e1e3016652c7"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-13-saw-jump.png",
+      "sha256": "81653329e790d125020b00a08448dfe4fef388053829c6a15b74edc42ab13496"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-14-frame-96.png",
+      "sha256": "72f08ccc713293cd2eb145b094b4a09783b564dcf8aae6240ddfaf84150ba316"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-15-frame-108.png",
+      "sha256": "7e7e8cae4bed64683038d4dcb8887878088edaf51fb3449c054e1fa5912a5d8c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-16-frame-120.png",
+      "sha256": "51f1ec47678e18b6f098910e57d019e3b95cb8bf2a3f049dd675bc1a92fbc7a5"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-17-frame-132.png",
+      "sha256": "d8f54e039b8c00e526209f5aa9494902ecc553f47a3f083b3c0f459d3982ad10"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-18-frame-144.png",
+      "sha256": "b8187709ecb508d343bfedcb9ddde7dbb785ccb9aa197ce75869a4231ee6653d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-19-frame-156.png",
+      "sha256": "915fe03e19f9a4614f6ccc1da05775e66f12ba07a07355ef3e77194d139e2778"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-20-frame-168.png",
+      "sha256": "7f3f67b989c990e62ea1ecf814c6d68cae644bb897509e1ccadfe05f40cc7986"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-21-saw-jump.png",
+      "sha256": "7f3f67b989c990e62ea1ecf814c6d68cae644bb897509e1ccadfe05f40cc7986"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-22-frame-180.png",
+      "sha256": "7fa1cb1028e54320c26dcf4b6ea9dce51fda00d18688ad8f5379741d8452296f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-23-frame-192.png",
+      "sha256": "5b38bb1e39f9f190f8f290f0831459b20fc9849106204d4eb461a217b8c97205"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-24-right-rise.png",
+      "sha256": "ac26c08903416c309a8ffa25539d7d51277a0edac7b90e28ecc8d098945954e0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-25-frame-204.png",
+      "sha256": "7d3cb52451b40c89197e07fdede9a1a6191e6eb7b0a2338d8f72626f18b1c720"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-26-frame-216.png",
+      "sha256": "a9d96e7754d1712ec10228a83dfecabd362c1cb0f9d519e5f76f2e07d200d79d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-27-frame-228.png",
+      "sha256": "8a519a51bcefd9289b76beb9408a2ebb15eb593b40f29a0be9ea26cd0f31a552"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-28-frame-240.png",
+      "sha256": "fa7c059446b985927a085c039b8bcc89d7de7112dde6c15a2b32ddc0236540c7"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-29-frame-252.png",
+      "sha256": "4f67a6a0d3955ea78fbe3083f4f9e94ef39298a4a11ebd44dcab328eb7ebf4d8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-30-frame-264.png",
+      "sha256": "ef4ea7300de84af00e83e62112d4c6319323080db7b022094ff88b239f69287b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-31-frame-276.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-32-frame-288.png",
+      "sha256": "80da7ef0509ec114c7d018db57e5395614c82f478b60c5a5585144d788caf3cf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-33-frame-300.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-34-frame-312.png",
+      "sha256": "db955242174010db995d23d9885dbdb4e6466259975aece0eadbcadeeb78a33b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-35-death-animation.png",
+      "sha256": "db955242174010db995d23d9885dbdb4e6466259975aece0eadbcadeeb78a33b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-visible-saw-row-36-final.png",
+      "sha256": "db955242174010db995d23d9885dbdb4e6466259975aece0eadbcadeeb78a33b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-independent-successor-native.png",
+      "sha256": "738fe8436f56a6e14f0bfc08e691964feb8a1ef3311ab475e297e3d838a8b2eb"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth3-independent-successor-960.png",
+      "sha256": "888e91f175bfca0dba849a2a740dd8a97054e6a5d4befb4689dc94955ceb66e8"
+    }
+  ],
+  "limits": "Room3 passage is one continuous capture from stable reset to exit; the generic death-animation heuristic misclassified the large devil transition image and released input. Independent room4 live PNG establishes passage. Coordinates guide visible-pixel inputs only. Local remake and exact1:1 remain unverified.",
+  "replica_evidence": "poki-part-two-tenth-reconstruction.json"
+}

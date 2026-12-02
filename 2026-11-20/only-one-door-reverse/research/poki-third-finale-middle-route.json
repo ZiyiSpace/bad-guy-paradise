@@ -1,0 +1,17 @@
+{
+  "reset":false,
+  "trackScroll":true,
+  "tag":"poki3-finale-middle-accepted",
+  "initialScrollOffset":1563,
+  "solidRgb":[152,12,11],
+  "captureMs":150,
+  "screenshot":false,
+  "outputDirectory":"/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+  "doorBox":[0,100,36,36],
+  "sourceProof":"poki3-finale-corridor-1795809385000.json",
+  "phases":[
+    {"keys":["ArrowLeft"],"untilWorldX":1678,"duration":4000,"sampleMs":1},
+    {"keys":[],"untilY":{"to":365,"compare":"gte"},"duration":5000,"sampleMs":1},
+    {"keys":[],"untilWorldX":1850,"duration":4000,"sampleMs":10,"stopOnTarget":true}
+  ]
+}

@@ -1,0 +1,15 @@
+if(state==='start'){send('right',true);mark('ready');}
+if(state==='ready'&&stateAge()>250){release();mark('prepare');}
+if(state==='prepare'&&stateAge()>900&&pl&&pl.x<120&&pl.y>250&&pl.w<32){capture('initial');send('right',true);mark('trigger-first');}
+if(state==='trigger-first'&&pl&&pl.x>=200){send('right',false);send('left',true);mark('return-stairs');capture('first-trigger');}
+if(state==='return-stairs'&&pl&&pl.x<=128){send('up',true);mark('jump-first');capture('jump-first');}
+if(state==='jump-first'&&pl&&pl.x<=60){release();mark('wait-first');capture('left-stairs');}
+if(state==='wait-first'&&saws.some(s=>s.x>400)){mark('wait-returning-saw');}
+if(state==='wait-returning-saw'&&saws.some(s=>s.x<138)){
+send('up',true);mark('jump-returning-saw');capture('jump-returning-saw');}
+if(state==='jump-returning-saw'&&count>arrivalFrame+14){release();send('right',true);mark('run-door');capture('both-saws-passed');}
+if(state==='run-door'&&door&&door.x<100){release();send('left',true);mark('return-left');capture('door-changed');}
+if(state==='return-left'&&pl&&pl.x<=128){send('up',true);mark('left-pit-jump');capture('left-pit-jump');}
+if(state==='left-pit-jump'&&pl&&pl.x<62){release();mark('exit-transition');capture('exit-transition');}
+if(state==='run-door'&&pl&&pl.x>890){release();mark('exit-transition');capture('exit-transition');}
+if(state==='exit-transition'&&stateAge()>1800){capture('next-stage-initial');stop=true;}

@@ -1,0 +1,149 @@
+{
+  "source_passed": true,
+  "single_continuous_recording": true,
+  "ready_for_1_to_1": false,
+  "route": "poki-live/twelfth-third/poki2-twelfth3-native-around-r3.json",
+  "successor": "poki-live/twelfth-third/successor-fourth-native.png",
+  "geometry": {
+    "spawn": [
+      402,
+      366
+    ],
+    "roof": [
+      0,
+      0,
+      960,
+      36
+    ],
+    "T_top": [
+      138,
+      180,
+      684,
+      144
+    ],
+    "top_teeth": [
+      138,
+      168,
+      684,
+      12
+    ],
+    "stem": [
+      426,
+      324,
+      108,
+      216
+    ],
+    "left_ledge": [
+      390,
+      396,
+      36,
+      36
+    ],
+    "right_ledge": [
+      534,
+      396,
+      36,
+      36
+    ],
+    "initial_door": [
+      534,
+      360,
+      36,
+      36
+    ],
+    "relocated_door": [
+      390,
+      360,
+      36,
+      36
+    ]
+  },
+  "mechanics": [
+    "Solid T requires an outside flight path over the top teeth.",
+    "Descending to the right approach makes the door retreat through the stem to the left.",
+    "A delayed saw emerges near the right ledge, grows, travels right then upward, crosses left over the T, then descends toward the left ledge.",
+    "Turn immediately after relocation, return above the T and descend left, then enter the relocated door ahead of the saw."
+  ],
+  "comparison": {
+    "R1": "Continues toward the obsolete right door and dies at the emerging saw.",
+    "R3": "Immediately returns to the top and successfully reaches the relocated left door."
+  },
+  "capture_notes": [
+    "R2 begins from the previous dead state: original r key did not restart. Ordinary ArrowUp restarted visibly.",
+    "R3 pixel controller incorrectly labeled its1.2s transition sample actor-lost. Native successor screen confirms four filled boxes and a new room; preserve raw record unchanged.",
+    "Only ordinary keyboard and visible canvas pixels; no source engine/storage or game Skip control."
+  ],
+  "saw_visible_centers_R3": [
+    [
+      340,
+      676,
+      396
+    ],
+    [
+      360,
+      905,
+      395
+    ],
+    [
+      400,
+      911,
+      394.5
+    ],
+    [
+      420,
+      911.5,
+      283
+    ],
+    [
+      440,
+      910.5,
+      131.5
+    ],
+    [
+      460,
+      911,
+      108
+    ],
+    [
+      500,
+      911,
+      107
+    ],
+    [
+      520,
+      875,
+      107.5
+    ],
+    [
+      540,
+      660,
+      107
+    ],
+    [
+      560,
+      430,
+      109
+    ],
+    [
+      580,
+      207,
+      109
+    ],
+    [
+      600,
+      79,
+      172
+    ],
+    [
+      620,
+      80,
+      323
+    ],
+    [
+      640,
+      80,
+      395
+    ]
+  ],
+  "exact_motion_verified": false
+}

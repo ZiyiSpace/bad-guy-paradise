@@ -1,0 +1,295 @@
+{
+  "id": "2-10-5",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "recording_complete": false,
+  "method": "Ordinary keyboard/mouse and visible canvas pixels only; independent successor PNG.",
+  "observed": "First roof bar shifted left from246 to210. Second roof bar shifted left and returned462 before the actor landed; later a left portal appeared at372. First and second left portals156/372 teleported the actor onto lower platform undersides. The third portal moved to624 on the left; that tested approach did not teleport. A second portal later appeared on the right at768 and teleported the actor onto the third lower platform. The final door and its overhead support moved left about72 as the actor approached; the actor tracked the support and entered the door. Independent chapter map confirms group completion.",
+  "route": "Jump from81/324 to moving first roof center228/108; wait for156 portal, jump left into it and release during teleport; jump from first lower platform toward second roof and track its return to480/108; wait for372 portal and jump left; from second lower platform jump to696/108; remain under the third roof until right portal768 is visible, jump right into it; jump from third lower platform toward final door, track door/support movement912→840, enter the relocated door.",
+  "successor": "2-11-1",
+  "native_size": [
+    1672,
+    940
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal.json",
+      "sha256": "84992abbcaa805082cb864ed8533d64409bfa780515673086357e13760c9a4b5"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-action.js",
+      "sha256": "2807c26bc648612cf0335626d165d726d34ad7bcf1bd05e18ef98a0ca216b490"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-0-initial.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-1-frame-30.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-2-frame-60.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-3-frame-90.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-4-frame-120.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-5-frame-150.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-6-frame-180.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-7-frame-210.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-8-frame-240.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-9-frame-270.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-10-frame-300.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-11-frame-330.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-12-frame-360.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-13-frame-390.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-14-frame-420.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-15-frame-450.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-16-frame-480.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-17-frame-510.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-18-frame-540.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-19-frame-570.png",
+      "sha256": "738c7979d68f09e1acbd32f5af3dd18ad230e511dc47e961614bbb0e7fee4f5e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-20-stable-spawn.png",
+      "sha256": "67c4f79c0e6d30a6ffefa469d54b0502f6370a1e92cec7edb3b5797a8c05dd82"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-21-frame-600.png",
+      "sha256": "c649becf3778938b17d10994cf18cf9c455044a9c6a86ba0c77670602d77b63f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-22-roof-land-0.png",
+      "sha256": "db6fa751235410dff279d9108e0471b5cc19f9f8ec7938a1e170fc03511040fb"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-23-frame-630.png",
+      "sha256": "ea31a1c958b28eb0e0ff499ca5bb878e88827e533b45acc417e3792bf2b6043d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-24-portal-visible-0.png",
+      "sha256": "5714d0a1835cf40effb922f8b9c44d642828b8fb6fbc5605ab000d42552f1f45"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-25-frame-660.png",
+      "sha256": "09f56e8409f01e3a3f32169e0c226392e89b539471f41d1acc975abb4b0c7682"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-26-warp-start-0.png",
+      "sha256": "3ffbe45a3d0c142e2500f290f7706cc6e03cd41461f06e3e08a4fde858cd1633"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-27-warp-land-0.png",
+      "sha256": "0e568c23c6f5b4100fbbd6f892bc6dcde5734a7e16a6fc94d821fa4b497c33a0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-28-frame-690.png",
+      "sha256": "3840c7a281b5732a793f62702ee62fbd623bd2acd727ada48fe999ac2a20bd49"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-29-roof-land-1.png",
+      "sha256": "80e14c2921a4b32ee76e70c049bcb711225a8756e7b3eef3585edc097403fad5"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-30-frame-720.png",
+      "sha256": "2360152742d9d55898d361aa3bad470c546d284a30b2e170b665d108b1dc0bad"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-31-frame-750.png",
+      "sha256": "9f0b402b7b4ec81acaf2e2020ea7d0e76fffd89b77ba6edcbde20178ef78c7d0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-32-portal-visible-1.png",
+      "sha256": "21bccc086f7edcc3a4a8a06ed247747fc1b1a5a2afb4c9a97c3b478ff16d70c8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-33-warp-start-1.png",
+      "sha256": "60771d16d55a0debfac5619fd62feae939f16cf3ac4a4fbab649eb18e86747dc"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-34-frame-780.png",
+      "sha256": "019cc15e11013d5f345a659675aff1081edfffa6797e66808000c7903e978914"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-35-warp-land-1.png",
+      "sha256": "d4ee7aea01e3635456da6af3eba99f0dd3bca0b82761e4c10a1294f20193d850"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-36-frame-810.png",
+      "sha256": "52d252abe1415bf7318b4903044721ae4c388dde737dfc9f20ba3d1bf26d86f4"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-37-roof-land-2.png",
+      "sha256": "9830bbec2db0d6b1ea48a51f5462703e7365e9fa3a3d90d1fe742fcce8e6c750"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-38-frame-840.png",
+      "sha256": "3f512410a9d108e2fc766708d2b955308c835b08b1bde66d8df94fc993d92d99"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-39-frame-870.png",
+      "sha256": "f739a99d4c8f8dc977eb8f0fa18a2a4efb8c12fcf61515b4c6d7186ee9a72861"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-wait-right-portal-40-final.png",
+      "sha256": "720fe7af1c641a286fceecce6e0b4cf8f4aced1b6a662696f284cf8d2d5def57"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation.json",
+      "sha256": "be19f1bbd43981c466b2b72a028f38cc55ec9405d330745532193bdabfba6474"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-action.js",
+      "sha256": "4ba0aaa26e1ad2fcd192b3b2ddb22cc2bf2af490b9d5c8870e1c6a7ee6830013"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-0-initial.png",
+      "sha256": "bc47f77cd7c57f4928eccb58355e9fe170382d560c9db7bc8ba9a8396680f301"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-1-portal-visible-2.png",
+      "sha256": "bc47f77cd7c57f4928eccb58355e9fe170382d560c9db7bc8ba9a8396680f301"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-2-frame-30.png",
+      "sha256": "7b3613aec9d73653308b165a4833b33e5f73cfe6db49264a607a5751f0e4f6a0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-3-warp-start-2.png",
+      "sha256": "52a4c089f596e7782eda9843aba98e866089f2d6560b3cc3cc49a299ae120cbb"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-4-warp-land-2.png",
+      "sha256": "b2e190a995ab2bf327dcc1195855dd2fa5b0783db2fad22f6f1f9b7657069cbb"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-5-frame-60.png",
+      "sha256": "9e34fe65df2473c8483320773289d614138f1c0ea382c78584d24c8c5dcc5773"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-6-frame-90.png",
+      "sha256": "4e5135a9fb0460162e3a7dc794b1f78b55041f1ef2d8fe2a7be2915ff5aff602"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-7-frame-120.png",
+      "sha256": "cf9e6108615cbbfc67c221762c29f879fe6bbec30b9b1c44b423c463f034c469"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-8-frame-150.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-9-frame-180.png",
+      "sha256": "e106e4fe130df0c7bbbe7612ca713db0842213649800af336070a02f637e9605"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-10-frame-210.png",
+      "sha256": "e106e4fe130df0c7bbbe7612ca713db0842213649800af336070a02f637e9605"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-11-frame-240.png",
+      "sha256": "e106e4fe130df0c7bbbe7612ca713db0842213649800af336070a02f637e9605"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-12-frame-270.png",
+      "sha256": "bcb8df20cfd6648222ceb4550a92e900133ae3bac03ebb266dc56a9e7f784338"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-13-frame-300.png",
+      "sha256": "bcb8df20cfd6648222ceb4550a92e900133ae3bac03ebb266dc56a9e7f784338"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-14-frame-330.png",
+      "sha256": "bcb8df20cfd6648222ceb4550a92e900133ae3bac03ebb266dc56a9e7f784338"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-15-frame-360.png",
+      "sha256": "f5a1b525d0c5cc6949e9d4874a9ae6c14931a1a175dd3cba048069bfe44d3bbf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-16-frame-390.png",
+      "sha256": "f5a1b525d0c5cc6949e9d4874a9ae6c14931a1a175dd3cba048069bfe44d3bbf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-17-frame-420.png",
+      "sha256": "caa597ca2741d289f26a26c43ae04dcefd531f563af7a9040b7aa3698e33c317"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-18-frame-450.png",
+      "sha256": "f5a1b525d0c5cc6949e9d4874a9ae6c14931a1a175dd3cba048069bfe44d3bbf"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-third-roof-continuation-19-final.png",
+      "sha256": "1beeb33355d2cdb024dbc75d21336472d2ba528e599fab70769b30d3b5e001ce"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth-capture.mjs",
+      "sha256": "60818e1d45d57727a6994831f5732bfb505db8401a9ddcb699409587ad443fe8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-run-capture.mjs",
+      "sha256": "1cc4662517a4b4c3bfeac624a5f11a74032524c4e4576bfffc81d9d505439676"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-independent-successor-native.png",
+      "sha256": "8f1cd7637e286138a59738952e56d58a529406bf4da38b1e0ab74f586e8c8bc6"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth5-independent-successor-960.png",
+      "sha256": "6da1e3b5df09a7bf21caaeb35e15257e2c826d29bbf2d25a7fe4290901e0e711"
+    }
+  ],
+  "limits": "Room5 passage is two segments with matching live693/108 handoff at the third roof. Both successful traces recorded zero canvas replacements; the replacement hypothesis is unconfirmed. Left third-portal nonactivation is an observed failure, not an exact hidden-state explanation. Full single-capture room5, local rebuild, exact timing/collision, RGB/HUD/map/phone remain unverified.",
+  "replica_evidence": "poki-part-two-tenth-reconstruction.json"
+}

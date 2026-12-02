@@ -1,0 +1,16 @@
+{
+  "id":"2-13-4",
+  "source":"https://poki.com/zh/g/level-devil",
+  "method":"Ordinary keyboard events and visible canvas pixels; no engine, storage or resource inspection.",
+  "recording":"poki-live/thirteenth-part-two/poki2-thirteenth4-bottom-route-r49.json",
+  "successor":"poki-live/thirteenth-part-two/poki2-thirteenth4-successor-r50-1-fifth-entry.png",
+  "spawn":[150,78],
+  "door":[66,396,36,36],
+  "geometry":{"walls":[[0,0,30,540],[930,0,30,540]],"corridor_floor_tops":[108,180,252,324],"floor_thickness":36,"right_gaps":[678,714],"left_gaps":[246,282],"bottom_floor":[0,432,960,108]},
+  "verified_route":"Right to696, drop; left to255, drop; right to696, drop; keep right to909 through the revealed right-wall exit, drop. Walk left, jump around675 over606..642, jump around495 over426..462, then continue into the left door.",
+  "failure_comparison":"R45/R46/R47 take the fourth left gap and die: the visibly open246..282 gap supports the actor. R48 takes the real right exit into the bottom corridor.",
+  "observed_dynamic_blocks":[[606,396,36,36],[426,396,36,36],[246,360,36,36]],
+  "reconstructed_motion":{"upper_saws":450,"fourth_saw":675,"bottom_saw":225},
+  "remaining":["Saw trigger versus timer behavior and exact delays","Concealed support extent","Ceiling teeth layout","Rise/reveal timing","Physics/collision","Native complete route","Actor/door/HUD","Phone"],
+  "ready_for_1_to_1":false
+}

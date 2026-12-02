@@ -1,0 +1,616 @@
+{
+  "active": "2-7-1",
+  "source_passed": [
+    "2-6-1",
+    "2-6-2",
+    "2-6-3",
+    "2-6-4",
+    "2-6-5"
+  ],
+  "replica_pending": [],
+  "phase": "sixth-browser-complete-continue-seventh",
+  "counts": {
+    "canonical": 109,
+    "reference": 110,
+    "local_routes": 222
+  },
+  "ready_for_1_to_1": false,
+  "current_original": {
+    "task_space": 4,
+    "page": "p1",
+    "id": "2-7-1",
+    "state": "Visible seventh first stage, reached with ordinary touches through the restored chapter map. No gameplay inputs yet.",
+    "map_capture": "poki-live/part-two-seventh-door-raw/poki2-seventh-entry-chapter-map-browser.png",
+    "entry_capture": "poki-live/part-two-seventh-door-raw/poki2-seventh1-visible-entry-browser.png"
+  },
+  "current_local": {
+    "task_space": 4,
+    "page": "p5",
+    "url": "http://127.0.0.1:8775/"
+  },
+  "quality": {
+    "first_round": "Direct run and jump attempts exposed falling object impacts and the insufficient 42..48px jump for72px steps.",
+    "comparison": "Stationary and sustained oscillation reject an input timer in stage1. Public mobile screenshots suggest retained footholds and final two-drop sequence; Poki source was checked directly.",
+    "revision": "Use leftmost refuge in1; use retained footholds, pit lip position and final retreat in2. Stop treating the purple-eye transition as death.",
+    "second_round": "Uninterrupted source routes and independent visible successor states confirm2-6-2 and2-6-3. Frozen hashes and PNG row runs verify evidence and geometry, not a replica.",
+    "build_first_two": {
+      "first_round": "Runtime traces exposed overlong shard spread and lost contact while carried by descending footholds.",
+      "comparison": "Frozen PNG masks independently compared terrain, spike silhouette, four retained outlines and the translated falling outline; standing traces exposed a premature pit jump.",
+      "revision": "Fix falling support carriage, keep source left refuge safe, wait until the pit foothold settles, extract falling bag pixel rows and rain columns, shatter rain against the raised platform.",
+      "second_round": "Current browser two main routes, five counterexamples, R resets, uninterrupted two-stage automatic chain and all222 routes passed; eight listed masks and source standing height ranges agree. Native rates remain unverified."
+    },
+    "build_third": {
+      "first_round": "Source straight run and left refuge die; premature gap crossing hits shards; four rows precede a surviving leftward rolling pot.",
+      "comparison": "Overlapping first/second gaps beat chasing the second deceptive right gap. Frozen PNG masks exposed the first pot mouth and missing right edge of the rolling silhouette.",
+      "revision": "Wait for shattering, shift only slightly in second row, move after settling, jump the final roller. Rebuild exact selected sprite rows and capture the unobstructed roller after detached shards clear.",
+      "second_round": "Current main, five counterexamples, six R resets and automatic1→2→3→4 browser chain pass; three masks have0diff and shifted pair endpoints match; all222 routes pass. Native motion remains unverified."
+    },
+    "source_fourth": {
+      "first_round": "Standing and stationary/directional jumps fail against the fifth staggered row.",
+      "comparison": "Visible platform rows reveal a second raised button at648; pressing it restores normal direction and boosts movement. Wall-only running stalls against the raised exit block.",
+      "revision": "Wait out third fragments, press second button, release after reversal, distinguish fourth108-column from fifth diagonal pots, leave after visible debris clears, jump near190.",
+      "second_round": "Uninterrupted source fourth run passes; independent no-input fifth progress/terrain confirms the successor. Frozen source hashes retain all259 prior files unchanged."
+    },
+    "build_fourth": {
+      "first_round": "Running exposed excessive first-row fragment reach and a route waiting for an already shattered row.",
+      "comparison": "Source pixels showed limited first-row remnants, different third-row danger, and disappearance of the first button when the second appears.",
+      "revision": "Keep row arrival observations, configure fragment drift per row, remove the first button on second appearance, preserve the second-button speed reversal and final wall jump.",
+      "second_round": "Current browser main, six counterexamples, seven R resets and automatic1→2→3→4→5 chain pass; six selected masks have0diff, four row column sets and diagonal18px offsets agree;222 routes pass. Exact native dynamics remain unverified."
+    },
+    "source_fifth": {
+      "first_round": "Repeating central cover fails on third; direct final-door running and stopping fail.",
+      "comparison": "Left refuge succeeds on third and fourth; final right refuge succeeds. Fourth stationary378 is untriggered and must not count as a trap-survival test.",
+      "revision": "Trigger fourth before retreating, wait at final right cover, and follow the relocated door after the pot shatters.",
+      "second_round": "A reset-to-fourth capture and uninterrupted continued final exit return to the map; independent no-input map and seventh entry confirm completion. Single-capture and replica evidence remain pending."
+    },
+    "build_fifth": {
+      "first_round": "Current route exposed zero-width ceilings catching later pots; direct final running reached the old door before its retreat.",
+      "comparison": "Frozen source pixels and source death routes distinguish centered waiting, triggering before the fourth retreat, and final right cover waiting. Third shifted cover has a frozen row scan but no matching saved full PNG.",
+      "revision": "Exclude empty platforms from collisions, add opt-in pot tracking, advance before fourth retreat, rebuild and clear each cover, and move the final door and left wall automatically before a direct run can enter the old door.",
+      "second_round": "Current browser main, seven counterexamples, eight R resets, automatic1→2→3→4→5→7 chain and222 routes pass. Ten PNG mask comparisons plus one frozen visible-row comparison have0diff; native dynamics and exact1:1 remain unverified."
+    }
+  },
+  "remaining": "第六落物门五关原作通关与本地实玩、整门连续流程已通过；继续第七门及余下主线。第五关原作通关由两段无重置续接记录确认，单段R到出口仍待补。原生动态、碎片、触发边界、精确碰撞、门和角色像素、HUD、地图脸、真实总数、Balls首关、16-1连续来源和手机仍待核验；精确1:1未通过。",
+  "replica_passed": [
+    "2-6-1",
+    "2-6-2",
+    "2-6-3",
+    "2-6-4",
+    "2-6-5"
+  ],
+  "browser_main_wins": 2,
+  "counterexample_checks": 5,
+  "browser_resets": 7,
+  "continuous_successor": "2-7-1",
+  "static_and_translated_masks": [
+    {
+      "name": "first-initial",
+      "source": "poki2-sixth1-left-refuge-1-initial.png",
+      "local": "2-6-1-initial-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          850,
+          318,
+          50,
+          45
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "first-cleared-platform",
+      "source": "poki2-sixth1-left-refuge-18-rain-cleared.png",
+      "local": "2-6-1-phase-2-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          850,
+          318,
+          50,
+          45
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "second-initial-stairs-and-spikes",
+      "source": "poki2-sixth2-last-refuge-route-1-initial.png",
+      "local": "2-6-2-initial-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          24,
+          102,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-0",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        750,
+        318,
+        36,
+        42
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-1",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        534,
+        318,
+        36,
+        30
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-2",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        318,
+        252,
+        36,
+        36
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-3",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        174,
+        174,
+        36,
+        42
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "falling-outline-translated",
+      "source_bounds": [
+        750,
+        315,
+        36,
+        36
+      ],
+      "local_bounds": [
+        750,
+        165,
+        36,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "limitation": "Translation compares the current falling silhouette, not native drop timing."
+    }
+  ],
+  "browser": "../../only-one-door-replica/tests/poki-part-two-falling-browser-main.json",
+  "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-falling-retry-negative.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-browser-continuous.json",
+  "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-comparison.json",
+  "third_browser_main_wins": 1,
+  "third_counterexample_checks": 5,
+  "third_browser_resets": 6,
+  "third_evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-third-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-third-comparison.json"
+  },
+  "third_static_and_translated_masks": [
+    {
+      "name": "initial-floor",
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "first-rain-outline",
+      "source": "poki2-sixth3-jump-rolling-4-first-low.png",
+      "local": "2-6-3-first-row-low-falling-third-browser-main.png",
+      "source_bounds": [
+        36,
+        261,
+        27,
+        36
+      ],
+      "local_bounds": [
+        36,
+        273,
+        27,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "detached_local_fragment_pixels": 0,
+      "limit": "Translated outline; not native timing, wobble or collision proof."
+    },
+    {
+      "name": "rolling-outline",
+      "source": "poki2-sixth3-jump-rolling-25-roller-approach.png",
+      "local": "2-6-3-roller-clear-falling-third-browser-main.png",
+      "source_bounds": [
+        738,
+        294,
+        36,
+        24
+      ],
+      "local_bounds": [
+        516,
+        294,
+        36,
+        24
+      ],
+      "solid_mask_differences": 0,
+      "detached_local_fragment_pixels": 0,
+      "limit": "Translated outline; not native timing, wobble or collision proof."
+    }
+  ],
+  "fourth_browser_main_wins": 1,
+  "fourth_counterexample_checks": 6,
+  "fourth_browser_resets": 7,
+  "fourth_evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-comparison.json"
+  },
+  "fourth_masks": [
+    {
+      "name": "floor-and-first-raised-button",
+      "source": "0-initial",
+      "local": "initial",
+      "region": [
+        66,
+        300,
+        840,
+        240
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "first-pressed-button",
+      "source": "7-first-low",
+      "local": "phase-3",
+      "region": [
+        678,
+        375,
+        36,
+        21
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "second-raised-button",
+      "source": "20-third-cleared-before-button",
+      "local": "second-button-raised",
+      "region": [
+        630,
+        375,
+        60,
+        21
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "second-pressed-button",
+      "source": "25-fourth-cleared-fast-route",
+      "local": "second-button-pressed",
+      "region": [
+        642,
+        381,
+        30,
+        15
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "exit-raised-wall",
+      "source": "29-frame-475",
+      "local": "exit-wall-raised",
+      "region": [
+        102,
+        360,
+        36,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "translated-falling-pot",
+      "source_bounds": [
+        180,
+        300,
+        27,
+        36
+      ],
+      "local_bounds": [
+        180,
+        309,
+        27,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "limit": "Translated silhouette; no native motion or collision claim."
+    }
+  ],
+  "fifth_exploration": "poki-part-two-sixth-5-exploration.json",
+  "fifth_source_single_capture_complete": false,
+  "fifth_browser_main_wins": 1,
+  "fifth_counterexample_checks": 7,
+  "fifth_browser_resets": 8,
+  "fifth_evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-comparison.json"
+  },
+  "fifth_masks": [
+    {
+      "name": "cleared-corridor-0",
+      "source": "poki2-sixth5-four-trigger-3-first-cleared.png",
+      "local": "2-6-5-corridor-0-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-1",
+      "source": "poki2-sixth5-four-trigger-10-second-cleared.png",
+      "local": "2-6-5-corridor-1-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-2",
+      "source": "poki2-sixth5-four-trigger-17-third-cleared.png",
+      "local": "2-6-5-corridor-2-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-3",
+      "source": "poki2-sixth5-four-trigger-25-fourth-cleared.png",
+      "local": "2-6-5-corridor-3-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-4",
+      "source": "poki2-sixth5-final-right-cover-17-fifth-cleared.png",
+      "local": "2-6-5-final-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-0-426",
+      "source": "poki2-sixth5-center-cover-4-frame-75.png",
+      "local": "2-6-5-cover-0-426-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        36,
+        660,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-1-462",
+      "source": "poki2-sixth5-second-cover-9-frame-150.png",
+      "local": "2-6-5-cover-1-462-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        108,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-2-390",
+      "source": "poki2-sixth5-four-trigger-14-third-cover.png",
+      "local": "2-6-5-cover-2-390-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        180,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-3-318",
+      "source": "poki2-sixth5-four-trigger-23-frame-990.png",
+      "local": "2-6-5-cover-3-318-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        252,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-4-516",
+      "source": "poki2-sixth5-final-right-cover-11-frame-200.png",
+      "local": "2-6-5-cover-4-516-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        324,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "third-shifted-cover-visible-row",
+      "source": "poki2-sixth5-four-trigger.json",
+      "frame": 683,
+      "local": "2-6-5-cover-2-318-falling-fifth-browser-main.png",
+      "solid_mask_differences": 0,
+      "method": "Frozen visible-pixel row scan, rather than a full PNG at this unsaved frame.",
+      "limit": "This check establishes the horizontal span; it does not compare the full cover image."
+    }
+  ]
+}

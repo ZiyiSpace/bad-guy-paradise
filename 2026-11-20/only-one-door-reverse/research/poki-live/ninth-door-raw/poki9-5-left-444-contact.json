@@ -1,0 +1,92 @@
+{
+  "state": "left-button-pressed",
+  "records": [
+    {
+      "frame": 1,
+      "at": 704.5,
+      "state": "start",
+      "player": null
+    },
+    {
+      "frame": 2,
+      "at": 1695.9000000953674,
+      "state": "left-444-button",
+      "player": null
+    },
+    {
+      "frame": 3,
+      "at": 1734.9000000953674,
+      "state": "left-444-button",
+      "player": null
+    },
+    {
+      "frame": 4,
+      "at": 1801.3000001907349,
+      "state": "left-444-button",
+      "player": null
+    },
+    {
+      "frame": 5,
+      "at": 1815,
+      "state": "left-444-button",
+      "player": null
+    },
+    {
+      "frame": 6,
+      "at": 1830.6000001430511,
+      "state": "left-444-button",
+      "player": null
+    },
+    {
+      "frame": 7,
+      "at": 1867.1000001430511,
+      "state": "left-444-button",
+      "player": {
+        "x": 266,
+        "y": 207,
+        "w": 122,
+        "h": 113
+      }
+    },
+    {
+      "frame": 8,
+      "at": 1899.7000000476837,
+      "state": "left-444-button",
+      "player": {
+        "x": 266,
+        "y": 208,
+        "w": 122,
+        "h": 112
+      }
+    },
+    {
+      "frame": 9,
+      "at": 1931.6000001430511,
+      "state": "left-444-button",
+      "player": {
+        "x": 266,
+        "y": 208,
+        "w": 122,
+        "h": 111
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "left-444-button",
+      "file": "poki9-5-left-444-contact-0-left-444-button.png"
+    },
+    {
+      "state": "shape-7-122x113",
+      "file": "poki9-5-left-444-contact-1-shape-7-122x113.png"
+    },
+    {
+      "state": "shape-8-122x112",
+      "file": "poki9-5-left-444-contact-2-shape-8-122x112.png"
+    },
+    {
+      "state": "left-button-pressed",
+      "file": "poki9-5-left-444-contact-3-left-button-pressed.png"
+    }
+  ]
+}

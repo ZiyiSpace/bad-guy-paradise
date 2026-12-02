@@ -1,0 +1,623 @@
+{
+  "done": false,
+  "state": "exit",
+  "frameNo": 350,
+  "records": [
+    {
+      "tag": "return-and-jump-from-third-spring",
+      "at": 284,
+      "player": {
+        "x": 542,
+        "y": 118,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-0.png"
+    },
+    {
+      "tag": "advance-24",
+      "at": 747.1000001430511,
+      "player": {
+        "x": 623,
+        "y": 85,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-1.png"
+    },
+    {
+      "tag": "high-step-safe",
+      "at": 881.6000001430511,
+      "player": {
+        "x": 648,
+        "y": 113,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-2.png"
+    },
+    {
+      "tag": "skip-hidden-final-spring",
+      "at": 1232.8000001907349,
+      "player": {
+        "x": 716,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-3.png"
+    },
+    {
+      "tag": "exit-42",
+      "at": 1331.7000000476837,
+      "player": {
+        "x": 730,
+        "y": 93,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-4.png"
+    },
+    {
+      "tag": "exit-48",
+      "at": 1548.1000001430511,
+      "player": {
+        "x": 770,
+        "y": 76,
+        "w": 19,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-5.png"
+    },
+    {
+      "tag": "exit-54",
+      "at": 1730.8000001907349,
+      "player": {
+        "x": 805,
+        "y": 115,
+        "w": 16,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-6.png"
+    },
+    {
+      "tag": "exit-60",
+      "at": 1930.9000000953674,
+      "player": {
+        "x": 840,
+        "y": 129,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-7.png"
+    },
+    {
+      "tag": "exit-66",
+      "at": 2130.800000190735,
+      "player": {
+        "x": 876,
+        "y": 204,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-8.png"
+    },
+    {
+      "tag": "exit-72",
+      "at": 2347.4000000953674,
+      "player": {
+        "x": 913,
+        "y": 302,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-9.png"
+    },
+    {
+      "tag": "exit-78",
+      "at": 2546.7000000476837,
+      "player": {
+        "x": 913,
+        "y": 391,
+        "w": 17,
+        "h": 25
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-10.png"
+    },
+    {
+      "tag": "exit-84",
+      "at": 2746.7000000476837,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-11.png"
+    },
+    {
+      "tag": "exit-90",
+      "at": 2918.9000000953674,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-12.png"
+    },
+    {
+      "tag": "exit-96",
+      "at": 3113.5,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-13.png"
+    },
+    {
+      "tag": "exit-102",
+      "at": 3313.5,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-14.png"
+    },
+    {
+      "tag": "exit-108",
+      "at": 3514.5,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-15.png"
+    },
+    {
+      "tag": "exit-114",
+      "at": 3713.7000000476837,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-16.png"
+    },
+    {
+      "tag": "exit-120",
+      "at": 3914.4000000953674,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-17.png"
+    },
+    {
+      "tag": "exit-126",
+      "at": 4131,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-18.png"
+    },
+    {
+      "tag": "exit-132",
+      "at": 4315.800000190735,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-19.png"
+    },
+    {
+      "tag": "exit-138",
+      "at": 4530.700000047684,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-20.png"
+    },
+    {
+      "tag": "exit-144",
+      "at": 4730.900000095367,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-21.png"
+    },
+    {
+      "tag": "exit-150",
+      "at": 4913.600000143051,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-22.png"
+    },
+    {
+      "tag": "exit-156",
+      "at": 5130.100000143051,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-23.png"
+    },
+    {
+      "tag": "exit-162",
+      "at": 5330.5,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-24.png"
+    },
+    {
+      "tag": "exit-168",
+      "at": 5531.900000095367,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-25.png"
+    },
+    {
+      "tag": "exit-174",
+      "at": 5731.200000047684,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-26.png"
+    },
+    {
+      "tag": "exit-180",
+      "at": 5930.600000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-27.png"
+    },
+    {
+      "tag": "exit-186",
+      "at": 6114.800000190735,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-28.png"
+    },
+    {
+      "tag": "exit-192",
+      "at": 6281.100000143051,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-29.png"
+    },
+    {
+      "tag": "exit-198",
+      "at": 6480.700000047684,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-30.png"
+    },
+    {
+      "tag": "exit-204",
+      "at": 6680.800000190735,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-31.png"
+    },
+    {
+      "tag": "exit-210",
+      "at": 6882.100000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-32.png"
+    },
+    {
+      "tag": "exit-216",
+      "at": 7080.300000190735,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-33.png"
+    },
+    {
+      "tag": "exit-222",
+      "at": 7247.600000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-34.png"
+    },
+    {
+      "tag": "exit-228",
+      "at": 7447.700000047684,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-35.png"
+    },
+    {
+      "tag": "exit-234",
+      "at": 7664.800000190735,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-36.png"
+    },
+    {
+      "tag": "exit-240",
+      "at": 7867.5,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-37.png"
+    },
+    {
+      "tag": "exit-246",
+      "at": 8097.200000047684,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-38.png"
+    },
+    {
+      "tag": "exit-252",
+      "at": 8298.100000143051,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-39.png"
+    },
+    {
+      "tag": "exit-258",
+      "at": 8497.700000047684,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-40.png"
+    },
+    {
+      "tag": "exit-264",
+      "at": 8696.5,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-41.png"
+    },
+    {
+      "tag": "exit-270",
+      "at": 8897.5,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-42.png"
+    },
+    {
+      "tag": "exit-276",
+      "at": 9097.600000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-43.png"
+    },
+    {
+      "tag": "exit-282",
+      "at": 9297.400000095367,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-44.png"
+    },
+    {
+      "tag": "exit-288",
+      "at": 9497.5,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-45.png"
+    },
+    {
+      "tag": "exit-294",
+      "at": 9714.100000143051,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-46.png"
+    },
+    {
+      "tag": "exit-300",
+      "at": 9914.700000047684,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-47.png"
+    },
+    {
+      "tag": "exit-306",
+      "at": 10113.200000047684,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-48.png"
+    },
+    {
+      "tag": "exit-312",
+      "at": 10280.200000047684,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-49.png"
+    },
+    {
+      "tag": "exit-318",
+      "at": 10481,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-50.png"
+    },
+    {
+      "tag": "exit-324",
+      "at": 10681.100000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-51.png"
+    },
+    {
+      "tag": "exit-330",
+      "at": 10880.600000143051,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 17,
+        "h": 24
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-52.png"
+    },
+    {
+      "tag": "exit-336",
+      "at": 11086.100000143051,
+      "player": {
+        "x": 915,
+        "y": 439,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-53.png"
+    },
+    {
+      "tag": "exit-342",
+      "at": 11247.800000190735,
+      "player": {
+        "x": 917,
+        "y": 439,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-54.png"
+    },
+    {
+      "tag": "exit-348",
+      "at": 11447,
+      "player": {
+        "x": 913,
+        "y": 437,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki7-4-end-controller-1795517610057-55.png"
+    }
+  ]
+}

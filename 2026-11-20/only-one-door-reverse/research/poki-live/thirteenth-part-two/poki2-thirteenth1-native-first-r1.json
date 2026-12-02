@@ -1,0 +1,2267 @@
+{
+  "state": "actor-lost",
+  "records": [
+    {
+      "frame": 1,
+      "at": 36.099999994039536,
+      "state": "start",
+      "player": {
+        "x": 42,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1035.4000000059605,
+      "state": "walk",
+      "player": {
+        "x": 57,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 3,
+      "at": 1062.2999999970198,
+      "state": "walk",
+      "player": {
+        "x": 63,
+        "y": 258,
+        "w": 18,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 4,
+      "at": 1096.5999999940395,
+      "state": "walk",
+      "player": {
+        "x": 72,
+        "y": 258,
+        "w": 12,
+        "h": 27
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 5,
+      "at": 1139.2999999970198,
+      "state": "walk",
+      "player": {
+        "x": 81,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 6,
+      "at": 1161.9000000059605,
+      "state": "walk",
+      "player": {
+        "x": 84,
+        "y": 258,
+        "w": 15,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 7,
+      "at": 1196.7000000029802,
+      "state": "walk",
+      "player": {
+        "x": 90,
+        "y": 258,
+        "w": 15,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 8,
+      "at": 1230,
+      "state": "walk",
+      "player": {
+        "x": 93,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 9,
+      "at": 1261.9000000059605,
+      "state": "walk",
+      "player": {
+        "x": 99,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 10,
+      "at": 1296.7999999970198,
+      "state": "walk",
+      "player": {
+        "x": 108,
+        "y": 258,
+        "w": 12,
+        "h": 27
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 11,
+      "at": 1329.5999999940395,
+      "state": "walk",
+      "player": {
+        "x": 114,
+        "y": 258,
+        "w": 12,
+        "h": 27
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 12,
+      "at": 1362.7999999970198,
+      "state": "walk",
+      "player": {
+        "x": 123,
+        "y": 258,
+        "w": 9,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 13,
+      "at": 1404.2000000029802,
+      "state": "walk",
+      "player": {
+        "x": 129,
+        "y": 258,
+        "w": 15,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 14,
+      "at": 1439.2999999970198,
+      "state": "walk",
+      "player": {
+        "x": 132,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 15,
+      "at": 1484.5999999940395,
+      "state": "walk",
+      "player": {
+        "x": 138,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 16,
+      "at": 1512.9000000059605,
+      "state": "walk",
+      "player": {
+        "x": 144,
+        "y": 258,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 17,
+      "at": 1547,
+      "state": "walk",
+      "player": {
+        "x": 153,
+        "y": 258,
+        "w": 12,
+        "h": 27
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 18,
+      "at": 1571.9000000059605,
+      "state": "walk",
+      "player": {
+        "x": 162,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 19,
+      "at": 1603.5999999940395,
+      "state": "walk",
+      "player": {
+        "x": 168,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 20,
+      "at": 1639.5999999940395,
+      "state": "walk",
+      "player": {
+        "x": 171,
+        "y": 258,
+        "w": 15,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    },
+    {
+      "frame": 21,
+      "at": 1687.4000000059605,
+      "state": "walk",
+      "player": null,
+      "input": [
+        "right"
+      ],
+      "rowMasks": [
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 264,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 276,
+          "ranges": []
+        },
+        {
+          "y": 279,
+          "ranges": []
+        },
+        {
+          "y": 282,
+          "ranges": []
+        },
+        {
+          "y": 285,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 258,
+        "w": 27,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki2-thirteenth1-native-first-r1-0-entry.png"
+    },
+    {
+      "state": "frame-20",
+      "frame": 20,
+      "file": "poki2-thirteenth1-native-first-r1-1-frame-20.png"
+    },
+    {
+      "state": "actor-lost",
+      "frame": 21,
+      "file": "poki2-thirteenth1-native-first-r1-2-actor-lost.png"
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": true,
+    "solidRgb": [
+      48,
+      6,
+      49
+    ],
+    "every": 20,
+    "duration": 18000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      108,
+      144,
+      180,
+      216,
+      240,
+      252,
+      264,
+      270,
+      276,
+      279,
+      282,
+      285,
+      288,
+      324,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/thirteenth-part-two/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "tag": "poki2-thirteenth1-native-first-r1",
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-thirteenth-controller.js"
+  },
+  "method": "Native trusted browser keyboard input, visible canvas sampling; no engine state."
+}

@@ -1,0 +1,51 @@
+if(count===1){release();mark('prepare');}
+if(state==='prepare'){
+ if(pl&&pl.w<30&&pl.x<230&&pl.y<80){release();mark('third-platform-ride');}
+ if(state==='prepare'&&pl&&pl.w<30&&pl.x<300){send('left',true);}
+ if(!pl||pl.y>450){release();mark('ready');}
+ if(pl&&pl.w<24&&pl.x>690&&pl.x<740&&pl.y>=150&&pl.y<=152){release();mark('start-wait');}
+}
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x>690&&pl.x<740&&pl.y>=150&&pl.y<=152){release();mark('start-wait');}
+}
+const legs=[
+ ['start-wait','edge-1','jump-1','landing-1',699,622,187,'land-1',606,642],
+ ['land-1','edge-2','jump-2','landing-2',627,550,223,'land-2',534,570],
+ ['land-2','edge-3','jump-3','landing-3',555,478,259,'land-3',462,498],
+ ['land-3','edge-4','jump-4','landing-4',483,406,295,'land-4',390,426],
+ ['land-4','edge-5','jump-5','landing-5',411,334,331,'leftmost-land',318,354]
+];
+for(const leg of legs){
+ if(state===leg[0]&&count-arrivalFrame>8){send('left',true);mark(leg[1]);}
+ if(state===leg[1]){send('left',true);if(pl&&pl.w<30&&pl.x+pl.w/2<=leg[4]){send('jump',true);mark(leg[2]);}}
+ if(state===leg[2]){
+  send('left',true);if(count-arrivalFrame>2)send('jump',false);
+  if(pl&&pl.w<30&&pl.x<=leg[5]){release();mark(leg[3]);}
+ }
+ if(state===leg[3]){
+  if(pl&&pl.w<30&&pl.x+pl.w>leg[8]&&pl.x<leg[9]&&pl.y>=leg[6]-2&&pl.y<=leg[6]+2&&lastSeen&&Math.abs(pl.y-lastSeen.y)<2){release();mark(leg[7]);}
+ }
+}
+if(state==='leftmost-land'&&pl&&pl.w<30&&pl.x<200&&pl.y<125){send('right',true);send('jump',true);mark('second-platform-hop');}
+if(state==='second-platform-hop'){
+ send('right',true);if(count-arrivalFrame>3)send('jump',false);
+ if(pl&&pl.w<30&&pl.x>238){release();mark('second-platform-wait');}
+}
+if(state==='second-platform-wait'&&pl&&pl.w<30&&pl.x<180&&pl.y>210&&pl.y<240){release();send('jump',true);mark('third-platform-drop');}
+if(state==='third-platform-drop'){
+ if(count-arrivalFrame>3)send('jump',false);
+ steer(164);
+ if(pl&&pl.w<30&&pl.y>270){release();mark('third-platform-ride');}
+}
+if(state==='third-platform-ride'&&pl&&pl.w<30&&pl.x>650&&pl.y<170){send('right',true);mark('final-door-transfer');}
+if(state==='third-platform-ride'&&pl&&pl.w<30&&pl.x<220&&pl.y<80){send('right',true);send('jump',true);mark('fourth-platform-hop');}
+if(state==='fourth-platform-hop'){
+ send('right',true);if(count-arrivalFrame>3)send('jump',false);
+ if(pl&&pl.w<30&&pl.x>238){release();mark('fourth-platform-wait');}
+}
+if(state==='final-door-transfer'){send('right',true);if(pl&&pl.w<30&&pl.x>850){release();mark('door-arrival');}}
+if(state==='door-arrival'&&count-arrivalFrame>24){release();mark('door-result');stop=true;}
+if(['second-platform-wait','third-platform-drop','third-platform-ride','fourth-platform-wait'].includes(state)&&count%24===0)capture('carry-frame-'+count);
+if((state==='leftmost-land'||state==='second-platform-hop')&&count%24===0)capture('phase-frame-'+count);
+if(missing>8&&!['prepare','ready'].includes(state)){release();mark('missing');stop=true;}

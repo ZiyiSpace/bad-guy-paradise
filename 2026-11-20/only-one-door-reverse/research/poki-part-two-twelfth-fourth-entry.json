@@ -1,0 +1,22 @@
+{
+  "source_passed": false,
+  "ready_for_1_to_1": false,
+  "state": "Alive at fourth room entry, four filled HUD boxes. No fourth-room play attempted yet.",
+  "native": "poki-live/twelfth-fourth/initial-native.png",
+  "visible": "poki-live/twelfth-fourth/initial-visible.png",
+  "method": "Native screenshot cropped at observed game bounds207/16/836/470, nearest320 then960. Original canvas sampler returned transient background/incorrect partial geometry after viewport resize, so it is not used as entry evidence.",
+  "native_colors": {
+    "background": [187, 100, 73],
+    "solid": [71, 19, 101],
+    "note": "Native screenshot colors differ from direct canvas samples. Prior direct canvas source colors are200/94/65 and78/13/105; verify current sampling before using either."
+  },
+  "geometry": {
+    "spawn_estimate": [42, 186],
+    "roof": [0, 0, 960, 36],
+    "platform_y_range": [216, 252],
+    "platform_x_ranges": [[0, 66], [174, 210], [318, 354], [462, 498], [606, 642], [750, 786], [894, 960]],
+    "first_visible_cap": "At center192 on the first small island; narrow top186..198 at y201. Function unplayed.",
+    "door": "Hidden at entry"
+  },
+  "next": "Normally play fourth source, observe button changes and traps, then reconstruct and verify without game Skip or source engine/storage access."
+}

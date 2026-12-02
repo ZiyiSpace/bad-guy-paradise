@@ -1,0 +1,43 @@
+{
+  "scope": "Visible guide observations only; no native source state or assets",
+  "geometry": {
+    "leftWall": 138,
+    "rightWall": 822,
+    "beam": {"x": 138, "y": 216, "w": 684, "h": 36},
+    "standingColliderCandidate": {"aboveY": 187, "belowY": 252},
+    "initialTopTooth": {"x": 474, "y": 204, "w": 12, "h": 12}
+  },
+  "crossing": {
+    "evidence": [
+      "882.5 actor550/Y190 above;882.6 no actor visible inside beam;882.7 actor520/Y260 upside down below",
+      "886.2 actor hidden;886.3 actor469/Y187 above;886.6 hidden;886.7 actor542/Y253 below",
+      "889.0 actor589/Y258 partial under face;889.05 hidden;889.1 actor577/Y190 above"
+    ],
+    "conclusion": "The actor crosses through the beam while continuing horizontal motion; an instantaneous reposition would omit the observed occluded interval.",
+    "candidateImplementation": "Opt-in gravityFlip.crossSurface beam. Transit approximately0.16s between aboveY187 and belowY252. Ignore only that beam during the transit, continue horizontal input and hazard tests, occlude the rendered body with the beam. Final gravity pulls toward the same beam.",
+    "unverified": "Exact duration, original input mapping and body/collision dimensions"
+  },
+  "visibleSequence": [
+    "882 actor runs left above; nearx550 crosses below before first centre tooth",
+    "884.5 left-end turn: centre top tooth disappears; top teeth294 and654 appear; underside centre tooth474 appears",
+    "886.2 cross above nearx450, then886.6 cross below nearx522 before right top tooth654",
+    "887.8 right-end turn: top teeth become groups282..318 and642..678; underside centre becomes462..498",
+    "889.0 cross above nearx590 before underside centre;889.8 above near446",
+    "890.2 actor384 below; left top group has moved to underside282..318 while underside centre462..498 stays",
+    "891.0 actor244 above;891.4 left-end actor176 above;891.6 starts moving right and an upper wheel enters from the right",
+    "891.6 upper wheel centre~816;891.8~788;892~762: early speed135px/s",
+    "894 upper wheel centre~243 and lower wheel centre~426; actor647 on underside",
+    "895.0 actor721 below, door593/Y180;895.2 actor686 below, door566;895.4 actor649 below, door539",
+    "895.8 actor572 below, door485;896.0 actor544 above, door458;896.8 actor402 above, door351",
+    "Door translates left135px/s; player follows left about180px/s, allowing catch-up"
+  ],
+  "pendingEvidence": [
+    "Exact native trigger positions and crossing duration",
+    "Exact blade size and animation phase; current outline is traced from visible fifth-room pixels and inferred eightfold symmetry."
+  ],
+  "resolvedWheelEvidence": [
+    "Captured892.4..895 in0.2s intervals. Upper wheel moves135px/s until near660, then approximately360px/s; lower wheel enters at the same transition and moves360px/s.",
+    "Upper wheel leaves the left side around894.4; lower wheel leaves around894.8.",
+    "Door appears near the final right turn and moves left135px/s. Trigger location remains a guide-derived candidate."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "records": [
+    {
+      "at": 115.09999999403954,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 218.7000000178814,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 323.7000000178814,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 428.2000000178814,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 533.3000000119209,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 640.4000000059605,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 745.4000000059605,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "at": 850.8000000119209,
+      "actor": {
+        "x": 0,
+        "y": 90,
+        "w": 960,
+        "h": 450
+      },
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-seventh-door-third-native-r4-fast-0-entry.png"
+    },
+    {
+      "label": "at-533",
+      "file": "poki3-seventh-door-third-native-r4-fast-1-at-533.png"
+    },
+    {
+      "label": "terminal",
+      "file": "poki3-seventh-door-third-native-r4-fast-2-terminal.png"
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    }
+  ],
+  "method": "Native held ArrowRight; visible canvas sampled at 10Hz; ordinary DOM R reset."
+}

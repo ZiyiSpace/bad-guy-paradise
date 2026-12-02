@@ -1,0 +1,661 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "door_no": 12,
+  "status": "original-five-stage-main-routes-and-local-browser-verified; exact-fidelity-and-branches-pending",
+  "ready": false,
+  "verified_total_levels": null,
+  "measurement_space": "960x540 visible Canvas, brown=(98,76,64), background=(244,158,124)",
+  "collection": "Normal keyboard inputs and visible Canvas only; no original engine, level API or storage.",
+  "raw_directory": "poki-live/twelfth-door-raw",
+  "physics_caveat": "Sampler changes rendered frame rate and occasionally stalls; wall-clock values are not verified game constants.",
+  "shared_mechanic": [
+    "Starting a jump changes the 11x29 visible humanoid into an approximately 20x24 visible bird.",
+    "Bird automatically flies horizontally even without left/right keys. First, second, fourth and fifth start right; third starts left.",
+    "Holding jump makes one flap and then falls. Releasing and pressing again flaps repeatedly without the old draft's two-air-jump limit.",
+    "Wall buttons reverse automatic flight and activate the next part of the level. Ordinary solid contact can stall horizontal motion while vertical flight continues.",
+    "Visible source jump arc and bird/run displacement ratio are fitted independently of sampling milliseconds; local parameters are not original constants."
+  ],
+  "stages": [
+    {
+      "id": "1-12-1",
+      "original_solution_verified": true,
+      "geometry": {
+        "ceiling": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 36
+        },
+        "left_wall": {
+          "x": 0,
+          "y": 36,
+          "w": 30,
+          "h": 504
+        },
+        "platforms": [
+          {
+            "x": 0,
+            "y": 360,
+            "w": 102,
+            "h": 36
+          },
+          {
+            "x": 822,
+            "y": 360,
+            "w": 108,
+            "h": 36
+          }
+        ],
+        "idle_black_player": {
+          "x": 79,
+          "y": 331,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 324,
+          "w": 36,
+          "h": 36
+        },
+        "raised_exit_platform": {
+          "x": 822,
+          "y": 252,
+          "w": 108,
+          "h": 36
+        },
+        "raised_door": {
+          "x": 858,
+          "y": 216,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "No intermediate platforms: repeated flaps must cross the entire open pit.",
+        "Near the exit the complete exit platform and door rise 108 pixels. Flying toward the initial height misses the platform.",
+        "Successful trial raises its flight before the right platform and enters the raised door."
+      ],
+      "evidence": {
+        "held_failure": [
+          "poki12-1-hold-probe.json",
+          "poki12-1-hold-only-restarted.json",
+          "poki12-1-hold-only-restarted-final.png"
+        ],
+        "initial_height_failure": [
+          "poki12-1-first-route.json",
+          "poki12-1-first-route-3-landing.png"
+        ],
+        "success": [
+          "poki12-1-raised-exit-route.json",
+          "poki12-1-raised-exit-route-2-mid-flight.png"
+        ],
+        "successor": [
+          "poki12-2-ready.json",
+          "poki12-2-ready-final.png"
+        ]
+      },
+      "audit": "The raised-exit controller's terminal flight-failed is false: disappearance occurred at the door and a demon transition; independent next image proves stage two.",
+      "pending": [
+        "Precise exit trigger, rise speed, physical bird box, flap impulse and maximum fall speed."
+      ],
+      "local_reconstruction_verified": true,
+      "local_evidence": [
+        "poki-live/twelfth-door-raw/poki12-1-hold-probe.json",
+        "poki-live/twelfth-door-raw/poki12-1-hold-only-restarted.json",
+        "poki-live/twelfth-door-raw/poki12-1-hold-only-restarted-final.png",
+        "poki-live/twelfth-door-raw/poki12-1-first-route.json",
+        "poki-live/twelfth-door-raw/poki12-1-first-route-3-landing.png",
+        "poki-live/twelfth-door-raw/poki12-1-raised-exit-route.json",
+        "poki-live/twelfth-door-raw/poki12-1-raised-exit-route-2-mid-flight.png",
+        "poki-live/twelfth-door-raw/poki12-2-ready.json",
+        "poki-live/twelfth-door-raw/poki12-2-ready-final.png",
+        "../../only-one-door-replica/tests/1-12-1-flappy-start.png",
+        "../../only-one-door-replica/tests/1-12-1-flappy-event-0.png",
+        "../../only-one-door-replica/tests/poki-flappy-browser.json",
+        "../../only-one-door-replica/tests/poki-flappy-fidelity-final.log",
+        "poki-flappy-jump-comparison.json",
+        "poki-flappy-squeeze-comparison.json",
+        "poki-flappy-terrain-comparison.json"
+      ],
+      "local_validation_scope": "主要路线浏览器过门、12组分支、当前地形/拍翅/收刺对照；非所有支路与精确1:1。"
+    },
+    {
+      "id": "1-12-2",
+      "original_solution_verified": true,
+      "geometry": {
+        "ceiling": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 36
+        },
+        "left_wall": {
+          "x": 0,
+          "y": 252,
+          "w": 30,
+          "h": 144
+        },
+        "left_door_platform": {
+          "x": 30,
+          "y": 252,
+          "w": 72,
+          "h": 36
+        },
+        "spawn_column": {
+          "x": 66,
+          "y": 108,
+          "w": 36,
+          "h": 180
+        },
+        "right_blocks": [
+          {
+            "x": 750,
+            "y": 144,
+            "w": 36,
+            "h": 36
+          },
+          {
+            "x": 750,
+            "y": 252,
+            "w": 36,
+            "h": 36
+          },
+          {
+            "x": 750,
+            "y": 360,
+            "w": 36,
+            "h": 36
+          }
+        ],
+        "idle_black_player": {
+          "x": 81,
+          "y": 79,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 30,
+          "y": 216,
+          "w": 36,
+          "h": 36
+        },
+        "button_centers_visible": [
+          [
+            750,
+            270
+          ],
+          [
+            30,
+            342
+          ],
+          [
+            750,
+            162
+          ]
+        ]
+      },
+      "mechanic": [
+        "Fly right to the middle block's left-facing button; contact reverses the bird and reveals the left lower button.",
+        "Return low enough to pass beneath the spawn column, then contact the left button.",
+        "Left button retracts the spawn column to the left platform height and reveals the right upper button.",
+        "Fly right at the upper button's height, reverse there, then return to the left door above the retracted column."
+      ],
+      "evidence": {
+        "initial": [
+          "poki12-2-ready-final.png"
+        ],
+        "wrong_height": [
+          "poki12-2-right-gap-route.json",
+          "poki12-2-right-gap-route-final.png"
+        ],
+        "left_button_retraction": [
+          "poki12-2-two-buttons-route.json",
+          "poki12-2-two-buttons-route-final.png"
+        ],
+        "success": [
+          "poki12-2-three-reversals-restarted.json",
+          "poki12-2-three-reversals-restarted-3-left-door-flight.png"
+        ],
+        "successor": [
+          "poki12-3-initial-restart.json",
+          "poki12-3-initial-restart-final.png"
+        ]
+      },
+      "audit": "Earlier three-reversals-route detector confused the humanoid-to-bird pixel offset with reversal. The restarted sample restricts reversals to button locations and proves third stage independently.",
+      "pending": [
+        "Button collision radius, turn easing, column retract timing, all wrong-button contacts."
+      ],
+      "local_reconstruction_verified": true,
+      "local_evidence": [
+        "poki-live/twelfth-door-raw/poki12-2-ready-final.png",
+        "poki-live/twelfth-door-raw/poki12-2-right-gap-route.json",
+        "poki-live/twelfth-door-raw/poki12-2-right-gap-route-final.png",
+        "poki-live/twelfth-door-raw/poki12-2-two-buttons-route.json",
+        "poki-live/twelfth-door-raw/poki12-2-two-buttons-route-final.png",
+        "poki-live/twelfth-door-raw/poki12-2-three-reversals-restarted.json",
+        "poki-live/twelfth-door-raw/poki12-2-three-reversals-restarted-3-left-door-flight.png",
+        "poki-live/twelfth-door-raw/poki12-3-initial-restart.json",
+        "poki-live/twelfth-door-raw/poki12-3-initial-restart-final.png",
+        "../../only-one-door-replica/tests/1-12-2-flappy-start.png",
+        "../../only-one-door-replica/tests/1-12-2-flappy-button-right-middle.png",
+        "../../only-one-door-replica/tests/1-12-2-flappy-button-left-low.png",
+        "../../only-one-door-replica/tests/1-12-2-flappy-button-right-high.png",
+        "../../only-one-door-replica/tests/poki-flappy-browser.json",
+        "../../only-one-door-replica/tests/poki-flappy-fidelity-final.log",
+        "poki-flappy-jump-comparison.json",
+        "poki-flappy-squeeze-comparison.json",
+        "poki-flappy-terrain-comparison.json"
+      ],
+      "local_validation_scope": "主要路线浏览器过门、12组分支、当前地形/拍翅/收刺对照；非所有支路与精确1:1。"
+    },
+    {
+      "id": "1-12-3",
+      "original_solution_verified": true,
+      "geometry": {
+        "ceiling_spike_visible_bottom_initial": 83,
+        "floor_spike_visible_top_initial": 457,
+        "spawn_platform": {
+          "x": 750,
+          "y": 288,
+          "w": 108,
+          "h": 36
+        },
+        "remaining_door_base": {
+          "x": 786,
+          "y": 288,
+          "w": 36,
+          "h": 36
+        },
+        "idle_black_player": {
+          "x": 760,
+          "y": 259,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 786,
+          "y": 252,
+          "w": 36,
+          "h": 36
+        },
+        "shifted_door_outer": {
+          "x": 822,
+          "y": 252,
+          "w": 36,
+          "h": 36
+        },
+        "left_button_center_visible": [
+          30,
+          270
+        ],
+        "left_button_block": {
+          "x": 0,
+          "y": 252,
+          "w": 30,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Bird initially flies left away from the door on its spawn platform; the platform shrinks to the door base.",
+        "Contact the left button to reverse toward the right door.",
+        "After the turn, ceiling and floor spike bands gradually squeeze the flight corridor inward.",
+        "Horizontal and visible vertical displacement decrease gradually during the return; observed late horizontal samples are about 1.6 pixels versus initial 5.",
+        "Near the door it shifts one cell right, 786 to 822. Keep flapping to its shifted location instead of dropping before it."
+      ],
+      "evidence": {
+        "initial": [
+          "poki12-3-initial-restart.json",
+          "poki12-3-initial-restart-final.png"
+        ],
+        "early_landing_failure": [
+          "poki12-3-left-return-route.json",
+          "poki12-3-left-return-route-2-door-landing.png"
+        ],
+        "success": [
+          "poki12-3-squeezed-return-route.json",
+          "poki12-3-squeezed-return-route-1-right-door-flight.png"
+        ],
+        "successor": [
+          "poki12-4-initial-restart.json",
+          "poki12-4-initial-restart-final.png"
+        ]
+      },
+      "pending": [
+        "Exact squeeze bounds and rates, slowdown rule, shrink trigger, door shift trigger and physical spike edges."
+      ],
+      "local_reconstruction_verified": true,
+      "local_evidence": [
+        "poki-live/twelfth-door-raw/poki12-3-initial-restart.json",
+        "poki-live/twelfth-door-raw/poki12-3-initial-restart-final.png",
+        "poki-live/twelfth-door-raw/poki12-3-left-return-route.json",
+        "poki-live/twelfth-door-raw/poki12-3-left-return-route-2-door-landing.png",
+        "poki-live/twelfth-door-raw/poki12-3-squeezed-return-route.json",
+        "poki-live/twelfth-door-raw/poki12-3-squeezed-return-route-1-right-door-flight.png",
+        "poki-live/twelfth-door-raw/poki12-4-initial-restart.json",
+        "poki-live/twelfth-door-raw/poki12-4-initial-restart-final.png",
+        "../../only-one-door-replica/tests/1-12-3-flappy-start.png",
+        "../../only-one-door-replica/tests/1-12-3-flappy-event-0.png",
+        "../../only-one-door-replica/tests/1-12-3-flappy-button-left-turn.png",
+        "../../only-one-door-replica/tests/1-12-3-flappy-event-1.png",
+        "../../only-one-door-replica/tests/poki-flappy-browser.json",
+        "../../only-one-door-replica/tests/poki-flappy-fidelity-final.log",
+        "poki-flappy-jump-comparison.json",
+        "poki-flappy-squeeze-comparison.json",
+        "poki-flappy-terrain-comparison.json"
+      ],
+      "local_validation_scope": "主要路线浏览器过门、12组分支、当前地形/拍翅/收刺对照；非所有支路与精确1:1。"
+    },
+    {
+      "id": "1-12-4",
+      "original_solution_verified": true,
+      "geometry": {
+        "left_upper": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 252
+        },
+        "left_spawn_platform": {
+          "x": 0,
+          "y": 288,
+          "w": 66,
+          "h": 36
+        },
+        "left_lower": {
+          "x": 0,
+          "y": 324,
+          "w": 30,
+          "h": 216
+        },
+        "pipe_x": [
+          174,
+          282,
+          390,
+          498,
+          606,
+          714,
+          822
+        ],
+        "pipe_width": 36,
+        "pipe_gaps": [
+          [
+            216,
+            288
+          ],
+          [
+            252,
+            324
+          ],
+          [
+            144,
+            216
+          ],
+          [
+            360,
+            432
+          ],
+          [
+            216,
+            288
+          ],
+          [
+            252,
+            324
+          ],
+          [
+            252,
+            324
+          ]
+        ],
+        "idle_black_player": {
+          "x": 43,
+          "y": 259,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 894,
+          "y": 252,
+          "w": 36,
+          "h": 36
+        },
+        "swapped_door_outer": {
+          "x": 30,
+          "y": 252,
+          "w": 36,
+          "h": 36
+        },
+        "right_button_center_inferred": [
+          912,
+          288
+        ],
+        "right_exit_base": {
+          "x": 894,
+          "y": 288,
+          "w": 66,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Fly through seven fixed 72-pixel gaps with sharply alternating vertical positions.",
+        "Near the right end, the exit swaps to the left spawn platform and a top-facing button appears on the old right door base.",
+        "Touch the right button to reverse; traverse all seven pipes in reverse to enter the left door.",
+        "Ordinary pipe contact stalls flight rather than immediately killing the bird; choosing a gap in the wrong travel direction can leave it stuck."
+      ],
+      "evidence": {
+        "initial": [
+          "poki12-4-initial-restart-final.png"
+        ],
+        "incomplete_one_way": [
+          "poki12-4-visible-pipe-route.json",
+          "poki12-4-visible-pipe-route-7-pipe-6.png"
+        ],
+        "success": [
+          "poki12-4-swapped-door-return.json",
+          "poki12-4-swapped-door-return-9-pipes-return-left.png",
+          "poki12-4-swapped-door-return-15-return-pipe-1.png"
+        ],
+        "successor": [
+          "poki12-4-swapped-door-return-final.png"
+        ]
+      },
+      "pending": [
+        "Precise swap trigger, top button collision bounds and any pipe motion outside the measured main route."
+      ],
+      "local_reconstruction_verified": true,
+      "local_evidence": [
+        "poki-live/twelfth-door-raw/poki12-4-initial-restart-final.png",
+        "poki-live/twelfth-door-raw/poki12-4-visible-pipe-route.json",
+        "poki-live/twelfth-door-raw/poki12-4-visible-pipe-route-7-pipe-6.png",
+        "poki-live/twelfth-door-raw/poki12-4-swapped-door-return.json",
+        "poki-live/twelfth-door-raw/poki12-4-swapped-door-return-9-pipes-return-left.png",
+        "poki-live/twelfth-door-raw/poki12-4-swapped-door-return-15-return-pipe-1.png",
+        "poki-live/twelfth-door-raw/poki12-4-swapped-door-return-final.png",
+        "../../only-one-door-replica/tests/1-12-4-flappy-start.png",
+        "../../only-one-door-replica/tests/1-12-4-flappy-event-0.png",
+        "../../only-one-door-replica/tests/1-12-4-flappy-button-right-turn.png",
+        "../../only-one-door-replica/tests/poki-flappy-browser.json",
+        "../../only-one-door-replica/tests/poki-flappy-fidelity-final.log",
+        "poki-flappy-jump-comparison.json",
+        "poki-flappy-squeeze-comparison.json",
+        "poki-flappy-terrain-comparison.json"
+      ],
+      "local_validation_scope": "主要路线浏览器过门、12组分支、当前地形/拍翅/收刺对照；非所有支路与精确1:1。"
+    },
+    {
+      "id": "1-12-5",
+      "original_solution_verified": true,
+      "geometry": {
+        "ceiling": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 36
+        },
+        "door_wall": {
+          "x": 0,
+          "y": 36,
+          "w": 66,
+          "h": 108
+        },
+        "left_blocks": [
+          {
+            "x": 0,
+            "y": 216,
+            "w": 30,
+            "h": 36
+          },
+          {
+            "x": 0,
+            "y": 324,
+            "w": 30,
+            "h": 36
+          },
+          {
+            "x": 0,
+            "y": 432,
+            "w": 30,
+            "h": 36
+          }
+        ],
+        "right_blocks": [
+          {
+            "x": 930,
+            "y": 144,
+            "w": 30,
+            "h": 36
+          },
+          {
+            "x": 930,
+            "y": 252,
+            "w": 30,
+            "h": 36
+          },
+          {
+            "x": 930,
+            "y": 360,
+            "w": 30,
+            "h": 36
+          }
+        ],
+        "idle_black_player": {
+          "x": 7,
+          "y": 403,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": -6,
+          "y": 72,
+          "w": 36,
+          "h": 36
+        },
+        "active_button_sequence_initial_centers": [
+          [
+            930,
+            378
+          ],
+          [
+            30,
+            342
+          ],
+          [
+            930,
+            270
+          ],
+          [
+            30,
+            234
+          ],
+          [
+            930,
+            126
+          ]
+        ],
+        "left_middle_block_later": {
+          "x": 0,
+          "y": 288,
+          "w": 30,
+          "h": 36
+        },
+        "right_top_block_later_inferred": {
+          "x": 714,
+          "y": 108,
+          "w": 30,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Start at the bottom left and fly to the lower right button; alternate right/left contacts to climb.",
+        "Buttons are activated in sequence and consumed buttons shrink to small protrusions.",
+        "The left middle block rises from 324 to 288 during this sequence.",
+        "The final right upper button rises with its block to y108 and then moves left toward the approaching player; reversal occurs near x714 instead of the right boundary.",
+        "After that last contact, return left high enough to enter the upper door and return to the map.",
+        "Visible final-return records 906-915 show bird x65/y97 through x22/y78 inside the upper wall-colored area; treating the full colored rectangle as solid blocks the verified route."
+      ],
+      "evidence": {
+        "initial": [
+          "poki12-4-swapped-door-return-final.png"
+        ],
+        "fixed_height_failure": [
+          "poki12-5-wall-button-ascent.json",
+          "poki12-5-wall-button-ascent-4-leg-4-right.png"
+        ],
+        "incomplete_fixed_wall_assumption": [
+          "poki12-5-raised-top-button-route.json"
+        ],
+        "success": [
+          "poki12-5-visible-button-tracking.json",
+          "poki12-5-visible-button-tracking-final.png"
+        ],
+        "map_confirmation": [
+          "../thirteenth-door-raw/poki13-1-initial-entry-final.png"
+        ],
+        "next_door": [
+          "../thirteenth-door-raw/poki13-1-dom-key-entry.json",
+          "../thirteenth-door-raw/poki13-1-dom-key-entry-final.png"
+        ]
+      },
+      "audit": "Controller's leg-4-right label remains stale because its reversal detector required x>870. Pixels show actual turn near x714, return to the upper left door, map, and an independent next-door entry. Cemetery 210 is deaths, not total levels.",
+      "pending": [
+        "All button trigger/collision timings, moving final block endpoint and speed, exact offscreen door box, non-main flight branches."
+      ],
+      "local_reconstruction_verified": true,
+      "local_evidence": [
+        "poki-live/twelfth-door-raw/poki12-4-swapped-door-return-final.png",
+        "poki-live/twelfth-door-raw/poki12-5-wall-button-ascent.json",
+        "poki-live/twelfth-door-raw/poki12-5-wall-button-ascent-4-leg-4-right.png",
+        "poki-live/twelfth-door-raw/poki12-5-raised-top-button-route.json",
+        "poki-live/twelfth-door-raw/poki12-5-visible-button-tracking.json",
+        "poki-live/twelfth-door-raw/poki12-5-visible-button-tracking-final.png",
+        "poki-live/twelfth-door-raw/../thirteenth-door-raw/poki13-1-initial-entry-final.png",
+        "poki-live/twelfth-door-raw/../thirteenth-door-raw/poki13-1-dom-key-entry.json",
+        "poki-live/twelfth-door-raw/../thirteenth-door-raw/poki13-1-dom-key-entry-final.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-start.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-button-right-low.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-button-left-middle.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-button-right-middle.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-button-left-high.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-event-0.png",
+        "../../only-one-door-replica/tests/1-12-5-flappy-button-right-top.png",
+        "../../only-one-door-replica/tests/poki-flappy-browser.json",
+        "../../only-one-door-replica/tests/poki-flappy-fidelity-final.log",
+        "poki-flappy-jump-comparison.json",
+        "poki-flappy-squeeze-comparison.json",
+        "poki-flappy-terrain-comparison.json"
+      ],
+      "local_validation_scope": "主要路线浏览器过门、12组分支、当前地形/拍翅/收刺对照；非所有支路与精确1:1。"
+    }
+  ],
+  "quality": {
+    "first_round": "Confirmed initial layouts, held-jump failure, automatic flight and five main routes in the specified original build.",
+    "comparison": "Repeated-tap versus held jump; initial versus raised exit; one-way pipes versus swapped-door return; fixed last-wall button versus visible moving button. Each comparison changed the route using original visible evidence.",
+    "second_round": "Independent later-stage screenshots confirm stages 1-4 wins; fifth stage map and subsequent first-cell next-door entry confirm door completion. Audited false terminal labels and sprite-offset reversal detection. Local reconstruction and current browser checks still pending.",
+    "local_verification": "五关可见浏览器过门、12组分支、222路线；拍翅/收刺与初始地形对照。",
+    "local_comparison": "变鸟偏移5→10，拍翅拟合误差18.12→1.63；收刺16→32与延迟渐慢使可见带边误差38.83→0.37。原常量未确认。",
+    "local_second_round": "修正按钮像素轮廓、阶梯刺、右端门台宽度和第五关门内墙色区域后，当前浏览器过门；旧机关回归通过。"
+  }
+}

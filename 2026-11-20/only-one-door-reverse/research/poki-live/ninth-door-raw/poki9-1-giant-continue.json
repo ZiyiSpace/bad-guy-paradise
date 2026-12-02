@@ -1,0 +1,996 @@
+{
+  "state": "player-gone",
+  "records": [
+    {
+      "frame": 1,
+      "at": 39.5,
+      "state": "start",
+      "player": {
+        "x": 731,
+        "y": 45,
+        "w": 5,
+        "h": 351
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1028.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 731,
+        "y": 45,
+        "w": 5,
+        "h": 351
+      }
+    },
+    {
+      "frame": 3,
+      "at": 1067.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 735,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 4,
+      "at": 1099.1000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 740,
+        "y": 18,
+        "w": 11,
+        "h": 297
+      }
+    },
+    {
+      "frame": 5,
+      "at": 1133,
+      "state": "giant-continue",
+      "player": {
+        "x": 746,
+        "y": 18,
+        "w": 11,
+        "h": 297
+      }
+    },
+    {
+      "frame": 6,
+      "at": 1162.8000001907349,
+      "state": "giant-continue",
+      "player": {
+        "x": 749,
+        "y": 18,
+        "w": 11,
+        "h": 297
+      }
+    },
+    {
+      "frame": 7,
+      "at": 1196.1000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 755,
+        "y": 18,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 8,
+      "at": 1230.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 767,
+        "y": 45,
+        "w": 5,
+        "h": 351
+      }
+    },
+    {
+      "frame": 9,
+      "at": 1265.6000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 772,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 10,
+      "at": 1294.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 778,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 11,
+      "at": 1330.3000001907349,
+      "state": "giant-continue",
+      "player": {
+        "x": 780,
+        "y": 18,
+        "w": 10,
+        "h": 297
+      }
+    },
+    {
+      "frame": 12,
+      "at": 1361.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 789,
+        "y": 18,
+        "w": 10,
+        "h": 297
+      }
+    },
+    {
+      "frame": 13,
+      "at": 1398,
+      "state": "giant-continue",
+      "player": {
+        "x": 795,
+        "y": 18,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 14,
+      "at": 1432.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 801,
+        "y": 18,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 15,
+      "at": 1461.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 810,
+        "y": 45,
+        "w": 5,
+        "h": 351
+      }
+    },
+    {
+      "frame": 16,
+      "at": 1511.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 818,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 17,
+      "at": 1547.1000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 823,
+        "y": 18,
+        "w": 9,
+        "h": 297
+      }
+    },
+    {
+      "frame": 18,
+      "at": 1578,
+      "state": "giant-continue",
+      "player": {
+        "x": 826,
+        "y": 18,
+        "w": 9,
+        "h": 297
+      }
+    },
+    {
+      "frame": 19,
+      "at": 1613.8000001907349,
+      "state": "giant-continue",
+      "player": {
+        "x": 835,
+        "y": 18,
+        "w": 10,
+        "h": 297
+      }
+    },
+    {
+      "frame": 20,
+      "at": 1633.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 838,
+        "y": 18,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 21,
+      "at": 1663.1000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 844,
+        "y": 18,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 22,
+      "at": 1679,
+      "state": "giant-continue",
+      "player": {
+        "x": 849,
+        "y": 45,
+        "w": 6,
+        "h": 351
+      }
+    },
+    {
+      "frame": 23,
+      "at": 1712.6000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 854,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 24,
+      "at": 1745.1000001430511,
+      "state": "giant-continue",
+      "player": {
+        "x": 860,
+        "y": 45,
+        "w": 8,
+        "h": 351
+      }
+    },
+    {
+      "frame": 25,
+      "at": 1781.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 866,
+        "y": 18,
+        "w": 9,
+        "h": 297
+      }
+    },
+    {
+      "frame": 26,
+      "at": 1811.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 872,
+        "y": 18,
+        "w": 9,
+        "h": 297
+      }
+    },
+    {
+      "frame": 27,
+      "at": 1852.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 881,
+        "y": 136,
+        "w": 3,
+        "h": 80
+      }
+    },
+    {
+      "frame": 28,
+      "at": 1881.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 869,
+        "y": 146,
+        "w": 34,
+        "h": 90
+      }
+    },
+    {
+      "frame": 29,
+      "at": 1931.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 850,
+        "y": 131,
+        "w": 79,
+        "h": 131
+      }
+    },
+    {
+      "frame": 30,
+      "at": 1964,
+      "state": "giant-continue",
+      "player": {
+        "x": 835,
+        "y": 120,
+        "w": 93,
+        "h": 159
+      }
+    },
+    {
+      "frame": 31,
+      "at": 1979.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 829,
+        "y": 116,
+        "w": 96,
+        "h": 170
+      }
+    },
+    {
+      "frame": 32,
+      "at": 2011.7000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 822,
+        "y": 112,
+        "w": 107,
+        "h": 183
+      }
+    },
+    {
+      "frame": 33,
+      "at": 2051.7000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 805,
+        "y": 100,
+        "w": 120,
+        "h": 219
+      }
+    },
+    {
+      "frame": 34,
+      "at": 2063.600000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 796,
+        "y": 101,
+        "w": 123,
+        "h": 230
+      }
+    },
+    {
+      "frame": 35,
+      "at": 2099,
+      "state": "giant-continue",
+      "player": {
+        "x": 785,
+        "y": 95,
+        "w": 140,
+        "h": 251
+      }
+    },
+    {
+      "frame": 36,
+      "at": 2132.100000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 769,
+        "y": 91,
+        "w": 157,
+        "h": 266
+      }
+    },
+    {
+      "frame": 37,
+      "at": 2212.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 755,
+        "y": 95,
+        "w": 172,
+        "h": 267
+      }
+    },
+    {
+      "frame": 38,
+      "at": 2243.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 734,
+        "y": 96,
+        "w": 194,
+        "h": 325
+      }
+    },
+    {
+      "frame": 39,
+      "at": 2264.100000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 719,
+        "y": 95,
+        "w": 206,
+        "h": 341
+      }
+    },
+    {
+      "frame": 40,
+      "at": 2297.300000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 704,
+        "y": 100,
+        "w": 218,
+        "h": 333
+      }
+    },
+    {
+      "frame": 41,
+      "at": 2335.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 690,
+        "y": 104,
+        "w": 232,
+        "h": 329
+      }
+    },
+    {
+      "frame": 42,
+      "at": 2385.300000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 670,
+        "y": 117,
+        "w": 251,
+        "h": 308
+      }
+    },
+    {
+      "frame": 43,
+      "at": 2413.7000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 662,
+        "y": 119,
+        "w": 264,
+        "h": 293
+      }
+    },
+    {
+      "frame": 44,
+      "at": 2448.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 647,
+        "y": 133,
+        "w": 278,
+        "h": 279
+      }
+    },
+    {
+      "frame": 45,
+      "at": 2489.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 632,
+        "y": 143,
+        "w": 290,
+        "h": 265
+      }
+    },
+    {
+      "frame": 46,
+      "at": 2513.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 620,
+        "y": 153,
+        "w": 303,
+        "h": 251
+      }
+    },
+    {
+      "frame": 47,
+      "at": 2548.7000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 607,
+        "y": 166,
+        "w": 316,
+        "h": 237
+      }
+    },
+    {
+      "frame": 48,
+      "at": 2581.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 595,
+        "y": 179,
+        "w": 328,
+        "h": 224
+      }
+    },
+    {
+      "frame": 49,
+      "at": 2612.300000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 584,
+        "y": 193,
+        "w": 339,
+        "h": 216
+      }
+    },
+    {
+      "frame": 50,
+      "at": 2646.2000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 572,
+        "y": 207,
+        "w": 351,
+        "h": 207
+      }
+    },
+    {
+      "frame": 51,
+      "at": 2694.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 562,
+        "y": 222,
+        "w": 361,
+        "h": 193
+      }
+    },
+    {
+      "frame": 52,
+      "at": 2731.100000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 548,
+        "y": 245,
+        "w": 375,
+        "h": 181
+      }
+    },
+    {
+      "frame": 53,
+      "at": 2763.100000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 539,
+        "y": 260,
+        "w": 384,
+        "h": 174
+      }
+    },
+    {
+      "frame": 54,
+      "at": 2813.800000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 526,
+        "y": 284,
+        "w": 397,
+        "h": 153
+      }
+    },
+    {
+      "frame": 55,
+      "at": 2832.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 522,
+        "y": 293,
+        "w": 401,
+        "h": 141
+      }
+    },
+    {
+      "frame": 56,
+      "at": 2864.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 515,
+        "y": 308,
+        "w": 408,
+        "h": 122
+      }
+    },
+    {
+      "frame": 57,
+      "at": 2896.600000143051,
+      "state": "giant-continue",
+      "player": {
+        "x": 508,
+        "y": 326,
+        "w": 415,
+        "h": 101
+      }
+    },
+    {
+      "frame": 58,
+      "at": 2929.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 501,
+        "y": 342,
+        "w": 422,
+        "h": 84
+      }
+    },
+    {
+      "frame": 59,
+      "at": 2964.7000000476837,
+      "state": "giant-continue",
+      "player": {
+        "x": 495,
+        "y": 347,
+        "w": 428,
+        "h": 79
+      }
+    },
+    {
+      "frame": 60,
+      "at": 2996.5,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 347,
+        "w": 434,
+        "h": 83
+      }
+    },
+    {
+      "frame": 61,
+      "at": 3028.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 345,
+        "w": 434,
+        "h": 88
+      }
+    },
+    {
+      "frame": 62,
+      "at": 3060.300000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 344,
+        "w": 434,
+        "h": 90
+      }
+    },
+    {
+      "frame": 63,
+      "at": 3094,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 344,
+        "w": 434,
+        "h": 90
+      }
+    },
+    {
+      "frame": 64,
+      "at": 3131,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 345,
+        "w": 434,
+        "h": 88
+      }
+    },
+    {
+      "frame": 65,
+      "at": 3160.4000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 348,
+        "w": 434,
+        "h": 84
+      }
+    },
+    {
+      "frame": 66,
+      "at": 3197,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 351,
+        "w": 434,
+        "h": 82
+      }
+    },
+    {
+      "frame": 67,
+      "at": 3228,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 354,
+        "w": 434,
+        "h": 81
+      }
+    },
+    {
+      "frame": 68,
+      "at": 3260.800000190735,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 353,
+        "w": 434,
+        "h": 80
+      }
+    },
+    {
+      "frame": 69,
+      "at": 3293.9000000953674,
+      "state": "giant-continue",
+      "player": {
+        "x": 489,
+        "y": 354,
+        "w": 434,
+        "h": 80
+      }
+    },
+    {
+      "frame": 70,
+      "at": 3327.300000190735,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 71,
+      "at": 3364.4000000953674,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 72,
+      "at": 3395.2000000476837,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 73,
+      "at": 3428,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 74,
+      "at": 3461.2000000476837,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 75,
+      "at": 3493.800000190735,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 76,
+      "at": 3527,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 77,
+      "at": 3544.600000143051,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 78,
+      "at": 3561.2000000476837,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 79,
+      "at": 3596.5,
+      "state": "giant-continue",
+      "player": null
+    },
+    {
+      "frame": 80,
+      "at": 3629.100000143051,
+      "state": "giant-continue",
+      "player": null
+    }
+  ],
+  "images": [
+    {
+      "state": "shape-1-5x351",
+      "file": "poki9-1-giant-continue-0-shape-1-5x351.png"
+    },
+    {
+      "state": "giant-continue",
+      "file": "poki9-1-giant-continue-1-giant-continue.png"
+    },
+    {
+      "state": "shape-4-11x297",
+      "file": "poki9-1-giant-continue-2-shape-4-11x297.png"
+    },
+    {
+      "state": "shape-7-8x351",
+      "file": "poki9-1-giant-continue-3-shape-7-8x351.png"
+    },
+    {
+      "state": "shape-11-10x297",
+      "file": "poki9-1-giant-continue-4-shape-11-10x297.png"
+    },
+    {
+      "state": "shape-13-8x351",
+      "file": "poki9-1-giant-continue-5-shape-13-8x351.png"
+    },
+    {
+      "state": "shape-17-9x297",
+      "file": "poki9-1-giant-continue-6-shape-17-9x297.png"
+    },
+    {
+      "state": "shape-20-8x351",
+      "file": "poki9-1-giant-continue-7-shape-20-8x351.png"
+    },
+    {
+      "state": "shape-25-9x297",
+      "file": "poki9-1-giant-continue-8-shape-25-9x297.png"
+    },
+    {
+      "state": "shape-27-3x80",
+      "file": "poki9-1-giant-continue-9-shape-27-3x80.png"
+    },
+    {
+      "state": "shape-28-34x90",
+      "file": "poki9-1-giant-continue-10-shape-28-34x90.png"
+    },
+    {
+      "state": "shape-29-79x131",
+      "file": "poki9-1-giant-continue-11-shape-29-79x131.png"
+    },
+    {
+      "state": "shape-30-93x159",
+      "file": "poki9-1-giant-continue-12-shape-30-93x159.png"
+    },
+    {
+      "state": "shape-32-107x183",
+      "file": "poki9-1-giant-continue-13-shape-32-107x183.png"
+    },
+    {
+      "state": "shape-33-120x219",
+      "file": "poki9-1-giant-continue-14-shape-33-120x219.png"
+    },
+    {
+      "state": "shape-35-140x251",
+      "file": "poki9-1-giant-continue-15-shape-35-140x251.png"
+    },
+    {
+      "state": "shape-36-157x266",
+      "file": "poki9-1-giant-continue-16-shape-36-157x266.png"
+    },
+    {
+      "state": "shape-38-194x325",
+      "file": "poki9-1-giant-continue-17-shape-38-194x325.png"
+    },
+    {
+      "state": "shape-39-206x341",
+      "file": "poki9-1-giant-continue-18-shape-39-206x341.png"
+    },
+    {
+      "state": "shape-40-218x333",
+      "file": "poki9-1-giant-continue-19-shape-40-218x333.png"
+    },
+    {
+      "state": "shape-41-232x329",
+      "file": "poki9-1-giant-continue-20-shape-41-232x329.png"
+    },
+    {
+      "state": "shape-42-251x308",
+      "file": "poki9-1-giant-continue-21-shape-42-251x308.png"
+    },
+    {
+      "state": "shape-43-264x293",
+      "file": "poki9-1-giant-continue-22-shape-43-264x293.png"
+    },
+    {
+      "state": "shape-44-278x279",
+      "file": "poki9-1-giant-continue-23-shape-44-278x279.png"
+    },
+    {
+      "state": "shape-45-290x265",
+      "file": "poki9-1-giant-continue-24-shape-45-290x265.png"
+    },
+    {
+      "state": "shape-46-303x251",
+      "file": "poki9-1-giant-continue-25-shape-46-303x251.png"
+    },
+    {
+      "state": "shape-47-316x237",
+      "file": "poki9-1-giant-continue-26-shape-47-316x237.png"
+    },
+    {
+      "state": "shape-48-328x224",
+      "file": "poki9-1-giant-continue-27-shape-48-328x224.png"
+    },
+    {
+      "state": "shape-49-339x216",
+      "file": "poki9-1-giant-continue-28-shape-49-339x216.png"
+    },
+    {
+      "state": "shape-50-351x207",
+      "file": "poki9-1-giant-continue-29-shape-50-351x207.png"
+    },
+    {
+      "state": "shape-51-361x193",
+      "file": "poki9-1-giant-continue-30-shape-51-361x193.png"
+    },
+    {
+      "state": "shape-52-375x181",
+      "file": "poki9-1-giant-continue-31-shape-52-375x181.png"
+    },
+    {
+      "state": "shape-54-397x153",
+      "file": "poki9-1-giant-continue-32-shape-54-397x153.png"
+    },
+    {
+      "state": "shape-55-401x141",
+      "file": "poki9-1-giant-continue-33-shape-55-401x141.png"
+    },
+    {
+      "state": "shape-56-408x122",
+      "file": "poki9-1-giant-continue-34-shape-56-408x122.png"
+    },
+    {
+      "state": "shape-57-415x101",
+      "file": "poki9-1-giant-continue-35-shape-57-415x101.png"
+    },
+    {
+      "state": "shape-58-422x84",
+      "file": "poki9-1-giant-continue-36-shape-58-422x84.png"
+    },
+    {
+      "state": "shape-59-428x79",
+      "file": "poki9-1-giant-continue-37-shape-59-428x79.png"
+    },
+    {
+      "state": "shape-60-434x83",
+      "file": "poki9-1-giant-continue-38-shape-60-434x83.png"
+    },
+    {
+      "state": "shape-66-434x82",
+      "file": "poki9-1-giant-continue-39-shape-66-434x82.png"
+    },
+    {
+      "state": "player-gone",
+      "file": "poki9-1-giant-continue-40-player-gone.png"
+    }
+  ]
+}

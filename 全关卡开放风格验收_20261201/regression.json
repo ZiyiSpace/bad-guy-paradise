@@ -1,0 +1,4777 @@
+{
+  "modified": [
+    "index.html",
+    "js/clockwork-art.js",
+    "js/levels.js",
+    "js/render.js"
+  ],
+  "levels": 222,
+  "rows": [
+    {
+      "id": "1-1-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.6166666666666634,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-1-2",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.741666666666663,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.3749999999999976,
+          "firstMismatch": null
+        },
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.741666666666663,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.8499999999999959,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.7249999999999963,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-1-3",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 0.8749999999999993,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.9999999999999989,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-1-4",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.2333333333333314,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 0,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.4666666666666673,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-1-5",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.4416666666666607,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.3749999999999942,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 2.4416666666666607,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-2-1",
+      "removed": [
+        "p1",
+        "p2"
+      ],
+      "edges": [
+        "open-edge-p1",
+        "open-edge-p2"
+      ],
+      "beams": [
+        "p3"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.7333333333333227,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.63333333333333,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.941666666666659,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-2-2",
+      "removed": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "edges": [
+        "open-edge-p1",
+        "open-edge-p2"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.6916666666666895,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.7083333333333333,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.1833333333333282,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.09166666666666,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-2-3",
+      "removed": [
+        "p2"
+      ],
+      "edges": [
+        "open-edge-p2"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.59166666666666,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 2.59166666666666,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 2.59166666666666,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-2-4",
+      "removed": [
+        "p1"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.59166666666666,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6083333333333267,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6083333333333267,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6083333333333267,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6083333333333267,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6083333333333267,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-2-5",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "p3"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.016666666666706,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-3-1",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.4583333333333237,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.0166666666666655,
+          "firstMismatch": null
+        },
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 3.4583333333333237,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.524999999999997,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.241666666666658,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-3-2",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.2333333333333314,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.2916666666666645,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-3-3",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.333333333333331,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 0,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.166666666666665,
+          "firstMismatch": null
+        },
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.3416666666666643,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.333333333333331,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.4083333333333308,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.333333333333331,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-3-4",
+      "removed": [
+        "room-left",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.7833333333333294,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 1.7833333333333294,
+          "firstMismatch": null
+        },
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.9083333333333325,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.7749999999999961,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-3-5",
+      "removed": [
+        "room-left",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.66666666666666,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.6333333333333266,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-4-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.5416666666666636,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-4-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.7833333333333294,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-4-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.416666666666664,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-4-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.533333333333327,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-4-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.950000000000133,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-5-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 0.3583333333333336,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-5-2",
+      "removed": [
+        "p1"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.5749999999999935,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.26666666666666666,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.8916666666666659,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.4499999999999973,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.008333333333329,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-5-3",
+      "removed": [
+        "p1"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.1249999999999916,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.41666666666666713,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.3166666666666644,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.2166666666666615,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.033333333333325,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-5-4",
+      "removed": [
+        "p1",
+        "p2"
+      ],
+      "edges": [
+        "open-edge-p1",
+        "open-edge-p2"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.7916666666666594,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.7749999999999997,
+          "firstMismatch": null
+        },
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 2.7916666666666594,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.5333333333333303,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 2.7916666666666594,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.474999999999994,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-5-5",
+      "removed": [
+        "p1",
+        "p2"
+      ],
+      "edges": [
+        "open-edge-p1",
+        "open-edge-p2"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.9833333333333254,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.9916666666666656,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.60833333333333,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.2166666666666615,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.8249999999999926,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-6-1",
+      "removed": [
+        "left-wall",
+        "right-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.325000000000104,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 6.308333333333437,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 6.283333333333435,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 6.400000000000108,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-6-2",
+      "removed": [
+        "left-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.7166666666667405,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.7166666666667405,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-6-3",
+      "removed": [
+        "left-wall",
+        "right-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.266666666666818,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.1916666666666615,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.433333333333324,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.650000000000021,
+          "firstMismatch": null
+        },
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 5.825000000000079,
+          "firstMismatch": null
+        },
+        {
+          "phase": 15,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.033333333333473,
+          "firstMismatch": null
+        },
+        {
+          "phase": 19,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.175000000000146,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-6-4",
+      "removed": [
+        "left-wall",
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.366666666666719,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.991666666666854,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.466666666666827,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.933333333333467,
+          "firstMismatch": null
+        },
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 9.391666666666774,
+          "firstMismatch": null
+        },
+        {
+          "phase": 15,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 9.858333333333414,
+          "firstMismatch": null
+        },
+        {
+          "phase": 18,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 10.325000000000054,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-6-5",
+      "removed": [
+        "left-wall",
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.133333333333328,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 20.00833333333284,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 20.00833333333284,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 20.00833333333284,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 20.00833333333284,
+          "firstMismatch": null
+        },
+        {
+          "phase": 13,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.4749999999999903,
+          "firstMismatch": null
+        },
+        {
+          "phase": 16,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.8583333333333223,
+          "firstMismatch": null
+        },
+        {
+          "phase": 22,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 5.6500000000000705,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-7-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.7833333333333226,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-7-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.9916666666666587,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-7-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.308333333333387,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-7-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.083333333333325,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-7-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.225,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-8-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.5166666666666604,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-8-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.750000000000026,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-8-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.416666666666657,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-8-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.733333333333408,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-8-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.174999999999997,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-9-1",
+      "removed": [
+        "room-left"
+      ],
+      "edges": [
+        "open-edge-room-left"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.2583333333333244,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 24.00833333333261,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-9-2",
+      "removed": [
+        "room-left",
+        "room-right"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [
+        "p3"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.800000000000078,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 24.00833333333261,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.0249999999999955,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.2666666666666577,
+          "firstMismatch": null
+        },
+        {
+          "phase": 11,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.533333333333398,
+          "firstMismatch": null
+        },
+        {
+          "phase": 14,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 5.283333333333386,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-9-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.65000000000012,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-9-4",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "p3"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.7916666666666594,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-9-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.991666666666704,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-10-1",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.133333333333325,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.6000000000000003,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.8916666666666659,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.199999999999995,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.499999999999994,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-10-2",
+      "removed": [
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.133333333333378,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 2,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.5416666666666672,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.9583333333333324,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 8,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.2666666666666646,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 11,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.5749999999999968,
+          "firstMismatch": null
+        },
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 14,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.8916666666666624,
+          "firstMismatch": null
+        },
+        {
+          "phase": 15,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 17,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.1916666666666615,
+          "firstMismatch": null
+        },
+        {
+          "phase": 18,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 20,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.499999999999994,
+          "firstMismatch": null
+        },
+        {
+          "phase": 21,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 23,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.8416666666666592,
+          "firstMismatch": null
+        },
+        {
+          "phase": 24,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 26,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.133333333333325,
+          "firstMismatch": null
+        },
+        {
+          "phase": 27,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 29,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.441666666666657,
+          "firstMismatch": null
+        },
+        {
+          "phase": 30,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 32,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.7499999999999893,
+          "firstMismatch": null
+        },
+        {
+          "phase": 33,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 35,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.066666666666658,
+          "firstMismatch": null
+        },
+        {
+          "phase": 36,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 38,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.375000000000007,
+          "firstMismatch": null
+        },
+        {
+          "phase": 39,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.133333333333378,
+          "firstMismatch": null
+        },
+        {
+          "phase": 41,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.683333333333356,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-10-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.675000000000148,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-10-4",
+      "removed": [
+        "room-left"
+      ],
+      "edges": [
+        "open-edge-room-left"
+      ],
+      "beams": [
+        "room-ceiling"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.8916666666666555,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-10-5",
+      "removed": [
+        "room-ceiling"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.5916666666666635,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.483333333333334,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-11-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 1.7083333333333297,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-11-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.316666666666661,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-11-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.258333333333328,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-11-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.625000000000069,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-11-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.325000000000054,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-12-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.2666666666666613,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-12-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.991666666666854,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-12-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.216666666666765,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-12-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.225000000000049,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-12-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.416666666666488,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-13-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.016666666666656,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-13-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.766666666666656,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-13-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.633333333333353,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-13-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.800000000000078,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-13-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.658333333333404,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-14-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.141666666666662,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-14-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.5833333333335,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-14-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.45000000000016,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-14-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.016666666666682,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-14-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 21.483333333332755,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-15-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.541666666666682,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-15-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.7416666666666596,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-15-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.333333333333338,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-15-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.683333333333505,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-15-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.0499999999999,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-16-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.09166666666662,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-16-2",
+      "removed": [
+        "ceiling"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.900000000000182,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.6333333333333335,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.5666666666666567,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.3249999999999944,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 6.133333333333428,
+          "firstMismatch": null
+        },
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.616666666666835,
+          "firstMismatch": null
+        },
+        {
+          "phase": 14,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.15833333333351,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "1-16-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.5083333333334465,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-16-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 23.07499999999933,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "1-16-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.608333333333201,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-1-1",
+      "removed": [
+        "left-wall",
+        "right-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.875000000000032,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-1-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.3416666666666575,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-1-3",
+      "removed": [
+        "left-wall",
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.675000000000148,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.583333333333487,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "2-1-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.3499999999999908,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-1-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.283333333333485,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-2-1",
+      "removed": [
+        "left-wall",
+        "right-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.8916666666666555,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.3916666666666642,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.0166666666666586,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "2-2-2",
+      "removed": [
+        "left-wall",
+        "right-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.11666666666681,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.999999999999992,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.008333333333471,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.258333333333484,
+          "firstMismatch": null
+        },
+        {
+          "phase": 12,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 7.575000000000166,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "2-2-3",
+      "removed": [
+        "left-wall"
+      ],
+      "edges": [
+        "open-edge-left-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.241666666666669,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 8,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.333333333333501,
+          "firstMismatch": null
+        },
+        {
+          "phase": 11,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 14,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 17,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 8.458333333333494,
+          "firstMismatch": null
+        },
+        {
+          "phase": 20,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 23,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 26,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 30.00833333333227,
+          "firstMismatch": null
+        },
+        {
+          "phase": 31,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 11.083333333333345,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "2-2-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.333333333333387,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-2-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 19.033333333332894,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-3-1",
+      "removed": [
+        "left-wall",
+        "ceiling"
+      ],
+      "edges": [
+        "open-edge-left-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.366666666666773,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 5.558333333333399,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "2-3-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.200000000000175,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-3-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.8000000000001775,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-3-4",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "ceiling"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.49166666666668,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-3-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 27.1499999999991,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-4-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.474999999999994,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-4-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.241666666666667,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-4-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 22.98333333333267,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-4-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.758333333333306,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-4-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 19.63333333333286,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-5-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.866666666666798,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-5-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.4666666666668275,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-5-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.6666666666668375,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-5-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.650000000000036,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-5-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.516666666666657,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-6-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.341666666666606,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-6-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 19.30833333333288,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-6-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.200000000000061,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-6-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.39166666666649,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-6-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 34.441666666665355,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-7-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 22.566666666666027,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-7-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 29.749999999998952,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-7-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 17.374999999999655,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-7-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.291666666666723,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-7-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.658333333333312,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-8-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.6250000000000195,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-8-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 18.60833333333292,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-8-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.949999999999848,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-8-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 15.458333333333096,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-8-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.975000000000186,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-9-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.375000000000108,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-9-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 16.98333333333301,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-9-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.633333333333453,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-9-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.99166666666657,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-9-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.8916666666666995,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-10-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.291666666666837,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-10-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.966666666666753,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-10-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 8.375000000000165,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-10-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.03333333333329,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-10-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.258333333333448,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-11-1",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "roof"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.316666666666778,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-11-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.766666666666469,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-11-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.141666666666788,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-11-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 25.10833333333255,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-11-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.125000000000044,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-12-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 21.724999999999408,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-12-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.283333333333276,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-12-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 16.741666666666358,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-12-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.133333333333171,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-12-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 36.45833333333191,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-13-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.8083333333334615,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-13-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.600000000000118,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-13-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.258333333333448,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-13-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.50833333333315,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-13-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.841666666666692,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "2-14-final",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 96.03333333335583,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-1-1",
+      "removed": [
+        "room-right"
+      ],
+      "edges": [
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.333333333333388,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.7999999999999996,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.3833333333333275,
+          "firstMismatch": null
+        },
+        {
+          "phase": 5,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.3833333333333275,
+          "firstMismatch": null
+        },
+        {
+          "phase": 8,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.283333333333328,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.450000000000011,
+          "firstMismatch": null
+        },
+        {
+          "phase": 13,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.35833333333334,
+          "firstMismatch": null
+        },
+        {
+          "phase": 15,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.316666666666671,
+          "firstMismatch": null
+        },
+        {
+          "phase": 17,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.641666666666687,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "3-1-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.058333333333424,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-1-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.283333333333336,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-1-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.791666666666744,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-1-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.816666666666845,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-2-1",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.8583333333333223,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.2416666666666647,
+          "firstMismatch": null
+        },
+        {
+          "phase": 6,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.6166666666666634,
+          "firstMismatch": null
+        },
+        {
+          "phase": 9,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.3833333333333275,
+          "firstMismatch": null
+        },
+        {
+          "phase": 13,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.8083333333333225,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "3-2-2",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.09166666666666,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.4666666666666673,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.8416666666666661,
+          "firstMismatch": null
+        },
+        {
+          "phase": 7,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.908333333333329,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.8583333333333292,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "3-2-3",
+      "removed": [
+        "room-left",
+        "room-right",
+        "room-ceiling"
+      ],
+      "edges": [
+        "open-edge-room-left",
+        "open-edge-room-right"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 2.0249999999999955,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 0.6083333333333336,
+          "firstMismatch": null
+        },
+        {
+          "phase": 4,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.0999999999999985,
+          "firstMismatch": null
+        },
+        {
+          "phase": 10,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 2.016666666666662,
+          "firstMismatch": null
+        },
+        {
+          "phase": 13,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 1.9833333333333287,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "3-2-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.283333333333386,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-2-5",
+      "removed": [
+        "left-wall",
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-left-wall",
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.8833333333334155,
+        "firstMismatch": null
+      },
+      "missed": [
+        {
+          "phase": 1,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 18.008333333332953,
+          "firstMismatch": null
+        },
+        {
+          "phase": 3,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 18.008333333332953,
+          "firstMismatch": null
+        },
+        {
+          "phase": 8,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 18.008333333332953,
+          "firstMismatch": null
+        },
+        {
+          "phase": 11,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.0166666666666586,
+          "firstMismatch": null
+        },
+        {
+          "phase": 13,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.191666666666658,
+          "firstMismatch": null
+        },
+        {
+          "phase": 15,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.408333333333324,
+          "firstMismatch": null
+        },
+        {
+          "phase": 17,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.9416666666666553,
+          "firstMismatch": null
+        },
+        {
+          "phase": 22,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 3.933333333333322,
+          "firstMismatch": null
+        },
+        {
+          "phase": 24,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.15833333333333,
+          "firstMismatch": null
+        },
+        {
+          "phase": 26,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.375000000000007,
+          "firstMismatch": null
+        },
+        {
+          "phase": 28,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 4.600000000000018,
+          "firstMismatch": null
+        },
+        {
+          "phase": 30,
+          "equal": true,
+          "oldStatus": "won",
+          "newStatus": "won",
+          "time": 5.8833333333334155,
+          "firstMismatch": null
+        },
+        {
+          "phase": 34,
+          "equal": true,
+          "oldStatus": "playing",
+          "newStatus": "playing",
+          "time": 18.008333333332953,
+          "firstMismatch": null
+        },
+        {
+          "phase": 37,
+          "equal": true,
+          "oldStatus": "dead",
+          "newStatus": "dead",
+          "time": 6.391666666666774,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "id": "3-3-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.008333333333322,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-3-2",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "ceiling"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.191666666666658,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-3-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.716666666666656,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-3-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.091666666666809,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-3-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.975000000000087,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-4-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.666666666666738,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-4-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.78333333333346,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-4-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.441666666666677,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-4-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.3416666666666575,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-4-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.983333333333322,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-5-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.733333333333458,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-5-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.191666666666658,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-5-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.600000000000068,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-5-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.299999999999991,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-5-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.899999999999989,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-6-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.225000000000149,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-6-2",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "ceiling"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.200000000000118,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-6-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 5.7500000000000755,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-6-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.133333333333285,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-6-5",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "roof"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.67499999999992,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-7-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.083333333333326,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-7-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.799999999999989,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-7-3",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "upper-fill"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.825000000000129,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-7-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 4.108333333333327,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-7-5",
+      "removed": [
+        "upper-fill"
+      ],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 6.691666666666789,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-8-final",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 39.32499999999841,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-9-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 16.69166666666636,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-9-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.958333333333238,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-9-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 17.291666666666327,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-9-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 24.44166666666592,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-9-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.549999999999985,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-10-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.950000000000076,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-10-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 10.51666666666671,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-10-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.941666666666743,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-10-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.241666666666612,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-10-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 7.391666666666824,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-11-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 17.424999999999653,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-11-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 17.91666666666629,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-11-3",
+      "removed": [
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-right-wall"
+      ],
+      "beams": [
+        "ceiling"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.774999999999972,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-11-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 16.42499999999971,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-11-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 25.266666666665873,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-12-1",
+      "removed": [],
+      "edges": [],
+      "beams": [
+        "ceiling-left",
+        "ceiling-right"
+      ],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.524999999999986,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-12-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 9.766666666666753,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-12-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 3.8916666666666555,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-12-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 30.216666666665592,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-12-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 36.158333333331925,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-13-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 19.624999999999527,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-13-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 14.708333333333139,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-13-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 18.03333333333295,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-13-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.883333333333299,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-13-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 20.024999999999505,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-14-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 21.508333333332754,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-14-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.549999999999871,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-14-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.833333333333188,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-14-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.824999999999912,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-14-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.433333333333211,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-15-1",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 17.308333333332993,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-15-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.541666666666652,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-15-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.016666666666625,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-15-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 40.72499999999833,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-15-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 12.32499999999994,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-16-1",
+      "removed": [
+        "right-wall"
+      ],
+      "edges": [
+        "open-edge-right-wall"
+      ],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 19.583333333332863,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-16-2",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 25.274999999999206,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-16-3",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 11.191666666666672,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-16-4",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 13.991666666666513,
+        "firstMismatch": null
+      },
+      "missed": []
+    },
+    {
+      "id": "3-16-5",
+      "removed": [],
+      "edges": [],
+      "beams": [],
+      "route": {
+        "equal": true,
+        "oldStatus": "won",
+        "newStatus": "won",
+        "time": 73.90833333333822,
+        "firstMismatch": null
+      },
+      "missed": []
+    }
+  ],
+  "failures": []
+}

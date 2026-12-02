@@ -1,0 +1,11 @@
+if(state==='start'){send('retry',true);mark('reset');}
+if(state==='reset'&&stateAge()>90){send('retry',false);mark('ready');}
+if(state==='ready'&&stateAge()>800&&pl&&pl.x<100){capture('initial');send('right',true);mark('bridge');}
+if(['bridge','hop','square'].includes(state)&&count%12===0){send('right',false);send('right',true);}
+if(state==='bridge'&&pl&&pl.x>=285){send('jump',true);capture('bridge-tip-hop');mark('hop');}
+if(state==='hop'&&stateAge()>250){send('jump',false);mark('square');}
+if(state==='square'&&pl&&pl.x>=490){release();capture('rotation-start');mark('wait-square');}
+if(state==='wait-square'){steer(505);if(count%30===0)capture('waiting-'+count);}
+if(state==='wait-square'&&stateAge()>10000){release();capture('wait-result');stop=true;}
+if(['bridge','hop','square','wait-square'].includes(state)&&(!pl||pl.y>480||pl.w>60)){release();capture('failed');mark('failure');}
+if(state==='failure'&&stateAge()>1500){capture('stable-failure');stop=true;}

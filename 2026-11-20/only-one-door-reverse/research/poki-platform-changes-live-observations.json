@@ -1,0 +1,908 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "method": "Normal keyboard input and visible Canvas pixels only; no original engine, level or storage API read.",
+  "status": "original-five-main-routes-and-current-local-browser-verified; exact-fidelity-and-branches-pending",
+  "ready_for_1_to_1": false,
+  "local_reconstruction_verified": true,
+  "raw_directory": "poki-live/fourteenth-door-raw/",
+  "colors": {
+    "background": [
+      205,
+      119,
+      72
+    ],
+    "terrain": [
+      64,
+      50,
+      43
+    ]
+  },
+  "stages": [
+    {
+      "id": "1-14-1",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "geometry": {
+        "idle_black_player": [
+          70,
+          331,
+          11,
+          29
+        ],
+        "door_outer": [
+          66,
+          216,
+          36,
+          36
+        ],
+        "walls": [
+          [
+            0,
+            0,
+            30,
+            540
+          ],
+          [
+            930,
+            0,
+            30,
+            540
+          ]
+        ],
+        "ceiling": [
+          30,
+          0,
+          900,
+          36
+        ],
+        "middle_platform": [
+          30,
+          252,
+          828,
+          36
+        ],
+        "lower_floor": [
+          30,
+          360,
+          900,
+          72
+        ],
+        "right_spring_visible_bar": [
+          894,
+          354,
+          36,
+          6
+        ],
+        "hidden_spikes": [
+          [
+            462,
+            348,
+            36,
+            12
+          ],
+          [
+            534,
+            240,
+            36,
+            12
+          ],
+          [
+            102,
+            240,
+            36,
+            12
+          ]
+        ],
+        "upper_opening": [
+          426,
+          252,
+          36,
+          36
+        ]
+      },
+      "mechanic": [
+        "The lower center spike appears during rightward approach.",
+        "The right floor bar automatically launches the player upward; turning left only near the apex misses the upper platform.",
+        "On the upper return, a second hidden spike appears at x534, then the x426..462 section opens.",
+        "A third hidden spike appears immediately before the left door."
+      ],
+      "solution": "Right to approximately 428, jump the lower spike; turn left early during the right bar's ascent at y<320; left on the upper platform, jump near x606 over x534 spike, jump again near x491 across the opening, and jump near x178 over the door spike.",
+      "evidence": {
+        "initial": [
+          "poki14-1-initial-entry-final.png"
+        ],
+        "failure": [
+          "poki14-1-floor-plate-probe.json",
+          "poki14-1-two-spikes-spring-route.json",
+          "poki14-1-early-spring-return-route.json",
+          "poki14-1-upper-gap-complete-route-14-frame-270.png"
+        ],
+        "success": [
+          "poki14-1-door-spike-complete-route.json",
+          "poki14-1-door-spike-complete-route-action.js"
+        ],
+        "independent_successor": [
+          "poki14-2-successor-check.json",
+          "poki14-2-successor-check-final.png"
+        ]
+      },
+      "pending": [
+        "精确1:1仍未完成：碰撞盒、输入缓冲/离台宽限、动画、按钮触发域、升降/横移/缩台/锯的速度端点与全部支路仍待校准。轨迹对照中第一关360候选比当前400在单个下跳片段更贴近，但上层避刺仍使用400；第五关残余轨迹误差约7像素。静态地形IoU约0.971..0.995仅覆盖初始形状；其余主线、前门支路、恶魔脸/地图、真实全量计数和手机尚未验收。"
+      ],
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fourteenth-door-raw/poki14-1-initial-entry-final.png",
+        "poki-live/fourteenth-door-raw/poki14-1-floor-plate-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-1-two-spikes-spring-route.json",
+        "poki-live/fourteenth-door-raw/poki14-1-early-spring-return-route.json",
+        "poki-live/fourteenth-door-raw/poki14-1-upper-gap-complete-route-14-frame-270.png",
+        "poki-live/fourteenth-door-raw/poki14-1-door-spike-complete-route.json",
+        "poki-live/fourteenth-door-raw/poki14-1-door-spike-complete-route-action.js",
+        "poki-live/fourteenth-door-raw/poki14-2-successor-check.json",
+        "poki-live/fourteenth-door-raw/poki14-2-successor-check-final.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-start.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-support-floor.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-support-null.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-event-0.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-support-upper.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-event-1.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-event-2.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-event-3.png",
+        "../../only-one-door-replica/tests/1-14-1-changing-end.png",
+        "../../only-one-door-replica/tests/poki-changing-browser.json",
+        "../../only-one-door-replica/tests/poki-changing-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-changing-routes-final.log",
+        "poki-changing-physics-comparison.json",
+        "poki-changing-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器五关主路线、13组错路/重开与222路线回归；非精确1:1。"
+    },
+    {
+      "id": "1-14-2",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "geometry": {
+        "idle_black_player": [
+          43,
+          367,
+          11,
+          29
+        ],
+        "door_outer": [
+          894,
+          72,
+          36,
+          36
+        ],
+        "walls": [
+          [
+            0,
+            0,
+            30,
+            540
+          ],
+          [
+            930,
+            0,
+            30,
+            540
+          ]
+        ],
+        "ceiling": [
+          30,
+          0,
+          900,
+          36
+        ],
+        "initial_platforms": [
+          [
+            30,
+            396,
+            36,
+            36
+          ],
+          [
+            426,
+            432,
+            72,
+            108
+          ],
+          [
+            858,
+            108,
+            72,
+            36
+          ]
+        ],
+        "hidden_side_columns": [
+          [
+            300,
+            441,
+            72,
+            99
+          ],
+          [
+            552,
+            441,
+            72,
+            99
+          ]
+        ],
+        "center_spike": [
+          426,
+          420,
+          72,
+          12
+        ],
+        "left_lift": {
+          "x": 174,
+          "initial_y": 432,
+          "final_y": 140,
+          "w": 108,
+          "h": 36
+        },
+        "left_lift_saws": {
+          "x_centers": [
+            192,
+            228,
+            264
+          ],
+          "radius_approximately": 18,
+          "motion": "appear above the rising platform, then travel down below it"
+        },
+        "first_right_lift": {
+          "x": 642,
+          "w": 108,
+          "h": 36,
+          "motion": "rises from below viewport, continues beyond ceiling"
+        },
+        "second_right_lift": {
+          "x": 750,
+          "w": 108,
+          "h": 36,
+          "motion": "rises after the first right lift; narrows to zero near the upper part of the room"
+        }
+      },
+      "mechanic": [
+        "Approaching the center reveals two side columns and a lethal center spike.",
+        "Land on the left side column, jump toward x414 and return left; the side columns sink, and a new left floating platform appears and rises.",
+        "The left lift's three moving saws require a sideways hop away from the platform and a return after they descend.",
+        "Two right lifts rise in succession. The working route crosses the first and lands on the second.",
+        "The second right lift shrinks away. Jump upward before steering right, otherwise the doorway platform's underside stops the jump."
+      ],
+      "solution": "Jump from the starting ledge to the hidden left column; after landing, jump right past roughly 412 and return to x203. Ride left lift until player y<200, hop right to x322, wait approximately 10 visible frames, return left to about236 and land at y111. Jump toward x800, land on the second right lift, ride until y<200, jump in place, and only steer right once y<75.",
+      "evidence": {
+        "initial": [
+          "poki14-2-successor-check-final.png"
+        ],
+        "failure": [
+          "poki14-2-central-platform-route.json",
+          "poki14-2-side-column-jump-probe.json",
+          "poki14-2-left-saw-hop-right-transfer.json",
+          "poki14-2-second-right-lift-route.json",
+          "poki14-2-shrinking-platform-door-jump.json"
+        ],
+        "success": [
+          "poki14-2-rise-before-door-step.json",
+          "poki14-2-rise-before-door-step-action.js"
+        ],
+        "independent_successor": [
+          "poki14-3-successor-check.json",
+          "poki14-3-successor-check-final.png"
+        ]
+      },
+      "pending": [
+        "精确1:1仍未完成：碰撞盒、输入缓冲/离台宽限、动画、按钮触发域、升降/横移/缩台/锯的速度端点与全部支路仍待校准。轨迹对照中第一关360候选比当前400在单个下跳片段更贴近，但上层避刺仍使用400；第五关残余轨迹误差约7像素。静态地形IoU约0.971..0.995仅覆盖初始形状；其余主线、前门支路、恶魔脸/地图、真实全量计数和手机尚未验收。"
+      ],
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fourteenth-door-raw/poki14-2-successor-check-final.png",
+        "poki-live/fourteenth-door-raw/poki14-2-central-platform-route.json",
+        "poki-live/fourteenth-door-raw/poki14-2-side-column-jump-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-2-left-saw-hop-right-transfer.json",
+        "poki-live/fourteenth-door-raw/poki14-2-second-right-lift-route.json",
+        "poki-live/fourteenth-door-raw/poki14-2-shrinking-platform-door-jump.json",
+        "poki-live/fourteenth-door-raw/poki14-2-rise-before-door-step.json",
+        "poki-live/fourteenth-door-raw/poki14-2-rise-before-door-step-action.js",
+        "poki-live/fourteenth-door-raw/poki14-3-successor-check.json",
+        "poki-live/fourteenth-door-raw/poki14-3-successor-check-final.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-start.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-support-null.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-0.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-support-left-column.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-1.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-2.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-support-left-lift.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-3.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-4.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-support-right-lift-2.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-event-5.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-support-door-base.png",
+        "../../only-one-door-replica/tests/1-14-2-changing-end.png",
+        "../../only-one-door-replica/tests/poki-changing-browser.json",
+        "../../only-one-door-replica/tests/poki-changing-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-changing-routes-final.log",
+        "poki-changing-physics-comparison.json",
+        "poki-changing-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器五关主路线、13组错路/重开与222路线回归；非精确1:1。"
+    },
+    {
+      "id": "1-14-3",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "geometry": {
+        "idle_black_player": [
+          70,
+          79,
+          11,
+          29
+        ],
+        "door_outer": [
+          858,
+          360,
+          36,
+          36
+        ],
+        "initial_horizontal_platforms": [
+          [
+            30,
+            108,
+            72,
+            36
+          ],
+          [
+            68,
+            180,
+            826,
+            36
+          ],
+          [
+            68,
+            288,
+            862,
+            36
+          ],
+          [
+            68,
+            396,
+            862,
+            36
+          ]
+        ],
+        "central_stubs": [
+          [
+            462,
+            72,
+            36,
+            72
+          ],
+          [
+            462,
+            216,
+            36,
+            36
+          ],
+          [
+            462,
+            324,
+            36,
+            36
+          ]
+        ],
+        "center_button_x": 480,
+        "middle_right_button_x": 912,
+        "middle_hidden_spike": [
+          642,
+          276,
+          36,
+          12
+        ],
+        "left_openings": [
+          [
+            68,
+            180,
+            35,
+            36
+          ],
+          [
+            68,
+            288,
+            35,
+            36
+          ]
+        ],
+        "ceiling": [
+          30,
+          0,
+          900,
+          72
+        ],
+        "left_inset": [
+          30,
+          144,
+          38,
+          288
+        ],
+        "lower_left_inset": [
+          30,
+          432,
+          36,
+          108
+        ],
+        "lower_right_inset": [
+          894,
+          432,
+          36,
+          108
+        ],
+        "upper_saw": {
+          "initial_center_approximately": [
+            984,
+            162
+          ],
+          "radius_approximately": 36
+        }
+      },
+      "mechanic": [
+        "The upper center button opens the upper platform's left end and creates a large horizontal saw; movement also becomes visibly slower.",
+        "Immediate retreat near x466 reaches the opening; continuing right or delaying retreat until x489 fails.",
+        "The middle center button reveals the spike at x642; it does not open the second left exit.",
+        "The middle right button opens the middle left exit. The middle spike is absent in the return evidence.",
+        "After the second left drop, the lower center button creates a large saw advancing right from the left. The player can continue right to the door."
+      ],
+      "solution": "Run right onto the upper center button and immediately return left at x>465; drop through the left opening. On the middle layer run right, jump near610 across the spike, touch the right end button at x>898, then return left and drop through its left opening. On the lower layer run right to the door; the verified route also jumps near609.",
+      "evidence": {
+        "initial": [
+          "poki14-3-successor-check-final.png"
+        ],
+        "failure": [
+          "poki14-3-upper-corridor-right-probe.json",
+          "poki14-3-upper-left-drop-renew-input.json",
+          "poki14-3-upper-saw-hop-left-drop.json",
+          "poki14-3-late-held-saw-hop.json",
+          "poki14-3-middle-left-drop-lower-run.json"
+        ],
+        "success": [
+          "poki14-3-immediate-button-retreat.json",
+          "poki14-3-immediate-button-retreat-action.js",
+          "poki14-3-middle-end-button-return.json",
+          "poki14-3-middle-end-button-return-action.js",
+          "poki14-3-lower-door-route.json",
+          "poki14-3-lower-door-route-action.js"
+        ],
+        "independent_successor": [
+          "poki14-4-successor-check.json",
+          "poki14-4-successor-check-final.png"
+        ]
+      },
+      "pending": [
+        "精确1:1仍未完成：碰撞盒、输入缓冲/离台宽限、动画、按钮触发域、升降/横移/缩台/锯的速度端点与全部支路仍待校准。轨迹对照中第一关360候选比当前400在单个下跳片段更贴近，但上层避刺仍使用400；第五关残余轨迹误差约7像素。静态地形IoU约0.971..0.995仅覆盖初始形状；其余主线、前门支路、恶魔脸/地图、真实全量计数和手机尚未验收。"
+      ],
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fourteenth-door-raw/poki14-3-successor-check-final.png",
+        "poki-live/fourteenth-door-raw/poki14-3-upper-corridor-right-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-3-upper-left-drop-renew-input.json",
+        "poki-live/fourteenth-door-raw/poki14-3-upper-saw-hop-left-drop.json",
+        "poki-live/fourteenth-door-raw/poki14-3-late-held-saw-hop.json",
+        "poki-live/fourteenth-door-raw/poki14-3-middle-left-drop-lower-run.json",
+        "poki-live/fourteenth-door-raw/poki14-3-immediate-button-retreat.json",
+        "poki-live/fourteenth-door-raw/poki14-3-immediate-button-retreat-action.js",
+        "poki-live/fourteenth-door-raw/poki14-3-middle-end-button-return.json",
+        "poki-live/fourteenth-door-raw/poki14-3-middle-end-button-return-action.js",
+        "poki-live/fourteenth-door-raw/poki14-3-lower-door-route.json",
+        "poki-live/fourteenth-door-raw/poki14-3-lower-door-route-action.js",
+        "poki-live/fourteenth-door-raw/poki14-4-successor-check.json",
+        "poki-live/fourteenth-door-raw/poki14-4-successor-check-final.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-start.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-support-start.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-support-null.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-support-upper.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-button-upper-button.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-support-middle.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-event-0.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-button-middle-button.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-button-right-button.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-support-lower.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-event-1.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-button-lower-button.png",
+        "../../only-one-door-replica/tests/1-14-3-changing-end.png",
+        "../../only-one-door-replica/tests/poki-changing-browser.json",
+        "../../only-one-door-replica/tests/poki-changing-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-changing-routes-final.log",
+        "poki-changing-physics-comparison.json",
+        "poki-changing-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器五关主路线、13组错路/重开与222路线回归；非精确1:1。"
+    },
+    {
+      "id": "1-14-4",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "geometry": {
+        "idle_black_player": [
+          475,
+          43,
+          10,
+          29
+        ],
+        "starting_platform": [
+          462,
+          72,
+          36,
+          36
+        ],
+        "giant_saw": {
+          "center": [
+            480,
+            486
+          ],
+          "initial_radius_approximately": 150
+        },
+        "wall_button_centers_in_order": [
+          [
+            930,
+            162
+          ],
+          [
+            30,
+            234
+          ],
+          [
+            930,
+            306
+          ],
+          [
+            930,
+            378
+          ]
+        ],
+        "revealed_center_door_approximately": [
+          462,
+          468,
+          36,
+          36
+        ],
+        "center_bottom_support_approximately": [
+          462,
+          504,
+          36,
+          36
+        ],
+        "ceiling": [
+          30,
+          0,
+          900,
+          36
+        ],
+        "door_outer": [
+          462,
+          468,
+          36,
+          36
+        ],
+        "door_initially_visible_inside_saw": true
+      },
+      "mechanic": [
+        "The player falls very slowly and moves across the room quickly.",
+        "The buttons appear in order on the right wall, left wall, right wall, and right wall again lower down.",
+        "Presses successively reduce the giant saw, reveal a small central bottom support around the already visible center door.",
+        "After the fourth right button, steer back over the center and descend into the door."
+      ],
+      "solution": "From the top block go right and contact its button around player y145. Cross to the left button around y217, then to the next right button around y289. Remain at the right wall through y365 for its fourth button, then steer to approximately x477 and descend.",
+      "evidence": {
+        "initial": [
+          "poki14-4-successor-check-final.png"
+        ],
+        "failure": [
+          "poki14-4-left-wall-giant-probe.json",
+          "poki14-4-right-wall-button-probe.json",
+          "poki14-4-wall-button-zigzag.json"
+        ],
+        "success": [
+          "poki14-4-four-buttons-center-route.json",
+          "poki14-4-four-buttons-center-route-action.js"
+        ],
+        "independent_successor": [
+          "poki14-5-successor-check.json",
+          "poki14-5-successor-check-final.png"
+        ]
+      },
+      "pending": [
+        "精确1:1仍未完成：碰撞盒、输入缓冲/离台宽限、动画、按钮触发域、升降/横移/缩台/锯的速度端点与全部支路仍待校准。轨迹对照中第一关360候选比当前400在单个下跳片段更贴近，但上层避刺仍使用400；第五关残余轨迹误差约7像素。静态地形IoU约0.971..0.995仅覆盖初始形状；其余主线、前门支路、恶魔脸/地图、真实全量计数和手机尚未验收。"
+      ],
+      "observation_corrections": [
+        "The frozen initial 14-4 screenshot visibly contains the grey door in the giant saw's center. An assumed initially hidden door was disproved and removed locally; the saw and missing support still block entry."
+      ],
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fourteenth-door-raw/poki14-4-successor-check-final.png",
+        "poki-live/fourteenth-door-raw/poki14-4-left-wall-giant-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-4-right-wall-button-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-4-wall-button-zigzag.json",
+        "poki-live/fourteenth-door-raw/poki14-4-four-buttons-center-route.json",
+        "poki-live/fourteenth-door-raw/poki14-4-four-buttons-center-route-action.js",
+        "poki-live/fourteenth-door-raw/poki14-5-successor-check.json",
+        "poki-live/fourteenth-door-raw/poki14-5-successor-check-final.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-start.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-support-null.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-button-right-1.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-button-left-2.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-button-right-3.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-button-right-4.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-support-bottom-support.png",
+        "../../only-one-door-replica/tests/1-14-4-changing-end.png",
+        "../../only-one-door-replica/tests/poki-changing-browser.json",
+        "../../only-one-door-replica/tests/poki-changing-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-changing-routes-final.log",
+        "poki-changing-physics-comparison.json",
+        "poki-changing-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器五关主路线、13组错路/重开与222路线回归；非精确1:1。"
+    },
+    {
+      "id": "1-14-5",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "geometry": {
+        "idle_black_player": [
+          717,
+          151,
+          11,
+          29
+        ],
+        "door_outer": [
+          822,
+          144,
+          36,
+          36
+        ],
+        "right_initial_columns": [
+          [
+            678,
+            180,
+            72,
+            360
+          ],
+          [
+            786,
+            180,
+            108,
+            360
+          ]
+        ],
+        "left_descending_stairs": [
+          [
+            606,
+            216,
+            36,
+            36
+          ],
+          [
+            534,
+            252,
+            36,
+            36
+          ],
+          [
+            462,
+            288,
+            36,
+            36
+          ],
+          [
+            390,
+            324,
+            36,
+            36
+          ],
+          [
+            318,
+            360,
+            36,
+            36
+          ]
+        ],
+        "ceiling_right": [
+          246,
+          0,
+          684,
+          36
+        ],
+        "observed_changed_right_column": "The first right column sinks while the lower left-going raft separates from it. The original stairs later descend, rather than remaining as an upward return route.",
+        "moving_platforms_observed": [
+          {
+            "label": "A lower right-to-left raft",
+            "w": 108,
+            "h": 36,
+            "top_y": 396,
+            "initial_x_approximately": 678,
+            "motion": "travels left past x102 and continues out of the left side"
+          },
+          {
+            "label": "B first left lift",
+            "x": 102,
+            "w": 108,
+            "h": 36,
+            "motion": "appears from below y540, rises through raft A, then continues above the top"
+          },
+          {
+            "label": "C middle right-to-left raft",
+            "w": 108,
+            "h": 36,
+            "top_y": 252,
+            "initial_x_approximately": 786,
+            "motion": "travels left across the room and out of the left side"
+          },
+          {
+            "label": "D second left lift",
+            "x": 102,
+            "w": 108,
+            "h": 36,
+            "motion": "appears from below y540, rises and stops at y72"
+          },
+          {
+            "label": "E final left-to-right raft",
+            "w": 108,
+            "h": 36,
+            "top_y": 108,
+            "motion": "enters through the left wall, passes beneath lift D, then travels to the doorway"
+          }
+        ]
+      },
+      "mechanic": [
+        "The apparent nearby exit cannot be reached by the observed early or edge short jumps.",
+        "Five short leftward jumps down the stairs reach the leftmost block; sprite-center tracking avoids confusing the running animation's left edge with the physical position.",
+        "The right starting column descends and the lower raft A moves left at y396. The stairs later sink, dropping the waiting player onto raft A.",
+        "A separate lift B rises from below at x102, overtakes raft A and carries the player up. The lower raft does not itself turn upward.",
+        "While riding lift B, jump right at approximately player y125 and stop around x244 to land on the approaching middle raft C at y252.",
+        "Raft C keeps moving left out of the room. Leave its moving support and maintain approximately x164 so the player drops onto the second lift D coming from below.",
+        "Lift D stops at y72. Wait until final raft E, entering from the left at y108, has exposed a right overhang beyond x210; jumping right earlier falls into empty space.",
+        "Jump right onto raft E, ride without input, then move right at approximately player x762 and drop into the door. The original door visibly turns striped, and the independent map shows Movement completed and the next door selected."
+      ],
+      "evidence": {
+        "initial": [
+          "poki14-5-successor-check.json",
+          "poki14-5-successor-check-final.png"
+        ],
+        "failure": [
+          "poki14-5-apparent-close-door-probe.json",
+          "poki14-5-short-gap-edge-jump.json",
+          "poki14-5-left-stair-descent.json",
+          "poki14-5-return-stair-power-probe.json",
+          "poki14-5-beyond-left-stair-probe.json",
+          "poki14-5-beyond-left-grounded-retry.json",
+          "poki14-5-early-jump-supported-landings.json",
+          "poki14-5-full-automatic-platform-route-probe.json",
+          "poki14-5-earlier-edge-full-platform-route.json",
+          "poki14-5-second-platform-visible-transfer.json",
+          "poki14-5-reloaded-third-high-platform-route.json"
+        ],
+        "partial_progress": [
+          "poki14-5-left-stair-edge-jumps.json",
+          "poki14-5-left-stair-edge-jumps-action.js",
+          "poki14-5-left-stair-edge-jumps-final.png",
+          "poki14-5-fast-pixel-supported-descent.json",
+          "poki14-5-continuous-leftmost-platform-watch.json",
+          "poki14-5-third-platform-neutral-drop-route.json"
+        ],
+        "success": [
+          "poki14-5-emerging-right-platform-complete-route.json",
+          "poki14-5-emerging-right-platform-complete-route-action.js",
+          "poki14-5-emerging-right-platform-complete-route-final.png"
+        ],
+        "independent_successor": [
+          "poki14-5-independent-completed-map.png"
+        ],
+        "independent_walkthrough": [
+          "independent-bilibili-14-5-906-925.jpg",
+          "independent-bilibili-14-5-926-931.jpg"
+        ]
+      },
+      "pending": [
+        "精确1:1仍未完成：碰撞盒、输入缓冲/离台宽限、动画、按钮触发域、升降/横移/缩台/锯的速度端点与全部支路仍待校准。轨迹对照中第一关360候选比当前400在单个下跳片段更贴近，但上层避刺仍使用400；第五关残余轨迹误差约7像素。静态地形IoU约0.971..0.995仅覆盖初始形状；其余主线、前门支路、恶魔脸/地图、真实全量计数和手机尚未验收。"
+      ],
+      "solution": "Five leftward short edge jumps to the leftmost stair; wait for raft A and lift B. Hop right from lift B near player y125 to x244 onto raft C. Before it carries the player into the left wall, maintain x164 and drop onto lift D. Ride D to y72 and wait until raft E exposes its right end beyond x210 at y108. Hop right onto E, ride to approximately player x762, then move right off it into the door.",
+      "independent_walkthrough": {
+        "url": "https://www.bilibili.com/video/BV1gzGA64EvM/?t=906",
+        "title": "《只有一道门》第一章 通关攻略",
+        "interval_seconds": [
+          906,
+          931
+        ],
+        "retrieved_at": "2026-11-24",
+        "scope": "Visual platform order and transfer comparison; different build, no visible input log."
+      },
+      "observation_corrections": [
+        "The old return-stair-power probe began without a visible grounded leftmost player; it did not demonstrate the jump power of an actual return from that stair.",
+        "The label 'death' in sprite-center-full-platform-route was an observation false negative: the y>=70 scan excluded a living character above that height.",
+        "The whole black frame in third-platform-neutral-drop-route was not accepted as a player death or win. Follow-up screenshot showed the living upper player; page input later stalled and normal page reload restored the unfinished fifth stage.",
+        "Overlapping rafts/lifts produce merged terrain rectangles. They are separate moving platforms, not evidence that a single platform changes dimensions.",
+        "HUD progress pixels during startup and fall animation are not used as proof of stage completion; the original completed map is the independent success check."
+      ],
+      "ready_for_1_to_1": false,
+      "local_evidence": [
+        "poki-live/fourteenth-door-raw/poki14-5-successor-check.json",
+        "poki-live/fourteenth-door-raw/poki14-5-successor-check-final.png",
+        "poki-live/fourteenth-door-raw/poki14-5-apparent-close-door-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-5-short-gap-edge-jump.json",
+        "poki-live/fourteenth-door-raw/poki14-5-left-stair-descent.json",
+        "poki-live/fourteenth-door-raw/poki14-5-return-stair-power-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-5-beyond-left-stair-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-5-beyond-left-grounded-retry.json",
+        "poki-live/fourteenth-door-raw/poki14-5-early-jump-supported-landings.json",
+        "poki-live/fourteenth-door-raw/poki14-5-full-automatic-platform-route-probe.json",
+        "poki-live/fourteenth-door-raw/poki14-5-earlier-edge-full-platform-route.json",
+        "poki-live/fourteenth-door-raw/poki14-5-second-platform-visible-transfer.json",
+        "poki-live/fourteenth-door-raw/poki14-5-reloaded-third-high-platform-route.json",
+        "poki-live/fourteenth-door-raw/poki14-5-left-stair-edge-jumps.json",
+        "poki-live/fourteenth-door-raw/poki14-5-left-stair-edge-jumps-action.js",
+        "poki-live/fourteenth-door-raw/poki14-5-left-stair-edge-jumps-final.png",
+        "poki-live/fourteenth-door-raw/poki14-5-fast-pixel-supported-descent.json",
+        "poki-live/fourteenth-door-raw/poki14-5-continuous-leftmost-platform-watch.json",
+        "poki-live/fourteenth-door-raw/poki14-5-third-platform-neutral-drop-route.json",
+        "poki-live/fourteenth-door-raw/poki14-5-emerging-right-platform-complete-route.json",
+        "poki-live/fourteenth-door-raw/poki14-5-emerging-right-platform-complete-route-action.js",
+        "poki-live/fourteenth-door-raw/poki14-5-emerging-right-platform-complete-route-final.png",
+        "poki-live/fourteenth-door-raw/poki14-5-independent-completed-map.png",
+        "poki-live/fourteenth-door-raw/independent-bilibili-14-5-906-925.jpg",
+        "poki-live/fourteenth-door-raw/independent-bilibili-14-5-926-931.jpg",
+        "../../only-one-door-replica/tests/1-14-5-changing-start.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-start.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-null.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-stair-0.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-stair-1.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-stair-2.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-0.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-stair-3.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-stair-4.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-2.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-1.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-raft-a.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-3.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-lift-b.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-raft-c.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-4.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-lift-d.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-event-5.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-support-raft-e.png",
+        "../../only-one-door-replica/tests/1-14-5-changing-end.png",
+        "../../only-one-door-replica/tests/poki-changing-browser.json",
+        "../../only-one-door-replica/tests/poki-changing-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-changing-routes-final.log",
+        "poki-changing-physics-comparison.json",
+        "poki-changing-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前浏览器五关主路线、13组错路/重开与222路线回归；非精确1:1。"
+    }
+  ],
+  "verification_notes": [
+    "Source success is established from a different successor map with one additional filled progress square; disappearing near a door alone was not accepted.",
+    "A presumed first-stage win was disproved by unchanged progress: the final door spike had killed the player.",
+    "Comparison covered early versus late spring turns; direct center versus hidden side columns; vertical versus sideways saw hops; moving into the doorway too early versus rising first; delayed versus immediate third-stage retreat; alternating versus repeated-right fourth-stage buttons.",
+    "Keyboard dispatch can be missed immediately after retry. Native Arrow/A/D/W releases are now performed before each observation; a settled fresh input is required.",
+    "Repeated movement keydown can restart a dead source game automatically. A fifth-stage return probe reset to the starting map and was not success.",
+    "Visible y alone is insufficient to establish a tiny-stair landing. The fifth stage has short jumps and frame latency can skip the safe departure window.",
+    "Pixel geometry is not an independently confirmed engine collision outline. Timing and physical constants remain reconstruction work."
+  ],
+  "next": "继续第十五门及指定Poki全部主线；补前门支路/参数、恶魔脸/地图、真实全量计数和手机。",
+  "quality": {
+    "first_round": "初稿输入路线与错路检查，发现减速后跳程和移动台侧撞问题。",
+    "comparison": "四段源跳跃轨迹候选对照、五幅RGB地形mask和追锯连续图；纠正14-4门起初可见。",
+    "revisions": "分离升速/落速限制，校正中层加速/追锯，补墙/天花板，移动单向台按上一帧顶面换乘，缩台居中。",
+    "second_round": "当前五关浏览器过门/存档、13组错路与重开、222路线和重力/弹簧/传送回归。"
+  }
+}

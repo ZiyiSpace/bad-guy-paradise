@@ -1,0 +1,25 @@
+{
+  "id": "2-2-5",
+  "terrain_iou": 1.0,
+  "changed_pixels": 0,
+  "source": "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-0-stable-original-initial.png",
+  "local": "../../only-one-door-replica/tests/2-2-5-browser-main-start.png",
+  "comparison": "poki-part-two-fifth-source-local.png",
+  "exclusions": {
+    "hud_top_rows": 64,
+    "door_and_spiral": [
+      820,
+      390,
+      900,
+      435
+    ],
+    "spike_tips": [
+      670,
+      450,
+      722,
+      470
+    ]
+  },
+  "limit": "Initial terrain mask only. Door, spiral, spike tips, HUD and dynamic motion are excluded.",
+  "ready_for_1_to_1": false
+}

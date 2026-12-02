@@ -1,0 +1,24 @@
+{
+  "comparisons": [
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage3-full-route-0-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-3-square-browser-main-start.png",
+      "comparison": "2-4-3-square-initial-source-local.png",
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    },
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage3-straight-3-frame-54.png",
+      "local": "../../only-one-door-replica/tests/2-4-3-square-browser-main-bridge-raised.png",
+      "comparison": "2-4-3-square-bridge30-source-local.png",
+      "terrain_iou": 0.996246830092984,
+      "changed_pixels": 444,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limits": "Initial terrain only is exact. The raised bridge comparison does not establish retreat/extension timing, square rotation, slope contact, doors, HUD or phone play."
+}

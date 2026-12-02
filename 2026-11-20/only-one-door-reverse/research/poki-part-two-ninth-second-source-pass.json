@@ -1,0 +1,385 @@
+{
+  "id": "2-9-2",
+  "source_passed": true,
+  "original_success_observed": true,
+  "replica_passed": true,
+  "single_capture_complete": true,
+  "ready_for_1_to_1": false,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels; independent later native canvas screenshot. Walkthrough used only as a visible route hint, never as passage evidence. No original engine or storage API.",
+  "continuous_input_capture": "poki2-ninth2-middle-gap-route.json",
+  "independent_successor": "poki2-ninth3-independent-entry-native.png",
+  "successor": "2-9-3",
+  "termination_note": "Actor disappeared while entering the right door during descent; the capture ends before the successor draws. Later independent native screenshot shows three filled progress boxes, a different room with floating stairs, a left actor and right door.",
+  "observed_route": "Climb nine small jumps at78; descend first plain shaft186, exit right atfloor432 and climb nine at294; jump right from366 over390..426 to444; traverse upper dashed row and descend plain shaft618; exit right to726, climb nine more, then holdright down834 shaft and enter the right door before reaching floor.",
+  "observed_mechanics": [
+    "Dashed rows can be jumped through upwards and support the character from above.",
+    "Second upper block210..282 raises upward teeth after approaching.",
+    "Low tooth appears at114 then moves to330 during the first descent; during the second central crossing it moves to402.",
+    "Descending the second plain shaft402 killed the character at its floor spike on tested left and right alignments.",
+    "Direct upper jump into210..282 killed the character; jumping the middle gap390..426 to the plain block426..498 survived.",
+    "The right door can be entered during descent before the floor landing."
+  ],
+  "geometry_candidates": {
+    "coordinate_system": "960x540 visible pixels; not original collision data",
+    "palette": {
+      "background": [
+        200,
+        131,
+        93
+      ],
+      "solid": [
+        34,
+        50,
+        159
+      ]
+    },
+    "spawn": [
+      78,
+      402
+    ],
+    "door": [
+      858,
+      396,
+      36,
+      36
+    ],
+    "floor": [
+      [
+        30,
+        432,
+        900,
+        108
+      ]
+    ],
+    "left_wall": [
+      0,
+      0,
+      66,
+      396
+    ],
+    "right_wall": [
+      858,
+      0,
+      102,
+      360
+    ],
+    "columns": [
+      [
+        102,
+        108,
+        72,
+        288
+      ],
+      [
+        210,
+        108,
+        72,
+        288
+      ],
+      [
+        318,
+        108,
+        72,
+        288
+      ],
+      [
+        426,
+        108,
+        72,
+        288
+      ],
+      [
+        534,
+        108,
+        72,
+        288
+      ],
+      [
+        642,
+        108,
+        72,
+        288
+      ],
+      [
+        750,
+        108,
+        72,
+        288
+      ]
+    ],
+    "dashed_shafts": [
+      {
+        "x": 66,
+        "w": 36,
+        "rows": [
+          108,
+          144,
+          180,
+          216,
+          252,
+          288,
+          324,
+          360,
+          396
+        ],
+        "visible_h": 6
+      },
+      {
+        "x": 282,
+        "w": 36,
+        "rows": [
+          108,
+          144,
+          180,
+          216,
+          252,
+          288,
+          324,
+          360,
+          396
+        ],
+        "visible_h": 6
+      },
+      {
+        "x": 498,
+        "w": 36,
+        "rows": [
+          108,
+          144,
+          180,
+          216,
+          252,
+          288,
+          324,
+          360,
+          396
+        ],
+        "visible_h": 6
+      },
+      {
+        "x": 714,
+        "w": 36,
+        "rows": [
+          108,
+          144,
+          180,
+          216,
+          252,
+          288,
+          324,
+          360,
+          396
+        ],
+        "visible_h": 6
+      }
+    ],
+    "manual_jump_height_candidate": 36,
+    "run_speed_candidate": 180,
+    "gravity_candidate": 1800,
+    "fall_cap_candidate": 450
+  },
+  "quality": {
+    "first": "Vertical climb succeeds; direct top traversal kills on raised teeth, and full snake fails at the second floor spike.",
+    "comparison": "Left and right descent alignments both fail; visible walkthrough suggests skipping the second plain shaft. The original route then tests that hint with ordinary inputs.",
+    "revision": "Use one middle top jump, traverse the third dashed upper row, and continue through the final shafts.",
+    "second": "One continuous input capture reaches the closing right door; later independent native screenshot confirms three progress boxes and the different third room.",
+    "local_build": {
+      "first": "Initial runtime routes passed four rooms; third fell before the final door. Browser first-pass captured old cached modules and premature initial frames.",
+      "comparison": "Frozen source long-gap positions locate the late edge takeoff; independent PNG masks expose missing lower shaft walls and an intermediate rather than settled hurdle screenshot.",
+      "revision": "Preserve source collision uncertainty; reach the late edge by ordinary run input, add visible lower side walls, decode wall teeth, require current browser module revision, settle initial screenshots before driving and require both actual shaft-floor landings. Original frames183..191 show late saw emergence near the bridge and about twice actor speed; move its reconstructed trigger later and speed to360.",
+      "second": "Current browser main wins and R resets, independent thirteen PNG masks, explicit alternative outcomes, five-room successor and222 local routes verified."
+    }
+  },
+  "uncertain": [
+    "Exact trigger/collision/timing, full native dynamic pixels, HUD, local reconstruction and phone."
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-0-column-0-land-1.png",
+      "sha256": "2166fc41030062993dda5c4ba4c8c9eff9159a1f7c825f02c9e7801595ea8570"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-1-column-0-land-2.png",
+      "sha256": "e1c8e992bc0ed1e2cc55940e7e50f191e0f2782e9eb0c6dbc579f089b4222c61"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-10-column-1-land-0.png",
+      "sha256": "060f1f8430a3e01f2c15eea4e08aa8600db583fc0fb77db0598a1354fa9bb034"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-11-column-1-land-1.png",
+      "sha256": "49ba0ddd03a84af0b078fb8400f595cff434b45213f020b83141455e9b09bd3c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-12-column-1-land-2.png",
+      "sha256": "c247d9446c9acd06b3bae57034cc0021fe308a76da913146812893644e9453d3"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-13-column-1-land-3.png",
+      "sha256": "cd0ec879a15d9ad13a1e3071b09179aa2c8d3fc3c539e86e2d4cb6817a9d1d20"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-14-column-1-land-4.png",
+      "sha256": "4e51c646979b6cd4a450870fdce7d428e1cdfa5561fcd408c73347d8bb209020"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-15-column-1-land-5.png",
+      "sha256": "2dc4d4515e7e0c45c7e6452b56593d40c5d1b5e6cc77043cdf0be20a0fad4dc4"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-16-column-1-land-6.png",
+      "sha256": "1941941b8877ce904a80f1bfb2cb6fdaf57a1ea952d383bd60df2a867bbeef30"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-17-column-1-land-7.png",
+      "sha256": "f6c443d92dcf4bb4af58fc6798e6f7738979887b5c3d16ac88e4b9146f87a2f3"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-18-column-1-land-8.png",
+      "sha256": "4acfd8a163084c88785b2a3c09bbb45cd6aadc68f142d923f998e02bd33b1255"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-19-middle-gap-takeoff.png",
+      "sha256": "1e6e63b36bf464f124553d052813e37aa7dad51bbda8670a86efa128bd31951e"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-2-column-0-land-3.png",
+      "sha256": "25f1afb0900c60456288c37032ab1439edce6559d6d85a23adc3aa4a76ffed59"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-20-middle-gap-right-landing.png",
+      "sha256": "2104312494445428acf604cc533ade012d9438fed77f689f5be0cb8bbf877605"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-21-column-2-bottom.png",
+      "sha256": "b6c64821fa8a6852fca83502bfd3a0189f280e6e64c076d928cb461279eaa10b"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-22-column-3-start.png",
+      "sha256": "b54d82291cf67174aff3ddf9646b9f4b485ab3965dfb93ef755d106b42198e29"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-23-column-3-land-0.png",
+      "sha256": "90de9ad35c9d2c46f391a9849ea4e381ea74f96401d5e31e00bcd418b185108c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-24-column-3-land-1.png",
+      "sha256": "849c6fc6d28ebfe967cb281ef193e17e58fcdad88bde5bf34ecb4439ab20b4c8"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-25-column-3-land-2.png",
+      "sha256": "a13e809df9e3cae4d6287db2675bc710d015e5bfc55cdaae11431f957103a71a"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-26-column-3-land-3.png",
+      "sha256": "2dc094bce6e58cc543e9e0f91c853e1fc6831afffa75281e685e70be6710dc5b"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-27-column-3-land-4.png",
+      "sha256": "b71ca50d861d2af50592d26ee6bfd6c3a61a2b13a3bc282cc8db195478a1d9f7"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-28-column-3-land-5.png",
+      "sha256": "5ae40395ced060f2353d7eab932efbb1fa4e9fdfd677becb63e2503b49100bbb"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-29-column-3-land-6.png",
+      "sha256": "057d3cc0f5e74c37018f1ce65a27f45e25413c86be114eef510e85d84a76798c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-3-column-0-land-4.png",
+      "sha256": "42a9379442a34f3f4c0146bec0bbcdbf5303b11f0011991c24412bf66b436ff5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-30-column-3-land-7.png",
+      "sha256": "56b2e6e9f5f8c8e17ae3c3c42e486c08f73243b4fdf4f6d193e0e1be019dfc00"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-31-column-3-land-8.png",
+      "sha256": "38a680f31f5eacd7d20903ae3d32d810bbdd1db6df76aeb1b4735e586ecfcdad"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-32-actor-missing.png",
+      "sha256": "b120b5a2dd413b7bae550a2f24cc482e3c2841108157bf77f48afe977a31afc0"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-33-terminal.png",
+      "sha256": "2e89e8c01411e2d95d4c6109c17d85ea354290432fc1a8305c2d9ebdc5e872dd"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-34-final.png",
+      "sha256": "2e89e8c01411e2d95d4c6109c17d85ea354290432fc1a8305c2d9ebdc5e872dd"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-4-column-0-land-5.png",
+      "sha256": "97d68e3002eb45d46192942b7d37d014b57549043e8c237c1733296136ff4d9d"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-5-column-0-land-6.png",
+      "sha256": "4f629789dd8ad2bfe06ae8e25644d16d376336418f2639a2d6440cc6f9e40c9c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-6-column-0-land-7.png",
+      "sha256": "107600f8e5b5084a45d1b7eb3a725a688d1bf90677067b0b943e4012354495fa"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-7-column-0-land-8.png",
+      "sha256": "d4494949d3998be705e63a7d791baeb30ccc8c5098d82b24bee4a736205a6b7d"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-8-column-0-bottom.png",
+      "sha256": "1fbe28bb5685704e25961407c0be3307e8dc1ba5e62f5376e7bc743d63fa1e69"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-9-column-1-start.png",
+      "sha256": "984354b810d5063073e1d401e0dd87bd650180a3957c3ced312c83422ebd372d"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route-action.js",
+      "sha256": "8a9829b9c6c4d11462a951c9d3f1ee83d1dcf3675b7b099de0bf599439b2188c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-middle-gap-route.json",
+      "sha256": "459970ab6bcaee98a0703ae42c1f95797fb74e5aeb96bcdd9d0d70260640c7e7"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth3-independent-entry-native.png",
+      "sha256": "996d4a719c202109ca149450dcd3b31c7d6ef8202bc7855dd7640c31bcb67840"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "pending": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。",
+  "local_evidence": {
+    "main": "../../only-one-door-replica/tests/poki-part-two-stair-browser-current-main.json",
+    "initial_two": "../../only-one-door-replica/tests/poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "../../only-one-door-replica/tests/poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-stair-browser-continuous.json",
+    "pixels": "../../only-one-door-replica/tests/poki-part-two-stair-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-stair-all-routes.log"
+  },
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft-right",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "top-teeth",
+      "end": "dead",
+      "cause": "spike"
+    }
+  ]
+}

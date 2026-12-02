@@ -1,0 +1,163 @@
+{
+  "id": "2-6-5",
+  "status": "source_and_current_browser_passed_single_source_replay_pending",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "method": "Ordinary keyboard events and visible canvas pixels only.",
+  "original_success_observed": true,
+  "single_capture_complete": false,
+  "replica_rebuilt": true,
+  "ready_for_1_to_1": false,
+  "geometry": {
+    "spawn_visible": [
+      474,
+      78,
+      12,
+      30
+    ],
+    "door_grey": [
+      180,
+      366,
+      27,
+      30
+    ],
+    "side_walls": [
+      [
+        0,
+        0,
+        138,
+        540
+      ],
+      [
+        822,
+        0,
+        138,
+        540
+      ]
+    ],
+    "initial_bands": [
+      [
+        138,
+        36,
+        684,
+        36
+      ],
+      [
+        138,
+        108,
+        684,
+        36
+      ],
+      [
+        138,
+        180,
+        684,
+        36
+      ],
+      [
+        138,
+        252,
+        684,
+        36
+      ],
+      [
+        138,
+        324,
+        684,
+        36
+      ],
+      [
+        138,
+        396,
+        684,
+        36
+      ]
+    ],
+    "first_hole": [
+      138,
+      108,
+      36,
+      36
+    ],
+    "second_hole": [
+      786,
+      180,
+      36,
+      36
+    ],
+    "first_central_cover": [
+      426,
+      36,
+      108,
+      36
+    ]
+  },
+  "confirmed_observations": [
+    "Movement starts ceiling retraction and a pot tracks player horizontal position.",
+    "A small first-corridor move followed by waiting survives beneath the central108px cover.",
+    "The next hole alternates left, right, left, right across the four upper floors.",
+    "Second cover is shifted right to462..570, though the selected near-center position remains safe.",
+    "Third cover initially retains390..498, then moves left to318..426. Remaining at480 dies; waiting near360 survives.",
+    "Fourth ceiling retracts completely, then a108px block grows at318..426. Moving only to378 fails to trigger it; advancing to486 and retreating to354 survives and opens the right hole.",
+    "Final ceiling retracts, briefly leaves a small left segment, then grows a144px cover at516..660. Waiting near576 survives.",
+    "The door retreats72px and the left wall recedes during the final hazard while the player is still near576; this is not confirmed as a proximity trigger.",
+    "Running directly to the old door position and stopping dies. After the final tracking pot shatters, running left into the relocated door returns to the chapter map.",
+    "The separately observed map leads to the seventh door's first stage."
+  ],
+  "hypotheses": [],
+  "successful_partial_captures": [
+    "poki2-sixth5-center-cover",
+    "poki2-sixth5-second-cover",
+    "poki2-sixth5-left-cover",
+    "poki2-sixth5-fourth-follow",
+    "poki2-sixth5-four-trigger",
+    "poki2-sixth5-final-right-cover"
+  ],
+  "partial_survival_only": false,
+  "temporary_failures": [
+    "poki2-sixth5-left-probe",
+    "poki2-sixth5-retreat-first",
+    "poki2-sixth5-moving-probe",
+    "poki2-sixth5-jump-pot",
+    "poki2-sixth5-jump-column",
+    "poki2-sixth5-late-juke",
+    "poki2-sixth5-third-cover",
+    "poki2-sixth5-exit-probe",
+    "poki2-sixth5-static-four",
+    "poki2-sixth5-final-cover"
+  ],
+  "invalid_jump_probe": "jump-pot never dispatched jump because the wall-connected pot was not detected; jump-column did dispatch and failed.",
+  "current_original": {
+    "task_space": 4,
+    "page": "p1",
+    "id": "2-7-1",
+    "state": "Visible seventh first stage, reached with ordinary touches through the restored chapter map. No gameplay inputs yet.",
+    "map_capture": "poki-live/part-two-seventh-door-raw/poki2-seventh-entry-chapter-map-browser.png",
+    "entry_capture": "poki-live/part-two-seventh-door-raw/poki2-seventh1-visible-entry-browser.png"
+  },
+  "replay_diagnostics": {
+    "visibility": "Later replay attempts were not guarded against ad occlusion; they cannot independently establish native timing or reliable input behavior.",
+    "last_visible_page": "/tmp/poki2-current-ad-visible.png",
+    "ad_wait": "Visible normal ad completion timed out after45000ms.",
+    "popup": "Accidental ad popup p6 was agent-owned and closed.",
+    "capture_guard": "/tmp/poki2-run-capture.mjs now rejects a visible ad before source capture.",
+    "map_recovery": "Ordinary CDP touchStart/touchEnd on the visible chapter arrow worked where mouse events did not. No storage or engine state was used.",
+    "recovery": "Ordinary reload restored the map. Preparing text persisted in an opacity0 ancestor; capture guard now checks ancestor visibility and opacity, including preparation text."
+  },
+  "next": "Continue seventh and remaining mainline; supplement fifth single source replay.",
+  "quality": {
+    "first_round": "Repeating central cover fails on third; direct final-door running and stopping fail.",
+    "comparison": "Left refuge succeeds on third and fourth; final right refuge succeeds. Fourth stationary378 is untriggered and must not count as a trap-survival test.",
+    "revision": "Trigger fourth before retreating, wait at final right cover, and follow the relocated door after the pot shatters.",
+    "second_round": "A reset-to-fourth capture and uninterrupted continued final exit return to the map; independent no-input map and seventh entry confirm completion. Single-capture and replica evidence remain pending."
+  },
+  "source_file": "poki-part-two-sixth-5-source.json",
+  "replica_browser_success": true,
+  "remaining": "第六落物门五关原作通关与本地实玩、整门连续流程已通过；继续第七门及余下主线。第五关原作通关由两段无重置续接记录确认，单段R到出口仍待补。原生动态、碎片、触发边界、精确碰撞、门和角色像素、HUD、地图脸、真实总数、Balls首关、16-1连续来源和手机仍待核验；精确1:1未通过。",
+  "browser_evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-comparison.json"
+  }
+}

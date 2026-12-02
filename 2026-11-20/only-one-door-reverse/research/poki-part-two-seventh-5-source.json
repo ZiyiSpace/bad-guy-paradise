@@ -1,0 +1,416 @@
+{
+  "id": "2-7-5",
+  "name": "左右左三次按钮、低位折返与中央高门",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "single_capture_complete": false,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "source_captures": [
+    "poki2-seventh5-three-button-door",
+    "poki2-seventh5-door-align"
+  ],
+  "successor_capture": "poki2-eighth1-visible-entry",
+  "successor": "2-8-1",
+  "method": "Ordinary R, arrows and short jump; visible sampled canvas only. Separate map and eighth entry, independent Pillow geometry checks.",
+  "capture_note": "The full three-button capture ends at495,78 with9px visible actor width. The next capture starts at the same visible position, records disappearance and map. This is a split passage; no single-capture or exact-native claim.",
+  "geometry": {
+    "coordinate_system": "960x540 sampled pixels; exact native masks pending",
+    "spawn_after_R": [
+      366,
+      402,
+      12,
+      30
+    ],
+    "floor": [
+      30,
+      432,
+      900,
+      72
+    ],
+    "door_grey": [
+      468,
+      78,
+      24,
+      30
+    ],
+    "side_walls": [
+      [
+        453,
+        0,
+        12,
+        180
+      ],
+      [
+        495,
+        0,
+        12,
+        180
+      ]
+    ],
+    "center_block": [
+      462,
+      108,
+      36,
+      36
+    ],
+    "wall_bottom_sequence": [
+      180,
+      144,
+      108,
+      0
+    ],
+    "button_sequence": [
+      [
+        180,
+        420,
+        24,
+        12
+      ],
+      [
+        756,
+        420,
+        24,
+        12
+      ],
+      [
+        180,
+        420,
+        24,
+        12
+      ]
+    ],
+    "launch_pads": [
+      [
+        66,
+        426,
+        36
+      ],
+      [
+        246,
+        426,
+        36
+      ],
+      [
+        462,
+        426,
+        36
+      ],
+      [
+        678,
+        426,
+        36
+      ],
+      [
+        858,
+        426,
+        36
+      ],
+      [
+        174,
+        354,
+        36
+      ],
+      [
+        750,
+        354,
+        36
+      ],
+      [
+        354,
+        318,
+        36
+      ],
+      [
+        570,
+        318,
+        36
+      ],
+      [
+        66,
+        246,
+        36
+      ],
+      [
+        246,
+        246,
+        36
+      ],
+      [
+        678,
+        246,
+        36
+      ],
+      [
+        858,
+        246,
+        36
+      ],
+      [
+        390,
+        174,
+        36
+      ],
+      [
+        534,
+        174,
+        36
+      ]
+    ]
+  },
+  "original_solution": [
+    "Left toward225; steer222 until ground402, then left onto192 button and immediately right.",
+    "Right toward804; steer810 until ground402, then left onto765 button.",
+    "Left toward633; steer630 until ground402 to skip the upper middle pad.",
+    "Left toward519, short-jump while continuing left to avoid the central462 bottom launch pad and projectile interception.",
+    "Left toward225; steer222 until ground, touch left button again and immediately right.",
+    "Ride246 bottom and354 intermediate launch pads while moving toward477; land at the central door."
+  ],
+  "observations": [
+    "Ground contacts are necessary; upper crossings skip the buttons.",
+    "Wall bottoms become144 after first contact and108 after second, then both walls disappear after third. The108..144 center block remains.",
+    "An upper return is blocked by the second-state wall and is intercepted by the homing projectile.",
+    "The first lower return still dies because the462 bottom launch pad sends the actor into the projectile.",
+    "A short jump over the462 bottom pad avoids that interception and reaches the third button.",
+    "The next settled group has orange background, four hanging columns, a360 floor, right door861,330 and one filled progress box."
+  ],
+  "limits": "Original passage confirmed across two captures. Exact homing steering, native collision masks, timing, full-group continuous original recording, local replica and phone checks remain.",
+  "files": [
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door.json",
+      "sha256": "8bd6a0f4924e03885fbc31532434c57edb7c8ef32e7e3e8bd75aede820c2d4fa"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-action.js",
+      "sha256": "cc3fbc083c65e97e11638d676caaf5d56c62c8fe924ca905fe52433fbbb5457d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-0-initial.png",
+      "sha256": "c36fc300d15a3cd6d47f00694ec9f129dbd9ac09f205634dd074fac5134a23cc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-1-frame-24.png",
+      "sha256": "4eb1cd801524e2fc45d67a2ff048b7cf00c0ccfc29a6b8199c2ae560f620e194"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-2-frame-48.png",
+      "sha256": "d6e6960f11d899b1f77ae534f8d60c696bcc124d924899de1ccb903f4a682b8b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-3-bottom-gap.png",
+      "sha256": "b8489722d546b7191793c9a723363a21104ce0124a550c223c7f511fc3026157"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-4-left-button.png",
+      "sha256": "1d4c29a3b04c75e7754ca4b12c4f89f93836d668e1cb7f54d2d111f116d529e2"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-5-frame-72.png",
+      "sha256": "18d944b261cbe6ef58869c84bce2b96ad16efa76a55f8db7a47d89b7e43893a0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-6-frame-96.png",
+      "sha256": "7d1045b3a85855f8c270428d72a5bb0fecc8eb931528d5ebf93d65a57dc72812"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-7-frame-120.png",
+      "sha256": "37469552d9e9f3be6b441a0cb46efe263246a1e9e91b540227093a90f50f61ef"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-8-frame-144.png",
+      "sha256": "6300a6eed6068578737bea6d5faccaf7245ca7979854c0a699dd98763e7c66cb"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-9-frame-168.png",
+      "sha256": "f0c2303eff39f853a67daf112a66b349aec8cd7312442555748d699305c13282"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-10-right-gap-position.png",
+      "sha256": "ae05f8bec193d27ae564e81d36b0931235db440f5c939793aca82c2675cf09e1"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-11-right-bottom-gap.png",
+      "sha256": "32a43df24aaa50831cc42656a781fae4577a1b7f04ac443cce4db9a7474f23ab"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-12-frame-192.png",
+      "sha256": "85e397c87019c78e75b882dfa0c89968dd9858bd82536c738d9656ce482ac7ae"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-13-right-button.png",
+      "sha256": "85e397c87019c78e75b882dfa0c89968dd9858bd82536c738d9656ce482ac7ae"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-14-630-position.png",
+      "sha256": "afa5d635f58de56e2e1d9c75e5edd508efcf7c0a4e6082de033227a9c34e28ff"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-15-frame-216.png",
+      "sha256": "d9e9daad388073c9e5c62f94713bc6113555c4f5be2c1c573281c53f4c138365"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-16-630-ground.png",
+      "sha256": "2d4991368f8d2ed18b465769279c98962566c791678f22e928fb67e8a16b5931"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-17-frame-240.png",
+      "sha256": "91252e66f988b4d3d003c3c4ad07c78a438ffe512923c1fada76dc581993ee03"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-18-center-pad-short-jump.png",
+      "sha256": "52c59227e90f2f8361660bf5949e598ec0dc2ec433562daaff92194563c4c8ab"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-19-frame-264.png",
+      "sha256": "b8d7e2e5a630050601049f5fbf38a54fa65d4ac04a7b2a9f3173c8e09d23041d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-20-frame-288.png",
+      "sha256": "720dc10e54491b5b4a98d067e4679913e29f0197e80ee613742b7e4b42f23ff5"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-21-222-position.png",
+      "sha256": "4539dd205923b7c579178274050c107cd438202dcb4447b5cccc2bf6f6fb6480"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-22-third-button-contact.png",
+      "sha256": "b2ba0eaa10feaaa099ade88ac78129b8134e1d0a1b09936a1a20e8c4d29a2dfc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-23-frame-312.png",
+      "sha256": "6739d82b4dce50d72fd75067063b1abbd692cd9371c3c5ce15f89c208ac6c016"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-24-frame-336.png",
+      "sha256": "d803ce0f8da304d1277dc4c5bed9ed28a4ffd077b7b6697cf5dda5028f804a8a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-25-door-approach.png",
+      "sha256": "445576b165ac6ff837e3aeb2ad98b3682b4a1137f7a292f6a6a330eb993b0cc0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-26-frame-360.png",
+      "sha256": "91661ef83c8cdddfc33027bc39eaabe3dfa644c08ac4f88ca00a10408ef322cb"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-27-frame-384.png",
+      "sha256": "6946c22baa98c09cfb549e26979c1b19f6f8d62c1f794b0a61d2a75569f144c6"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-28-door-result.png",
+      "sha256": "ca1a25f20d44a151b602c2bff8469fc2d12327301025eac42e4f45335a2a5f00"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-three-button-door-29-final.png",
+      "sha256": "ca1a25f20d44a151b602c2bff8469fc2d12327301025eac42e4f45335a2a5f00"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align.json",
+      "sha256": "1c1cd6b3f7a4b9e76f1149e48ca4291e1328f4d16fb7a3339405cac600a8356c"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-action.js",
+      "sha256": "b1f14c8dcc5d4a5c21284b7c597d2f4121183494221968e3a0b475a2b8117ecc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-0-independent-start.png",
+      "sha256": "56c6d991f39483c46f2ef7a9a7f50b2189cb656488d9615dd576f6d16f8e477d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-1-frame-12.png",
+      "sha256": "65df435a61900ff17ed5080987744d140be5d8b5525afb938c3f58540cd10ab0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-2-frame-24.png",
+      "sha256": "bc8f4e3cc66e37404ebac03ba72695a3bd698cf48a1c6eece7029c07fa2a045d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-3-frame-36.png",
+      "sha256": "f69a3bfb3873f074deb7e92787ca0321fe2d4eda031dbddc22eea966ce25245f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-4-frame-48.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-5-frame-60.png",
+      "sha256": "975a869b5a15d03eb564e1bee255d099f5fa0ea2dfe22d7032535add1ddb600f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-6-frame-72.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-7-frame-84.png",
+      "sha256": "baf6746d0dbdbfef6c8373985af36ebcb109716828416f9a38f54252f53a900b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-8-frame-96.png",
+      "sha256": "09b71524c7c10a85a77b4e1eff083bd0d5b76b145abb5f23b948ad8dacea8ef4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-9-frame-108.png",
+      "sha256": "136a50998d8ce66d36c459944592f201ad19ca58f7a77e640475bf4874449e9a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-10-frame-120.png",
+      "sha256": "a3fd6bc2aba369cf95561324acaf78bf20f13cb27fd4c2ff12e4b58f5848084a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-11-frame-132.png",
+      "sha256": "ca4bd5321cb0cce6f0869e0a4259e443854bd0e0d50300f3c0993841d83b0435"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh5-door-align-12-final.png",
+      "sha256": "ca4bd5321cb0cce6f0869e0a4259e443854bd0e0d50300f3c0993841d83b0435"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry.json",
+      "sha256": "7bc552681908727c6b6fc860fceae441f0b40280a9f52a993ec2613773477aa1"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-action.js",
+      "sha256": "1deeb03aee0899d518860a8d8f641bfe7bf880e4b359bb85ce86b9df583c22b5"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-0-initial.png",
+      "sha256": "3f28d894f3e49b6c8d013af7845081957ba7df38df29a1bc4b1eebf8a1e5d1c0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-1-frame-12.png",
+      "sha256": "05a50f60f088298df22b44790568e9f8bfd7d83aba7953c97add769077ea8770"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-2-frame-24.png",
+      "sha256": "ad7496f208227a139739bda9a8ce94394b8d4db0445213856d6312cd6cb397a8"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-3-independent-entry.png",
+      "sha256": "a668b223aeca42ececef69bf72535415903f89505d1d4bb0eaccc97c796625bc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-eighth1-visible-entry-4-final.png",
+      "sha256": "a668b223aeca42ececef69bf72535415903f89505d1d4bb0eaccc97c796625bc"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/seventh5-source-map.png",
+      "sha256": "e546de66b8e9c0d551b2fbcc7166753867dad7b5b41b881edcceae670c7012b4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/seventh5-next-map.png",
+      "sha256": "52d160e9f323d882bc38c6ec3fa3f6ef7a71b947d0adfc9eaf43df55f8b03a4f"
+    }
+  ],
+  "replica_passed": true,
+  "replica_success_recording_complete": true,
+  "pending": "第七组五关原作通过、本地浏览器主路和五关连续链通过；初始蓝色地形像素核对通过。第一关用独立后继确认通过，第五关出口为两段无重置续接；整组原作单段、射击时序和转向、精确碰撞、动态原生像素、门/角色轮廓、HUD、手机仍待核，精确1:1未通过。继续第八组与主线余关。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-projectile-comparison.json"
+  }
+}

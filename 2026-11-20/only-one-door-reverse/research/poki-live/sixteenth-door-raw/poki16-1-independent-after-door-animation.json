@@ -1,0 +1,255 @@
+{
+  "state": "independent-idle",
+  "records": [
+    {
+      "frame": 1,
+      "at": 146.59999990463257,
+      "state": "start",
+      "player": {
+        "x": 80,
+        "y": 188,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 78,
+          "y": 62,
+          "w": 44,
+          "h": 46
+        },
+        {
+          "x": 66,
+          "y": 216,
+          "w": 792,
+          "h": 180
+        }
+      ],
+      "door": {
+        "x": 862,
+        "y": 184,
+        "w": 28,
+        "h": 32
+      },
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 0,
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "colors": [
+        [
+          "204,117,70",
+          66023
+        ],
+        [
+          "46,20,8",
+          62072
+        ],
+        [
+          "109,17,2",
+          550
+        ],
+        [
+          "0,0,0",
+          232
+        ],
+        [
+          "200,200,200",
+          216
+        ],
+        [
+          "44,7,1",
+          111
+        ],
+        [
+          "23,10,4",
+          104
+        ],
+        [
+          "252,249,101",
+          104
+        ]
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 1072.5,
+      "state": "independent-idle",
+      "player": {
+        "x": 80,
+        "y": 188,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 78,
+          "y": 62,
+          "w": 44,
+          "h": 46
+        },
+        {
+          "x": 66,
+          "y": 216,
+          "w": 792,
+          "h": 180
+        }
+      ],
+      "door": {
+        "x": 862,
+        "y": 184,
+        "w": 28,
+        "h": 32
+      },
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 0,
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 2099,
+      "state": "independent-idle",
+      "player": {
+        "x": 80,
+        "y": 188,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 78,
+          "y": 62,
+          "w": 44,
+          "h": 46
+        },
+        {
+          "x": 66,
+          "y": 216,
+          "w": 792,
+          "h": 180
+        }
+      ],
+      "door": {
+        "x": 862,
+        "y": 184,
+        "w": 28,
+        "h": 32
+      },
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 0,
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 2150.399999856949,
+      "state": "independent-idle",
+      "player": {
+        "x": 80,
+        "y": 188,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 78,
+          "y": 62,
+          "w": 44,
+          "h": 46
+        },
+        {
+          "x": 66,
+          "y": 216,
+          "w": 792,
+          "h": 180
+        }
+      ],
+      "door": {
+        "x": 862,
+        "y": 184,
+        "w": 28,
+        "h": 32
+      },
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 0,
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 3166.899999856949,
+      "state": "independent-idle",
+      "player": {
+        "x": 80,
+        "y": 188,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 78,
+          "y": 62,
+          "w": 44,
+          "h": 46
+        },
+        {
+          "x": 66,
+          "y": 216,
+          "w": 792,
+          "h": 180
+        }
+      ],
+      "door": {
+        "x": 862,
+        "y": 184,
+        "w": 28,
+        "h": 32
+      },
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 0,
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "initial",
+      "file": "poki16-1-independent-after-door-animation-0-initial.png"
+    }
+  ]
+}

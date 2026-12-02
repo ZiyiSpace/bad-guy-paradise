@@ -1,0 +1,59 @@
+{
+  "reconstruction_revision": "eleventh-third-20261126-r1",
+  "implemented_rooms": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3"
+  ],
+  "source_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3"
+  ],
+  "replica_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "segments": [
+      "poki-live/eleventh-third/poki2-eleventh3-top-block-probe-r5.json",
+      "poki-live/eleventh-third/poki2-eleventh3-wall-jump-route-r6.json"
+    ],
+    "single_continuous_recording": false,
+    "successor": "2-11-4",
+    "successor_native": "poki-live/eleventh-third/successor-fourth-native.png",
+    "note": "R5 ascends to714/222. R6 resumes from that exact visible position and jumps through the top bar onto the raised step, then the roof and door. Actor disappears beside the door after frame81; the later final wide dark pixel box belongs to the subsequent transition. Native successor has four filled HUD boxes and a different two-floor toothed room. No Skip>> video button was activated."
+  },
+  "observed_mechanics": {
+    "bridges": "Three bridge rows at396/324/252 extend gaps of36 with approximately225px/s edge motion, approximately2.4s cycle.",
+    "moving_stair": "Low step at570/288 moves to606, returns after about1.2s, and repeats. Exact activation/reset phase remains reconstructed.",
+    "raised_step": "Block at750/252 rises/extends toward216 after approaching from the left; stays raised during the five-second probe.",
+    "top_bar": "Source jump passes upward through606/180/216/36. Landing on raised216 step then jumping onto180 roof succeeds."
+  },
+  "first_round": {
+    "browser": "poki-eleventh-third/browser-third-first.json",
+    "end": "won",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "early_step_failure": "Jumping as the middle stair moves right produces a false near-floor sample and then falls. Three stable samples reject that false landing; waiting for the stair to return passes.",
+    "top_bar_hypothesis": "A fully solid top bar appeared to prevent climbing the raised block. Actual source jumping disproved that: upward passage is allowed, and the block supplies the intermediate step.",
+    "invalid_capture": "R2 began behind a Poki account drawer with no spawn actor. It is not gameplay evidence. A visible-overlay guard and lower-canvas native focus were added."
+  },
+  "second_round": {
+    "browser": "poki-eleventh-third/browser-third-round.json",
+    "continuous_three_room_successor": "2-11-4",
+    "straight_run": "Stops at270/366 at the first36px step; does not pass",
+    "native": "poki-eleventh-third/native-third.json",
+    "native_left_jump_reset_and_idle_bridge_motion": true
+  },
+  "pending": [
+    "Continue rooms4–5 and remaining mainline",
+    "Third-room source passage needs one uninterrupted recording",
+    "Exact bridge/step activation and reset phases, physical timing and collision",
+    "Native dynamic appearance, door/actor, HUD/map and phone",
+    "All earlier source-capture and exactness gaps remain"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "2-10-1",
+  "source_passed": false,
+  "replica_passed": false,
+  "ready_for_1_to_1": false,
+  "method": "Visible chapter-map navigation and ordinary Space keyboard events; later independent visible canvas PNG. No original engine or storage reads.",
+  "observed": "Invert selected in Part II; one filled progress box, upside-down left live actor below a horizontal purple block and a right inverted door. No movement or jump input sent after entry.",
+  "native_size": [
+    1672,
+    940
+  ],
+  "visible_palette_candidates": [
+    [
+      [
+        169,
+        101,
+        64
+      ],
+      1239829
+    ],
+    [
+      [
+        58,
+        12,
+        149
+      ],
+      315601
+    ],
+    [
+      [
+        50,
+        15,
+        112
+      ],
+      7268
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      3589
+    ],
+    [
+      [
+        200,
+        200,
+        200
+      ],
+      2553
+    ]
+  ],
+  "task_space": 11,
+  "page": "p1",
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-restored-entry-native.png",
+      "sha256": "b0d0e2d7f343ae5b3b719f75756e2542361698007e7c6f1243dff4879a287e08"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth1-restored-entry-960.png",
+      "sha256": "c803c65649f93ff6fbc3024f5b6774cca8349fc227c6b3c8d50e6ab5c0c8218c"
+    }
+  ],
+  "limits": "Restored entry only, no tenth-room passage or exact1:1 evidence."
+}

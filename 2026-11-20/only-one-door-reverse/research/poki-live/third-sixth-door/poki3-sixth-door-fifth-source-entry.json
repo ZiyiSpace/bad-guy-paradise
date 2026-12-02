@@ -1,0 +1,387 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 23.19999998807907,
+      "state": "start",
+      "player": {
+        "x": 222,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 72,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              828,
+              852
+            ],
+            [
+              858,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 108,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 144,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 168,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 180,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 192,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 198,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 204,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 210,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 216,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 240,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 252,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 270,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 288,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 324,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 360,
+          "ranges": [
+            [
+              0,
+              318
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 396,
+          "ranges": [
+            [
+              0,
+              138
+            ],
+            [
+              822,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 432,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 468,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 504,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "door": {
+        "x": 825,
+        "y": 81,
+        "w": 27,
+        "h": 27
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki3-sixth-door-fifth-source-entry-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 35013104
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 35013124.79999998
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 35013143
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 35013103.900000006,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 35013124.69999999,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 35013143,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": false,
+    "solidRgb": [
+      153,
+      70,
+      38
+    ],
+    "every": 0,
+    "duration": 1000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      72,
+      108,
+      144,
+      168,
+      180,
+      192,
+      198,
+      204,
+      210,
+      216,
+      240,
+      252,
+      270,
+      288,
+      324,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-sixth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-visible-entry-only-action.js",
+    "tag": "poki3-sixth-door-fifth-source-entry",
+    "nativeCdp": true,
+    "nativeOnly": true,
+    "directDomKeys": false,
+    "nativeJump": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "frameClock": true,
+    "nativeReset": false
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "canonical_source_and_local_routes": 97,
+    "reference_implementations": 98,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "wiki_links": 346,
+  "broken_links": [],
+  "comparisons": [
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage3-full-route-0-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-3-square-browser-main-start.png",
+      "comparison": "2-4-3-square-initial-source-local.png",
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    },
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage3-straight-3-frame-54.png",
+      "local": "../../only-one-door-replica/tests/2-4-3-square-browser-main-bridge-raised.png",
+      "comparison": "2-4-3-square-bridge30-source-local.png",
+      "terrain_iou": 0.996246830092984,
+      "changed_pixels": 444,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    }
+  ],
+  "next": {
+    "id": "2-4-4",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "initial_spawn": [
+      798,
+      150,
+      12,
+      30
+    ],
+    "initial_door": [
+      498,
+      360,
+      36,
+      36
+    ],
+    "stable_image": "poki-live/part-two-fourth-door-raw/poki4-stage4-observe-3-final.png",
+    "latest_source": "poki-live/part-two-fourth-door-raw/poki4-stage4-observe.json",
+    "remaining": "继续第四门第四、第五关及全部后续主线；之后补Balls首关、16-1连续来源、动态参数、地图脸/真实总数、HUD和手机。"
+  },
+  "ready_for_1_to_1": false
+}

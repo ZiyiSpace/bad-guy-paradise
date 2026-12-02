@@ -1,0 +1,514 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary mouse and keyboard, visible Canvas pixels only; no original engine or storage APIs.",
+  "map_label_observed": "Balls",
+  "historical_working_label": "SIZE (incorrect working name; retained only in evidence filenames)",
+  "active_stage": "2-1-5 replay",
+  "status": "four-local-routes-verified; first-playable-approximation-and-full-source-route-pending",
+  "ready_for_1_to_1": false,
+  "reference_colors": {
+    "background": "#97e5d7",
+    "solid": "#729c22"
+  },
+  "map_evidence": "poki-live/sixteenth-door-raw/poki-part-two-map-entry.json",
+  "raw_directory": "poki-live/part-two-first-door-raw",
+  "stages": [
+    {
+      "id": "2-1-1",
+      "name": "踏钮、变薄横梁、随角色横移的圆物与末段显露移门",
+      "original_success_observed": true,
+      "original_success_recording_complete": false,
+      "local_reconstruction_verified": false,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          798,
+          366,
+          12,
+          30
+        ],
+        "floor_top": 396,
+        "left_wall": [
+          0,
+          0,
+          30,
+          540
+        ],
+        "right_wall": [
+          930,
+          0,
+          30,
+          540
+        ],
+        "ceiling_bottom": 72,
+        "initial_beam": [
+          66,
+          234,
+          828,
+          72
+        ],
+        "beam_center_y": 270,
+        "circle_initial_x": 156,
+        "circle_approximate_radius": 36,
+        "left_button_approximate": [
+          144,
+          381,
+          24,
+          15
+        ],
+        "later_right_button_x": 804,
+        "revealed_moving_door_outer_size": [
+          36,
+          36
+        ]
+      },
+      "mechanic": [
+        "The player starts at the right, while the exit is initially invisible.",
+        "Walking left over the small bump near156 is followed by the thick beam becoming thinner; a later bump is visible near804.",
+        "The circle starts above the left end of the beam. After the first bump, its horizontal position closely follows the player, while its vertical position and the beam thickness change.",
+        "Stopping at108,354 or813 produces a subsequent circle collision and disappearance. A return without jumping also failed.",
+        "The independent recording uses repeated jumps on the rightward and return legs. Repeating those jumps in the current source reached an exit disappearance and the distinct second-stage successor.",
+        "The moving floor-level door appears late, on the left. The sampled successful route reverses near792, continues jumping until near the door, then releases jump to enter.",
+        "The capture action threw ReferenceError: progress is not defined after entering its transition branch. No complete raw successful route was saved. The independently saved successor has two filled progress cells, left spawn78, floor396 and the second-stage exit at858."
+      ],
+      "failure_records": [
+        "poki2-1-1-left-button-probe.json",
+        "poki2-1-1-side-jump-probe.json",
+        "poki2-1-1-button-retreat-right-probe.json",
+        "poki2-1-1-safe-middle-door-route.json",
+        "poki2-1-1-lure-right-return-left-main.json"
+      ],
+      "independent_successor": "poki2-1-1-after-door-successor.json",
+      "success_action_pending_rerecord": "/tmp/poki2-size-jumping-main-route.js",
+      "comparison": {
+        "url": "https://www.bilibili.com/video/BV1wuMQ6qEec/?t=20",
+        "contact_sheet": "evidence/only-door-ch2-20-70-1-0.jpg",
+        "scope": "Independent earlier playthrough confirms repeated jumps, a thinning beam, moving circle, late left door and successor; exact build parameters remain unverified."
+      },
+      "pending": [
+        "Save the complete successful input and pixel route; the prior capture failed after exit entry.",
+        "Distinguish whether beam shrink and circle vertical motion depend on jump count, ground contacts, button contacts or elapsed simulation time.",
+        "Measure the late door trigger, movement endpoints and right-button effect.",
+        "Replace the old local two-static-saw template and verify it in the current browser."
+      ],
+      "local_browser_playable": true,
+      "local_browser_evidence": [
+        "../../only-one-door-replica/tests/poki-balls-browser.json",
+        "../../only-one-door-replica/tests/poki-balls-browser-negative.json",
+        "../../only-one-door-replica/tests/poki-balls-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-balls-all-routes-final.log",
+        "poki-balls-pixel-comparison.json"
+      ],
+      "local_pending": "缺首关完整来源主输入，本地320追随速度使圆球落后于角色，明显不同于来源近身追随；不得计入来源/本地主机关通过。",
+      "local_solution": "右出生走左踏钮，跳跃诱薄梁，右到末端后左返并追左移门。完整原作主输入缺失，本地追随速度较慢，仅保留可玩草稿。"
+    },
+    {
+      "id": "2-1-2",
+      "name": "固定半径顶部巨圆上下弹跳，提前出发穿过抬升窗口",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          78,
+          366,
+          12,
+          30
+        ],
+        "floor_top": 396,
+        "door_outer": [
+          858,
+          360,
+          36,
+          36
+        ],
+        "left_wall": [
+          0,
+          0,
+          30,
+          540
+        ],
+        "right_wall": [
+          930,
+          0,
+          30,
+          540
+        ],
+        "ceiling_bottom": 0,
+        "visible_circle_bottom_range": [
+          216,
+          396
+        ],
+        "pixel_inferred_circle_center_x": 480,
+        "pixel_inferred_circle_center_y_range": [
+          -234,
+          -54
+        ],
+        "pixel_inferred_constant_radius": 450,
+        "circle_boundary_fit": "poki-size-circle-pixel-fit.json",
+        "ceiling_measurement_correction": "The frozen current-source initial frame has background to y0 between the two walls; the earlier72 ceiling was incorrect."
+      },
+      "mechanic": [
+        "The initial floor is continuous and the right exit is visible. A large circle enters from above after the player advances.",
+        "Stopping around198 did not trigger the circle. A probe that overshot the264 sample point triggered it, while another264 return did not.306 is a reliably tested lure point, not a measured exact threshold.",
+        "After being triggered, the observed center-column lower edge ranges from216 to396. A first size-change hypothesis was disproved by fitting three RGB boundaries: radii446.3..449.0 stay almost constant, while centerY moves from about-72 to-218. The repeating hazard is vertical motion of a circle of about450 radius; initial entry growth remains unmeasured.",
+        "The sampled repeating peak interval is about60-63 captured animation frames. It must not be equated to the original physics tick count or an exact wall-clock period.",
+        "A direct right run died near the center. Starting at a peak died near540 on the next expansion. Starting when the rising lower edge reached285 crossed the center but died near627 during the following peak.",
+        "The complete successful recording walks to306, retreats to168, waits for a lowest position and the lower edge to rise above225, then starts right when the downward-moving center-column edge reaches249. This reaches the central hazard while it is lifted and clears the next downward bounce.",
+        "The player enters the right exit and disappears; a separately visible third stage has three filled progress cells, floor432, seven alternating circles and door822."
+      ],
+      "success": "poki2-1-2-earlier-cycle-window-route.json",
+      "failure_records": [
+        "poki2-1-2-direct-right-probe.json",
+        "poki2-1-2-peak-start-crossing-route.json",
+        "poki2-1-2-enter-trigger-domain-timed-route.json"
+      ],
+      "trigger_and_period_records": [
+        "poki2-1-2-wait-giant-retract-route.json",
+        "poki2-1-2-lure-giant-retreat-route.json",
+        "poki2-1-2-calibrated-cycle-main-route.json"
+      ],
+      "comparison": {
+        "url": "https://www.bilibili.com/video/BV1wuMQ6qEec/?t=34",
+        "contact_sheet": "evidence/only-door-ch2-20-70-1-0.jpg",
+        "scope": "Independent earlier playthrough confirms the overhead circle moving down and up and a right exit; it does not establish current timing or source colliders."
+      },
+      "pending": [
+        "Measure initial entry and the vertical time function; visible-circle fits do not establish source colliders or gravity.",
+        "Replace the old small-circle/local wait template with the actual giant circle of nearly constant radius and periodic vertical motion, then verify main and wrong routes."
+      ],
+      "local_browser_playable": true,
+      "local_browser_evidence": [
+        "../../only-one-door-replica/tests/poki-balls-browser.json",
+        "../../only-one-door-replica/tests/poki-balls-browser-negative.json",
+        "../../only-one-door-replica/tests/poki-balls-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-balls-all-routes-final.log",
+        "poki-balls-pixel-comparison.json"
+      ],
+      "local_pending": "精确1:1未完成。第二关巨圆入口、周期、碰撞和早出发窗口仍为重建；第三关新出生/重试相位与首段等待有差异；第四关圆球相位分离、门运动和小刺碰撞未精确标定；第五关支撑曲面、下降时接触及跳输入时机仍待来源对照。HUD、人物动画、底刺轮廓、地图/脸和手机未验收。",
+      "local_solution": "右走到306诱巨圆，退到168附近；等一轮低点、上升与再下落的早期窗口后右跑，从抬升中的巨圆下方穿到858门。"
+    },
+    {
+      "id": "2-1-3",
+      "name": "七圆交错弹跳，分段等圆后跨末段新坑",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          114,
+          402,
+          12,
+          30
+        ],
+        "floor_top": 432,
+        "ceiling_bottom": 36,
+        "room_walls": [
+          30,
+          930
+        ],
+        "door_outer": [
+          822,
+          396,
+          36,
+          36
+        ],
+        "circle_centers_x": [
+          264,
+          336,
+          408,
+          480,
+          552,
+          624,
+          696
+        ],
+        "circle_radius_approximately": 36,
+        "initial_circle_centers_y": [
+          153,
+          177,
+          153,
+          177,
+          153,
+          177,
+          153
+        ],
+        "late_floor_gap": [
+          642,
+          432,
+          36
+        ],
+        "tested_gap_trigger_player_drawn_x": 615
+      },
+      "mechanic": [
+        "The initial floor is continuous. Seven same-radius circles fall and bounce in alternating groups of four and three.",
+        "Direct movement after reset passes the first circle but meets the descending second circle near320. Stopping too near a circle is also fatal.",
+        "The complete successful route moves to a drawn270 sample, waits for the second circle to rise above300, advances to450, waits for the fifth circle to rise above300, advances to552 and waits for the sixth circle to rise above300.",
+        "Release inertia matters: the initial210 stop probe settled around228 and later died. The third stop at582 settled too near624 and failed; moving that stop to552 fixed this route.",
+        "On the last run, a floor cut first appears at the615 player sample, starts at642 and grows from9 to36 wide. A jump at624 crosses it. The initial two-pit template is contradicted by the visible source.",
+        "The player disappears into the right door at the807 sample. The same complete log then contains the distinct fourth-stage left spawn42, floor396, left overhang and three visible moving circles. The fourth HUD cells were still empty during its initial transition; that transient HUD is not a failure.",
+        "Recorded frame intervals describe the capture, not exact source physics ticks or a measured original gravity function."
+      ],
+      "success": "poki2-1-3-safe-third-wait-jump-route-v2.json",
+      "successor_image": "poki2-1-3-safe-third-wait-jump-route-v2-34-final.png",
+      "failure_records": [
+        "poki2-1-3-direct-run-negative.json",
+        "poki2-1-3-retry-left-bounce-probe.json",
+        "poki2-1-3-segmented-wait-jump-route.json"
+      ],
+      "invalid_capture": "poki2-1-3-safe-third-wait-jump-route.json (action exception after a blank frame; not a successful route)",
+      "comparison": {
+        "contact_sheet": "evidence/only-door-ch2-20-70-1-1.jpg",
+        "scope": "43..54 seconds confirm alternating circles, segmented waiting, the late cut and exit; exact timing is taken only from current-source observations."
+      },
+      "pending": [
+        "Reconstruct the seven circles and late growing cut; verify wrong routes, reset and current-browser main route.",
+        "Measure the bounce functions, phase and colliders independently of capture frames."
+      ],
+      "local_browser_playable": true,
+      "local_browser_evidence": [
+        "../../only-one-door-replica/tests/poki-balls-browser.json",
+        "../../only-one-door-replica/tests/poki-balls-browser-negative.json",
+        "../../only-one-door-replica/tests/poki-balls-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-balls-all-routes-final.log",
+        "poki-balls-pixel-comparison.json"
+      ],
+      "local_pending": "精确1:1未完成。第二关巨圆入口、周期、碰撞和早出发窗口仍为重建；第三关新出生/重试相位与首段等待有差异；第四关圆球相位分离、门运动和小刺碰撞未精确标定；第五关支撑曲面、下降时接触及跳输入时机仍待来源对照。HUD、人物动画、底刺轮廓、地图/脸和手机未验收。",
+      "local_solution": "分段前进并等第二、第五、第六圆抬起；第三等待点放在552附近，624起跳跨642..678新坑后进822门。本地新出生先等首圆到低点，重试相位仍待校准。"
+    },
+    {
+      "id": "2-1-4",
+      "name": "三圆横移弹跳、三处小刺与需接住的弹跳移门",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          42,
+          366,
+          12,
+          30
+        ],
+        "floor_top": 396,
+        "left_wall_overhang": [
+          0,
+          0,
+          66,
+          360
+        ],
+        "right_wall_x": 930,
+        "door_initial_outer": [
+          714,
+          360,
+          36,
+          36
+        ],
+        "visible_circle_initial_centers": [
+          [
+            156,
+            186
+          ],
+          [
+            492,
+            186
+          ],
+          [
+            852,
+            186
+          ]
+        ],
+        "circle_radius_approximately": 36,
+        "small_floor_spikes_visible": [
+          [
+            150,
+            384,
+            12,
+            12
+          ],
+          [
+            438,
+            384,
+            12,
+            12
+          ],
+          [
+            726,
+            384,
+            12,
+            12
+          ]
+        ],
+        "door_observed_drawn_x_range": [
+          468,
+          903
+        ],
+        "door_observed_drawn_y_range": [
+          150,
+          429
+        ],
+        "ceiling_bottom": 0
+      },
+      "mechanic": [
+        "Current-source captures show three moving circles. The older independent video initially shows six; this count difference must not be silently copied into this build.",
+        "The circles bounce vertically and move horizontally, including wall reversals. Their phases and horizontal signs later separate; exact motion functions remain unmeasured.",
+        "The floor bumps are lethal spikes, not confirmed buttons. The direct route dies near the first or second bump, while continuously jumping can land on the second bump.",
+        "Jumping at the414 drawn sample was already too late for the second spike; a jump at390 survives. The visually small spike does not establish its collision extent.",
+        "The successful route uses separate jumps at108 and390, stops after582 while a rightward circle and a leftward circle converge, waits for the nearer leftward circle to lift, then jumps at678 over the third spike.",
+        "The exit initially stands at714. After the player advances past the second spike, it moves up and right, reaches the right boundary, then bounces vertically and moves left. A ground-only door condition cannot reproduce this exit.",
+        "Following the moving door immediately while holding a stale jump press dies near a low circle around830. The successful route first waits near the far-right side, lets the right circle lift, then returns left and jumps near792 over the third spike.",
+        "During that return jump the player disappears inside the moving door around714/306. The recorder mislabeled this as death because its exit classifier assumed an x greater than780. The final image shows door-entry curtains, not a death burst. The independent successor log confirms the distinct fifth-stage two platforms, five circles, bottom spike floor, spawn114/150 and five filled cells. The raw mislabeled log is preserved.",
+        "Current evidence establishes the moving-door and spike route, not source trigger thresholds, circle counts in all phases, exact colliders or physics."
+      ],
+      "success": "poki2-1-4-return-jump-second-door-cycle-route.json",
+      "raw_success_state_was_mislabeled": "death",
+      "independent_successor": "poki2-1-4-after-return-door-successor.json",
+      "entry_image": "poki2-1-4-return-jump-second-door-cycle-route-25-final.png",
+      "failure_records": [
+        "poki2-1-4-repeated-key-run-probe.json",
+        "poki2-1-4-jump-wait-tail-door-route.json",
+        "poki2-1-4-three-spikes-tail-wait-route.json",
+        "poki2-1-4-early-three-jumps-tail-wait-route.json"
+      ],
+      "comparison": {
+        "contact_sheets": [
+          "evidence/only-door-ch2-20-70-1-1.jpg",
+          "evidence/only-door-ch2-20-70-1-2.jpg"
+        ],
+        "scope": "57..63 seconds support the spike jumps and moving airborne door. Its initial six circles differ from the currently observed three."
+      },
+      "pending": [
+        "Replace the old two-static-saw and floor-fleeing-door template with the current bouncing circles, lethal small spikes and bouncing airborne door.",
+        "Measure original circle/door trajectories, trigger domains and the larger-than-drawing spike collision region.",
+        "Capture another complete route with successor recognition based on door position, not a fixed exit x."
+      ],
+      "local_browser_playable": true,
+      "local_browser_evidence": [
+        "../../only-one-door-replica/tests/poki-balls-browser.json",
+        "../../only-one-door-replica/tests/poki-balls-browser-negative.json",
+        "../../only-one-door-replica/tests/poki-balls-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-balls-all-routes-final.log",
+        "poki-balls-pixel-comparison.json"
+      ],
+      "local_pending": "精确1:1未完成。第二关巨圆入口、周期、碰撞和早出发窗口仍为重建；第三关新出生/重试相位与首段等待有差异；第四关圆球相位分离、门运动和小刺碰撞未精确标定；第五关支撑曲面、下降时接触及跳输入时机仍待来源对照。HUD、人物动画、底刺轮廓、地图/脸和手机未验收。",
+      "local_solution": "108、390分跳小刺，582附近等低圆抬起，678跳第三刺；右端等待圆球升起，再左返792起跳接住约714处的空中门。"
+    },
+    {
+      "id": "2-1-5",
+      "name": "五个可承载弹跳圆，逐圆上升起跳到右门台",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          114,
+          150,
+          12,
+          30
+        ],
+        "left_platform": [
+          0,
+          180,
+          246,
+          36
+        ],
+        "right_platform": [
+          714,
+          180,
+          246,
+          36
+        ],
+        "door_outer": [
+          786,
+          144,
+          36,
+          36
+        ],
+        "circle_centers_x": [
+          309,
+          399,
+          489,
+          579,
+          669
+        ],
+        "circle_radius_approximately": 36,
+        "circle_initial_centers_y": [
+          291,
+          213,
+          291,
+          213,
+          291
+        ],
+        "observed_circle_top_range_approximately": [
+          72,
+          405
+        ],
+        "bottom_spike_floor_top": 456,
+        "bottom_spike_floor_base": 468
+      },
+      "mechanic": [
+        "Two high platforms face a wide gap. Five circles bounce vertically in alternating groups of three and two. A full-width bottom spike floor is lethal.",
+        "These circles support the player. A sustained first-circle observation holds x about303 for five seconds while the player follows multiple up/down cycles; this is stronger evidence than a coincidental single-frame foot alignment.",
+        "A jump from210 followed by continuous right movement misses the first circle and reaches the bottom spikes near400.",
+        "An attempted long hop from the first to the third circle, issued while the circle descended, did not launch the player and fell into the spikes. A visually close foot during descending motion does not establish that jump input will be accepted.",
+        "The successful route lands and waits on each of all five circles, targeting303,393,483,573 and663. Each next jump is issued while the supporting circle rises and its visible top is roughly132..180.",
+        "The complete log includes five distinct contact and departure markers, a final jump to the right platform, player disappearance into the786 exit and return to the purple Part-II map with the left Balls door green and the next door highlighted.",
+        "The source map tooltip visibly reads Balls. SIZE was an incorrect working label in the earlier notes and is retained only in evidence filenames.",
+        "Attempts to replay the completed door through ordinary map interaction have so far returned to the fifth-stage state. They do not fill the first-stage missing full recording and must not be marked as that success."
+      ],
+      "success": "poki2-1-5-five-circles-rising-jumps-main-route.json",
+      "map_successor_image": "poki2-1-5-five-circles-rising-jumps-main-route-26-final.png",
+      "support_duration_record": "poki2-1-5-first-circle-ride-duration-probe.json",
+      "single_contact_probe": "poki2-1-5-first-circle-support-probe.json (its immediate support-confirmed state alone is insufficient; use the duration record)",
+      "failure_records": [
+        "poki2-1-5-direct-circle-crossing-probe.json",
+        "poki2-1-5-three-ridden-circles-main-route.json"
+      ],
+      "comparison": {
+        "contact_sheet": "evidence/only-door-ch2-20-70-1-2.jpg",
+        "scope": "66..69 seconds confirm the two platforms, five circles and bottom spikes but show a failed crossing. The full successful route comes from current-source ordinary input."
+      },
+      "pending": [
+        "Replace the old spring/static-saw template with five moving supports and the bottom spike floor; verify sustained support, five accepted jumps, failure and reset.",
+        "Measure support contact shape and behavior when the circle descends; do not use visible alignment alone to grant a jump.",
+        "Complete the first-stage full source recording through ordinary UI, then verify the complete local group."
+      ],
+      "local_browser_playable": true,
+      "local_browser_evidence": [
+        "../../only-one-door-replica/tests/poki-balls-browser.json",
+        "../../only-one-door-replica/tests/poki-balls-browser-negative.json",
+        "../../only-one-door-replica/tests/poki-balls-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-balls-all-routes-final.log",
+        "poki-balls-pixel-comparison.json"
+      ],
+      "local_pending": "精确1:1未完成。第二关巨圆入口、周期、碰撞和早出发窗口仍为重建；第三关新出生/重试相位与首段等待有差异；第四关圆球相位分离、门运动和小刺碰撞未精确标定；第五关支撑曲面、下降时接触及跳输入时机仍待来源对照。HUD、人物动画、底刺轮廓、地图/脸和手机未验收。",
+      "local_solution": "210起跳，依次落到303、393、483、573、663附近的五个圆；等当前支撑圆上升且顶面接近132..180再起跳，最后落右台进786门。"
+    }
+  ],
+  "quality": {
+    "first_round": "Compared live initial layouts and ordinary-input failures with the existing local templates; identified wrong spawn, visible exit, framing, beam and circle scale.",
+    "comparison": "Independent S7 contact sheets distinguish the successful jumping route from the fatal walking hypotheses. For the giant circle, pixel-measured cycles distinguish waiting for a small image from timing arrival at the center. Least-squares fits to three boundaries disprove repeated radius changes and support vertical motion of a fixed giant circle.",
+    "revisions": "Added bounded animation-frame waits, configurable solid RGB and output directory, a named progress variable and preservation of partial records on action exceptions. Corrected repeating size changes to nearly constant450 radius and moving centerY. Earlier local templates remain unchanged pending complete source mechanics.",
+    "second_round": "First-stage independent successor saved despite lost main log. Second-stage revised timing has a complete current-source successful route and visibly distinct third-stage successor; three circle boundary fits have about2 pixels RMS and consistent radii. Local reconstruction and exact fidelity remain false."
+  },
+  "latest_quality": {
+    "first_round": "Recorded current-source direct failures, circle motion, the late cut, floor-spike jumps and fifth-stage support against the old templates.",
+    "comparison": "Independent S7 contact sheets match the seven-circle late-pit and five-support layouts but differ in fourth-stage circle count. Current runs distinguish standing too close, landing on small spikes, descending-circle jump rejection and continuous movement that misses supports.",
+    "revisions": "Moved the third-stage last waiting point earlier, moved fourth-stage jumps earlier, waited for low circles and caught the door during a return jump, and replaced the fifth-stage skip attempt with five upward-phase jumps. Added colored components, circle profiles, floor-gap scans and a guard for blank records. Preserved action exceptions and mislabeled source logs.",
+    "second_round": "Third-stage complete successor, fourth-stage independent successor after visible door curtains, fifth-stage five contact/departure markers and completed green map door, and five seconds of circle support. Local code is not rebuilt and all exact-fidelity flags remain false."
+  },
+  "next": "补首关完整来源及追随机制，并继续PartII第二门与余下主线。16-1整段、精确参数/支路、地图与脸、真实总数和手机仍待完成。",
+  "local_reconstruction_verified": false,
+  "local_browser_playable_stages": 5,
+  "local_source_mechanic_verified_stages": 4,
+  "local_quality": {
+    "first_round": "五条路线运行发现首圆相位、门ID、持续圆台支撑和浏览器首次输入前偷跑问题。",
+    "comparison": "直接回查原作失败与PNG；固定半径巨圆优于旧缩放圆，像素台阶圆优于平滑弧。来源第2/4关没有此前误记顶梁。首关放慢追随虽可通关但与来源近身追随矛盾，明确不晋级。",
+    "revisions": "增加输入启动弹跳、常半径抛物线、移动圆支撑、下降不接受起跳、空中门返程；修正顶梁和像素轮廓。",
+    "second_round": "当前浏览器5草稿通关，2至5错路/R重开；9行为检查、222条路线、8锯检查和16终门检查；五秒持续支撑及RGB/静态平台对照。精确1:1全false。"
+  }
+}

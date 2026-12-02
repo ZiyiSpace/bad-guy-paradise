@@ -1,0 +1,56 @@
+{
+  "active": "3-2-1",
+  "phase": "fourth-fifth-rebuilt-native-browser-passed-next-door-entered",
+  "task_space": 13,
+  "source": "p1 PLAYING3-2-1. Native keys released; input gate persists. NEVER run fourth/fifth controllers on current second door. Entry colors now solid158/120/66, background254/176/118.",
+  "source_run": "poki-live/third-fourth/poki3-fourth-continuous-r13.json",
+  "source_audit": {"trusted": 76, "total": 76, "actionError": null},
+  "independent_success": "poki-live/third-fifth/source-entry-after-fourth-r13.png; five filled progress squares and fifth layout",
+  "source_geometry": {
+    "spawn": [834,115],
+    "walls": [[0,0,102,468],[858,0,102,468]],
+    "dashed_top_collision": [138,144,720,4],
+    "hanging_posts": [[246,144,36,36],[642,144,36,36]],
+    "bottom_ledges": [[174,432,180,36],[426,432,72,36],[570,432,180,36],[822,432,138,36]],
+    "door": [822,396,36,36],
+    "small_stars_approx": [[336,426,9],[660,426,9]],
+    "rings": "Corrected by multi-frame angular phase clustering: six stars per ring, in two opposed groups of three. Visible center264/126 and660/126, radius135. Fitted phase arrays in poki-third-fourth-ring-fit.json; speed-1.464 at assumed60Hz clock. Eight/ten evenly spaced candidates failed the observed gaps.",
+    "ring_drop": "Spatial first-bottom crossing near x318 starts left ring accelerated vertical descent and freezes its angular motion. It continues beyond the screen; frame176..181 shows stars passing through/below ledge height. Native inplace jump at300 does not start descent. First ground star independently sinks from partially clipped to a short visible tip. Exact sink/clock remains reconstructed."
+  },
+  "route": "r13 full route passes. Top: initial right-star high-clear, left while rows108/120/126/132/138 ahead within80 clear; always continue left in central gap470<x<540. Atx145 descend to110 untily147 then steer194. First ledge: run to282, release (inertia lands near300); prep right+jump to318, return left until194, release and wait1800 frame-clock ms. Proceed: first small-star jump at294, release right when airborne bboxx>=330 (inertia/animation lands foot348), hold jump450ms. Release atlanding then first gapjump, start right afterpl.y<399. Next gap jump486..498; third738..750. Native source jump duration about12-14 samples, horizontal about80-90px; naive first-star + gap in one jump fails.",
+  "comparison": [
+    "r1 waited on high row72/96 and froze at504; right-hand approaching star killed actor.",
+    "r2/3 top runs worked; r4 top jumps hit high stars. r5 onwards ground waits with central-gap override work.",
+    "r3/r5 first hop landed inside gap. Holding jump longer alone did not fix it.",
+    "r6 air release threshold342 overshot floor to357. Threshold330 lands foot345..348 at narrow edge.",
+    "r7/r8/r9 waiting or jumping at edge during initial ring descent got hit.",
+    "r10 waited safely atx300 for181 samples: both ring centers stayed126/r135.",
+    "r11 native inplace jump at300: left ring still126/r135.",
+    "r12 crossed318 and returned288; left center accelerated126->529 in20 samples, then actor died near landed star.",
+    "r13 retreat194 avoids descending ring, waits, then passes all gaps."
+  ],
+  "jump_fit": {
+    "source_frames": "r13 261..271",
+    "quadratic_y_per_sample": [1.0594405594405591,-12.367132867132824,396.7552447552447],
+    "g_if_60_world_steps": 7627.972027972026,
+    "candidate_physics": "run400,jump~800,gravity~8000; measure further if needed. Earlier local third stages565/3200 are reconstructed, not exact source physics.",
+    "sprite": "Standing black bbox12/30; airborne18..21/24 and left edge can shift6px. Do not interpret sprite bbox as unchanged collision rectangle."
+  },
+  "new_probe": "poki-visible-star-probe.js reads only copied visible canvas pixels; conditional visibleStarProbe in poki-thirteenth-capture.mjs adds centers/left/right fits to records. Fourth runner starTerrain masks fixed room pixels. Clipped ground stars rejected by full-star h>=27 filter, so absence of a fit does not mean no ground hazard.",
+  "local": "3-1-4 rebuilt:12 orbit stars plus2 floor stars, measured room/dash pixel bands,800/8000 jump, orbitFall and sinking first floor star. Current native browser won/completed27/27trusted; repeated pass after corrections. 3-1-5 rebuilt:23 fixed stars, moving circular player orbit,100 center speed/108radius/4 angular speed with40 acceleration (timing reconstructed). Current native browser won/completed5/5trusted. Both runtime routes, left/fall negatives and reset guards pass; third-stage regression passes.",
+  "local_evidence": {
+    "native": "only-one-door-replica/tests/poki-third-fourth-fifth-browser.mjs; poki-3-1-4-browser.json; poki-3-1-5-browser.json",
+    "runtime": "only-one-door-replica/tests/poki-third-fourth-fifth-fidelity.log",
+    "pixels": "only-one-door-replica/tests/poki-third-fourth-fifth-pixels.json: fourth429395/429395 and fifth420599/420599 fixed-room pixels exact, excluding HUD/actor/door/star shapes.",
+    "quality_comparison": "8/10 even-ring candidates failed native-safe passage. Direct multi-frame source phase fitting identified six stars in opposed triples. Browser failures also exposed narrow-edge input timing and floor-star sink speed; current routes pass continuous native play.",
+    "scope": "Original trigger clocks, star/sprite animation and phone fidelity remain unverified. Full replica unfinished."
+  },
+  "fifth_source": {
+    "run": "poki-live/third-fifth/poki3-fifth-native-r2.json",
+    "trusted": "60/60; actionError null",
+    "success": "poki-live/third-fifth/independent-after-r2.png shows next map door highlighted",
+    "mechanic": "First input starts automatic orbit. Right moves the circular center; r1 release stops the center while actor keeps orbiting. Source circle radius about108; marker motion1.64px per recorded sample. Jump effect and left turn not observed."
+  },
+  "next": ["Measure and native-play3-2-1, then replace generated local stage.",
+    "Continue remaining third-map doors/finale and pending earlier exactness/phone checks."]
+}

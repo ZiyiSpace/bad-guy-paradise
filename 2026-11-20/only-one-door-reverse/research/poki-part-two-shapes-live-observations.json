@@ -1,0 +1,951 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "map_campaign": 2,
+  "map_door_order": 2,
+  "map_label_observed": null,
+  "mapping_verified": true,
+  "method": "正常按键/鼠标与可见Canvas像素；未读取原作引擎或存储API。",
+  "stages": [
+    {
+      "id": "2-2-1",
+      "name": "推方柱下截填坑后跨剩余窄缝",
+      "geometry": {
+        "spawn": [
+          78,
+          222,
+          12,
+          30
+        ],
+        "door": [
+          858,
+          216,
+          36,
+          36
+        ],
+        "walls": [
+          30,
+          930
+        ],
+        "ceiling_bottom": 72,
+        "floor_top": 252,
+        "pits": [
+          [
+            318,
+            288,
+            108
+          ],
+          [
+            642,
+            288,
+            108
+          ]
+        ],
+        "fixed_caps": [
+          [
+            138,
+            180,
+            72,
+            36
+          ],
+          [
+            534,
+            180,
+            72,
+            36
+          ]
+        ],
+        "lower_slabs_initial": [
+          [
+            138,
+            216,
+            72,
+            36
+          ],
+          [
+            534,
+            216,
+            72,
+            36
+          ]
+        ],
+        "lower_slabs_final": [
+          [
+            354,
+            252,
+            72,
+            36
+          ],
+          [
+            678,
+            252,
+            72,
+            36
+          ]
+        ]
+      },
+      "mechanic": "初态方柱由固定上截180..216和可推动下截216..252组成。直接走到下截侧面会推动它，跳跃不是触发条件。；侧推至刺坑时，下截继续向右滑并落下；第一块停354/252、第二块停678/252，各填掉108宽坑的72，留下36宽缝。；提前在258附近起跳会站上第一箱块，使其停在300/216附近，刺坑没有填好；继续向右走落刺。原作与本地均复现。；273附近停推后，第一块停在288/216附近，持续静置不再移动。自动追随输入的草稿解释被这条观察否定。；成功路径从侧面推两个箱块，在306和630附近分次起跳跨剩余缝，进858门；原作后继第二关及两格进度已确认。",
+      "solution": "持续右走推第一箱块，306附近右跳；继续右走推第二箱块，630附近右跳；落右岸进858门。原作路径由三个连续阶段分段留证。",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "original_success_recording_complete": false,
+      "replica_rebuilt": true,
+      "replica_browser_success": true,
+      "evidence": [
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-initial.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-initial-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-initial-1-final.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-0-frame-12.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-1-frame-24.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-2-frame-36.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-3-reset-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-4-frame-48.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-5-frame-60.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-6-frame-72.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-7-frame-84.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-8-frame-96.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-9-direct-first-column-result.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-10-frame-108.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-11-frame-120.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-12-frame-132.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-13-direct-result.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-direct-first-column-14-final.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-0-before-pit-edge.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-1-frame-6.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-2-pit-edge-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-3-frame-12.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-4-frame-18.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-5-frame-24.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-6-frame-30.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-7-frame-36.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-8-first-pit-cleared.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-9-frame-42.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-10-frame-48.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-11-frame-54.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-12-edge-hop-result.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-edge-hop-13-final.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-0-before-second-column.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-1-frame-12.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-2-frame-24.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-3-second-pit-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-4-frame-36.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-5-frame-48.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-6-inside-door-approach.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-7-frame-60.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-8-door-transition.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-9-frame-72.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-10-frame-84.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-11-frame-96.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-12-frame-108.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-13-frame-120.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-14-frame-132.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-15-successor-visible.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-first-exit-16-final.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-successor.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-successor-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-successor-1-final.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-0-before-moving-piece-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-1-frame-6.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-2-frame-12.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-3-frame-18.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-4-frame-24.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-5-player-disappearance.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-6-frame-30.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-7-frame-36.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-8-frame-42.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-9-frame-48.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-10-disappearance-result.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-moving-piece-jump-11-final.png"
+      ],
+      "gap": "精确1:1未完成：推箱摩擦5000、重力1800、速度200、跳速420为可见轨迹调校值；反向推动、碰撞窗口、完整连续首关录像、人物/HUD和手机仍待核验。",
+      "ready_for_1_to_1": false,
+      "conformity_status": "当前来源主机关/后继与本地浏览器通过；非精确1:1。"
+    },
+    {
+      "id": "2-2-2",
+      "name": "避开方块回挤再推到断梁上起跳",
+      "geometry": {
+        "spawn": [
+          78,
+          222,
+          12,
+          30
+        ],
+        "door": [
+          858,
+          180,
+          36,
+          36
+        ],
+        "walls": [
+          30,
+          930
+        ],
+        "ceiling_bottom": 72,
+        "left_base": [
+          30,
+          252,
+          108,
+          288
+        ],
+        "beam": [
+          138,
+          252,
+          576,
+          72
+        ],
+        "high_floor": [
+          822,
+          216,
+          108,
+          324
+        ],
+        "block_initial": [
+          266,
+          216,
+          104,
+          36
+        ],
+        "return_pillar": [
+          534,
+          216,
+          36,
+          36
+        ],
+        "temporary_hole": [
+          282,
+          252,
+          36
+        ],
+        "last_gap": [
+          714,
+          822
+        ],
+        "measurement_resolution": 3
+      },
+      "mechanic": "长梁上的凸块可由侧面推动；提前跳过它后，108宽断口无法从低梁直接跳到右侧高台。；推动后534附近升起挡柱，凸块在426..430附近反向回挤至318附近，挡柱随回挤移到其右侧后收回；282..318临时开洞，直走会被挤入洞。；跳避第一次回挤，再绕回凸块左侧，可第二次向右推动；在梁端前跳上凸块，随后再次右跳到822高台进门。；推到断口边缘后长时间暂停，会观察到方块与角色消失；该分支的精确触发和滑动参数尚未核实，不能宣称本地已经复现这一等待分支。",
+      "solution": "右推至396附近起跳避回挤；到490附近折返，在450附近左跳过凸块，绕回270附近。再次右推，在642附近右跳上凸块，747附近再右跳到高台；过门后出现左门浮台房和三格进度。",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "original_success_recording_complete": true,
+      "replica_rebuilt": true,
+      "replica_browser_success": true,
+      "evidence": [
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main.json",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-0-reset-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-1-hop-before-reversal.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-2-left-hop-over-block.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-3-left-side-reached.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-4-mount-overhanging-block.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-5-bridge-to-high-floor-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-continuous-main-6-failed.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-stage2-initial.json",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-stage2-initial-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-true-part-two-second-stage2-initial-1-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push.json",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push-0-stage2-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push-5-before-bulge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push-14-side-push-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push-16-stable-side-push-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-side-push-17-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount.json",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount-2-reset-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount-5-jump-to-bulge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount-8-bulge-crossed.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount-11-stable-bulge-crossed.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-mount-12-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit.json",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit-0-before-end-gap.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit-4-end-gap-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit-7-failed-gap.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit-12-failed-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage2-exit-13-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-initial.json",
+        "poki-live/part-two-shapes-raw/poki4-stage3-initial-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-initial-1-final.png"
+      ],
+      "browser": "../../only-one-door-replica/tests/poki-part-two-second-browser.json",
+      "gap": "精确1:1未完成：回挤速度180、方块摩擦900、跳速420/重力1800与挡柱时间为重建值；梁端等待分支、完整形状边界、HUD/人物和手机仍待核验。",
+      "ready_for_1_to_1": false,
+      "conformity_status": "来源连续主路与三格后继、当前本地浏览器主路及两错路通过；非精确1:1。"
+    },
+    {
+      "id": "2-2-3",
+      "name": "错层侧推到右墙，再折返中央和左门",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "replica_rebuilt": true,
+      "replica_browser_success": true,
+      "geometry": {
+        "spawn": [
+          906,
+          402,
+          12,
+          30
+        ],
+        "door": [
+          66,
+          360,
+          36,
+          36
+        ],
+        "walls": [
+          30,
+          930
+        ],
+        "ceiling_bottom": 36,
+        "left_door_floor": [
+          30,
+          396,
+          108,
+          36
+        ],
+        "bottom_support": [
+          750,
+          432,
+          180,
+          36
+        ],
+        "bottom_cap_initial": [
+          732,
+          396,
+          144,
+          36
+        ],
+        "small_square": [
+          570,
+          360,
+          72,
+          36
+        ],
+        "lower_right_cap_initial": [
+          696,
+          288,
+          144,
+          36
+        ],
+        "lower_right_lip": [
+          678,
+          324,
+          108,
+          36
+        ],
+        "upper_right_cap_initial": [
+          696,
+          180,
+          144,
+          36
+        ],
+        "upper_right_lip": [
+          750,
+          216,
+          108,
+          36
+        ],
+        "middle_cap_initial": [
+          480,
+          108,
+          144,
+          36
+        ],
+        "middle_lip": [
+          462,
+          144,
+          180,
+          36
+        ],
+        "left_cap_initial": [
+          174,
+          288,
+          144,
+          36
+        ],
+        "left_lip": [
+          282,
+          324,
+          36,
+          36
+        ],
+        "right_wall_step_observed": [
+          894,
+          252,
+          36,
+          36
+        ],
+        "measurement_resolution": 3
+      },
+      "solution": "从右侧左推底块约1.4秒，左跳登底块；到660附近左跳上570小方。到624附近右跳到下唇，右推上截到744附近；跳登其上，走到876右跳上右墙894台阶。左跳到上唇，左推上截到783附近；左跳登上截，660附近左跳到中央下唇。中央上截左推到540附近后跳上，走至402附近向左下落到左侧上截。从192附近继续左移落到左门；连续记录中四格HUD与新三浮台房间确认过门。",
+      "mechanic": "多层形状的上截可由侧面推动；下唇支撑用于站立后推动和二次起跳。下层上截右推到头约756..900，上层上截左推到约639..783。右墙36台阶在路线中出现，直接从上截正下方跳向上一层会撞头。",
+      "pending": "上截宽度变化、长期等待消失分支和右墙台阶精确触发未核实；分段等待后的顶块消失不能自动当作独立机关。摩擦、推界、跳高与碰撞窗口仍待重建和实际对照。 本地侧推/宽桥逃门、主路和错路现已重建；上述精确条件及动态缩块仍未核验。",
+      "evidence": [
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous.json",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-0-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-1-mount-bottom.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-4-square-arrival.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-7-lower-cap-pushed-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-11-on-lower-cap.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-13-right-ledge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-17-upper-cap-pushed-left.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-20-upper-cap-left-edge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-23-middle-cap-pushed-left.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-26-middle-left-edge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-29-on-left-cap.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-31-left-door-jump.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-32-four-hud-marks.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-33-stable-next-room.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-continuous-34-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right.json",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-0-on-lower-lip.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-1-cap-arrival.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-4-jump-toward-upper-shape.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-8-upper-shape-response.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-11-stable-upper-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-up-right-12-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left.json",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-0-upper-cap-stop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-3-upper-left-edge.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-9-central-cap-pushed-left.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-12-central-lip-stable.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-middle-left-13-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-exit-left.json",
+        "poki-live/part-two-shapes-raw/poki4-stage3-exit-left-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage3-exit-left-0-central-lip.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-exit-left-6-fell.png",
+        "poki-live/part-two-shapes-raw/poki4-stage3-exit-left-7-final.png"
+      ],
+      "ready_for_1_to_1": false,
+      "browser": "../../only-one-door-replica/tests/poki-part-two-third-fourth-browser.json",
+      "retry": "../../only-one-door-replica/tests/poki-part-two-third-fourth-retry.json",
+      "pixels": "poki-part-two-third-fourth-pixels.json",
+      "conformity_status": "source_continuous_and_local_browser_main_verified; exact_motion_unverified"
+    },
+    {
+      "id": "2-2-4",
+      "name": "推落三个窄块，落到宽桥后诱门逃走",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "replica_rebuilt": true,
+      "replica_browser_success": true,
+      "geometry": {
+        "stable_reset_spawn": [
+          189,
+          150,
+          12,
+          30
+        ],
+        "initial_door": [
+          174,
+          360,
+          36,
+          36
+        ],
+        "escaped_door": [
+          822,
+          360,
+          36,
+          36
+        ],
+        "upper_bases": [
+          [
+            174,
+            180,
+            144,
+            72
+          ],
+          [
+            354,
+            180,
+            144,
+            72
+          ],
+          [
+            534,
+            180,
+            144,
+            72
+          ]
+        ],
+        "small_blocks": [
+          [
+            249,
+            144,
+            30,
+            36
+          ],
+          [
+            429,
+            144,
+            30,
+            36
+          ],
+          [
+            609,
+            144,
+            30,
+            36
+          ]
+        ],
+        "grown_fallen_blocks": [
+          [
+            270,
+            396,
+            144,
+            36
+          ],
+          [
+            450,
+            396,
+            144,
+            36
+          ],
+          [
+            630,
+            396,
+            144,
+            36
+          ]
+        ],
+        "left_floor_initial": [
+          138,
+          396,
+          108,
+          36
+        ],
+        "left_floor_after_escape": [
+          138,
+          396,
+          42,
+          36
+        ],
+        "right_floor": [
+          786,
+          396,
+          108,
+          36
+        ],
+        "spike_floor_top": 432,
+        "right_upper_shelf": [
+          714,
+          180,
+          216,
+          72
+        ],
+        "measurement_resolution": 3
+      },
+      "solution": "保持在上层，右推三块并在300、480、660附近分别跳过上方窄缝。到750附近折返，726、546附近左跳两次，339附近停住从第一上层缝落到第一宽桥。桥左边285附近左跳落左门右侧234附近。待落稳，左移诱门逃到822右侧，立即右跳回宽桥。399、579、759附近依次右跳，跨三段底部缝进右门。连续录像证实五格HUD和交错五层后继。",
+      "mechanic": "窄推块在上方可侧推下落；角色从上层落到底部的过程中，三块变成宽144的桥，底部出现刺缝。直接向左门下落会诱门逃到右岸，同时左门岸收缩，直接继续走会落刺。右端上层有墙，不能从那里直接走落右门；先折返第一缝下落更便于诱门后返回宽桥。",
+      "pending": "不能将宽度变化归因于逃门：宽桥在第一次落到底部时已经出现。精确宽度控制条件、变形速度、推界、惯性、逃门触发和刺坑时序待核实并重建。 本地侧推/宽桥逃门、主路和错路现已重建；上述精确条件及动态缩块仍未核验。",
+      "evidence": [
+        "poki-live/part-two-shapes-raw/poki4-stage4-reset-observe.json",
+        "poki-live/part-two-shapes-raw/poki4-stage4-reset-observe-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage4-reset-observe-0-before-reset.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-reset-observe-7-stable-original-fourth-reset.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-reset-observe-8-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe.json",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-0-fourth-stable-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-3-left-floor-arrival.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-7-left-door-response.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-10-left-door-stable-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-left-door-probe-11-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route.json",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-1-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-3-first-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-7-second-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-11-third-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-top-route-34-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop.json",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-0-upper-right-wall.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-3-right-gap-descent.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-7-landed-third-box.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-10-right-door-site.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-14-right-site-response.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-right-drop-15-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous.json",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-1-first-upper-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-3-second-upper-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-7-third-upper-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-9-three-boxes-dropped.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-15-drop-through-first-upper-gap.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-19-first-grown-box.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-21-left-door-side.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-23-door-flees-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-25-first-lower-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-28-second-lower-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-31-last-lower-gap-hop.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-32-five-hud-marks.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-33-stable-next-room.png",
+        "poki-live/part-two-shapes-raw/poki4-stage4-continuous-34-final.png"
+      ],
+      "ready_for_1_to_1": false,
+      "browser": "../../only-one-door-replica/tests/poki-part-two-third-fourth-browser.json",
+      "retry": "../../only-one-door-replica/tests/poki-part-two-third-fourth-retry.json",
+      "pixels": "poki-part-two-third-fourth-pixels.json",
+      "conformity_status": "source_continuous_and_local_browser_main_verified; exact_motion_unverified"
+    },
+    {
+      "id": "2-2-5",
+      "name": "运箱填坑后传回顶层，再抢跑下楼",
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "replica_rebuilt": true,
+      "replica_browser_success": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "spawn": [
+          870,
+          42,
+          12,
+          30
+        ],
+        "door": [
+          858,
+          396,
+          36,
+          36
+        ],
+        "top_box": [
+          750,
+          36,
+          36,
+          36
+        ],
+        "shelf_backbone": [
+          606,
+          0,
+          36,
+          324
+        ],
+        "ceiling": [
+          642,
+          0,
+          288,
+          36
+        ],
+        "shelves": [
+          [
+            750,
+            72,
+            180,
+            36
+          ],
+          [
+            642,
+            144,
+            180,
+            36
+          ],
+          [
+            750,
+            216,
+            180,
+            36
+          ],
+          [
+            606,
+            288,
+            216,
+            36
+          ],
+          [
+            642,
+            360,
+            288,
+            36
+          ]
+        ],
+        "pit": [
+          672,
+          432,
+          48,
+          36
+        ],
+        "spiral": [
+          822,
+          396,
+          36,
+          36
+        ],
+        "measurement_resolution": 3
+      },
+      "solution": "左推顶箱落第二架，走到左侧并等箱落稳；右推落第三架，右跳越箱并落地再左推落第四架。右推落末架，右跳越箱并落地再左推到地面。站到箱左侧后右推填672..720坑，右行触822附近螺旋，传回顶层。坑仍填好、箱和螺旋消失，立即左下到第二架，再交错右、左、右、左下楼；越出台阶后在下落中尽早折返，落底即右跑进门。原作连续记录真实回到紫色主地图。",
+      "mechanic": "单箱逐层侧推填坑，方形螺旋只用一次并传回顶层，保持已填坑和追击齿轮进度。第二次不需要新箱，返程必须赶在持续向右推进并变大的五个竖列齿轮前通过。",
+      "pending": "源作回图与当前本地浏览器主路已证实，精确箱体重力/空中摩擦、填坑对齐与触发、齿轮出现/增长/移速、螺旋显露的精确条件、传送动画和控制时窗仍为重建；初态掩码不代表精确1:1或手机验证。",
+      "evidence": [
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe.json",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-0-cycle-1-top.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-1-cycle-1-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-2-cycle-1-third-box-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-3-cycle-1-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-4-cycle-1-bottom-box.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-5-cycle-1-bottom-box-left.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-6-cycle-1-before-spiral.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-7-cycle-1-contact-result.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-8-cycle-1-after-contact.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-9-cycle-2-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-10-cycle-2-third-box-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-11-cycle-2-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-12-cycle-2-early-particles.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-two-box-probe-13-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe.json",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-1-box-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-2-third-box-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-3-box-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-4-box-on-bottom.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-5-early-particles.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-probe-6-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded.json",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-1-box-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-2-third-box-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-3-box-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-4-last-box-right-grounded.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-5-box-on-bottom.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-6-pit-filled-before-portal.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-7-portal-transfer.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-8-returned-top-without-box.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-9-empty-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-10-empty-third-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-11-empty-fourth-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-12-empty-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-13-early-particles.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-grounded-14-final.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast.json",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-action.js",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-0-stable-original-initial.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-1-box-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-2-third-box-right.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-3-box-last-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-4-last-box-right-grounded.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-5-box-on-bottom.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-6-pit-filled-before-portal.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-7-portal-transfer.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-8-returned-top-without-box.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-9-empty-second-shelf.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-10-empty-third-descent.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-11-empty-fourth-descent.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-12-empty-last-descent.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-13-empty-bottom-descent.png",
+        "poki-live/part-two-shapes-raw/poki4-stage5-portal-return-fast-14-final.png"
+      ],
+      "browser": "../../only-one-door-replica/tests/poki-part-two-fifth-browser.json",
+      "retry": "../../only-one-door-replica/tests/poki-part-two-fifth-retry.json",
+      "pixels": "poki-part-two-fifth-pixels.json",
+      "source_state_label_correction": "早期把螺旋扩散标成death、把返程误称第二次运箱；原始动作标签保留。连续记录中坑保留、顶层无箱、螺旋消失、最终主地图推翻这两个解释。最后脚本仍标empty-floor-to-door，因为人物进门时已消失；结果以真实回图判定。"
+    }
+  ],
+  "active_source_stage": "2-2-5",
+  "ready_for_1_to_1": false,
+  "quality": {
+    "first_round": "直走可推柱，提前起跳会站上箱块后落刺；与自动移台草稿对照。",
+    "comparison": "原作停推箱块停288，提前站上箱块停300；自动随输入移动不能重现，改为侧推/摩擦/重力。",
+    "second_round": "当前浏览器通关、两错路落刺、停推与R；六项行为检查、218路线、既有共享/Balls/终门回归。尖刺三像素轮廓已按当前浏览器重新截图。"
+  },
+  "next": "继续紫色地图第三门，先实玩主路、机关和错路再替换旧模板；随后继续所有主线。",
+  "quality_second_stage": {
+    "first_round": "原作直推回挤落洞；提前越块能到末端但跨不过高台，否定单次绕块方案。",
+    "comparison": "绕过凸块与推块搭桥在相同断口实玩对照；选择避首次回挤后再次推动并两次起跳。",
+    "second_round": "当前浏览器通关、直走落洞、绕块末端落空和R；首关六项回归、219路线与既有fidelity；独立地形像素对照。",
+    "terrain_iou": 0.9994798890429958,
+    "unverified": "精确1:1未完成：回挤速度180、方块摩擦900、跳速420/重力1800与挡柱时间为重建值；梁端等待分支、完整形状边界、HUD/人物和手机仍待核验。"
+  },
+  "active_source_observations": {
+    "id": "2-2-5",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "latest_source": "poki4-stage5-rush-probe.json",
+    "observed_route": "从918/42左推顶上36块到第二架，必须走到645/114并等500ms再反向。右推到第三架，右跳越块再左推到第四架；第四架右推、右跳越块，最后一架左推落底。624/402附近左跳越块到537附近左侧，再右推36块进672..720的48宽窄坑，可走到右岸795/402。",
+    "remaining": "门前方形机关触发扩散动画并回到上方，没有过门回图；ArrowDown未改变高度，缩短等待也未通过。下一步在同一连续记录中不按R再运第二块，检查填坑状态和门前方块作用；其机制仍为假设。左侧竖列圆齿持续向右移动，不能在操作间长时间停留。",
+    "geometry": {
+      "spawn": [
+        918,
+        42
+      ],
+      "door": [
+        858,
+        396,
+        36,
+        36
+      ],
+      "top_box": [
+        750,
+        36,
+        36,
+        36
+      ],
+      "shelves": [
+        [
+          750,
+          72,
+          180,
+          36
+        ],
+        [
+          642,
+          144,
+          180,
+          36
+        ],
+        [
+          750,
+          216,
+          180,
+          36
+        ],
+        [
+          606,
+          288,
+          216,
+          36
+        ],
+        [
+          642,
+          360,
+          288,
+          36
+        ]
+      ],
+      "pit": [
+        672,
+        432,
+        48,
+        36
+      ],
+      "left_floor_right": 672,
+      "right_floor_left": 720,
+      "bottom_roof": [
+        642,
+        360,
+        288,
+        36
+      ]
+    },
+    "evidence": [
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-4-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-8-box-dropped-to-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-10-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-15-box-dropped-to-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-20-box-dropped-to-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-23-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-30-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-32-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-33-death-particles.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-continuous-settled-34-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-2-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-6-box-dropped-to-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-8-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-12-box-dropped-to-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-16-box-dropped-to-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-18-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-22-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-24-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-29-before-door-face.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-33-face-wait-response.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-probe-34-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-2-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-6-box-dropped-to-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-8-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-12-box-dropped-to-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-16-box-dropped-to-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-18-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-23-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-24-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-29-jump-before-last-face.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-30-last-contact-particles.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-33-post-last-contact.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-final-face-jump-34-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-2-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-6-box-dropped-to-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-8-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-12-box-dropped-to-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-16-box-dropped-to-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-18-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-22-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-24-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-28-before-last-face-wait.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-33-after-eight-second-face-cycle.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-face-cycle-34-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-2-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-6-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-8-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-12-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-16-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-17-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-22-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-24-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-28-before-face.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-29-down-response.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-31-down-cross-result.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-33-stable-outcome.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-down-probe-34-final.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe.json",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-action.js",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-0-stable-original-initial.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-1-on-second-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-2-third-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-3-right-side-of-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-4-fourth-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-5-last-shelf.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-6-right-side-last-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-7-box-on-bottom-floor.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-8-left-side-bottom-box.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-9-before-face-rush.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-10-rush-cross-result.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-11-stable-outcome.png",
+      "poki-live/part-two-shapes-raw/poki4-stage5-rush-probe-12-final.png"
+    ],
+    "probes_down_and_rush": {
+      "normal_down_input": "ArrowDown held250ms at795/402: visible height stays30. Advancing triggers expanding animation and upward return; no map.",
+      "shorter_waits": "Retained500ms settling on second shelf; other350ms waits shortened80/150ms. Reached face-run at14.3s but same expanding/return response.",
+      "next_hypothesis": "After the response, top block appears again and the pit still looks filled. Check a second continuous delivery without R; not yet verified as persistent world state, teleportation or a solution."
+    }
+  },
+  "quality_third_fourth": {
+    "first_round": "Shared push-bound implementation and 120Hz main routes; first-stage six checks and shared fidelity.",
+    "comparison": "Current browser keyboard routes versus offline routes and source PNG terrain masks; blocked blind walking distinguished from death.",
+    "second_round": "Current browser: two wins, one blocked route, three deaths and two R restores; 221 routes pass; initial terrain masks match.",
+    "remaining": "Stage3 shrinking/disappearance, precise motion/contact triggers, all later main stages and mobile verification remain unfinished."
+  },
+  "current_counts": {
+    "canonical_source_and_local_routes": 89,
+    "reference_implementations": 90,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "quality_fifth": {
+    "first_round": "原作连续填坑/传送/返程实玩及本地完整路线，发现空中折返漏箱和箱体下落差异并修订。",
+    "comparison": "普通失败/传送两种解释用连续保留状态区分；地面再推与空中折返对照；原作PNG与当前浏览器初态掩码独立比较。",
+    "second_round": "当前浏览器主路won、漏箱spike、传送后停留saw、R恢复通过；222/222路线、首关六项与shared fidelity回归通过。",
+    "remaining": "源作回图与当前本地浏览器主路已证实，精确箱体重力/空中摩擦、填坑对齐与触发、齿轮出现/增长/移速、螺旋显露的精确条件、传送动画和控制时窗仍为重建；初态掩码不代表精确1:1或手机验证。 后续主线、Balls首关、16-1连续来源、地图脸/总数与手机仍待完成。"
+  }
+}

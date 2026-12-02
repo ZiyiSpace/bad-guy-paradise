@@ -1,0 +1,51 @@
+{
+  "reconstruction_revision": "eleventh-second-20261126-r1",
+  "implemented_rooms": [
+    "2-11-1",
+    "2-11-2"
+  ],
+  "source_passed": [
+    "2-11-1",
+    "2-11-2"
+  ],
+  "replica_passed": [
+    "2-11-1",
+    "2-11-2"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "route": "poki-live/eleventh-second/poki2-eleventh2-full-route-r7.json",
+    "door_entry_last_actor_frame": 597,
+    "source_successor": "2-11-3",
+    "successor_native": "poki-live/eleventh-second/successor-third-native.png",
+    "note": "Actor reached the door at 93/402. Capture continued into transition/ad, so its final empty actor/progress samples are not a failure. The post-ad native screenshot has three filled HUD boxes and the different ascending room. No Skip>> video button was clicked."
+  },
+  "observed_mechanics": {
+    "speed": "Approximately75/450 px/s, alternating approximately1.2s each; reset phase remains unverified.",
+    "saw": "First visible near source actor822/90, center y216, approximately390–606 ping-pong at250px/s.",
+    "third_floor": "Gap opens around center570 when source actor crosses x444 at y294; final534–606, edge speed approximately225."
+  },
+  "first_round": {
+    "browser": "poki-eleventh-second/browser-second-first.json",
+    "end": "won",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "failed_candidate": "420px/s jump hits the side of the overhead third floor at x534 during the bottom jump, then falls.",
+    "selected_candidate": "390px/s jump clears below y360, consistent with the source visible shallow jump. It passed the complete browser route; exact physics remain reconstructed.",
+    "capture_fix": "Native focus and sustained frame-count inputs restored continuous capture; missing wall-time samples had not disproved jumping."
+  },
+  "second_round": {
+    "browser": "poki-eleventh-second/browser-second-round.json",
+    "continuous_two_room_successor": "2-11-3",
+    "straight_run_death": "spike",
+    "native": "poki-eleventh-second/native-second.json",
+    "native_right_jump_reset_and_idle_speed_cycle": true
+  },
+  "pending": [
+    "Continue rooms3–5 and remaining mainline",
+    "Exact speed-cycle/reset phase, physics, saw/gap timing and collision",
+    "Native dynamic appearance, door/actor, HUD/map and phone",
+    "All earlier source-capture and exactness gaps remain"
+  ]
+}

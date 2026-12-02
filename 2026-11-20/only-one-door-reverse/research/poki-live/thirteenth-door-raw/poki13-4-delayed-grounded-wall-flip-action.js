@@ -1,0 +1,24 @@
+if(count===1){mark('left-ceiling-wait');}
+if(state==='left-ceiling-wait'&&stateAge()>250){send('jump',true);mark('down-left');}
+if(state==='down-left'){
+ steer(125);if(count-arrivalFrame===4)send('jump',false);
+ if(pl&&pl.w<16&&pl.h>=27&&pl.y===367&&Math.abs(pl.x-125)<10){
+  release();mark('left-ledge-wait');
+ }
+}
+if(state==='left-ledge-wait'&&stateAge()>250){send('jump',true);mark('wall-rise');}
+if(state==='wall-rise'){
+ steer(34);if(count-arrivalFrame===4)send('jump',false);
+ if(pl&&pl.y<60&&pl.w<16&&pl.h>=27){release();mark('left-hidden-ceiling-wait');}
+}
+if(state==='left-hidden-ceiling-wait'){
+ if(stateAge()>350){send('jump',true);mark('delayed-flip');}
+}
+if(state==='delayed-flip'){
+ if(count-arrivalFrame===4)send('jump',false);
+ if(pl&&pl.y>60){steer(390);}
+ if(count%8===0)images.push({state:'delay-'+(count-arrivalFrame),pixels:ctx.getImageData(0,0,960,540)});
+ if(stateAge()>2000){release();mark('delayed-flip-result');stop=true;}
+}
+if(count%15===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(count===250){release();mark('route-end');stop=true;}

@@ -1,0 +1,56 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 615.2999999523163,
+      "state": "start",
+      "player": {
+        "x": 266,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 365,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1550.3999998569489,
+      "state": "start",
+      "player": {
+        "x": 266,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 365,
+        "w": 27,
+        "h": 31
+      }
+    }
+  ],
+  "images": []
+}

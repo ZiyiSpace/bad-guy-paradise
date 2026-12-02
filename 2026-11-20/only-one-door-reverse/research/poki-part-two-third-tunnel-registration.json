@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "canonical_source_and_local_routes": 92,
+    "reference_implementations": 93,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "browser_main_wins": 1,
+  "browser_wrong_route_deaths": 4,
+  "browser_resets": 5,
+  "wiki_local_links": 322,
+  "broken_links": [],
+  "terrain_iou": 1.0,
+  "ready_for_1_to_1": false,
+  "next": {
+    "id": "2-3-4",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "initial_spawn": [
+      78,
+      114,
+      12,
+      30
+    ],
+    "initial_door": [
+      858,
+      288,
+      36,
+      36
+    ],
+    "initial_description": "顶廊底144，五个36宽深井在174/318/462/606/750处，下方井底刺；右端门在竖槽下部。",
+    "latest_source": "poki4-tunnels-stage4-entry.json",
+    "remaining": "实玩第四关完整主路、错路与门槽机关，再替换旧模板；继续第五关和全部后续主线。"
+  }
+}

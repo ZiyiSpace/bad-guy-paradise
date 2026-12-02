@@ -1,0 +1,238 @@
+{
+  "id": "2-7-2",
+  "name": "按钮逐段拆墙与最后的再生障碍",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "single_capture_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "source_captures": [
+    "poki2-seventh2-final-retreat"
+  ],
+  "successor_capture": "poki2-seventh3-visible-actor-entry",
+  "successor": "2-7-3",
+  "method": "Ordinary keyboard input, visible Canvas capture and independent Pillow PNG checks.",
+  "observations": [
+    "The actor starts at visible x762,y186 above the lower corridor.",
+    "The lower button launches one rightward projectile from the left gun.",
+    "Visible projectile speed is greater than actor running speed; a direct run dies against the wall.",
+    "Each of the first four projectiles removes a36px portion of the144px lower wall.",
+    "Jumping left near the button crosses the projectile; repeat button landings progressively clear the wall.",
+    "After the wall clears, an additional36px obstacle reappears near the exit and another projectile launches on the final approach.",
+    "Retreat left beyond the overhead platform, jump across the last projectile, then follow it into the exit.",
+    "Separate third-stage geometry, actor x906,y42 and three filled progress boxes confirm passage."
+  ],
+  "limits": "Precise proximity threshold, delay, wall regeneration trigger and collision remain to be isolated. Row scans of the third impact include camera shake; no exact native mask claim.",
+  "original_solution": [
+    "Drop off the upper-left ledge and jump onto the lower button.",
+    "Wait for each shot, jump left across it, wait for the wall impact, then land on the button again; repeat four times.",
+    "Jump across the button while leaving, approach about678, then retreat to about486.",
+    "Jump left across the final projectile, reverse after crossing, then follow it into the exit."
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat.json",
+      "sha256": "768fe68abe8e50d15f89f4773ee2e3148ccb5447b1ee62199056c0a49c1f70f7"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-action.js",
+      "sha256": "548cb84bf72217218c8d2168c0a869e6748d1fbe347cbaa18e914e06040fd32a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-0-initial.png",
+      "sha256": "d29c34a808b5d1414f666905b3c253b6e3ce760dd73c9fed2b0c375221887cad"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-1-pressed-1.png",
+      "sha256": "6d948431611e87e1e2beafd52efd7eb288f671c82890b9dad7d0d0333fdff31a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-2-shot-jump-1.png",
+      "sha256": "42a8b5fa3ae0dc7ccfe2e732253d972e4bf0446182b880c01c043480ed10ee1a"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-3-shot-crossed-1.png",
+      "sha256": "5c332bc91347278a8f8da0090848f1b7cac8fa23bcce96eb0883da17c66e432f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-4-wall-after-1.png",
+      "sha256": "e280515827f32a81b1553b1fd81ebac9ec1ab847e5b4ba0eaf18f12d84513c17"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-5-pressed-2.png",
+      "sha256": "3b8ccdbb22f23e0b23cf84dc2574627d798bc633dddc66a4c7b8848f965db9e0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-6-shot-jump-2.png",
+      "sha256": "67d6e153de754588cbdc22f10b2d27d06fcac76dab88f87ec6cb9babd38a5f85"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-7-shot-crossed-2.png",
+      "sha256": "7982d898900f5f8b6d43be1d0631c50747543cf971173a594bc282a7dd3a98bb"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-8-frame-288.png",
+      "sha256": "575f4e8263bce7d3264418a7adaacc523d14899569bc64fe65788297477ad240"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-9-frame-312.png",
+      "sha256": "8f9a8dfd235bc415c68c5509c024fb08b11070fb219db2b755203741158b52a0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-10-frame-336.png",
+      "sha256": "7f3672a5d2c119a4b75c979122c0ed97c38aec80542c16b9e18e7eee8e62689b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-11-frame-360.png",
+      "sha256": "49a34f1c746c70dbf0a2f939db5a81d10f14e42be1091550198b69bf8fc466ab"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-12-frame-384.png",
+      "sha256": "12a81d49fb827d783ef83618d43fcabd76b105ccc09531a73beb338fbf63b802"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-13-wall-after-2.png",
+      "sha256": "12a81d49fb827d783ef83618d43fcabd76b105ccc09531a73beb338fbf63b802"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-14-frame-408.png",
+      "sha256": "e7973077869b3ad50802ab1ca4743c51ee162a782a135fc491c90b790d33083b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-15-pressed-3.png",
+      "sha256": "772f3f0a1bc0a556c84b819c8b3768bb878772a9a6456ab4249bb5fb6664ca24"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-16-shot-jump-3.png",
+      "sha256": "057d65c3aa6620b7de739f4604315cea9cd51ce41a6bcb8023d0cb6b4da3a292"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-17-frame-432.png",
+      "sha256": "0a8aa85db2065fb4b263f205eddf4391bd94874835125a00bb65e3c1732c082d"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-18-shot-crossed-3.png",
+      "sha256": "7ff6f2281bcd0f269075642006751917baf51cff589001c61b576f07585a825b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-19-frame-456.png",
+      "sha256": "1fc28a300cc3dfb7205cec82e1ea4fbef5cf32909cde560d70c31d66659889ad"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-20-frame-480.png",
+      "sha256": "1d0b1f8a20233f3898f106fe9878a43689504906c53acfa4f9f97204ecfed8c1"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-21-frame-504.png",
+      "sha256": "7a87b1c19ff74aa0c1cfeefdc3e43d2e2a038999f80b9f5dda8b8b53b8814452"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-22-frame-528.png",
+      "sha256": "b97e81de6be2db0fed826ee12411143778d721aea2f04cf24c3f45d023259141"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-23-wall-after-3.png",
+      "sha256": "b97e81de6be2db0fed826ee12411143778d721aea2f04cf24c3f45d023259141"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-24-pressed-4.png",
+      "sha256": "7ebe5e61931c0c032e09d3c5f7dca411e1bf3aa3679f2079a10e6a2dfbbf66db"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-25-shot-jump-4.png",
+      "sha256": "8b9fa36ec87f02b751aa1339039279cf1fb0c9160d2b8f09c60607563a036c67"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-26-shot-crossed-4.png",
+      "sha256": "97043e791f4eef067933ef5291c29f2d0f207a7da7c2ddeb36d03486d61357bb"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-27-wall-after-4.png",
+      "sha256": "3cf0798e998a64ea8519b97e5934db34ab78c496c2c797bfe008b5f0714339a7"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-28-skip-button.png",
+      "sha256": "1b3fe23308d7147be2ef43b9490e124c0a6ee3bf8e6499eed485e3afb43d6a4f"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-29-final-proximity-trigger.png",
+      "sha256": "aa6eadeb94df9f5be7f3b5347deb89422e6c80e088144908a866ec4be1621695"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-30-final-safe-left.png",
+      "sha256": "a0a4643f0192f1f72c97243b7ba4e054fba3d6cc938ed2f61211c4cae015b08b"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-31-final-shot-jump.png",
+      "sha256": "55b83b4197df66faab3c52131a3b63cdd592ce31601cc608b2d58ebcc382af6e"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-32-final-shot-crossed.png",
+      "sha256": "bbd43101d105ad5a0ed7f6e84fe9c39b441fd47e04c12312ddd913230e832728"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-33-third-progress-observed.png",
+      "sha256": "9caf57d73b19b7e656f8563b36bf0a506cc054c363bdbf0204c6adcaae3f6044"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh2-final-retreat-34-final.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry.json",
+      "sha256": "93a402a3b20bdaa29dd324023fb4acb480f07611a566634e85e21d9a06696cf4"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-action.js",
+      "sha256": "83ac8a5127a3742a755c0daa95868989f0279391f984b043562d25cc157635e0"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-0-frame-8.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-1-frame-16.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-2-frame-24.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-3-frame-32.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-4-frame-40.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-5-frame-48.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-6-independent-entry.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/poki2-seventh3-visible-actor-entry-7-final.png",
+      "sha256": "00798e8601c9959097e06fe5377be5dccc21fdef78ba4cb4dcf11c55ffb44b59"
+    },
+    {
+      "file": "poki-live/part-two-seventh-door-raw/seventh-visible-capture-v2.mjs",
+      "sha256": "2dde0e3830f2f55541d9b6e8bf0e626e0ab7cb644006d19b97798101d3b3b67e"
+    }
+  ],
+  "replica_passed": true,
+  "replica_success_recording_complete": true,
+  "pending": "第七组五关原作通过、本地浏览器主路和五关连续链通过；初始蓝色地形像素核对通过。第一关用独立后继确认通过，第五关出口为两段无重置续接；整组原作单段、射击时序和转向、精确碰撞、动态原生像素、门/角色轮廓、HUD、手机仍待核，精确1:1未通过。继续第八组与主线余关。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-projectile-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-projectile-comparison.json"
+  }
+}

@@ -1,0 +1,11 @@
+if(state==='start'){release();capture('entry');mark('gap-seventh-second-return');}
+if(state==='gap-seventh-second-return'&&pl&&pl.w<=24&&pl.h<=35){
+  send('left',pl.x>858);
+  if(pl.x<=858){release();capture('door-contact');}
+}
+if((!pl||pl.w>24||pl.h>35)&&stateAge()>150&&state!=='gap-seventh-second-absent'){
+  release();capture('absent');mark('gap-seventh-second-absent');
+}
+if(state==='gap-seventh-second-absent'&&stateAge()>700){
+  release();capture('absent-settled');stop=true;
+}

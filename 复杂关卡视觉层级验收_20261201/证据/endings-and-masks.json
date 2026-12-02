@@ -1,0 +1,2871 @@
+{
+  "endings": [
+    {
+      "id": "post-finale",
+      "time": 0,
+      "mutation": false
+    },
+    {
+      "id": "post-finale",
+      "time": 0.9999999999999989,
+      "mutation": false
+    },
+    {
+      "id": "post-finale",
+      "time": 2.999999999999992,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 0,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 0.3000000000000001,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 0.7999999999999996,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 1.9999999999999953,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 2.999999999999992,
+      "mutation": false
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": 5.000000000000038,
+      "mutation": false
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": 0,
+      "mutation": false
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": 2.999999999999992,
+      "mutation": false
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": 8.000000000000187,
+      "mutation": false
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": 14.999999999999789,
+      "mutation": false
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": 16.999999999999677,
+      "mutation": false
+    }
+  ],
+  "images": [
+    {
+      "id": "post-finale",
+      "time": "0.00"
+    },
+    {
+      "id": "post-finale",
+      "time": "1.00"
+    },
+    {
+      "id": "post-finale",
+      "time": "3.00"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "0.00"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "0.30"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "0.80"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "2.00"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "3.00"
+    },
+    {
+      "id": "2-finale-landscape",
+      "time": "5.00"
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": "0.00"
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": "3.00"
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": "8.00"
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": "15.00"
+    },
+    {
+      "id": "3-mainline-ending",
+      "time": "17.00"
+    }
+  ],
+  "masks": [
+    {
+      "level": "1-2-1",
+      "path": "referenceSpikePixels.first-spike",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "1-2-1",
+      "path": "referenceSpikePixels.moving-spike",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "1-14-4",
+      "path": "referencePlatformPixels.left-fourth-decoy",
+      "w": 17,
+      "h": 26,
+      "occupied": 212,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.well-spike-0",
+      "w": 28,
+      "h": 16,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.well-spike-1",
+      "w": 28,
+      "h": 16,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.well-spike-2",
+      "w": 28,
+      "h": 16,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.well-spike-3",
+      "w": 28,
+      "h": 16,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.well-spike-4",
+      "w": 28,
+      "h": 16,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.shaft-left-spikes",
+      "w": 16,
+      "h": 40,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-3-4",
+      "path": "referenceSpikePixels.shaft-right-spikes",
+      "w": 16,
+      "h": 40,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-3-5",
+      "path": "referenceSpikePixels.lift-left-spikes",
+      "w": 16,
+      "h": 40,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-3-5",
+      "path": "referenceSpikePixels.lift-right-spikes",
+      "w": 16,
+      "h": 40,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-5-4",
+      "path": "referenceSpikePixels.door-zone",
+      "w": 112,
+      "h": 16,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-5-4",
+      "path": "referenceSpikePixels.door-zone-lower",
+      "w": 112,
+      "h": 16,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-6-2",
+      "path": "referenceSpikePixels.pit-spikes",
+      "w": 112,
+      "h": 16,
+      "occupied": 756,
+      "different": 0
+    },
+    {
+      "level": "2-8-1",
+      "path": "referenceSpikePixels.tooth-0",
+      "w": 40,
+      "h": 16,
+      "occupied": 261,
+      "different": 0
+    },
+    {
+      "level": "2-8-1",
+      "path": "referenceSpikePixels.tooth-1",
+      "w": 40,
+      "h": 16,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-8-1",
+      "path": "referenceSpikePixels.tooth-2",
+      "w": 40,
+      "h": 16,
+      "occupied": 252,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-0",
+      "w": 178,
+      "h": 16,
+      "occupied": 1332,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-1",
+      "w": 112,
+      "h": 16,
+      "occupied": 792,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-2",
+      "w": 112,
+      "h": 16,
+      "occupied": 783,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-3",
+      "w": 112,
+      "h": 16,
+      "occupied": 756,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-4",
+      "w": 112,
+      "h": 16,
+      "occupied": 756,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-5",
+      "w": 112,
+      "h": 16,
+      "occupied": 783,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-6",
+      "w": 112,
+      "h": 16,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceSpikePixels.teeth-7",
+      "w": 142,
+      "h": 16,
+      "occupied": 1062,
+      "different": 0
+    },
+    {
+      "level": "2-8-3",
+      "path": "referenceCrusherPixels.moving-low",
+      "w": 16,
+      "h": 16,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-108-0",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-108-1",
+      "w": 250,
+      "h": 7,
+      "occupied": 504,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-108-2",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-144-0",
+      "w": 142,
+      "h": 7,
+      "occupied": 297,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-144-1",
+      "w": 142,
+      "h": 7,
+      "occupied": 297,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-180-0",
+      "w": 286,
+      "h": 7,
+      "occupied": 585,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-0",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-1",
+      "w": 34,
+      "h": 7,
+      "occupied": 81,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-2",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-3",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-4",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-5",
+      "w": 34,
+      "h": 7,
+      "occupied": 81,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-216-6",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-252-0",
+      "w": 430,
+      "h": 7,
+      "occupied": 882,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-288-0",
+      "w": 34,
+      "h": 7,
+      "occupied": 81,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-288-1",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-288-2",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-288-3",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-324-0.initial",
+      "w": 430,
+      "h": 7,
+      "occupied": 882,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-324-0.shifted",
+      "w": 430,
+      "h": 7,
+      "occupied": 882,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-396-0",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-396-1",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-396-2",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referencePlatformPixels.row-396-3",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-8-4",
+      "path": "referenceCrusherPixels.ceiling",
+      "w": 472,
+      "h": 544,
+      "occupied": 250902,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 34,
+      "h": 10,
+      "occupied": 162,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-6",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-7",
+      "w": 34,
+      "h": 10,
+      "occupied": 162,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-8",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-9",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-10",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-11",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-12",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-13",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referencePlatformPixels.stair-14",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-1",
+      "path": "referenceCrusherPixels.left-chaser",
+      "w": 16,
+      "h": 220,
+      "occupied": 1674,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-6",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-7",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-8",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-9",
+      "w": 36,
+      "h": 9,
+      "occupied": 130,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-10",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-11",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-12",
+      "w": 36,
+      "h": 9,
+      "occupied": 130,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-13",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-14",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-15",
+      "w": 36,
+      "h": 9,
+      "occupied": 130,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-16",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-17",
+      "w": 36,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-18",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-19",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-20",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-21",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-22",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-23",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-24",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-25",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-26",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-27",
+      "w": 36,
+      "h": 9,
+      "occupied": 145,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-28",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-29",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-30",
+      "w": 36,
+      "h": 9,
+      "occupied": 145,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-31",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-32",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-33",
+      "w": 36,
+      "h": 9,
+      "occupied": 145,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-34",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referencePlatformPixels.stair-35",
+      "w": 36,
+      "h": 8,
+      "occupied": 116,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referenceSpikePixels.top-teeth",
+      "w": 76,
+      "h": 16,
+      "occupied": 513,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referenceSpikePixels.right-teeth",
+      "w": 76,
+      "h": 16,
+      "occupied": 522,
+      "different": 0
+    },
+    {
+      "level": "2-9-2",
+      "path": "referenceSpikePixels.floor-tooth",
+      "w": 16,
+      "h": 16,
+      "occupied": 90,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 106,
+      "h": 7,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 106,
+      "h": 7,
+      "occupied": 234,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-6.initial",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-6.shifted",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-7",
+      "w": 106,
+      "h": 7,
+      "occupied": 216,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-8",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-9",
+      "w": 106,
+      "h": 7,
+      "occupied": 225,
+      "different": 0
+    },
+    {
+      "level": "2-9-3",
+      "path": "referencePlatformPixels.stair-10",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-6",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-7",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-8",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-9",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-10",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-11",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-12",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-13",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-14",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referencePlatformPixels.stair-15",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referenceCrusherPixels.left-wall",
+      "w": 442,
+      "h": 436,
+      "occupied": 186975,
+      "different": 0
+    },
+    {
+      "level": "2-9-4",
+      "path": "referenceCrusherPixels.right-wall",
+      "w": 442,
+      "h": 436,
+      "occupied": 186975,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 70,
+      "h": 7,
+      "occupied": 144,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-6",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-7",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-8",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-9",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-10",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-11",
+      "w": 70,
+      "h": 7,
+      "occupied": 153,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-12",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-13",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-14",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-9-5",
+      "path": "referencePlatformPixels.stair-15",
+      "w": 34,
+      "h": 7,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.top-dashes",
+      "w": 252,
+      "h": 9,
+      "occupied": 945,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.left-bottom-dashes",
+      "w": 216,
+      "h": 9,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.right-bottom-dashes",
+      "w": 216,
+      "h": 9,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.right-middle-dashes",
+      "w": 216,
+      "h": 9,
+      "occupied": 810,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.tiny-top-dashes",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.middle-left-dashes",
+      "w": 144,
+      "h": 9,
+      "occupied": 545,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.middle-gap",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referencePlatformPixels.middle-right-dashes",
+      "w": 71,
+      "h": 9,
+      "occupied": 265,
+      "different": 0
+    },
+    {
+      "level": "2-13-5",
+      "path": "referenceCrusherPixels.moving-spike-wall",
+      "w": 46,
+      "h": 544,
+      "occupied": 17820,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.raised-square",
+      "w": 38,
+      "h": 39,
+      "occupied": 1053,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-top",
+      "w": 108,
+      "h": 9,
+      "occupied": 405,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-0",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-1",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-2",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-3",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-4",
+      "w": 36,
+      "h": 9,
+      "occupied": 135,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referencePlatformPixels.stair-5",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referenceSpikePixels.later-ceiling-teeth",
+      "w": 40,
+      "h": 16,
+      "occupied": 238,
+      "different": 0
+    },
+    {
+      "level": "2-14-final",
+      "path": "referenceSpikePixels.later-ceiling-teeth-right",
+      "w": 40,
+      "h": 16,
+      "occupied": 246,
+      "different": 0
+    },
+    {
+      "level": "3-1-1",
+      "path": "referencePlatformPixels.top-beam",
+      "w": 724,
+      "h": 40,
+      "occupied": 25920,
+      "different": 0
+    },
+    {
+      "level": "3-1-1",
+      "path": "referencePlatformPixels.middle-beam",
+      "w": 724,
+      "h": 40,
+      "occupied": 25920,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.room-left",
+      "w": 39,
+      "h": 436,
+      "occupied": 15120,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.room-right",
+      "w": 39,
+      "h": 436,
+      "occupied": 15120,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.ladder-0",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.ladder-1",
+      "w": 35,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.ladder-2",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "3-1-2",
+      "path": "referencePlatformPixels.ladder-3",
+      "w": 35,
+      "h": 8,
+      "occupied": 104,
+      "different": 0
+    },
+    {
+      "level": "3-1-4",
+      "path": "referencePlatformPixels.top-dashes",
+      "w": 719,
+      "h": 9,
+      "occupied": 2795,
+      "different": 0
+    },
+    {
+      "level": "3-2-3",
+      "path": "referenceSpikePixels.exit-side-spike",
+      "w": 15,
+      "h": 40,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-2-5",
+      "path": "referencePlatformPixels.wall-bump.initial",
+      "w": 17,
+      "h": 26,
+      "occupied": 230,
+      "different": 0
+    },
+    {
+      "level": "3-2-5",
+      "path": "referencePlatformPixels.wall-bump.shifted",
+      "w": 8,
+      "h": 26,
+      "occupied": 76,
+      "different": 0
+    },
+    {
+      "level": "3-3-1",
+      "path": "referenceSpikePixels.return-spike",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-3-2",
+      "path": "referencePlatformPixels.small-bump",
+      "w": 27,
+      "h": 8,
+      "occupied": 82,
+      "different": 0
+    },
+    {
+      "level": "3-3-2",
+      "path": "referenceSpikePixels.upper-spike",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referencePlatformPixels.ceiling-bump",
+      "w": 27,
+      "h": 17,
+      "occupied": 236,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referencePlatformPixels.right-bump",
+      "w": 26,
+      "h": 17,
+      "occupied": 241,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.first-left-teeth",
+      "w": 220,
+      "h": 15,
+      "occupied": 1553,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.first-right-teeth",
+      "w": 144,
+      "h": 15,
+      "occupied": 1032,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.second-left-teeth",
+      "w": 76,
+      "h": 15,
+      "occupied": 522,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.second-right-teeth",
+      "w": 291,
+      "h": 15,
+      "occupied": 2079,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.third-left-teeth",
+      "w": 112,
+      "h": 15,
+      "occupied": 781,
+      "different": 0
+    },
+    {
+      "level": "3-3-3",
+      "path": "referenceSpikePixels.third-moving-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-3-4",
+      "path": "referencePlatformPixels.right-ladder-0",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "3-3-4",
+      "path": "referencePlatformPixels.right-ladder-1",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "3-3-4",
+      "path": "referencePlatformPixels.right-ladder-2",
+      "w": 36,
+      "h": 8,
+      "occupied": 112,
+      "different": 0
+    },
+    {
+      "level": "3-3-4",
+      "path": "referencePlatformPixels.right-ladder-3",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "3-3-4",
+      "path": "referencePlatformPixels.right-ladder-4",
+      "w": 36,
+      "h": 9,
+      "occupied": 140,
+      "different": 0
+    },
+    {
+      "level": "3-3-5",
+      "path": "referenceSpikePixels.column-barbs",
+      "w": 15,
+      "h": 40,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-3-5",
+      "path": "referenceSpikePixels.left-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-3-5",
+      "path": "referenceSpikePixels.right-teeth",
+      "w": 256,
+      "h": 15,
+      "occupied": 1817,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.room-floor",
+      "w": 964,
+      "h": 256,
+      "occupied": 241920,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.spawn-ledge",
+      "w": 39,
+      "h": 40,
+      "occupied": 1260,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.first-stair",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.second-stair",
+      "w": 40,
+      "h": 76,
+      "occupied": 2592,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.third-stair",
+      "w": 40,
+      "h": 112,
+      "occupied": 3888,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.door-pillar",
+      "w": 39,
+      "h": 40,
+      "occupied": 1260,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.moving-bump.initial",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referencePlatformPixels.moving-bump.shifted",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.safe-teeth-0",
+      "w": 76,
+      "h": 15,
+      "occupied": 518,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.safe-teeth-1",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.safe-teeth-2",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.safe-teeth-3",
+      "w": 76,
+      "h": 15,
+      "occupied": 522,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.safe-teeth-4",
+      "w": 76,
+      "h": 15,
+      "occupied": 522,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.bump-teeth.initial",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.bump-teeth.shifted",
+      "w": 40,
+      "h": 15,
+      "occupied": 260,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.first-stair-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.second-stair-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.third-stair-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-1",
+      "path": "referenceSpikePixels.last-real-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referencePlatformPixels.bottom-right-stub",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referencePlatformPixels.fourth-left-stub",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referencePlatformPixels.third-right-stub",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referencePlatformPixels.second-left-stub",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referencePlatformPixels.moving-upper-block",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.bottom-floor-teeth",
+      "w": 508,
+      "h": 15,
+      "occupied": 3630,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.bottom-stub-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.fourth-floor-teeth",
+      "w": 436,
+      "h": 15,
+      "occupied": 3122,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.fourth-stub-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.third-floor-teeth",
+      "w": 436,
+      "h": 15,
+      "occupied": 3112,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.third-stub-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.second-floor-teeth",
+      "w": 436,
+      "h": 16,
+      "occupied": 3281,
+      "different": 0
+    },
+    {
+      "level": "3-4-2",
+      "path": "referenceSpikePixels.second-stub-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-3",
+      "path": "referencePlatformPixels.ceiling-0",
+      "w": 71,
+      "h": 40,
+      "occupied": 2412,
+      "different": 0
+    },
+    {
+      "level": "3-4-3",
+      "path": "referenceSpikePixels.stream-teeth-0",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-3",
+      "path": "referenceSpikePixels.stream-teeth-1",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-3",
+      "path": "referenceSpikePixels.stream-teeth-2",
+      "w": 40,
+      "h": 15,
+      "occupied": 264,
+      "different": 0
+    },
+    {
+      "level": "3-4-4",
+      "path": "referenceSpikePixels.floor-teeth-0",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-4",
+      "path": "referenceSpikePixels.floor-teeth-1",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-4-4",
+      "path": "referenceSpikePixels.floor-teeth-2",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-4-4",
+      "path": "referenceSpikePixels.floor-teeth-3.shifted",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-4",
+      "path": "referenceSpikePixels.floor-teeth-3.initial",
+      "w": 40,
+      "h": 15,
+      "occupied": 281,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.entrance-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-0",
+      "w": 112,
+      "h": 15,
+      "occupied": 777,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-1",
+      "w": 40,
+      "h": 15,
+      "occupied": 260,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-2",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-3",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-4",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.bottom-teeth-5",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-4-5",
+      "path": "referenceSpikePixels.ceiling-teeth",
+      "w": 292,
+      "h": 15,
+      "occupied": 2084,
+      "different": 0
+    },
+    {
+      "level": "3-5-5",
+      "path": "referenceSpikePixels.first-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-5-5",
+      "path": "referenceSpikePixels.middle-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 260,
+      "different": 0
+    },
+    {
+      "level": "3-5-5",
+      "path": "referenceSpikePixels.last-teeth.initial",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-5-5",
+      "path": "referenceSpikePixels.last-teeth.shifted",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-6-1",
+      "path": "referenceSpikePixels.last-block-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 254,
+      "different": 0
+    },
+    {
+      "level": "3-6-4",
+      "path": "referenceSpikePixels.first-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 263,
+      "different": 0
+    },
+    {
+      "level": "3-6-4",
+      "path": "referenceSpikePixels.middle-left-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-6-4",
+      "path": "referenceSpikePixels.middle-right-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 259,
+      "different": 0
+    },
+    {
+      "level": "3-6-4",
+      "path": "referenceSpikePixels.last-teeth",
+      "w": 112,
+      "h": 15,
+      "occupied": 777,
+      "different": 0
+    },
+    {
+      "level": "3-6-5",
+      "path": "referenceSpikePixels.bottom-teeth",
+      "w": 682,
+      "h": 13,
+      "occupied": 3560,
+      "different": 0
+    },
+    {
+      "level": "3-6-5",
+      "path": "referenceSpikePixels.first-teeth",
+      "w": 36,
+      "h": 13,
+      "occupied": 187,
+      "different": 0
+    },
+    {
+      "level": "3-6-5",
+      "path": "referenceSpikePixels.middle-teeth",
+      "w": 36,
+      "h": 13,
+      "occupied": 188,
+      "different": 0
+    },
+    {
+      "level": "3-6-5",
+      "path": "referenceSpikePixels.last-teeth",
+      "w": 36,
+      "h": 13,
+      "occupied": 187,
+      "different": 0
+    },
+    {
+      "level": "3-7-1",
+      "path": "referenceRampPixels.long-slope",
+      "w": 706,
+      "h": 400,
+      "occupied": 202222,
+      "different": 0
+    },
+    {
+      "level": "3-7-2",
+      "path": "referenceRampPixels.mountain-left-0",
+      "w": 208,
+      "h": 387,
+      "occupied": 57286,
+      "different": 0
+    },
+    {
+      "level": "3-7-2",
+      "path": "referenceRampPixels.mountain-left-1",
+      "w": 208,
+      "h": 387,
+      "occupied": 57500,
+      "different": 0
+    },
+    {
+      "level": "3-7-2",
+      "path": "referenceRampPixels.mountain-right-0",
+      "w": 208,
+      "h": 387,
+      "occupied": 57286,
+      "different": 0
+    },
+    {
+      "level": "3-7-2",
+      "path": "referenceRampPixels.mountain-right-1",
+      "w": 208,
+      "h": 387,
+      "occupied": 57500,
+      "different": 0
+    },
+    {
+      "level": "3-7-3",
+      "path": "referenceRampPixels.up-slope",
+      "w": 290,
+      "h": 290,
+      "occupied": 41026,
+      "different": 0
+    },
+    {
+      "level": "3-7-3",
+      "path": "referenceRampPixels.down-slope",
+      "w": 292,
+      "h": 291,
+      "occupied": 41466,
+      "different": 0
+    },
+    {
+      "level": "3-7-3",
+      "path": "referenceSpikePixels.left-ceiling",
+      "w": 492,
+      "h": 356,
+      "occupied": 101690,
+      "different": 0
+    },
+    {
+      "level": "3-7-3",
+      "path": "referenceSpikePixels.right-ceiling",
+      "w": 487,
+      "h": 356,
+      "occupied": 100716,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-0-0",
+      "w": 263,
+      "h": 264,
+      "occupied": 33672,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-0-1",
+      "w": 263,
+      "h": 263,
+      "occupied": 33451,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-1-0",
+      "w": 64,
+      "h": 64,
+      "occupied": 1770,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-1-1",
+      "w": 64,
+      "h": 63,
+      "occupied": 1770,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-2-0",
+      "w": 64,
+      "h": 64,
+      "occupied": 1784,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-2-1",
+      "w": 63,
+      "h": 63,
+      "occupied": 1770,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-3-0",
+      "w": 64,
+      "h": 64,
+      "occupied": 1829,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceRampPixels.hill-3-1",
+      "w": 63,
+      "h": 63,
+      "occupied": 1711,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceSpikePixels.first-teeth",
+      "w": 36,
+      "h": 15,
+      "occupied": 224,
+      "different": 0
+    },
+    {
+      "level": "3-7-4",
+      "path": "referenceSpikePixels.second-teeth",
+      "w": 76,
+      "h": 15,
+      "occupied": 501,
+      "different": 0
+    },
+    {
+      "level": "3-7-5",
+      "path": "referenceRampPixels.zigzag-0",
+      "w": 964,
+      "h": 94,
+      "occupied": 42872,
+      "different": 0
+    },
+    {
+      "level": "3-7-5",
+      "path": "referenceSpikePixels.closing-roof",
+      "w": 964,
+      "h": 280,
+      "occupied": 196014,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.ladder-0",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.ladder-1",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.ladder-2",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.ladder-3",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.ladder-4",
+      "w": 36,
+      "h": 8,
+      "occupied": 108,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referencePlatformPixels.upper-pusher",
+      "w": 40,
+      "h": 76,
+      "occupied": 2592,
+      "different": 0
+    },
+    {
+      "level": "3-8-final",
+      "path": "referenceRampPixels.approach-slope",
+      "w": 327,
+      "h": 472,
+      "occupied": 78819,
+      "different": 0
+    },
+    {
+      "level": "3-9-1",
+      "path": "referencePlatformPixels.roof",
+      "w": 964,
+      "h": 40,
+      "occupied": 34560,
+      "different": 0
+    },
+    {
+      "level": "3-9-1",
+      "path": "referencePlatformPixels.upper-ledge",
+      "w": 832,
+      "h": 40,
+      "occupied": 29808,
+      "different": 0
+    },
+    {
+      "level": "3-9-1",
+      "path": "referenceSpikePixels.upper-spikes",
+      "w": 184,
+      "h": 15,
+      "occupied": 1230,
+      "different": 0
+    },
+    {
+      "level": "3-9-1",
+      "path": "referenceSpikePixels.lower-spikes",
+      "w": 184,
+      "h": 15,
+      "occupied": 1164,
+      "different": 0
+    },
+    {
+      "level": "3-9-2",
+      "path": "referencePlatformPixels.shelf-remnant",
+      "w": 40,
+      "h": 40,
+      "occupied": 1260,
+      "different": 0
+    },
+    {
+      "level": "3-9-4",
+      "path": "referencePlatformPixels.shelf",
+      "w": 472,
+      "h": 76,
+      "occupied": 33696,
+      "different": 0
+    },
+    {
+      "level": "3-9-4",
+      "path": "referenceSpikePixels.left-teeth",
+      "w": 39,
+      "h": 15,
+      "occupied": 230,
+      "different": 0
+    },
+    {
+      "level": "3-9-4",
+      "path": "referenceSpikePixels.center-teeth",
+      "w": 292,
+      "h": 15,
+      "occupied": 1864,
+      "different": 0
+    },
+    {
+      "level": "3-9-4",
+      "path": "referenceSpikePixels.gap-teeth",
+      "w": 40,
+      "h": 15,
+      "occupied": 228,
+      "different": 0
+    },
+    {
+      "level": "3-9-4",
+      "path": "referenceSpikePixels.right-teeth",
+      "w": 111,
+      "h": 15,
+      "occupied": 702,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-wall",
+      "w": 40,
+      "h": 292,
+      "occupied": 10368,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-wall",
+      "w": 40,
+      "h": 292,
+      "occupied": 10368,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-roof",
+      "w": 70,
+      "h": 40,
+      "occupied": 2376,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-floor",
+      "w": 70,
+      "h": 40,
+      "occupied": 2376,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.middle-block",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-landing",
+      "w": 76,
+      "h": 9,
+      "occupied": 270,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-bottom",
+      "w": 70,
+      "h": 9,
+      "occupied": 200,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-step-0",
+      "w": 76,
+      "h": 9,
+      "occupied": 266,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-step-1",
+      "w": 76,
+      "h": 9,
+      "occupied": 270,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-step-2",
+      "w": 76,
+      "h": 9,
+      "occupied": 212,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-step-3",
+      "w": 76,
+      "h": 9,
+      "occupied": 267,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.left-step-4",
+      "w": 76,
+      "h": 9,
+      "occupied": 220,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-step-0",
+      "w": 76,
+      "h": 9,
+      "occupied": 269,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-step-1",
+      "w": 76,
+      "h": 9,
+      "occupied": 270,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-step-2",
+      "w": 76,
+      "h": 9,
+      "occupied": 216,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-step-3",
+      "w": 76,
+      "h": 9,
+      "occupied": 268,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.right-step-4",
+      "w": 76,
+      "h": 9,
+      "occupied": 212,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.goal.initial",
+      "w": 40,
+      "h": 40,
+      "occupied": 1296,
+      "different": 0
+    },
+    {
+      "level": "3-9-5",
+      "path": "referencePlatformPixels.goal.shifted",
+      "w": 40,
+      "h": 40,
+      "occupied": 1260,
+      "different": 0
+    },
+    {
+      "level": "3-10-3",
+      "path": "referenceCrusherPixels.left-square",
+      "w": 36,
+      "h": 36,
+      "occupied": 904,
+      "different": 0
+    },
+    {
+      "level": "3-10-3",
+      "path": "referenceCrusherPixels.right-square",
+      "w": 36,
+      "h": 36,
+      "occupied": 904,
+      "different": 0
+    },
+    {
+      "level": "3-12-3",
+      "path": "referencePlatformPixels.left-wall",
+      "w": 70,
+      "h": 544,
+      "occupied": 30888,
+      "different": 0
+    },
+    {
+      "level": "3-12-3",
+      "path": "referencePlatformPixels.right-wall",
+      "w": 70,
+      "h": 544,
+      "occupied": 30888,
+      "different": 0
+    },
+    {
+      "level": "3-12-3",
+      "path": "referenceCompanionPixels.default",
+      "w": 36,
+      "h": 35,
+      "occupied": 926,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-0",
+      "w": 15,
+      "h": 15,
+      "occupied": 70,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-1",
+      "w": 16,
+      "h": 15,
+      "occupied": 72,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-2",
+      "w": 17,
+      "h": 15,
+      "occupied": 76,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-3",
+      "w": 16,
+      "h": 14,
+      "occupied": 65,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-4",
+      "w": 14,
+      "h": 16,
+      "occupied": 69,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-5",
+      "w": 17,
+      "h": 15,
+      "occupied": 79,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-6",
+      "w": 16,
+      "h": 14,
+      "occupied": 63,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-7",
+      "w": 15,
+      "h": 16,
+      "occupied": 77,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-8",
+      "w": 15,
+      "h": 17,
+      "occupied": 77,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-9",
+      "w": 16,
+      "h": 14,
+      "occupied": 67,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-10",
+      "w": 16,
+      "h": 14,
+      "occupied": 67,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-11",
+      "w": 15,
+      "h": 75,
+      "occupied": 443,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-12",
+      "w": 17,
+      "h": 15,
+      "occupied": 80,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-13",
+      "w": 16,
+      "h": 15,
+      "occupied": 80,
+      "different": 0
+    },
+    {
+      "level": "3-14-4",
+      "path": "referenceSpikePixels.maze-teeth-14",
+      "w": 16,
+      "h": 15,
+      "occupied": 75,
+      "different": 0
+    }
+  ],
+  "errors": []
+}

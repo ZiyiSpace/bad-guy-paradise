@@ -1,0 +1,17 @@
+if(count===1)mark('restart');
+if(state==='restart'&&count>8){
+ send('right',true);
+ if(pl&&pl.w<25&&pl.x>740){release();mark('approach');}
+}
+if(state==='approach'){
+ send('left',true);
+ if(pl&&pl.x<643){release();mark('ready-roof');}
+}
+if(state==='ready-roof'&&count-arrivalFrame>8){mark('first-hop');send('jump',true);send('left',true);}
+if(state==='first-hop'){
+ steer(543);
+ if(count-arrivalFrame>13)send('jump',false);
+ if(pl&&Math.abs(pl.x-543)<10&&pl.y===295&&pl.h===29&&count-arrivalFrame>18){
+  release();mark('first-roof');stop=true;
+ }
+}

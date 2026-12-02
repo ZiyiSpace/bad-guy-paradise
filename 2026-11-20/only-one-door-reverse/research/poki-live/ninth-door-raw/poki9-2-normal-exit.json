@@ -1,0 +1,968 @@
+{
+  "state": "door-animation",
+  "records": [
+    {
+      "frame": 1,
+      "at": 43,
+      "state": "start",
+      "player": {
+        "x": 441,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      }
+    },
+    {
+      "frame": 2,
+      "at": 62.40000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 443,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 3,
+      "at": 95.09999990463257,
+      "state": "normal-run",
+      "player": {
+        "x": 446,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 4,
+      "at": 127.90000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 452,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 5,
+      "at": 160,
+      "state": "normal-run",
+      "player": {
+        "x": 458,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 6,
+      "at": 194.90000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 464,
+        "y": 401,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 7,
+      "at": 238.90000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 475,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 8,
+      "at": 262.2999999523163,
+      "state": "normal-run",
+      "player": {
+        "x": 479,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 9,
+      "at": 293.90000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 485,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 10,
+      "at": 327.40000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 489,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 11,
+      "at": 360.2000000476837,
+      "state": "normal-run",
+      "player": {
+        "x": 495,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 12,
+      "at": 392.7000000476837,
+      "state": "normal-run",
+      "player": {
+        "x": 501,
+        "y": 401,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 13,
+      "at": 427.90000009536743,
+      "state": "normal-run",
+      "player": {
+        "x": 507,
+        "y": 401,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 14,
+      "at": 462.7999999523163,
+      "state": "normal-run",
+      "player": {
+        "x": 518,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 15,
+      "at": 495.59999990463257,
+      "state": "normal-run",
+      "player": {
+        "x": 521,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 16,
+      "at": 526.0999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 527,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 17,
+      "at": 561.2000000476837,
+      "state": "normal-run",
+      "player": {
+        "x": 532,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 18,
+      "at": 594.0999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 538,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 19,
+      "at": 627.5999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 544,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 20,
+      "at": 658.5999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 550,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 21,
+      "at": 694.9000000953674,
+      "state": "normal-run",
+      "player": {
+        "x": 560,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 22,
+      "at": 730.2999999523163,
+      "state": "normal-run",
+      "player": {
+        "x": 564,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 23,
+      "at": 759.4000000953674,
+      "state": "normal-run",
+      "player": {
+        "x": 568,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 24,
+      "at": 797,
+      "state": "normal-run",
+      "player": {
+        "x": 574,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 25,
+      "at": 826.5999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 581,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 26,
+      "at": 860.0999999046326,
+      "state": "normal-run",
+      "player": {
+        "x": 587,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 27,
+      "at": 900.9000000953674,
+      "state": "normal-run",
+      "player": {
+        "x": 597,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 28,
+      "at": 927.7999999523163,
+      "state": "normal-run",
+      "player": {
+        "x": 603,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 29,
+      "at": 965.7000000476837,
+      "state": "normal-run",
+      "player": {
+        "x": 607,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 30,
+      "at": 993.7999999523163,
+      "state": "normal-run",
+      "player": {
+        "x": 611,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 31,
+      "at": 1031.2000000476837,
+      "state": "normal-run",
+      "player": {
+        "x": 617,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 32,
+      "at": 1066,
+      "state": "final-gap",
+      "player": {
+        "x": 623,
+        "y": 403,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 33,
+      "at": 1111.7999999523163,
+      "state": "final-gap",
+      "player": {
+        "x": 632,
+        "y": 386,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 34,
+      "at": 1146.2000000476837,
+      "state": "final-gap",
+      "player": {
+        "x": 638,
+        "y": 377,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 35,
+      "at": 1177.5,
+      "state": "final-gap",
+      "player": {
+        "x": 644,
+        "y": 369,
+        "w": 20,
+        "h": 25
+      }
+    },
+    {
+      "frame": 36,
+      "at": 1211.9000000953674,
+      "state": "final-gap",
+      "player": {
+        "x": 650,
+        "y": 365,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 37,
+      "at": 1245.2000000476837,
+      "state": "final-gap",
+      "player": {
+        "x": 656,
+        "y": 361,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 38,
+      "at": 1294.5999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 665,
+        "y": 360,
+        "w": 20,
+        "h": 25
+      }
+    },
+    {
+      "frame": 39,
+      "at": 1311.0999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 668,
+        "y": 361,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 40,
+      "at": 1343.0999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 675,
+        "y": 364,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 41,
+      "at": 1378.0999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 681,
+        "y": 368,
+        "w": 20,
+        "h": 25
+      }
+    },
+    {
+      "frame": 42,
+      "at": 1410.4000000953674,
+      "state": "final-gap",
+      "player": {
+        "x": 687,
+        "y": 375,
+        "w": 20,
+        "h": 25
+      }
+    },
+    {
+      "frame": 43,
+      "at": 1446.7000000476837,
+      "state": "final-gap",
+      "player": {
+        "x": 693,
+        "y": 384,
+        "w": 20,
+        "h": 25
+      }
+    },
+    {
+      "frame": 44,
+      "at": 1476.4000000953674,
+      "state": "final-gap",
+      "player": {
+        "x": 699,
+        "y": 395,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 45,
+      "at": 1526.5999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 708,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 46,
+      "at": 1558.5,
+      "state": "final-gap",
+      "player": {
+        "x": 714,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 47,
+      "at": 1592.9000000953674,
+      "state": "final-gap",
+      "player": {
+        "x": 721,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 48,
+      "at": 1626.5,
+      "state": "final-gap",
+      "player": {
+        "x": 727,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 49,
+      "at": 1660.2000000476837,
+      "state": "final-gap",
+      "player": {
+        "x": 733,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 50,
+      "at": 1696.7999999523163,
+      "state": "final-gap",
+      "player": {
+        "x": 743,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 51,
+      "at": 1730.0999999046326,
+      "state": "final-gap",
+      "player": {
+        "x": 747,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 52,
+      "at": 1762.5999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 751,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 53,
+      "at": 1795.4000000953674,
+      "state": "exit-run",
+      "player": {
+        "x": 757,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 54,
+      "at": 1826.7999999523163,
+      "state": "exit-run",
+      "player": {
+        "x": 764,
+        "y": 401,
+        "w": 19,
+        "h": 24
+      }
+    },
+    {
+      "frame": 55,
+      "at": 1860,
+      "state": "exit-run",
+      "player": {
+        "x": 770,
+        "y": 401,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 56,
+      "at": 1899.0999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 780,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 57,
+      "at": 1928.5999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 786,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 58,
+      "at": 1963.2000000476837,
+      "state": "exit-run",
+      "player": {
+        "x": 790,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 59,
+      "at": 1999.4000000953674,
+      "state": "exit-run",
+      "player": {
+        "x": 794,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 60,
+      "at": 2026.0999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 800,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 61,
+      "at": 2060,
+      "state": "exit-run",
+      "player": {
+        "x": 806,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 62,
+      "at": 2094.4000000953674,
+      "state": "exit-run",
+      "player": {
+        "x": 812,
+        "y": 401,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 63,
+      "at": 2128.7000000476837,
+      "state": "exit-run",
+      "player": {
+        "x": 823,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 64,
+      "at": 2182.7999999523163,
+      "state": "exit-run",
+      "player": {
+        "x": 830,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 65,
+      "at": 2193.7000000476837,
+      "state": "exit-run",
+      "player": {
+        "x": 833,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      }
+    },
+    {
+      "frame": 66,
+      "at": 2243.0999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 839,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 67,
+      "at": 2261,
+      "state": "exit-run",
+      "player": {
+        "x": 842,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 68,
+      "at": 2310.5999999046326,
+      "state": "exit-run",
+      "player": {
+        "x": 851,
+        "y": 401,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 69,
+      "at": 2359.9000000953674,
+      "state": "exit-run",
+      "player": {
+        "x": 863,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      }
+    },
+    {
+      "frame": 70,
+      "at": 2376.2999999523163,
+      "state": "exit-run",
+      "player": {
+        "x": 869,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      }
+    },
+    {
+      "frame": 71,
+      "at": 2412,
+      "state": "exit-run",
+      "player": {
+        "x": 872,
+        "y": 403,
+        "w": 16,
+        "h": 29
+      }
+    },
+    {
+      "frame": 72,
+      "at": 2444.2999999523163,
+      "state": "exit-run",
+      "player": {
+        "x": 876,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 73,
+      "at": 2476.7000000476837,
+      "state": "exit-run",
+      "player": {
+        "x": 882,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      }
+    },
+    {
+      "frame": 74,
+      "at": 2510.5999999046326,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 75,
+      "at": 2545.7999999523163,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 76,
+      "at": 2578.7999999523163,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 77,
+      "at": 2609.9000000953674,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 78,
+      "at": 2644.5,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 79,
+      "at": 2677.0999999046326,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 80,
+      "at": 2709.0999999046326,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 81,
+      "at": 2743.0999999046326,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 82,
+      "at": 2777.2999999523163,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 83,
+      "at": 2809.5,
+      "state": "near-door",
+      "player": null
+    },
+    {
+      "frame": 84,
+      "at": 2860.5,
+      "state": "near-door",
+      "player": null
+    }
+  ],
+  "images": [
+    {
+      "state": "shape-1-10x29",
+      "file": "poki9-2-normal-exit-0-shape-1-10x29.png"
+    },
+    {
+      "state": "normal-run",
+      "file": "poki9-2-normal-exit-1-normal-run.png"
+    },
+    {
+      "state": "shape-2-15x29",
+      "file": "poki9-2-normal-exit-2-shape-2-15x29.png"
+    },
+    {
+      "state": "shape-7-11x29",
+      "file": "poki9-2-normal-exit-3-shape-7-11x29.png"
+    },
+    {
+      "state": "shape-8-15x29",
+      "file": "poki9-2-normal-exit-4-shape-8-15x29.png"
+    },
+    {
+      "state": "shape-14-11x29",
+      "file": "poki9-2-normal-exit-5-shape-14-11x29.png"
+    },
+    {
+      "state": "shape-15-16x29",
+      "file": "poki9-2-normal-exit-6-shape-15-16x29.png"
+    },
+    {
+      "state": "shape-21-11x29",
+      "file": "poki9-2-normal-exit-7-shape-21-11x29.png"
+    },
+    {
+      "state": "shape-22-16x29",
+      "file": "poki9-2-normal-exit-8-shape-22-16x29.png"
+    },
+    {
+      "state": "shape-27-11x29",
+      "file": "poki9-2-normal-exit-9-shape-27-11x29.png"
+    },
+    {
+      "state": "shape-29-15x29",
+      "file": "poki9-2-normal-exit-10-shape-29-15x29.png"
+    },
+    {
+      "state": "final-gap",
+      "file": "poki9-2-normal-exit-11-final-gap.png"
+    },
+    {
+      "state": "shape-50-11x29",
+      "file": "poki9-2-normal-exit-12-shape-50-11x29.png"
+    },
+    {
+      "state": "shape-51-16x29",
+      "file": "poki9-2-normal-exit-13-shape-51-16x29.png"
+    },
+    {
+      "state": "exit-run",
+      "file": "poki9-2-normal-exit-14-exit-run.png"
+    },
+    {
+      "state": "shape-56-11x29",
+      "file": "poki9-2-normal-exit-15-shape-56-11x29.png"
+    },
+    {
+      "state": "shape-58-15x29",
+      "file": "poki9-2-normal-exit-16-shape-58-15x29.png"
+    },
+    {
+      "state": "shape-63-11x29",
+      "file": "poki9-2-normal-exit-17-shape-63-11x29.png"
+    },
+    {
+      "state": "shape-64-15x29",
+      "file": "poki9-2-normal-exit-18-shape-64-15x29.png"
+    },
+    {
+      "state": "shape-69-10x29",
+      "file": "poki9-2-normal-exit-19-shape-69-10x29.png"
+    },
+    {
+      "state": "shape-71-16x29",
+      "file": "poki9-2-normal-exit-20-shape-71-16x29.png"
+    },
+    {
+      "state": "near-door",
+      "file": "poki9-2-normal-exit-21-near-door.png"
+    },
+    {
+      "state": "door-animation",
+      "file": "poki9-2-normal-exit-22-door-animation.png"
+    }
+  ]
+}

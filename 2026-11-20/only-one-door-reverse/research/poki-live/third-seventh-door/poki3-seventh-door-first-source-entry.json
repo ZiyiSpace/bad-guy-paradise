@@ -1,0 +1,240 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 30.600000023841858,
+      "state": "start",
+      "player": {
+        "x": 78,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 72,
+          "ranges": []
+        },
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 126,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 168,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 192,
+          "ranges": []
+        },
+        {
+          "y": 198,
+          "ranges": []
+        },
+        {
+          "y": 204,
+          "ranges": []
+        },
+        {
+          "y": 210,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 342,
+          "ranges": []
+        },
+        {
+          "y": 348,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 378,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 420,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 864,
+        "y": 114,
+        "w": 24,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki3-seventh-door-first-source-entry-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 37139290.19999999
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 37139303.5
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 37139313.400000006
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 37139290.099999994,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 37139303.5,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 37139313.400000006,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": false,
+    "solidRgb": [
+      153,
+      70,
+      38
+    ],
+    "every": 0,
+    "duration": 1000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      72,
+      108,
+      126,
+      144,
+      168,
+      180,
+      192,
+      198,
+      204,
+      210,
+      216,
+      240,
+      252,
+      270,
+      288,
+      324,
+      342,
+      348,
+      360,
+      378,
+      396,
+      420,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-seventh-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-visible-entry-only-action.js",
+    "tag": "poki3-seventh-door-first-source-entry",
+    "nativeCdp": true,
+    "nativeOnly": true,
+    "directDomKeys": false,
+    "nativeJump": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "frameClock": true,
+    "nativeReset": false
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

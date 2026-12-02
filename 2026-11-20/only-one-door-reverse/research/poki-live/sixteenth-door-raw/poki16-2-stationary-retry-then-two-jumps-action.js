@@ -1,0 +1,9 @@
+if(state==='start'){send('up',true);mark('ready');}
+if(state==='ready'&&stateAge()>250){release();mark('prepare');}
+if(state==='prepare'&&stateAge()>800&&pl&&pl.x<120&&pl.y>170&&pl.y<220&&pl.w<32){
+capture('initial');send('right',true);send('up',true);mark('first-jump');}
+if(state==='first-jump'&&count>arrivalFrame+10){send('up',false);mark('middle-run');capture('first-gap-passed');}
+if(state==='middle-run'&&pl&&pl.x>=610){send('up',true);mark('second-jump');capture('second-jump');}
+if(state==='second-jump'&&count>arrivalFrame+12){send('up',false);mark('approach-door');capture('second-gap-passed');}
+if(state==='approach-door'&&pl&&pl.x>=814){release();mark('door-inspection');capture('door-inspection');}
+if(state==='door-inspection'&&count>arrivalFrame+14){capture('later-door');stop=true;}

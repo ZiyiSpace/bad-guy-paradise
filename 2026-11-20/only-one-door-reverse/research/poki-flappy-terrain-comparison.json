@@ -1,0 +1,76 @@
+{
+  "method": "Exact brown masks of current browser and source initial terrain below HUD; no moving-entity exclusions.",
+  "results": [
+    {
+      "id": "1-12-1",
+      "source": "poki12-1-hold-only-restarted-final.png",
+      "local": "1-12-1-flappy-start.png",
+      "compared_pixels": 449280,
+      "differing_brown_pixels": 261,
+      "mismatch_bounds": [
+        0,
+        324,
+        929,
+        539
+      ],
+      "overlay": "poki-flappy-1-12-1-terrain-difference.png"
+    },
+    {
+      "id": "1-12-2",
+      "source": "poki12-2-ready-final.png",
+      "local": "1-12-2-flappy-start.png",
+      "compared_pixels": 449280,
+      "differing_brown_pixels": 414,
+      "mismatch_bounds": [
+        0,
+        144,
+        785,
+        395
+      ],
+      "overlay": "poki-flappy-1-12-2-terrain-difference.png"
+    },
+    {
+      "id": "1-12-3",
+      "source": "poki12-3-initial-restart-final.png",
+      "local": "1-12-3-flappy-start.png",
+      "compared_pixels": 449280,
+      "differing_brown_pixels": 1084,
+      "mismatch_bounds": [
+        0,
+        252,
+        959,
+        539
+      ],
+      "overlay": "poki-flappy-1-12-3-terrain-difference.png"
+    },
+    {
+      "id": "1-12-4",
+      "source": "poki12-4-initial-restart-final.png",
+      "local": "1-12-4-flappy-start.png",
+      "compared_pixels": 449280,
+      "differing_brown_pixels": 1129,
+      "mismatch_bounds": [
+        0,
+        72,
+        929,
+        539
+      ],
+      "overlay": "poki-flappy-1-12-4-terrain-difference.png"
+    },
+    {
+      "id": "1-12-5",
+      "source": "poki12-4-swapped-door-return-final.png",
+      "local": "1-12-5-flappy-start.png",
+      "compared_pixels": 449280,
+      "differing_brown_pixels": 111,
+      "mismatch_bounds": [
+        0,
+        72,
+        959,
+        395
+      ],
+      "overlay": "poki-flappy-1-12-5-terrain-difference.png"
+    }
+  ],
+  "caveat": "This is a terrain comparison, not a whole-game fidelity score or collision check."
+}

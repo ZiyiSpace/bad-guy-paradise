@@ -1,0 +1,12 @@
+if(count===1)mark('reposition');
+if(state==='reposition'){
+ steer(135);
+ if(pl&&pl.x>126&&pl.x<141&&pl.w<16&&pl.h>=27){release();send('jump',true);mark('third-flip');}
+}
+if(state==='third-flip'){
+ if(count-arrivalFrame===4)send('jump',false);
+ if(count-arrivalFrame>5&&pl&&pl.h>23&&pl.y<350)steer(174);
+ if(count-arrivalFrame===28){release();mark('third-probe-end');stop=true;}
+}
+if(count%5===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(count===85){release();mark('route-end');stop=true;}

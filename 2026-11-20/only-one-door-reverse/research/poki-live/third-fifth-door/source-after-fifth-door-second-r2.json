@@ -1,0 +1,559 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 66.59999999403954,
+      "state": "start",
+      "player": {
+        "x": 870,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 144,
+          "ranges": [
+            [
+              174,
+              210
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              606,
+              642
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 180,
+          "ranges": [
+            [
+              174,
+              210
+            ],
+            [
+              282,
+              318
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              498,
+              534
+            ],
+            [
+              606,
+              642
+            ],
+            [
+              714,
+              750
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 216,
+          "ranges": [
+            [
+              102,
+              138
+            ],
+            [
+              210,
+              246
+            ],
+            [
+              318,
+              354
+            ],
+            [
+              426,
+              462
+            ],
+            [
+              534,
+              570
+            ],
+            [
+              642,
+              678
+            ],
+            [
+              750,
+              786
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 240,
+          "ranges": [
+            [
+              102,
+              138
+            ],
+            [
+              210,
+              246
+            ],
+            [
+              318,
+              354
+            ],
+            [
+              426,
+              462
+            ],
+            [
+              534,
+              570
+            ],
+            [
+              642,
+              678
+            ],
+            [
+              750,
+              786
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 252,
+          "ranges": [
+            [
+              138,
+              174
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              354,
+              390
+            ],
+            [
+              462,
+              498
+            ],
+            [
+              570,
+              606
+            ],
+            [
+              678,
+              714
+            ],
+            [
+              786,
+              822
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 264,
+          "ranges": [
+            [
+              138,
+              174
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              354,
+              390
+            ],
+            [
+              462,
+              498
+            ],
+            [
+              570,
+              606
+            ],
+            [
+              678,
+              714
+            ],
+            [
+              786,
+              822
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 276,
+          "ranges": [
+            [
+              138,
+              174
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              354,
+              390
+            ],
+            [
+              462,
+              498
+            ],
+            [
+              570,
+              606
+            ],
+            [
+              678,
+              714
+            ],
+            [
+              786,
+              822
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 288,
+          "ranges": [
+            [
+              72,
+              96
+            ],
+            [
+              174,
+              210
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              606,
+              642
+            ],
+            [
+              822,
+              858
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 300,
+          "ranges": [
+            [
+              66,
+              69
+            ],
+            [
+              99,
+              102
+            ],
+            [
+              174,
+              210
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              606,
+              642
+            ],
+            [
+              822,
+              858
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 312,
+          "ranges": [
+            [
+              66,
+              69
+            ],
+            [
+              99,
+              102
+            ],
+            [
+              174,
+              210
+            ],
+            [
+              246,
+              282
+            ],
+            [
+              390,
+              426
+            ],
+            [
+              606,
+              642
+            ],
+            [
+              822,
+              858
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 324,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 348,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 360,
+          "ranges": [
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 432,
+          "ranges": [
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 504,
+          "ranges": [
+            [
+              894,
+              930
+            ]
+          ]
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "door": {
+        "x": 72,
+        "y": 294,
+        "w": 24,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "source-after-fifth-door-second-r2-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 27632245.799999982
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 27632253.699999988
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 27632261.5
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 27632304.599999994
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 27632314.199999988
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 27632323.5
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 27632245.699999988,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 27632253.699999988,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 27632261.5,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 27632304.599999994,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 27632314.199999988,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 27632323.5,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": true,
+    "resetDomKey": false,
+    "solidRgb": [
+      162,
+      90,
+      50
+    ],
+    "every": 0,
+    "duration": 10000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      144,
+      180,
+      216,
+      240,
+      252,
+      264,
+      276,
+      288,
+      300,
+      312,
+      324,
+      348,
+      360,
+      432,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-fifth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "tag": "source-after-fifth-door-second-r2",
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-third-fourth-door-third-entry-action.js",
+    "directDomKeys": false,
+    "nativeCdp": true,
+    "nativeJump": true,
+    "nativeBridge": true,
+    "nativeOnly": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "jumpFirst": true,
+    "shortRetry": true,
+    "frameClock": true
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

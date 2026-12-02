@@ -1,0 +1,10 @@
+if(state==='start'){
+ if(prompt>30){send('up',true);mark('ready');}
+ else{send('right',true);mark('six-button-run');capture('initial');}
+}
+if(state==='ready'&&count>=arrivalFrame+5){release();mark('prepare');}
+if(state==='prepare'&&count>=arrivalFrame+20&&pl&&pl.x<100&&pl.w<32){send('right',true);mark('six-button-run');capture('retry-idle');}
+if(state==='six-button-run'&&door&&door.x<200){
+send('right',false);send('left',true);mark('return-to-left-door');capture('door-shift-and-reverse');}
+if(state==='return-to-left-door'&&pl&&pl.x<=54&&pl.w<32){release();mark('exit-wait');capture('left-door-alignment');}
+if(state==='exit-wait'&&count>=arrivalFrame+90){capture('completed-successor');stop=true;}

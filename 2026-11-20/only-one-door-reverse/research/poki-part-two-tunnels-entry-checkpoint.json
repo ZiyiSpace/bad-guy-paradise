@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-25",
+  "id": "2-3-1",
+  "original_success_observed": true,
+  "replica_rebuilt": true,
+  "reference": "https://poki.com/zh/g/level-devil",
+  "method": "Selected the visible third door, pressed Space, then ordinary R and left input; visible canvas pixels only.",
+  "entry": {
+    "map_door_css": [
+      348,
+      237
+    ],
+    "canvas_css": [
+      207,
+      16,
+      836,
+      470
+    ]
+  },
+  "geometry": {
+    "spawn": [
+      798,
+      150,
+      12,
+      30
+    ],
+    "door": [
+      750,
+      360,
+      36,
+      36
+    ],
+    "left_wall": [
+      0,
+      0,
+      138,
+      540
+    ],
+    "ceiling_bottom": 72,
+    "upper_left_floor": [
+      210,
+      180,
+      216,
+      144
+    ],
+    "upper_right_floor": [
+      534,
+      180,
+      426,
+      144
+    ],
+    "upper_pit": [
+      426,
+      252,
+      108,
+      72
+    ],
+    "lower_left_floor": [
+      138,
+      396,
+      468,
+      144
+    ],
+    "lower_pit": [
+      606,
+      468,
+      108,
+      72
+    ],
+    "lower_right_floor": [
+      714,
+      396,
+      246,
+      144
+    ],
+    "right_wall": [
+      822,
+      324,
+      138,
+      72
+    ],
+    "measurement_resolution": 3
+  },
+  "observed_wrong_route": "直走左侧时，上坑108宽块从坑中升到108高度，角色在537/150被挡。块随后向右滑走，盲左继续会落到上坑刺，出现扩散死亡动画，没有过门或后继。",
+  "next_probe": "先R，在首缺口前向左跳，确认细柱与后续四段台的重组；发现完整主路后再替换2-3-3，并继续全部后续主线。",
+  "evidence": [
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk.json",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-action.js",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-0-frame-6.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-1-frame-12.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-2-frame-18.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-3-frame-24.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-4-stable-tunnel-initial.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-5-frame-30.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-6-frame-36.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-7-frame-42.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-8-frame-48.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-9-frame-54.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-10-frame-60.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-11-upper-pit-approach.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-12-frame-66.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-13-frame-72.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-14-frame-78.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-15-frame-84.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-16-frame-90.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-17-frame-96.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-18-frame-102.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-19-walk-left-particles.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-20-frame-108.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-21-frame-114.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-22-frame-120.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-23-frame-126.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-24-frame-132.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-25-frame-138.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-26-stable-walk-outcome.png",
+    "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-walk-27-final.png"
+  ],
+  "exact_1_to_1_verified": false,
+  "superseded_by": "poki-part-two-tunnels-checkpoint.json"
+}

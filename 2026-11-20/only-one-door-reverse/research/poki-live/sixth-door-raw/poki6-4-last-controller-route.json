@@ -1,0 +1,178 @@
+{
+  "done": true,
+  "state": "last-land",
+  "k": 5,
+  "frameNo": 16,
+  "last": {
+    "x": 626,
+    "y": 218,
+    "w": 20,
+    "h": 25
+  },
+  "disappear": [
+    2,
+    2,
+    2,
+    1,
+    1
+  ],
+  "returns": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "records": [
+    {
+      "tag": "plank-0-disappear",
+      "at": 31,
+      "player": {
+        "x": 571,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-000.png"
+    },
+    {
+      "tag": "plank-1-disappear",
+      "at": 36.80000019073486,
+      "player": {
+        "x": 571,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-001.png"
+    },
+    {
+      "tag": "plank-2-disappear",
+      "at": 45.30000019073486,
+      "player": {
+        "x": 571,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-002.png"
+    },
+    {
+      "tag": "jump-4",
+      "at": 49.5,
+      "player": {
+        "x": 571,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-003.png"
+    },
+    {
+      "tag": "jump-frame-12",
+      "at": 364.60000014305115,
+      "player": {
+        "x": 624,
+        "y": 193,
+        "w": 21,
+        "h": 25
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-004.png"
+    },
+    {
+      "tag": "land-5",
+      "at": 498.5,
+      "player": {
+        "x": 630,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "/tmp/poki6-4-last-controller-005.png"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "coordinate_system": "960x540 visible pixels, not original collision data",
+  "palette": {
+    "background": [
+      228,
+      171,
+      72
+    ],
+    "solid": [
+      40,
+      75,
+      140
+    ]
+  },
+  "ready_for_1_to_1": false,
+  "1": {
+    "initial": "poki2-eighth1-pretrigger-bounce-0-initial.png",
+    "floor": [
+      0,
+      360,
+      960,
+      180
+    ],
+    "columns": [
+      [
+        210,
+        0,
+        36,
+        180
+      ],
+      [
+        390,
+        0,
+        36,
+        180
+      ],
+      [
+        570,
+        0,
+        36,
+        180
+      ],
+      [
+        750,
+        0,
+        36,
+        180
+      ]
+    ],
+    "spawn": [
+      78,
+      330
+    ],
+    "door": [
+      858,
+      324,
+      36,
+      36
+    ],
+    "initial_tip_bottom": 195,
+    "observed": "First three downward tips turn into teeth after approach. Early crossing of the last gap falls; pretrigger rebound contacts last tip and closes expanding pit.",
+    "pit": {
+      "left": 678,
+      "maximum_right": 822,
+      "opens_at_actor_x_observed": 717,
+      "opens_speed_pixel_estimate": 450,
+      "closes_after_last_head_contact": true
+    },
+    "bounce": {
+      "visible_top_range": [
+        174,
+        330
+      ],
+      "manual_jump_probe_changed_range": false,
+      "gravity_candidate": 1800,
+      "jump_speed_candidate": 750,
+      "fall_cap_candidate": 450,
+      "exact_physics_verified": false
+    }
+  },
+  "2": {
+    "initial": "poki2-eighth2-independent-entry-0-released-entry.png",
+    "floor": [
+      138,
+      468,
+      792,
+      72
+    ],
+    "left_wall": [
+      0,
+      0,
+      138,
+      540
+    ],
+    "right_wall": [
+      930,
+      0,
+      30,
+      540
+    ],
+    "ceiling_bands": [
+      [
+        138,
+        0,
+        108,
+        324
+      ],
+      [
+        246,
+        0,
+        180,
+        180
+      ],
+      [
+        426,
+        0,
+        108,
+        36
+      ],
+      [
+        534,
+        0,
+        180,
+        108
+      ],
+      [
+        714,
+        0,
+        180,
+        252
+      ],
+      [
+        894,
+        0,
+        36,
+        396
+      ]
+    ],
+    "spawn": [
+      474,
+      438
+    ],
+    "door": [
+      462,
+      30,
+      36,
+      42
+    ],
+    "tip_order": [
+      [
+        912,
+        396
+      ],
+      [
+        192,
+        324
+      ],
+      [
+        804,
+        252
+      ],
+      [
+        336,
+        180
+      ],
+      [
+        624,
+        108
+      ]
+    ],
+    "observed": "Lowest right tip is reachable from initial small bounce; each head contact removes the tip. Alternating traversal reaches upper central door.",
+    "bounce_height_candidates": [
+      36,
+      108,
+      180,
+      252,
+      324,
+      396
+    ],
+    "bounce_height_candidates_are_not_collision_parameters": true
+  },
+  "3": {
+    "initial": "poki2-eighth3-middle-return-0-initial.png",
+    "floor": [
+      0,
+      396,
+      960,
+      144
+    ],
+    "roof_bands": [
+      [
+        0,
+        0,
+        174,
+        252
+      ],
+      [
+        174,
+        0,
+        108,
+        216
+      ],
+      [
+        282,
+        0,
+        108,
+        180
+      ],
+      [
+        390,
+        0,
+        108,
+        144
+      ],
+      [
+        498,
+        0,
+        108,
+        108
+      ],
+      [
+        606,
+        0,
+        108,
+        72
+      ],
+      [
+        714,
+        0,
+        108,
+        36
+      ],
+      [
+        822,
+        0,
+        138,
+        0
+      ]
+    ],
+    "roof_teeth_bottoms": [
+      264,
+      228,
+      192,
+      156,
+      120,
+      84,
+      48,
+      12
+    ],
+    "spawn": [
+      945,
+      366
+    ],
+    "door": [
+      30,
+      360,
+      36,
+      36
+    ],
+    "floor_contact_centers": [
+      840,
+      732,
+      624,
+      516,
+      408,
+      300,
+      192
+    ],
+    "final_new_contact": [
+      588,
+      396
+    ],
+    "observed": "Right-to-left contacts remove raised floor objects and reduce the automatic bounce. After all seven, the actor runs along the floor without bouncing; a moving low object and new central contact appear. Return right to new contact, then left over moving object and through door.",
+    "observed_visible_minimum_by_phase": [
+      18,
+      54,
+      87,
+      129,
+      162,
+      198,
+      360,
+      366
+    ],
+    "sixth_contact_minimum_note": "Short interval before the seventh contact does not isolate the next complete bounce. Do not infer a six-pixel bounce power from this minimum.",
+    "final_bounce_height_candidate": 36,
+    "moving_object_start_candidate": [
+      78,
+      384
+    ],
+    "moving_object_speed_candidate": 90,
+    "exact_physics_verified": false
+  }
+}

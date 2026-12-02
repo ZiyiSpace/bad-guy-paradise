@@ -1,0 +1,56 @@
+{
+  "id": "2-5-1",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard input, visible canvas pixels and progress squares only.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "initial_spawn": [
+    330,
+    402,
+    12,
+    30
+  ],
+  "initial_image": "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-1-initial.png",
+  "success_image": "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-25-final.png",
+  "source_run": "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route.json",
+  "observations": [
+    "Lower single block, right zigzag corridor, door at246,72.",
+    "Long spiked bar starts near606,450, follows the zigzag upwards, then rushes left in the upper chamber.",
+    "Arriving at y42 puts the player above the door and the pursuing bar kills the player.",
+    "Arriving in the door cell at y78 passes the level; the next scene has two filled progress squares."
+  ],
+  "movement": {
+    "type": "committed-grid-steps",
+    "cell_size_observed": 36,
+    "keys_verified": [
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp"
+    ],
+    "release": "Movement completes the current cell after key release.",
+    "timing": "Uncalibrated. Captures run around24..30fps and cannot establish native timing.",
+    "comparison": "Continuous hover and ordinary jump physics do not reproduce the observed36-pixel stop positions and repeated cell pauses."
+  },
+  "reference_colors": {
+    "background": "#c7d98e",
+    "solid": "#308176"
+  },
+  "evidence": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-1-initial.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-25-final.png"
+  ],
+  "name": "格子升行，绕过折返刺条进门所在行",
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser.json",
+  "negative_browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-grid-retry.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-grid-five-continuous.json",
+  "static_pixels": "../../only-one-door-replica/tests/poki-part-two-grid-pixel-comparison.json",
+  "pending": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。"
+}

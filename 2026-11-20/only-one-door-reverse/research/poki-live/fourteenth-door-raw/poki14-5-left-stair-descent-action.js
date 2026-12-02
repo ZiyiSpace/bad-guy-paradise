@@ -1,0 +1,11 @@
+if(count===1){release();mark('ready');}
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x>690&&pl.x<740&&pl.y===151){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>300){send('left',true);mark('left-stair-descent');}
+if(state==='left-stair-descent')send('left',true);
+if(state==='left-stair-descent'&&pl&&pl.w<30&&pl.x<337){release();mark('leftmost-stair');}
+if(state==='leftmost-stair'&&stateAge()>1600){release();mark('leftmost-result');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%12===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

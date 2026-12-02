@@ -1,0 +1,295 @@
+{
+  "id": "2-8-5",
+  "source_passed": true,
+  "replica_passed": true,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels; current Poki original.",
+  "continuous_input_capture": "poki2-eighth5-earlier-third-long-cross.json",
+  "independent_successor": "poki2-eighth5-independent-map-successor-native.png",
+  "successor": "world-map-next-door-highlighted",
+  "observed_route": "Six manual ceiling-limited jumps. First x120->126->210; second228->270->318; reverse to about315 and jump toward342, contact the shifted third block at348, then run continuously to516 over third and central pits; remaining552->594->642,660->702->750,768->810->right door.",
+  "observed_mechanics": [
+    "Initial floor has six36-wide gaps.",
+    "A seventh gap462..498 opens during the third traversal.",
+    "Third ceiling block354..390 shifts left36, joining246..318.",
+    "Manual high jump, idle does not automatically bounce in the measured2.2-second interval.",
+    "The moving third block must be contacted before running across both third and central gaps."
+  ],
+  "candidate_parameters": {
+    "spawn": [
+      42,
+      402
+    ],
+    "floor_y": 432,
+    "initial_gaps": [
+      [
+        138,
+        174
+      ],
+      [
+        246,
+        282
+      ],
+      [
+        354,
+        390
+      ],
+      [
+        570,
+        606
+      ],
+      [
+        678,
+        714
+      ],
+      [
+        786,
+        822
+      ]
+    ],
+    "hidden_gap": [
+      462,
+      498
+    ],
+    "ceiling_y": 72,
+    "ceiling_h": 36,
+    "ceiling_blocks": [
+      [
+        102,
+        174
+      ],
+      [
+        246,
+        318
+      ],
+      [
+        354,
+        390
+      ],
+      [
+        462,
+        498
+      ],
+      [
+        570,
+        642
+      ],
+      [
+        678,
+        750
+      ],
+      [
+        786,
+        858
+      ]
+    ],
+    "third_block_shift": [
+      354,
+      318
+    ],
+    "door": [
+      858,
+      396,
+      36,
+      36
+    ],
+    "run_speed": 180,
+    "jump_speed": 1200,
+    "gravity": 1800,
+    "max_fall": 450
+  },
+  "uncertain": [
+    "Central ceiling pass-through and top-bound death seen in failed probes retained in/tmp; exact collision/trigger windows remain unverified.",
+    "Local fourth/fifth reconstruction, native dynamic comparisons, complete HUD, phone."
+  ],
+  "quality": {
+    "first": "Direct traversal falls into first gap; six late jumps reveal shifted third ceiling and central opening.",
+    "comparison": "Independent recording and earlier third start are compared against the same visible current room.",
+    "revision": "Start third jump earlier, contact shifted block right edge, and continue over two gaps without landing at426.",
+    "second": "Current single capture reaches right closing door; subsequent native canvas shows world map with next door highlighted.",
+    "local_build": {
+      "first": "Fourth runtime route passed; fifth failed at a prematurely opened central pit.",
+      "comparison": "Frozen source frames show the central edge begins expanding near landing, rather than at the high third jump. Independent PNG masks also found36 shifted-row blue pixels differ from a simple texture translation.",
+      "revision": "Open the central pit late at reconstructed108px/s; retain the separately decoded shifted-row mask. Keep alternative local successes and exact timing uncertainty explicit.",
+      "second": "Current fourth/fifth browser wins,R,blocked shaft routes,direct-fall and open-sky probes,idle,all-five successor,five exact blue geometry comparisons and222 routes verified."
+    }
+  },
+  "files": [
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross.json",
+      "sha256": "db86107f6c9c7d2a397a40e6c9c0ebcb652d13e7b25706aad5faed1be9b270db"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-action.js",
+      "sha256": "bd5738f1357f43e0087f07d8ba1a8bfa8d7af602a31166175825464fc1d00f0d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-0-initial.png",
+      "sha256": "207f52d25a66de8f5e2900169c354a1d4abf79f7aca73aa3e811da23fe65ee35"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-1-spawn.png",
+      "sha256": "706be4cec67102a80bb8ffe21aa79426857c2d5f45bc262b4571a083344aafc7"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-2-jump-0.png",
+      "sha256": "6d2e95054d9dfa6c09c85e42f9cbfa0a01a40d5a096c7d28c779cb1528999c03"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-3-ceiling-0.png",
+      "sha256": "1ec3c3418d5ee735300bb6d705f7c279767c908efe94198f8bb651710ffe187e"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-4-frame-60.png",
+      "sha256": "7b1219a176dfcf7c5f0ef963a261e7be8b8a5dd4d69834f6a6a7f93f62f2ac57"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-5-land-0.png",
+      "sha256": "b800c81ef1a990dab3ece6bbe99f6a03fe8f3bbcbd6a2a2180415166b4390670"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-6-jump-1.png",
+      "sha256": "fc8f770792c5e8360c6615419937af5eb72604f80b99395df561552b7e69c3a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-7-frame-72.png",
+      "sha256": "0b248dbd9ace44ce15554837fca188a5d30eba59058cf53a224a070b96eb5ecc"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-8-ceiling-1.png",
+      "sha256": "16157ba52cf0f6dcadc2d0180138b801ea20baf9b838c1798ebad270ea471a9c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-9-frame-84.png",
+      "sha256": "cc3302b66345a5d55bac2dc1502fa328c05756616eb9fbb4b663b220f04376d4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-10-frame-96.png",
+      "sha256": "c54b0cb60ea131f9902d2c80b5c51b3013810a50d6ed9ab2dfbc826e035d860a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-11-land-1.png",
+      "sha256": "a9504b9793ff14a5fac10a6f3f5347bda88c31d950c9deccc49ce464209b8360"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-12-jump-2.png",
+      "sha256": "a9f11652d653f7451771b3d6b4301d5771be99756fff1b47b0468002031fae15"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-13-frame-108.png",
+      "sha256": "4ccade94061e87f52d432b8aeba49d01d137dd5857a4d3375230a3c66b5b6b6f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-14-third-running-contact.png",
+      "sha256": "1aa9e31ff728e498dd08187e2bc528b7214f5aa6a76cb85b9cd901e94e90ec2a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-15-frame-120.png",
+      "sha256": "a45044c4b509928f6ce0ea09402cd68564ed3f708f040ae21081e00f227e4bf2"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-16-frame-132.png",
+      "sha256": "f75cbf5baefa2814fbc5272874bad86962b82e02d44a32d26c99e2c3504aef74"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-17-land-2.png",
+      "sha256": "577ef02b6c47e304fe972e277af18af179a12ffba8f10c64f0af6a63a7a70cae"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-18-frame-144.png",
+      "sha256": "749ea0bdfcd3454041419ca1a358b89211249fa9732f1b58c1bb9e7d67bbfca6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-19-jump-3.png",
+      "sha256": "749ea0bdfcd3454041419ca1a358b89211249fa9732f1b58c1bb9e7d67bbfca6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-20-frame-156.png",
+      "sha256": "8c3a9ffe2139de3848aeb1076231848650db4db44ee6626ea962aa6a52827d14"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-21-ceiling-3.png",
+      "sha256": "8c3a9ffe2139de3848aeb1076231848650db4db44ee6626ea962aa6a52827d14"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-22-frame-168.png",
+      "sha256": "ea15c867de6ad17e44bdac06a8d99624e0933d4b3696aec940bae9a623c20c9f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-23-land-3.png",
+      "sha256": "0e2b47055e25c84687e9c35dcd817bcd6b3a31fbd02c276629046776203a70bc"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-24-jump-4.png",
+      "sha256": "e2265f0e8409d85325b6d6d2ba18af4c46973b0112d583e4556eff8fb276b14b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-25-frame-180.png",
+      "sha256": "ec51072faee813c7b0c22fc720af6d87355e2354cf3ba459ea439e05385aaff1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-26-ceiling-4.png",
+      "sha256": "31a5ca84838f9009fe3961dd7674ac69e311555e48935028f61b359d7548ca58"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-27-frame-192.png",
+      "sha256": "1e98e563e8a576a1124fd7fc67b2ccad0bdf58712305bf109d8e7ec2169a7dd8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-28-frame-204.png",
+      "sha256": "d1e2a4b258ba8bb1a340b8e2c63ddc44adfe6b0a4c9252e9995b4216929883c5"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-29-land-4.png",
+      "sha256": "79d76b6e7ca8855deb64006e0033a8848fe927398ba8cbd884cd45343e679d60"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-30-jump-5.png",
+      "sha256": "ea2aa3c6fb25f33c3d02229b681bdcb7360530119b5aef1a64354ee21ec107db"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-31-ceiling-5.png",
+      "sha256": "6d0445195ba0b02b9967db9739db47438c2d6a1c9c4e4d41a99cd348260f841e"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-32-actor-disappeared.png",
+      "sha256": "d835a532349f500e4e11edea24f433be2132805b4a445deaed6afd2504ecfcd5"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-33-terminal-stable.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-earlier-third-long-cross-34-final.png",
+      "sha256": "c9907f3fc27a041f6b2f06800447dcdc4fe644aa2401390f1eb674f6458d3dc8"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-map-successor-native.png",
+      "sha256": "b110671bacf0ea3502ede65395c0a7436bee62cd361b04c902380d68475fe485"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/independent-poki-eighth5-video-sheet.png",
+      "sha256": "84ffbfc31727f10bbef6d79e31d3c112e42df8b79438322fa24fdb2d1e367976"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/independent-poki-eighth5-video-sheet.json",
+      "sha256": "3ce7b2b7d441d651abea1d76b6e8d2137e8e6ab4dfa777d1931d95bcde1b0570"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "ready_for_1_to_1": false,
+  "pending": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-main.json",
+    "alternatives": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-negative.json",
+    "idle": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-boundaries.json",
+    "open_sky": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-open-sky.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-five-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-bounce-last-two-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-bounce-five-all-routes.log"
+  },
+  "original_success_observed": true,
+  "single_capture_complete": true
+}

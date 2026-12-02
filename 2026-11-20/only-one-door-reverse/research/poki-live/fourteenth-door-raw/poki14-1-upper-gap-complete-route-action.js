@@ -1,0 +1,20 @@
+if(count===1)mark('ready');
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x<100&&pl.y>=329){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>300){send('right',true);mark('lower-run');}
+if(state==='lower-run'&&pl&&pl.w<24&&pl.x>=428){send('jump',true);mark('lower-spike-jump');}
+if(state==='lower-spike-jump'&&count-arrivalFrame>3)send('jump',false);
+if(state==='lower-spike-jump'&&pl&&pl.w<24&&pl.x>550)mark('right-spring');
+if(state==='right-spring'&&pl&&pl.w<30&&pl.x>882&&pl.y<320){release();send('left',true);mark('spring-return');}
+if(state==='spring-return'&&pl&&pl.w<30&&pl.x<790&&pl.y>=221&&pl.y<=225)mark('upper-run');
+if(state==='upper-run'&&pl&&pl.w<30&&pl.x<=606){send('jump',true);mark('upper-spike-jump');}
+if(state==='upper-spike-jump'&&count-arrivalFrame>3)send('jump',false);
+if(state==='upper-spike-jump'&&pl&&pl.w<30&&pl.x<508&&pl.y>=221)mark('pit-approach');
+if(state==='pit-approach'&&pl&&pl.w<30&&pl.x<=491){send('jump',true);mark('upper-pit-jump');}
+if(state==='upper-pit-jump'&&count-arrivalFrame>3)send('jump',false);
+if(state==='upper-pit-jump'&&pl&&pl.w<30&&pl.x<390)mark('door-run');
+if(state==='door-run'&&missing>5&&lastSeen&&lastSeen.x<110){release();mark('exit-transition');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%30===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

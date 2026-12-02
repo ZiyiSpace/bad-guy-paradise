@@ -1,0 +1,690 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-25",
+  "historical_working_label": "Shapes；当前地图标签尚未确认",
+  "method": "普通键盘/鼠标与可见Canvas像素；未读原作引擎或存储API。",
+  "status": "first-campaign-platforms-replay-corrected",
+  "ready_for_1_to_1": false,
+  "controls": "本轮实测：玩法用canvas ArrowLeft/ArrowRight/ArrowUp；地图Space与R命令用window键盘事件。Canvas的A/D输入未产生位移。helper可按arrowKeys配置，不得把发键当作位移。",
+  "stages": [
+    {
+      "id": "1-6-1",
+      "name": "载人台左截落下、右截落下后留中截过门",
+      "geometry": {
+        "spawn": [
+          114,
+          330,
+          12,
+          30
+        ],
+        "ceiling_bottom": 144,
+        "walls": [
+          66,
+          894
+        ],
+        "left_bank": [
+          66,
+          360,
+          108,
+          180
+        ],
+        "right_bank": [
+          786,
+          360,
+          108,
+          180
+        ],
+        "door_outer": [
+          822,
+          324,
+          36,
+          36
+        ],
+        "ferry_initial": [
+          [
+            174,
+            360,
+            36,
+            36
+          ],
+          [
+            210,
+            360,
+            36,
+            36
+          ],
+          [
+            246,
+            360,
+            36,
+            36
+          ]
+        ],
+        "first_drop_sample_left_x": 363,
+        "second_drop_sample_left_x": 561
+      },
+      "mechanic": [
+        "初始左岸与三块36宽台相连，总台段174..282；靠近后该段向右移。",
+        "台段横移时左截先下落，余下两截继续横移；之后右截下落，只剩中截。",
+        "落块仍能载人下落。只追前方或停在将坠落的一截会掉出下方；应换到存活中截。",
+        "最后由36宽中截跳到786起的右岸，进门后出现右出生/左门的下一关。"
+      ],
+      "solution": "222附近起跳登移动台；左截坠落时转移到中截，右截坠落前留到左侧存活中截；中截接近702时向右起跳，落右岸进822门。",
+      "success": "poki2-2-1-stay-left-final-ferry.json",
+      "failure_records": [
+        "poki2-2-1-first-edge-jump.json",
+        "poki2-2-1-ride-ferry-main.json",
+        "poki2-2-1-ferry-dropping-sections.json"
+      ],
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_browser_playable": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "pending": [
+        "主机关与桌面浏览器路线已经核验；精确1:1未完成。速度、跳跃、触发阈值、恢复/消失的时序、碰撞边界、首次进关/重试相位、HUD、人物动画、地图脸与手机仍需核验。"
+      ],
+      "evidence": [
+        "poki-live/part-two-second-door-raw/poki2-2-1-stay-left-final-ferry.json",
+        "poki-live/part-two-second-door-raw/poki2-2-1-first-edge-jump.json",
+        "poki-live/part-two-second-door-raw/poki2-2-1-ride-ferry-main.json",
+        "poki-live/part-two-second-door-raw/poki2-2-1-ferry-dropping-sections.json",
+        "../../only-one-door-replica/tests/poki-shapes-browser.json",
+        "../../only-one-door-replica/tests/poki-shapes-retry.json",
+        "poki-second-door-pixel-comparison.json",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-start.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-main-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-walk-off-start.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-walk-off-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-walk-off-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-start.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-1-shapes-ride-falling-left-phase-4.png",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-retry.json"
+      ],
+      "historical_working_id": "2-2-1",
+      "mapping_verified": true
+    },
+    {
+      "id": "1-6-2",
+      "name": "随台左移、等全排折返后向左连跳",
+      "geometry": {
+        "spawn": [
+          834,
+          330,
+          12,
+          30
+        ],
+        "ceiling_bottom": 144,
+        "walls": [
+          66,
+          894
+        ],
+        "left_bank": [
+          66,
+          360,
+          108,
+          180
+        ],
+        "door_outer": [
+          102,
+          324,
+          36,
+          36
+        ],
+        "train_initial": [
+          [
+            66,
+            360,
+            108,
+            36
+          ],
+          [
+            246,
+            360,
+            108,
+            36
+          ],
+          [
+            426,
+            360,
+            108,
+            36
+          ],
+          [
+            606,
+            360,
+            108,
+            36
+          ],
+          [
+            786,
+            360,
+            108,
+            36
+          ]
+        ],
+        "visible_passenger_reversal_x_approx": 354,
+        "visible_travel_approx": 480
+      },
+      "mechanic": [
+        "右出生，左侧门；五块108宽台按180间距循环横移，初态66/246/426/606/786。",
+        "R重试后轻点左启动，平台载人向左移动约480，再整排向右折返。",
+        "折返后平台逐渐缩窄，不能一直留在原台；可趁平台向右时向左跨间隙。",
+        "朝左走或在全排向左时连跳均在坑中失败。一直乘原台会在返程右端落下。",
+        "等折返后向左跳三次到左岸门；后继关出生222/222、出口720/222与三格进度可见。"
+      ],
+      "solution": "右出生后轻点左启动全排并松开，乘平台左移到354附近；等全排折返向右，立即向左跳，再按当前移动台左缘连跳，落左岸进102门。",
+      "success": "poki2-2-2-reversal-left-jumps-main.json",
+      "failure_records": [
+        "poki2-2-2-left-platform-route.json",
+        "poki2-2-2-moving-left-edge-route.json",
+        "poki2-2-2-passenger-left-bank-main.json"
+      ],
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_browser_playable": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "pending": [
+        "主机关与桌面浏览器路线已经核验；精确1:1未完成。速度、跳跃、触发阈值、恢复/消失的时序、碰撞边界、首次进关/重试相位、HUD、人物动画、地图脸与手机仍需核验。"
+      ],
+      "evidence": [
+        "poki-live/part-two-second-door-raw/poki2-2-2-reversal-left-jumps-main.json",
+        "poki-live/part-two-second-door-raw/poki2-2-2-left-platform-route.json",
+        "poki-live/part-two-second-door-raw/poki2-2-2-moving-left-edge-route.json",
+        "poki-live/part-two-second-door-raw/poki2-2-2-passenger-left-bank-main.json",
+        "../../only-one-door-replica/tests/poki-shapes-browser.json",
+        "../../only-one-door-replica/tests/poki-shapes-retry.json",
+        "poki-second-door-pixel-comparison.json",
+        "../../only-one-door-replica/tests/2-2-2-shapes-main-start.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-main-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-main-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-main-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-walk-off-start.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-walk-off-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-ride-forever-start.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-ride-forever-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-ride-forever-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-2-shapes-ride-forever-phase-2.png",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-retry.json"
+      ],
+      "historical_working_id": "2-2-2",
+      "mapping_verified": true
+    },
+    {
+      "id": "1-6-3",
+      "name": "落到中央后跳上左右交替推来的五层台",
+      "geometry": {
+        "spawn": [
+          222,
+          222,
+          12,
+          30
+        ],
+        "ceiling_bottom": 144,
+        "walls": [
+          174,
+          786
+        ],
+        "left_bank": [
+          174,
+          252,
+          180,
+          288
+        ],
+        "right_bank": [
+          606,
+          252,
+          180,
+          288
+        ],
+        "center_pad": [
+          426,
+          432,
+          108,
+          36
+        ],
+        "door_outer": [
+          714,
+          216,
+          36,
+          36
+        ],
+        "stack_top_sequence": [
+          396,
+          360,
+          324,
+          288,
+          252
+        ],
+        "stack_directions": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      "mechanic": [
+        "左高台174..354顶252，右高台606..786顶252，中台426..534顶432。",
+        "落中央后，五块108宽36高台从左右交替水平推进到426；右、左、右、左、右叠到252。",
+        "新台会把原地站着的人从当前台挤下去，需要每一层出现时起跳。",
+        "五层叠满后需走到中央台右缘再跳72宽缺口；从中心直接跳会落下。",
+        "原作过门后出现五块36宽、顶252的下一关与第四格进度。",
+        "最高层归位后整塔下沉。完整原作记录在to-door帧顶252、transition帧顶363，不能把未停留的通关摘要解释成没有下沉。"
+      ],
+      "solution": "最后一层起跳时同时向右，在台右缘落脚后立即再跳到606起的右岸；不可在整塔下沉时从中心慢慢走向边缘。",
+      "success": "poki2-2-3-alternating-stack-edge-jump-main.json",
+      "failure_records": [
+        "poki2-2-3-center-drop-first-probe.json",
+        "poki2-2-3-first-step-jump-probe.json",
+        "poki2-2-3-five-neutral-stair-jumps-corrected.json"
+      ],
+      "original_success_observed": true,
+      "original_success_recording_complete": true,
+      "local_browser_playable": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "pending": [
+        "主机关与桌面浏览器路线已经核验；精确1:1未完成。速度、跳跃、触发阈值、恢复/消失的时序、碰撞边界、首次进关/重试相位、HUD、人物动画、地图脸与手机仍需核验。"
+      ],
+      "evidence": [
+        "poki-live/part-two-second-door-raw/poki2-2-3-alternating-stack-edge-jump-main.json",
+        "poki-live/part-two-second-door-raw/poki2-2-3-center-drop-first-probe.json",
+        "poki-live/part-two-second-door-raw/poki2-2-3-first-step-jump-probe.json",
+        "poki-live/part-two-second-door-raw/poki2-2-3-five-neutral-stair-jumps-corrected.json",
+        "../../only-one-door-replica/tests/poki-shapes-browser.json",
+        "../../only-one-door-replica/tests/poki-shapes-retry.json",
+        "poki-second-door-pixel-comparison.json",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-start.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-12.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-13.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-14.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-15.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-16.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-17.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-main-phase-18.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-center-wait-start.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-center-wait-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-center-wait-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-center-wait-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-center-wait-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-start.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-12.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-13.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-14.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-15.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-16.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-17.png",
+        "../../only-one-door-replica/tests/2-2-3-shapes-early-exit-jump-phase-18.png",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-retry.json"
+      ],
+      "historical_working_id": "2-2-3",
+      "mapping_verified": true
+    },
+    {
+      "id": "1-6-4",
+      "name": "五块落脚台先缩没再从左到右恢复",
+      "geometry": {
+        "spawn": [
+          114,
+          222,
+          12,
+          30
+        ],
+        "ceiling_bottom": 36,
+        "walls": [
+          102,
+          858
+        ],
+        "left_bank": [
+          102,
+          252,
+          180,
+          288
+        ],
+        "right_bank": [
+          678,
+          252,
+          180,
+          288
+        ],
+        "pads": [
+          [
+            318,
+            252,
+            36,
+            36
+          ],
+          [
+            390,
+            252,
+            36,
+            36
+          ],
+          [
+            462,
+            252,
+            36,
+            36
+          ],
+          [
+            534,
+            252,
+            36,
+            36
+          ],
+          [
+            606,
+            252,
+            36,
+            36
+          ]
+        ],
+        "door_outer": [
+          786,
+          216,
+          36,
+          36
+        ]
+      },
+      "mechanic": [
+        "左岸102..282顶252，右岸678..858顶252，五块36宽台初始318/390/462/534/606。",
+        "第一次输入后五台按中心缩到不可见；随后从左到右逐个恢复。",
+        "沿原始画面一路连跳时第二台尚未恢复，会掉入间隙；在第一台等待后可通关。",
+        "过门后可见第5格进度、222/402出生与七个72宽36高上行台阶。",
+        "后方台会再消失：完整原作pad-jump-678帧首台已不见，to-door帧前两台不见。本轮恢复定时加落脚后隐藏前台为重建解释，精确触发仍待停留对照。"
+      ],
+      "solution": "第一次输入后五台缩没，先跳上318起的第一台并停住，等其余逐块恢复；分次跳390、462、534、606台和678右岸，进786门。本轮完整路径分两段记录。",
+      "success": "poki2-2-4-restored-five-pads-gap-jumps.json",
+      "failure_records": [
+        "poki2-2-4-forward-jumping-probe.json"
+      ],
+      "original_success_observed": true,
+      "original_success_recording_complete": false,
+      "local_browser_playable": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "pending": [
+        "主机关与桌面浏览器路线已经核验；精确1:1未完成。速度、跳跃、触发阈值、恢复/消失的时序、碰撞边界、首次进关/重试相位、HUD、人物动画、地图脸与手机仍需核验。"
+      ],
+      "evidence": [
+        "poki-live/part-two-second-door-raw/poki2-2-4-restored-five-pads-gap-jumps.json",
+        "poki-live/part-two-second-door-raw/poki2-2-4-forward-jumping-probe.json",
+        "poki-live/part-two-second-door-raw/poki2-2-4-first-pad-reveal-wait.json",
+        "../../only-one-door-replica/tests/poki-shapes-browser.json",
+        "../../only-one-door-replica/tests/poki-shapes-retry.json",
+        "poki-second-door-pixel-comparison.json",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-start.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-12.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-13.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-14.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-15.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-16.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-17.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-main-phase-18.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-walk-off-start.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-walk-off-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-rush-chain-start.png",
+        "../../only-one-door-replica/tests/2-2-4-shapes-rush-chain-phase-0.png",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-retry.json"
+      ],
+      "historical_working_id": "2-2-4",
+      "mapping_verified": true
+    },
+    {
+      "id": "1-6-5",
+      "name": "楼梯追落后乘倒数第二阶上升并助跑过门",
+      "geometry": {
+        "spawn": [
+          222,
+          402,
+          12,
+          30
+        ],
+        "ceiling_bottom": 36,
+        "walls": [
+          102,
+          858
+        ],
+        "left_bank": [
+          102,
+          432,
+          180,
+          108
+        ],
+        "right_bank": [
+          786,
+          144,
+          72,
+          396
+        ],
+        "stairs": [
+          [
+            282,
+            396,
+            72,
+            36
+          ],
+          [
+            354,
+            360,
+            72,
+            36
+          ],
+          [
+            426,
+            324,
+            72,
+            36
+          ],
+          [
+            498,
+            288,
+            72,
+            36
+          ],
+          [
+            570,
+            252,
+            72,
+            36
+          ],
+          [
+            642,
+            216,
+            72,
+            36
+          ],
+          [
+            714,
+            180,
+            72,
+            36
+          ]
+        ],
+        "lift_initial": [
+          642,
+          216,
+          72,
+          36
+        ],
+        "lift_end_top": 144,
+        "door_outer": [
+          786,
+          108,
+          36,
+          36
+        ]
+      },
+      "mechanic": [
+        "初态左岸102..282顶432；七块72宽台从282开始按36高度上行，右岸786起顶144。",
+        "爬到中段后身后台阶依次下移，停在低阶等待会被载到下方。",
+        "靠近690时倒数第二阶642..714从216升到144；最上阶714..786随后下移。",
+        "直接沿最上阶向门走失败；留在倒数第二阶升到门高后，从后侧助跑跨72缝可过门。",
+        "原作助跑片段结束于774/93附近角色消失；下一次普通零输入观察已返回主地图，确认过门而非死亡。",
+        "旧像素脚本把两次门前消失都标为successor/death，不能凭该字段验收；已按轨迹、地形变化与真实地图复核。"
+      ],
+      "solution": "连续六次跨36高台阶到642起的倒数第二阶，靠近690触发该阶升到144；留在台上，退回672附近再助跑到702起跳，越过72缝进786门。直接跳最上阶和静止边缘起跳均失败。",
+      "success": "poki2-2-5-raised-step-running-jump-main.json",
+      "failure_records": [
+        "poki2-2-5-ascending-staircase-probe.json",
+        "poki2-2-5-penultimate-lift-edge-route.json"
+      ],
+      "original_success_observed": true,
+      "original_success_recording_complete": false,
+      "local_browser_playable": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "pending": [
+        "主机关与桌面浏览器路线已经核验；精确1:1未完成。速度、跳跃、触发阈值、恢复/消失的时序、碰撞边界、首次进关/重试相位、HUD、人物动画、地图脸与手机仍需核验。"
+      ],
+      "evidence": [
+        "poki-live/part-two-second-door-raw/poki2-2-5-raised-step-running-jump-main.json",
+        "poki-live/part-two-second-door-raw/poki2-2-5-ascending-staircase-probe.json",
+        "poki-live/part-two-second-door-raw/poki2-2-5-penultimate-lift-edge-route.json",
+        "poki-live/part-two-second-door-raw/poki2-2-5-running-jump-followup-map.json",
+        "poki-live/part-two-second-door-raw/poki2-2-5-running-jump-followup-map-6-map-after-second-door.png",
+        "../../only-one-door-replica/tests/poki-shapes-browser.json",
+        "../../only-one-door-replica/tests/poki-shapes-retry.json",
+        "poki-second-door-pixel-comparison.json",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-start.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-12.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-13.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-14.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-15.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-16.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-17.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-18.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-19.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-20.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-main-phase-21.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-start.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-wait-lower-stair-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-start.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-0.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-1.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-2.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-3.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-4.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-5.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-6.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-7.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-8.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-9.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-10.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-11.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-12.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-13.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-14.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-15.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-16.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-17.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-18.png",
+        "../../only-one-door-replica/tests/2-2-5-shapes-last-stair-phase-19.png",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+        "../../only-one-door-replica/tests/poki-platforms-refresh-retry.json"
+      ],
+      "historical_working_id": "2-2-5",
+      "mapping_verified": true
+    }
+  ],
+  "next": "继续真正Part II第二门；补首关完整原作路线并重建。",
+  "source_outcome_review": {
+    "fourth": "完整来源路径为first-pad-reveal-wait与restored-five-pads-gap-jumps两段，第五关初态和第五格进度已另采样。",
+    "fifth": "raised-step-running-jump-main的death为脚本x>785阈值误分类，轨迹结束774/93附近；followup-map证实返回地图。",
+    "rejected_fifth_success": "ascending-staircase-probe标successor-observe，但没有地图，角色在768附近下坠，实际失败；不可用作成功证据。",
+    "original_engine_access": false
+  },
+  "quality": {
+    "first_round": "原作边缘起跳、载人台停留和左向连跳对照，发现两次不同落块与全排折返/缩窄。",
+    "comparison": "连续走跳失败与乘台/换截成功对照；当前原作优先于不同地形的旧同编号录像。可见跳跃二次拟合约g1867，修正最初低重力草稿为g1800。",
+    "second_round": "当前五关浏览器主线/十条错路死亡/五次R重开，初态地形IoU最低0.99905；222条运行路线与9项共享支撑检查。第5关门前误分类用真实回图反证纠正，精确参数保持未核验。"
+  },
+  "map_label_observed": "Platforms",
+  "map_campaign": 1,
+  "mapping_verified": true,
+  "numbering_correction": "旧2-2-1至5是误返第一组地图后重玩的Platforms，已归1-6-1至5，不增加来源通关计数。原始文件名保留作追溯。真正Part II第二门已经通过紫箭头进入：绿色房间、两个方柱和两段刺坑，首关出生78/222、门858/216；与Platforms布局不同。Balls位于已留证的紫色Part II地图，2-1映射保留。",
+  "mapping_evidence": [
+    "poki-live/sixth-door-raw/poki6-completed-map-check.png",
+    "poki-live/part-two-second-door-raw/poki2-2-5-running-jump-followup-map-6-map-after-second-door.png",
+    "poki-live/part-two-shapes-raw/part-two-map.png",
+    "poki-live/part-two-shapes-raw/true-second-native-initial.png",
+    "poki-live/part-two-shapes-raw/true-second-canvas-initial.png"
+  ]
+}

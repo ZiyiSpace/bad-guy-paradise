@@ -1,0 +1,2157 @@
+{
+  "state": "large-saw-paused-observation",
+  "records": [
+    {
+      "frame": 1,
+      "at": 40.5,
+      "state": "start",
+      "player": {
+        "x": 70,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 129,
+        "h": 64
+      }
+    },
+    {
+      "frame": 2,
+      "at": 66.30000019073486,
+      "state": "left-approach",
+      "player": {
+        "x": 74,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 3,
+      "at": 101.40000009536743,
+      "state": "left-approach",
+      "player": {
+        "x": 77,
+        "y": 257,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 4,
+      "at": 132,
+      "state": "left-approach",
+      "player": {
+        "x": 84,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 5,
+      "at": 165.10000014305115,
+      "state": "left-approach",
+      "player": {
+        "x": 90,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 6,
+      "at": 201.10000014305115,
+      "state": "left-approach",
+      "player": {
+        "x": 96,
+        "y": 257,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 225,
+        "w": 126,
+        "h": 63
+      }
+    },
+    {
+      "frame": 7,
+      "at": 233.10000014305115,
+      "state": "left-approach",
+      "player": {
+        "x": 106,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 8,
+      "at": 267.30000019073486,
+      "state": "left-approach",
+      "player": {
+        "x": 111,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 9,
+      "at": 302.80000019073486,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 114,
+        "y": 259,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 415,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 10,
+      "at": 332.80000019073486,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 120,
+        "y": 247,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 11,
+      "at": 367,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 126,
+        "y": 237,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 415,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 12,
+      "at": 400.30000019073486,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 132,
+        "y": 229,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 13,
+      "at": 433.40000009536743,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 138,
+        "y": 223,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 14,
+      "at": 467.2000000476837,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 144,
+        "y": 218,
+        "w": 21,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 15,
+      "at": 500.80000019073486,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 151,
+        "y": 217,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 16,
+      "at": 535.7000000476837,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 157,
+        "y": 216,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 17,
+      "at": 567.7000000476837,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 163,
+        "y": 218,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 18,
+      "at": 584.1000001430511,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 166,
+        "y": 220,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 19,
+      "at": 602,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 169,
+        "y": 222,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 20,
+      "at": 635,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 175,
+        "y": 228,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 21,
+      "at": 668.3000001907349,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 181,
+        "y": 235,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 22,
+      "at": 702,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 187,
+        "y": 245,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 225,
+        "w": 126,
+        "h": 63
+      }
+    },
+    {
+      "frame": 23,
+      "at": 735.5,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 193,
+        "y": 257,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 24,
+      "at": 769.2000000476837,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 202,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 25,
+      "at": 802.4000000953674,
+      "state": "jump-first-gap",
+      "player": {
+        "x": 205,
+        "y": 257,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 26,
+      "at": 835.2000000476837,
+      "state": "middle-platform",
+      "player": {
+        "x": 212,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 27,
+      "at": 876.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 218,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 28,
+      "at": 899.9000000953674,
+      "state": "middle-platform",
+      "player": {
+        "x": 224,
+        "y": 257,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 29,
+      "at": 935,
+      "state": "middle-platform",
+      "player": {
+        "x": 234,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 30,
+      "at": 966.7000000476837,
+      "state": "middle-platform",
+      "player": {
+        "x": 239,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 31,
+      "at": 999.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 245,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 32,
+      "at": 1033.6000001430511,
+      "state": "middle-platform",
+      "player": {
+        "x": 248,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 33,
+      "at": 1067.8000001907349,
+      "state": "middle-platform",
+      "player": {
+        "x": 254,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 34,
+      "at": 1119.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 264,
+        "y": 257,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 35,
+      "at": 1152.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 274,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 36,
+      "at": 1186.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 280,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 37,
+      "at": 1218.8000001907349,
+      "state": "middle-platform",
+      "player": {
+        "x": 284,
+        "y": 259,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 38,
+      "at": 1252.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 288,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 39,
+      "at": 1285.7000000476837,
+      "state": "middle-platform",
+      "player": {
+        "x": 294,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 40,
+      "at": 1321.3000001907349,
+      "state": "middle-platform",
+      "player": {
+        "x": 300,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 127,
+        "h": 64
+      }
+    },
+    {
+      "frame": 41,
+      "at": 1354.9000000953674,
+      "state": "middle-platform",
+      "player": {
+        "x": 306,
+        "y": 257,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 42,
+      "at": 1386.4000000953674,
+      "state": "middle-platform",
+      "player": {
+        "x": 317,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 43,
+      "at": 1421.4000000953674,
+      "state": "middle-platform",
+      "player": {
+        "x": 320,
+        "y": 259,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 44,
+      "at": 1453.5,
+      "state": "middle-platform",
+      "player": {
+        "x": 327,
+        "y": 259,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 417,
+        "y": 225,
+        "w": 126,
+        "h": 63
+      }
+    },
+    {
+      "frame": 45,
+      "at": 1486.2000000476837,
+      "state": "middle-platform",
+      "player": {
+        "x": 331,
+        "y": 257,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 224,
+        "w": 128,
+        "h": 64
+      }
+    },
+    {
+      "frame": 46,
+      "at": 1520.4000000953674,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 340,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 129,
+        "h": 65
+      }
+    },
+    {
+      "frame": 47,
+      "at": 1556,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 344,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 416,
+        "y": 223,
+        "w": 128,
+        "h": 65
+      }
+    },
+    {
+      "frame": 48,
+      "at": 1586.5,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 10,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 420,
+        "y": 227,
+        "w": 121,
+        "h": 61
+      }
+    },
+    {
+      "frame": 49,
+      "at": 1617.9000000953674,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 422,
+        "y": 229,
+        "w": 116,
+        "h": 59
+      }
+    },
+    {
+      "frame": 50,
+      "at": 1650.1000001430511,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 425,
+        "y": 233,
+        "w": 110,
+        "h": 55
+      }
+    },
+    {
+      "frame": 51,
+      "at": 1684.7000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 428,
+        "y": 236,
+        "w": 103,
+        "h": 52
+      }
+    },
+    {
+      "frame": 52,
+      "at": 1716.6000001430511,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 432,
+        "y": 240,
+        "w": 97,
+        "h": 48
+      }
+    },
+    {
+      "frame": 53,
+      "at": 1749.9000000953674,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 434,
+        "y": 242,
+        "w": 91,
+        "h": 46
+      }
+    },
+    {
+      "frame": 54,
+      "at": 1786.3000001907349,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 437,
+        "y": 245,
+        "w": 86,
+        "h": 43
+      }
+    },
+    {
+      "frame": 55,
+      "at": 1817,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 441,
+        "y": 249,
+        "w": 78,
+        "h": 39
+      }
+    },
+    {
+      "frame": 56,
+      "at": 1852.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 444,
+        "y": 251,
+        "w": 73,
+        "h": 37
+      }
+    },
+    {
+      "frame": 57,
+      "at": 1884.7000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 446,
+        "y": 254,
+        "w": 67,
+        "h": 34
+      }
+    },
+    {
+      "frame": 58,
+      "at": 1916.5,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 450,
+        "y": 258,
+        "w": 60,
+        "h": 30
+      }
+    },
+    {
+      "frame": 59,
+      "at": 1951.5,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 453,
+        "y": 261,
+        "w": 54,
+        "h": 27
+      }
+    },
+    {
+      "frame": 60,
+      "at": 1982.8000001907349,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 456,
+        "y": 264,
+        "w": 48,
+        "h": 24
+      }
+    },
+    {
+      "frame": 61,
+      "at": 2022.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 459,
+        "y": 267,
+        "w": 42,
+        "h": 21
+      }
+    },
+    {
+      "frame": 62,
+      "at": 2049.300000190735,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 63,
+      "at": 2083.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 64,
+      "at": 2117.7000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 65,
+      "at": 2158.7000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 66,
+      "at": 2192,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 67,
+      "at": 2226,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 68,
+      "at": 2251.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 69,
+      "at": 2284.100000143051,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 70,
+      "at": 2336.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 71,
+      "at": 2369.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 72,
+      "at": 2405.600000143051,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 73,
+      "at": 2436.9000000953674,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 74,
+      "at": 2469.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 75,
+      "at": 2503.9000000953674,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 76,
+      "at": 2537.2000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 77,
+      "at": 2570,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 463,
+        "y": 270,
+        "w": 35,
+        "h": 18
+      }
+    },
+    {
+      "frame": 78,
+      "at": 2602.5,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 79,
+      "at": 2637.5,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 80,
+      "at": 2671.300000190735,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    },
+    {
+      "frame": 81,
+      "at": 2703.7000000476837,
+      "state": "pause-before-large-saw",
+      "player": {
+        "x": 346,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "sawPixels": {
+        "x": 462,
+        "y": 270,
+        "w": 36,
+        "h": 18
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "left-approach",
+      "file": "poki11-3-large-saw-approach-0-left-approach.png"
+    },
+    {
+      "state": "jump-first-gap",
+      "file": "poki11-3-large-saw-approach-1-jump-first-gap.png"
+    },
+    {
+      "state": "middle-platform",
+      "file": "poki11-3-large-saw-approach-2-middle-platform.png"
+    },
+    {
+      "state": "pause-before-large-saw",
+      "file": "poki11-3-large-saw-approach-3-pause-before-large-saw.png"
+    },
+    {
+      "state": "large-saw-paused-observation",
+      "file": "poki11-3-large-saw-approach-4-large-saw-paused-observation.png"
+    }
+  ]
+}

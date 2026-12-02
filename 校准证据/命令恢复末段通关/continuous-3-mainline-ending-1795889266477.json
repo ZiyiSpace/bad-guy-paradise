@@ -1,0 +1,80 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 17.016666666666342,
+  "phase": 0,
+  "level": "3-mainline-ending",
+  "player": {
+    "x": 474,
+    "y": 677.5,
+    "w": 12,
+    "h": 29,
+    "vx": 0,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "grass-lift",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 0.008333333333333333
+    },
+    {
+      "fired": true,
+      "at": 1.0083333333333322
+    },
+    {
+      "fired": true,
+      "at": 5.700000000000073
+    },
+    {
+      "fired": true,
+      "at": 5.800000000000078
+    },
+    {
+      "fired": true,
+      "at": 5.900000000000083
+    },
+    {
+      "fired": true,
+      "at": 6.000000000000088
+    },
+    {
+      "fired": true,
+      "at": 6.100000000000093
+    },
+    {
+      "fired": true,
+      "at": 7.7000000000001725
+    },
+    {
+      "fired": true,
+      "at": 12.75833333333325
+    },
+    {
+      "fired": true,
+      "at": 14.708333333333139
+    },
+    {
+      "fired": true,
+      "at": 17.00833333333301
+    }
+  ],
+  "trace": [],
+  "audit": [],
+  "method": "Continuous game animation and trusted native keyboard. Selected fourth room once; fifth room and ending entered through ordinary game transitions. No manual physics steps, progress bypass or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "continuous-3-mainline-ending-1795889266477.png"
+}

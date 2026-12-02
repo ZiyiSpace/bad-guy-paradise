@@ -1,0 +1,56 @@
+{
+  "reconstruction_revision": "eleventh-20261126-r1",
+  "implemented_rooms": [
+    "2-11-1"
+  ],
+  "source_passed": [
+    "2-11-1"
+  ],
+  "replica_passed": [
+    "2-11-1"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "route": "poki-live/eleventh-first/poki2-eleventh1-safe-landing-route.json",
+    "door_entry_frame": 294,
+    "source_successor": "2-11-2",
+    "successor_native": "poki-live/eleventh-first/successor-second-native.png",
+    "note": "The route capture continued through the first-room exit and then sent left input in the successor; its final death belongs to room2. The stable R reset shows the different four-floor room and two filled HUD boxes."
+  },
+  "first_round": {
+    "browser_route": "poki-eleventh-first/browser-first.json",
+    "end": "won",
+    "time": 9.46666666666677,
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "rejected_hypothesis": "Spike banks change on direction/jump input",
+    "discriminating_evidence": "Original four-second idle trace changes the banks while actor225/114 and no keys remain unchanged.",
+    "route_comparison": "Current visible hazards alone could appear under the actor. Hopping through fixed safe landing gaps passed all upper and lower banks.",
+    "palette": {
+      "background": [
+        176,
+        92,
+        96
+      ],
+      "solid": [
+        59,
+        22,
+        116
+      ]
+    }
+  },
+  "second_round": {
+    "native": "poki-eleventh-first/native-first.json",
+    "direction_landing_jump_reset": true,
+    "no_jump_death": "spike",
+    "idle_banks_alternate": true,
+    "visual_comparison": "Native source and current rendered browser image have matching corridor and spike-bank positions; door shape and HUD still differ."
+  },
+  "pending": [
+    "Continue original2-11-2 and reconstruct rooms2–5",
+    "Source spike phase/reset semantics and exact physical/timing parameters",
+    "Native dynamic appearance, door/actor, HUD/map and phone verification",
+    "Retain all earlier source-capture and exactness gaps"
+  ]
+}

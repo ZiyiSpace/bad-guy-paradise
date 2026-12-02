@@ -1,0 +1,46 @@
+{
+  "method": "Pillow comparison of frozen original and current visible Canvas; dominant solid color masks, excluding HUD and moving entities",
+  "results": [
+    {
+      "id": "1-8-1",
+      "source": "poki8-1-spawn.png",
+      "replica": "tests/1-8-1-portal-start.png",
+      "compared_pixels": 436903,
+      "solid_mask_different_pixels": 820,
+      "solid_mask_difference_fraction": 0.001877
+    },
+    {
+      "id": "1-8-2",
+      "source": "poki8-2-settled-spawn.png",
+      "replica": "tests/1-8-2-portal-start.png",
+      "compared_pixels": 437118,
+      "solid_mask_different_pixels": 252,
+      "solid_mask_difference_fraction": 0.000577
+    },
+    {
+      "id": "1-8-3",
+      "source": "poki8-3-settled-spawn.png",
+      "replica": "tests/1-8-3-portal-start.png",
+      "compared_pixels": 436903,
+      "solid_mask_different_pixels": 252,
+      "solid_mask_difference_fraction": 0.000577
+    },
+    {
+      "id": "1-8-4",
+      "source": "poki8-4-settled.png",
+      "replica": "tests/1-8-4-portal-start.png",
+      "compared_pixels": 439304,
+      "solid_mask_different_pixels": 0,
+      "solid_mask_difference_fraction": 0.0
+    },
+    {
+      "id": "1-8-5",
+      "source": "poki8-5-spawn.png",
+      "replica": "tests/1-8-5-portal-start.png",
+      "compared_pixels": 429915,
+      "solid_mask_different_pixels": 0,
+      "solid_mask_difference_fraction": 0.0
+    }
+  ],
+  "limit": "Initial visible geometry only. Pixel fractions are not 1:1 scores or collision/physics acceptance."
+}

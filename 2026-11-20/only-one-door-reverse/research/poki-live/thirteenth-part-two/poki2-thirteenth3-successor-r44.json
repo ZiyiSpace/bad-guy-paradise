@@ -1,0 +1,191 @@
+{
+  "state": "successor",
+  "records": [
+    {
+      "frame": 1,
+      "at": 21.599999994039536,
+      "state": "start",
+      "player": {
+        "x": 150,
+        "y": 78,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 288,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              930,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 324,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              282,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 348,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              282,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 351,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              282,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 354,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              282,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 357,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              282,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 360,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              930,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 396,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              72,
+              96
+            ],
+            [
+              930,
+              960
+            ]
+          ]
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "door": {
+        "x": 72,
+        "y": 402,
+        "w": 24,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "door-transition",
+      "frame": 1,
+      "file": "poki2-thirteenth3-successor-r44-0-door-transition.png"
+    },
+    {
+      "state": "fourth-entry",
+      "frame": 1,
+      "file": "poki2-thirteenth3-successor-r44-1-fourth-entry.png"
+    }
+  ],
+  "inputAudit": [],
+  "blockedExternalInput": [],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": true,
+    "resetDomKey": false,
+    "solidRgb": [
+      52,
+      1,
+      58
+    ],
+    "every": 20,
+    "duration": 10000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      288,
+      324,
+      348,
+      351,
+      354,
+      357,
+      360,
+      396
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/thirteenth-part-two/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "tag": "poki2-thirteenth3-successor-r44",
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-thirteenth-third-transition.js",
+    "directDomKeys": true
+  },
+  "method": "Ordinary window keyboard events, visible canvas sampling; no engine state."
+}

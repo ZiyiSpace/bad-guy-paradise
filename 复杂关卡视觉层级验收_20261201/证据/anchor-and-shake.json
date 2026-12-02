@@ -1,0 +1,139 @@
+{
+  "before": {
+    "different": 41388,
+    "pixels": 43036
+  },
+  "after": {
+    "different": 0,
+    "pixels": 1287
+  },
+  "shake": [
+    {
+      "id": "1-4-5",
+      "mode": "open",
+      "sx": -18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "1-4-5",
+      "mode": "open",
+      "sx": 18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-4-5",
+      "mode": "open",
+      "sx": -18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-4-5",
+      "mode": "open",
+      "sx": 18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "1-1-1",
+      "mode": "room",
+      "sx": -18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "1-1-1",
+      "mode": "room",
+      "sx": 18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-1-1",
+      "mode": "room",
+      "sx": -18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-1-1",
+      "mode": "room",
+      "sx": 18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "2-7-3",
+      "mode": "dense",
+      "sx": -18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "2-7-3",
+      "mode": "dense",
+      "sx": 18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "2-7-3",
+      "mode": "dense",
+      "sx": -18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "2-7-3",
+      "mode": "dense",
+      "sx": 18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "1-12-2",
+      "mode": "flight",
+      "sx": -18,
+      "sy": -18,
+      "gaps": 0
+    },
+    {
+      "id": "1-12-2",
+      "mode": "flight",
+      "sx": 18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-12-2",
+      "mode": "flight",
+      "sx": -18,
+      "sy": 18,
+      "gaps": 0
+    },
+    {
+      "id": "1-12-2",
+      "mode": "flight",
+      "sx": 18,
+      "sy": -18,
+      "gaps": 0
+    }
+  ],
+  "pit": {
+    "occupied": 0,
+    "plan": {
+      "id": "room-floor",
+      "dx": 220,
+      "dy": 90,
+      "kind": "gear"
+    }
+  },
+  "profiles": {
+    "room": 41,
+    "dense": 32,
+    "open": 129,
+    "flight": 20
+  }
+}

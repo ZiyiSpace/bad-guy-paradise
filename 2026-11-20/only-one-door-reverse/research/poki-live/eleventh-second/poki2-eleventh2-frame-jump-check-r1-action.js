@@ -1,0 +1,10 @@
+if(state==='start'){
+  mark('jump-held');capture('initial');send('jump',true);
+}
+if(state==='jump-held'&&pl&&pl.y<57){
+  send('jump',false);mark('jump-visible');capture(state);
+}
+if(state==='jump-visible'&&pl&&pl.y>=75){
+  release();mark('landed');capture(state);stop=true;
+}
+if(pl&&pl.w>70){release();mark('death-particles');capture(state);stop=true;}

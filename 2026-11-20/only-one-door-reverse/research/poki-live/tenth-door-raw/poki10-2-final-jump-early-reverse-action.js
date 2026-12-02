@@ -1,0 +1,11 @@
+if(count===1){mark('final-jump');send('jump',true);}
+if(state==='final-jump'){
+ if(count-arrivalFrame>3)send('left',true);
+ if(pl&&pl.x<142){send('left',false);send('right',true);mark('reverse-midair');}
+}
+if(state==='reverse-midair'){
+ steer(183);
+ if(count-arrivalFrame>7)send('jump',false);
+ if((count-arrivalFrame)%3===0)images.push({state:'reverse-'+(count-arrivalFrame),png:copy.toDataURL('image/png')});
+ if(count-arrivalFrame>40){release();mark('reverse-result');stop=true;}
+}

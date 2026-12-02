@@ -1,0 +1,33 @@
+{
+  "death": {
+    "status": "dead",
+    "cause": "spike",
+    "time": 0.7083333333333333
+  },
+  "restart": {
+    "id": "1-2-2",
+    "player": {
+      "x": 114,
+      "y": 295,
+      "w": 12,
+      "h": 29,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "surfaceTransit": null,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal",
+      "inputDirection": 1,
+      "physics": {},
+      "entryPassThrough": []
+    },
+    "errors": []
+  }
+}

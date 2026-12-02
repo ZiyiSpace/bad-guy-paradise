@@ -1,0 +1,47 @@
+{
+  "reconstruction_revision": "twelfth-first-20261126-r1",
+  "source_passed": [
+    "2-12-1"
+  ],
+  "replica_passed": [
+    "2-12-1"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "route": "poki-live/twelfth-first/poki2-twelfth1-native-full-r9.json",
+    "single_continuous_recording": true,
+    "successor_native": "poki-live/twelfth-first/successor-second-native.png",
+    "method": "Native ordinary keyboard and visible canvas pixels; no engine/storage access or game Skip control."
+  },
+  "observed_mechanics": {
+    "geometry": "Roof0..960 y0..72; left0..102 and right858..960 y324..540; spawn81/294.",
+    "thrust": "Holding up sustains ascent; release falls; directions remain controllable in the air.",
+    "buttons": "Ceiling732, left wall near375, right wall near375, ceiling480, ceiling228. Fourth retracts on approach then emerges into roof teeth; immediately release and leave.",
+    "door": "After fifth, hidden door slides in from the right to858/288; settled grey inner region864/294/24/30."
+  },
+  "first_round": {
+    "browser": "poki-twelfth-first/browser-twelfth-first.json",
+    "normal_route": "won",
+    "straight_run": "fall",
+    "idle": "stable",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "source_previous": "R8 keeps thrust under fourth ceiling target and dies on the newly emerged teeth.",
+    "source_current": "R9 releases thrust immediately, moves toward fifth and normally enters the door.",
+    "local": "Same overhead stay route dies on spike; escape route wins.",
+    "initial_solid_mask_different_pixels": 0
+  },
+  "second_round": {
+    "browser": "poki-twelfth-first/browser-twelfth-first-round2.json",
+    "successor": "2-12-2",
+    "native": "poki-twelfth-first/native-twelfth-first.json",
+    "native_sustained_up_release_R": true
+  },
+  "pending": [
+    "Continue twelfth group and all remaining mainline",
+    "Exact thrust/air braking, trigger boxes, button/spike/door timing and collision",
+    "Smoke/actor, full HUD/map and phone",
+    "Prior source and exactness gaps"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "2-6-5",
+  "name": "交替缺口、移位掩护和退开的出口",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard events and visible canvas pixels; map recovery used visible browser touch input.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "single_capture_complete": false,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "source_captures": [
+    "poki2-sixth5-four-trigger",
+    "poki2-sixth5-final-right-cover"
+  ],
+  "postcondition": "The first capture resets fifth and survives its first four corridors; the next continues without R and exits. A separate no-input map observation and subsequent seventh entry confirm success.",
+  "independent_map_capture": "poki2-sixth5-map-replay",
+  "successor": "2-7-1",
+  "successor_capture": "poki2-sixth-replay-settle",
+  "geometry": {
+    "coordinate_system": "960x540 visible pixels; shake must be normalized",
+    "spawn_visible": [
+      474,
+      78,
+      12,
+      30
+    ],
+    "door_outer_initial": [
+      174,
+      360,
+      36,
+      36
+    ],
+    "door_grey_initial": [
+      180,
+      366,
+      27,
+      30
+    ],
+    "door_grey_final": [
+      108,
+      366,
+      24,
+      30
+    ],
+    "initial_walls": [
+      [
+        0,
+        0,
+        138,
+        540
+      ],
+      [
+        822,
+        0,
+        138,
+        540
+      ]
+    ],
+    "initial_bands": [
+      [
+        138,
+        36,
+        684,
+        36
+      ],
+      [
+        138,
+        108,
+        684,
+        36
+      ],
+      [
+        138,
+        180,
+        684,
+        36
+      ],
+      [
+        138,
+        252,
+        684,
+        36
+      ],
+      [
+        138,
+        324,
+        684,
+        36
+      ],
+      [
+        138,
+        396,
+        684,
+        36
+      ]
+    ],
+    "holes": [
+      [
+        138,
+        108,
+        36,
+        36
+      ],
+      [
+        786,
+        180,
+        36,
+        36
+      ],
+      [
+        138,
+        252,
+        36,
+        36
+      ],
+      [
+        786,
+        324,
+        36,
+        36
+      ]
+    ],
+    "retained_covers": [
+      [
+        426,
+        36,
+        108,
+        36
+      ],
+      [
+        462,
+        108,
+        108,
+        36
+      ],
+      [
+        390,
+        180,
+        108,
+        36
+      ],
+      [
+        318,
+        180,
+        108,
+        36
+      ],
+      [
+        318,
+        252,
+        108,
+        36
+      ],
+      [
+        516,
+        324,
+        144,
+        36
+      ]
+    ],
+    "cleared_left_wall_region": [
+      66,
+      288,
+      72,
+      108
+    ]
+  },
+  "observations": [
+    "Movement starts ceiling retraction and a pot tracks player horizontal position.",
+    "A small first-corridor move followed by waiting survives beneath the central108px cover.",
+    "The next hole alternates left, right, left, right across the four upper floors.",
+    "Second cover is shifted right to462..570, though the selected near-center position remains safe.",
+    "Third cover initially retains390..498, then moves left to318..426. Remaining at480 dies; waiting near360 survives.",
+    "Fourth ceiling retracts completely, then a108px block grows at318..426. Moving only to378 fails to trigger it; advancing to486 and retreating to354 survives and opens the right hole.",
+    "Final ceiling retracts, briefly leaves a small left segment, then grows a144px cover at516..660. Waiting near576 survives.",
+    "The door retreats72px and the left wall recedes during the final hazard while the player is still near576; this is not confirmed as a proximity trigger.",
+    "Running directly to the old door position and stopping dies. After the final tracking pot shatters, running left into the relocated door returns to the chapter map.",
+    "The separately observed map leads to the seventh door's first stage."
+  ],
+  "original_solution": [
+    "Move slightly right at the initial center, release and wait for the first pot and left hole.",
+    "Descend left, run right to the second center and wait for the right hole.",
+    "Descend right, run left to about360 and wait beneath the moving left cover.",
+    "Descend left, advance to486 to trigger the fourth ceiling, then retreat to about354 and wait.",
+    "Descend right, run left to about576, wait beneath the regrowing right cover, then run left into the relocated door."
+  ],
+  "timing_limit": "Recorded wall times depend on browser sampling; exact native rates, trajectories, trigger boundaries, shards and collision remain unverified.",
+  "pending": "第六落物门五关原作通关与本地实玩、整门连续流程已通过；继续第七门及余下主线。第五关原作通关由两段无重置续接记录确认，单段R到出口仍待补。原生动态、碎片、触发边界、精确碰撞、门和角色像素、HUD、地图脸、真实总数、Balls首关、16-1连续来源和手机仍待核验；精确1:1未通过。",
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-main.json",
+  "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-retry-negative.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-browser-continuous.json",
+  "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-fifth-comparison.json"
+}

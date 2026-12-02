@@ -1,0 +1,22 @@
+if(count===1){release();mark('ready');}
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x>460&&pl.x<500&&pl.y===43){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>250){send('right',true);mark('first-right-button');}
+if(state==='first-right-button')send('right',true);
+if(state==='first-right-button'&&pl&&pl.w<30&&pl.x>=910&&pl.y>=145){release();send('left',true);mark('second-left-button');}
+if(state==='second-left-button')send('left',true);
+if(state==='second-left-button'&&pl&&pl.w<30&&pl.x<=35&&pl.y>=217){release();send('right',true);mark('third-right-button');}
+if(state==='third-right-button')send('right',true);
+if(state==='third-right-button'&&pl&&pl.w<30&&pl.x>=910&&pl.y>=289){mark('fourth-right-button');}
+if(state==='fourth-right-button')send('right',true);
+if(state==='fourth-right-button'&&pl&&pl.w<30&&pl.y>=365){release();send('left',true);mark('center-drop');}
+if(state==='center-drop'){
+ steer(477);
+ if(pl&&pl.w<30&&Math.abs(pl.x-477)<10&&pl.y>460){release();mark('door');}
+}
+if(state==='door'){send('right',true);}
+if((state==='center-drop'||state==='door')&&missing>5){release();mark('exit-transition');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

@@ -1,0 +1,132 @@
+{
+  "id": "2-5-5",
+  "name": "升主块，借上方伴随块侧推，再撤块落门",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard inputs and visible canvas measurements; two consecutive capture segments without a retry between them, followed by the visible completed-door map.",
+  "original_success_observed": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "initial_spawn": [
+    438,
+    294,
+    12,
+    30
+  ],
+  "initial_door": [
+    606,
+    360,
+    36,
+    36
+  ],
+  "initial_controlled_block": [
+    426,
+    324,
+    36,
+    36
+  ],
+  "door_base": [
+    606,
+    396,
+    36,
+    36
+  ],
+  "room": [
+    282,
+    72,
+    396,
+    468
+  ],
+  "stable_image": "poki-live/part-two-fifth-door-raw/poki2-fifth5-reset-initial-4-stable-initial.png",
+  "latest_source": "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation.json",
+  "observations": [
+    "ArrowRight moves the36px block right while the player's x stays435..438 and the player falls.",
+    "ArrowUp moves the block up and pushes the standing player upwards; the recorded released positions are block426,144 and player438,114.",
+    "Space also moved the block upwards; D+W did not move the falling character horizontally.",
+    "ArrowDown at the door column left the block at606,324; no downward motion or passage was observed.",
+    "Raising the block to216, waiting, and then holding right also caused the player to fall; horizontal carriage is not restored by the lift.",
+    "At the sixth upward cell (block426,108), a small companion appears centered408,90 and grows into the390,72,36x36 upper block.",
+    "At the upper row the companion remains36px above and36px left of the controlled block. It supplies side contact that moves the character right; the primary block alone does not carry horizontally.",
+    "Stopping at block606,108 leaves the character618,78 standing indefinitely; vertical withdrawal is not available through ArrowDown.",
+    "Moving left one cell leaves the character in the door column. The recorded falling silhouette has x612,w21,h24, while the standing silhouette was x618,w9,h30.",
+    "The door closes after the character's y reaches339 and the game returns to the purple map with the fifth door completed.",
+    "A public mobile walkthrough supplied the upper-companion hypothesis; the route and success above were subsequently reproduced in the Poki original."
+  ],
+  "source_passed_in_this_door": [
+    "2-5-1",
+    "2-5-2",
+    "2-5-3",
+    "2-5-4",
+    "2-5-5"
+  ],
+  "replica_pending_in_this_door": [],
+  "reference_colors": {
+    "background": "#c7d98e",
+    "solid": "#308176"
+  },
+  "evidence": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-reset-initial-4-stable-initial.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-right-down.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-up-test.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-wasd-test.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-space-test.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-block-right-down.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-lift-right.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-12-top-row.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-15-before-right.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-25-door-column.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation-2-withdrawn-one-cell.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation-24-fall-result.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation-4-map-confirmed.png"
+  ],
+  "remaining": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。",
+  "replica_passed_in_this_door": [
+    "2-5-1",
+    "2-5-2",
+    "2-5-3",
+    "2-5-4",
+    "2-5-5"
+  ],
+  "original_success_recording_complete": true,
+  "uninterrupted_single_capture": false,
+  "original_success_capture_segments": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation.json"
+  ],
+  "source_run": "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher.json",
+  "initial_image": "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-1-initial.png",
+  "success_image": "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation-4-map-confirmed.png",
+  "original_solution": [
+    "ArrowUp: raise the controlled block from426,324 to426,108 (six36px cells).",
+    "Release briefly: the companion grows at390,72, one cell above and left of the controlled block.",
+    "ArrowRight: move the controlled block to606,108. The upper companion pushes the visible character to618,78.",
+    "Release, then ArrowLeft for one committed cell: withdraw the controlled block to570,108.",
+    "Release: the character falls at the door column and enters the606,360 door; a completed-door map follows."
+  ],
+  "supplemental_hypothesis_source": {
+    "url": "https://www.bilibili.com/video/BV1H1GyzCEdz/",
+    "title": "只有一道门：第二章第五关喜欢我给你的平移吗？一命通关攻略",
+    "relevant_media_seconds": [
+      87,
+      90,
+      91,
+      92,
+      94
+    ],
+    "role": "Matching visible mechanic supplied a hypothesis; not counted as original passage evidence."
+  },
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-grid-fifth-browser.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-grid-retry-fifth.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-grid-five-continuous.json",
+  "static_pixels": "../../only-one-door-replica/tests/poki-part-two-grid-five-pixel-comparison.json",
+  "motion_comparison": "../../only-one-door-replica/tests/poki-part-two-grid-fifth-motion-comparison.json",
+  "pending": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。"
+}

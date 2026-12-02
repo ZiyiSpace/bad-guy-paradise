@@ -1,0 +1,24 @@
+const fs=await import('node:fs/promises');
+const root='/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-sixth-door';
+await fs.mkdir(root,{recursive:true});
+const p=(await taskSpace(13)).page('p1');
+await p.cdp('Page.bringToFront');
+const frames=[];
+const collect=n=>{frames.push(n.frame);for(const c of n.childFrames||[])collect(c);};
+collect((await p.cdp('Page.getFrameTree')).frameTree);
+const frame=frames.find(f=>f.url.includes('.gdn.poki.com/')&&f.url.includes('/index.html'));
+if(!frame)throw Error('visible game iframe not found');
+const {executionContextId}=await p.cdp('Page.createIsolatedWorld',{frameId:frame.id,worldName:'native-visible-controller'});
+const evaluate=async expression=>(await p.cdp('Runtime.evaluate',{contextId:executionContextId,expression,
+  returnByValue:true,awaitPromise:true})).result.value;
+await evaluate("document.querySelector('canvas').focus()");
+await evaluate("window.__pokiSourceInputGate.allow={code:'Space',type:'keydown'}");
+await p.cdp('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+await evaluate("(async()=>{for(let i=0;i<3;i++)await new Promise(requestAnimationFrame)})()");
+await evaluate("window.__pokiSourceInputGate.allow={code:'Space',type:'keyup'}");
+await p.cdp('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+await evaluate("(async()=>{for(let i=0;i<12;i++)await new Promise(requestAnimationFrame)})()");
+const png=await evaluate("(()=>{const source=document.querySelector('canvas'),c=document.createElement('canvas');c.width=960;c.height=540;c.getContext('2d').drawImage(source,0,0,960,540);return c.toDataURL('image/png')})()");
+await fs.writeFile(root+'/source-entry-3-6-1.png',Buffer.from(png.split(',')[1],'base64'));
+console.log(await p.screenshot({path:root+'/source-entry-3-6-1-browser.png'}));
+console.log({method:'selected visible next map door via ordinary trusted Space; canvas pixels only'});

@@ -1,0 +1,17 @@
+if(count===1){send('jump',true);mark('return-to-fourth-ceiling');}
+if(state==='return-to-fourth-ceiling'){
+ steer(680);
+ if(count-arrivalFrame===4)send('jump',false);
+ if(count-arrivalFrame>10&&pl&&pl.w<16&&pl.h>27&&Math.abs(pl.y-72)<2&&pl.x>655&&pl.x<710){mark('run-to-right-edge');}
+}
+if(state==='run-to-right-edge'){
+ send('left',false);send('right',true);
+ if(pl&&pl.x>=709){send('jump',true);mark('full-speed-down-to-door');}
+}
+if(state==='full-speed-down-to-door'){
+ send('left',false);send('right',true);
+ if(count-arrivalFrame===4)send('jump',false);
+}
+if(count%10===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(pl&&pl.w>=10&&pl.w<25&&pl.h>20&&progress[2]){release();mark('third-ready');stop=true;}
+if(count===150){release();mark('route-end');stop=true;}

@@ -1,0 +1,106 @@
+{
+  "state": "fourth-stage-confirmed",
+  "records": [
+    {
+      "frame": 1,
+      "at": 100.5,
+      "state": "start",
+      "player": {
+        "x": 115,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 364,
+        "w": 26,
+        "h": 32
+      }
+    },
+    {
+      "frame": 2,
+      "at": 153.30000019073486,
+      "state": "start",
+      "player": {
+        "x": 115,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 364,
+        "w": 26,
+        "h": 32
+      }
+    },
+    {
+      "frame": 3,
+      "at": 245.30000019073486,
+      "state": "start",
+      "player": {
+        "x": 115,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 364,
+        "w": 26,
+        "h": 32
+      }
+    },
+    {
+      "frame": 4,
+      "at": 291.80000019073486,
+      "state": "start",
+      "player": {
+        "x": 115,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "doorPixels": {
+        "x": 287,
+        "y": 364,
+        "w": 26,
+        "h": 32
+      }
+    }
+  ],
+  "images": []
+}

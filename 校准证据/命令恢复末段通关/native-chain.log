@@ -1,0 +1,46 @@
+{ id: '3-16-4', end: 'won', time: 14.224999999999833, phase: 20, keys: 30, allTrusted: true, file: 'continuous-3-16-4-1795889169592.json' }
+{ id: '3-16-5', end: 'won', time: 77.70833333334124, phase: 60, keys: 546, allTrusted: true, file: 'continuous-3-16-5-1795889248416.json' }
+{ id: '3-mainline-ending', end: 'won', time: 17.016666666666342, phase: 0, keys: 0, allTrusted: true, file: 'continuous-3-mainline-ending-1795889266477.json' }
+[p1 "只有一道门 · 复刻切片" | space "只此一扇门 · 命令恢复与末段通关"(3): 1 managed, 0 untracked — p1* "只有一道门 · 复刻切片"]
+root
+  container
+    container
+      text "3-16-5"
+      container
+        text "第三章 · 第 16 道门"
+        text "/"
+        text "170 / 222"
+    container
+      container
+        text "0"
+        text "死亡"
+      button "重开本关" [ref=5, loc=css:button[aria-label="重开本关"]]
+        text "重开"
+        text "R"
+      button "打开选关" [ref=6, loc=css:button[aria-label="打开选关"]]
+        text "选关"
+      button "开关音效" [ref=7, loc=css:button[aria-label="开关音效"]]
+        text "♪"
+  container
+    canvas "游戏画面：左右移动并跳向发光的门" [ref=8]
+    text "第三章 · 第 16 道门 · 3-16-5"
+  container
+    text "主线通关 · To Be Continued… · 点击「选关」继续"
+    container
+      container
+        text "←"
+        text "→"
+        text "/"
+        text "A"
+        text "D"
+        text "移动"
+      container
+        text "空格"
+        text "/"
+        text "W"
+        text "跳跃"
+      container
+        text "R"
+        text "重开"
+
+

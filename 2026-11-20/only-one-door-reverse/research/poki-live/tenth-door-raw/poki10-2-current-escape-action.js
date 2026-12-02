@@ -1,0 +1,15 @@
+if(count===1)mark('escape-ready');
+if(state==='escape-ready'&&stateAge()>180){
+ if(pl&&pl.w<=20&&pl.x>510&&pl.x<575&&pl.y<325){mark('escape-jump');send('jump',true);send('right',true);}
+ else{mark('need-restart');stop=true;}
+}
+if(state==='escape-jump'){
+ send('right',true);if(stateAge()>450)send('jump',false);
+ if(pl&&pl.x>635){mark('exit-run');}
+}
+if(state==='exit-run'){
+ send('right',true);
+ if(pl&&pl.x>784){release();mark('exit-wait');}
+}
+if(state==='exit-wait'&&stateAge()>1500){mark('successor');stop=true;}
+if((missing===3||pl&&pl.w>35)&&count>25&&lastSeen&&!state.includes('exit')){release();mark('failed');stop=true;}

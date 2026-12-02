@@ -1,0 +1,46 @@
+{
+  "method": "Least-squares fit to the lower visible RGB boundary; 320x180 sample enlarged to 960x540.",
+  "inferred_center_x": 480,
+  "measured_minimum_bottom": 216,
+  "measured_maximum_bottom": 396,
+  "inferred_constant_radius": 450,
+  "inferred_center_y_range": [
+    -234,
+    -54
+  ],
+  "repeating_radius_change_supported": false,
+  "entry_growth_unmeasured": true,
+  "exact_physics_verified": false,
+  "fits": [
+    {
+      "file": "poki2-1-2-lure-giant-retreat-route-5-maximum-size.png",
+      "center": [
+        480.4114939204122,
+        -71.72298901448492
+      ],
+      "radius": 448.75672626225776,
+      "rms_pixels": 2.159137777548024,
+      "boundary_samples": 244
+    },
+    {
+      "file": "poki2-1-2-lure-giant-retreat-route-34-final.png",
+      "center": [
+        480.49999999997897,
+        -212.06781971967578
+      ],
+      "radius": 448.9558050294464,
+      "rms_pixels": 2.0012306400465842,
+      "boundary_samples": 206
+    },
+    {
+      "file": "poki2-1-2-earlier-cycle-window-route-19-frame-160.png",
+      "center": [
+        480.49999999997186,
+        -218.44312092074594
+      ],
+      "radius": 446.30424355068686,
+      "rms_pixels": 2.013166279353881,
+      "boundary_samples": 202
+    }
+  ]
+}

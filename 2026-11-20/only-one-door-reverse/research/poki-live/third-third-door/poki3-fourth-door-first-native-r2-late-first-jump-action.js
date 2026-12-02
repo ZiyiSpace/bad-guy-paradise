@@ -1,0 +1,30 @@
+if (state === 'start') {
+  release(); window.__fourthDoorTerrain = '';
+  capture('entry'); mark(options.walkEdge ? 'gap-walk-edge' : 'gap-first-jump');
+}
+if (state === 'gap-walk-edge' && pl && pl.w <= 24 && pl.h <= 35) {
+  send('left', false); send('right', true); send('jump', false);
+  if (pl.x >= 84) { capture('jump-takeoff'); mark('gap-first-jump'); }
+}
+if (state === 'gap-first-jump' && pl && pl.w <= 24 && pl.h <= 35) {
+  send('left', false);
+  send('right', options.routeMode !== 'jump-only');
+  send('jump', stateAge() < 250);
+  if (options.routeMode === 'jump-only' ? stateAge() > 500 : pl.x >= 186) {
+    release(); capture('first-jump-result'); mark('gap-wait');
+  }
+}
+if (state === 'gap-wait') {
+  release();
+  if (stateAge() > 1000) { capture('settled'); stop = true; }
+}
+const signature = JSON.stringify(rowMasks.filter(r => r.y >= 144));
+if (signature !== window.__fourthDoorTerrain) {
+  window.__fourthDoorTerrain = signature; capture('terrain-changed');
+}
+if ((!pl || pl.w > 24 || pl.h > 35) && stateAge() > 500 && state !== 'gap-absent') {
+  release(); capture('absent'); mark('gap-absent');
+}
+if (state === 'gap-absent' && stateAge() > 1000) {
+  release(); capture('absent-settled'); stop = true;
+}

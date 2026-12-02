@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "canonical": 107,
+    "reference": 108,
+    "local_routes": 222
+  },
+  "active": "2-6-4",
+  "ready_for_1_to_1": false,
+  "wiki_pages": 6,
+  "build_hashes": {
+    "outputs/js/core.js": "59c12431833af1b13fe0e25a37aa203087375ad94b27513a7a2d9d6a3f6da3cf",
+    "outputs/js/levels.js": "ce73d4b0f2f33f5a8097baacec984ae35eee79e7cbbb67c4174f323df8306164",
+    "outputs/js/render.js": "1794992b7d5a7b187116abe124a12bf688e750f6735d2ff6fe7882ef599980a9",
+    "outputs/js/part-two-falling.js": "6342acc3794c7e76b56eb3c58887e117e3045e1a8cd34da511eb7d3b51395cf2",
+    "outputs/index.html": "7c6299ba42d340c4bad80f318c24cddb39d909d6b4f484dbc4f263e567a4109d"
+  },
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-third-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-third-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-third-comparison.json"
+  }
+}

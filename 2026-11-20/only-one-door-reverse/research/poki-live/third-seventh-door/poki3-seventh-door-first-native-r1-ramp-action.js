@@ -1,0 +1,16 @@
+if(state==='start'){
+  release();capture('entry');mark('gap-seventh-first-ramp');
+}
+if(state==='gap-seventh-first-ramp'&&pl){
+  send('right',pl.x<870);
+  if(pl.x>=864){release();capture('exit-approach');mark('gap-seventh-first-exit');}
+}
+if(state==='gap-seventh-first-exit'&&pl){
+  send('right',pl.x<890);
+}
+if((!pl||pl.w>24||pl.h>35)&&stateAge()>500&&state!=='gap-seventh-first-absent'){
+  release();capture('absent');mark('gap-seventh-first-absent');
+}
+if(state==='gap-seventh-first-absent'&&stateAge()>700){
+  release();capture('absent-settled');stop=true;
+}

@@ -1,0 +1,92 @@
+{
+  "done": false,
+  "state": "transition",
+  "frameNo": 81,
+  "records": [
+    {
+      "tag": "spawn",
+      "at": 37.299999952316284,
+      "player": {
+        "x": 115,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-3-controller-1795516600655-0.png"
+    },
+    {
+      "tag": "jump-to-right-edge",
+      "at": 1306.2999999523163,
+      "player": {
+        "x": 180,
+        "y": 257,
+        "w": 16,
+        "h": 28
+      },
+      "file": "/tmp/poki7-3-controller-1795516600655-1.png"
+    },
+    {
+      "tag": "aim-24",
+      "at": 1756,
+      "player": {
+        "x": 263,
+        "y": 245,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-3-controller-1795516600655-2.png"
+    },
+    {
+      "tag": "aim-spring-edge",
+      "at": 1823,
+      "player": {
+        "x": 275,
+        "y": 270,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-3-controller-1795516600655-3.png"
+    },
+    {
+      "tag": "first-spring-launch",
+      "at": 2023.5999999046326,
+      "player": {
+        "x": 286,
+        "y": 360,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-3-controller-1795516600655-4.png"
+    },
+    {
+      "tag": "exit-36",
+      "at": 2156.399999856949,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516600655-5.png"
+    },
+    {
+      "tag": "door-or-death",
+      "at": 2159.2999999523163,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516600655-6.png"
+    },
+    {
+      "tag": "transition-48",
+      "at": 2556.0999999046326,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516600655-7.png"
+    },
+    {
+      "tag": "transition-72",
+      "at": 3372.5,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516600655-8.png"
+    },
+    {
+      "tag": "failure",
+      "at": 3689.7000000476837,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516600655-9.png"
+    }
+  ]
+}

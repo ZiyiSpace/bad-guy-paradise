@@ -1,0 +1,126 @@
+{
+  "active": "2-10-1",
+  "phase": "ninth-five-local-complete-continue-source",
+  "source_passed": [
+    "2-9-1",
+    "2-9-2",
+    "2-9-3",
+    "2-9-4",
+    "2-9-5"
+  ],
+  "replica_passed": [
+    "2-9-1",
+    "2-9-2",
+    "2-9-3",
+    "2-9-4",
+    "2-9-5"
+  ],
+  "ready_for_1_to_1": false,
+  "counts": {
+    "canonical": 124,
+    "reference": 125,
+    "local_routes": 222
+  },
+  "current_original": {
+    "task_space": 11,
+    "page": "p1",
+    "url": "https://poki.com/zh/g/level-devil",
+    "state": "Invert selected in Part II; one filled progress box, upside-down left live actor below a horizontal purple block and a right inverted door. No movement or jump input sent after entry.",
+    "restoration_evidence": "poki-part-two-tenth-restored-entry.json"
+  },
+  "source_evidence": "poki-part-two-ninth-fifth-source-pass.json",
+  "pending": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。 不跳折返挡块的本地对照仅观察4秒受阻存活；左上假阶对照落回252行，未继续到死亡，不能当作原作同输入死法已完全匹配。",
+  "failed_probe_directory": "/tmp/poki-ninth-raw",
+  "source_capture_module": "/tmp/poki2-eighth-capture.mjs",
+  "current_local": {
+    "task_space": 11,
+    "page": "p2",
+    "url": "http://127.0.0.1:8775/",
+    "state": "Ninth five-room browser chain reaches2-10-1."
+  },
+  "frozen_source_counts": {
+    "passed": 5,
+    "single_capture": 4,
+    "segmented_capture": 1,
+    "local_passed": 5
+  },
+  "local_evidence": {
+    "main": "poki-part-two-stair-browser-current-main.json",
+    "initial_two": "poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "poki-part-two-stair-browser-continuous.json",
+    "pixels": "poki-part-two-stair-comparison.json",
+    "regression": "poki-part-two-stair-all-routes.log"
+  },
+  "continuous_successor": "2-10-1",
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-1",
+      "variant": "top-walk",
+      "end": "dead",
+      "cause": "fall"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-3",
+      "variant": "straight",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-3",
+      "variant": "early-final",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-4",
+      "variant": "no-hurdle",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-4",
+      "variant": "bar-idle",
+      "end": "dead",
+      "cause": "crusher"
+    },
+    {
+      "id": "2-9-5",
+      "variant": "left-upper",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-5",
+      "variant": "early-saw",
+      "end": "dead",
+      "cause": "saw"
+    },
+    {
+      "id": "2-9-5",
+      "variant": "held-jump",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-2",
+      "variant": "second-shaft-right",
+      "end": "dead",
+      "cause": "spike"
+    },
+    {
+      "id": "2-9-2",
+      "variant": "top-teeth",
+      "end": "dead",
+      "cause": "spike"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id":"2-13-5",
+  "source":"https://poki.com/zh/g/level-devil",
+  "method":"Ordinary keyboard events and visible canvas pixels; no engine, storage or resource inspection.",
+  "recording":"poki-live/thirteenth-part-two/poki2-thirteenth5-full-route-r69.json",
+  "map_return":"poki-live/thirteenth-part-two/poki2-thirteenth5-full-route-r69-native-postcondition.png",
+  "spawn":[654,402],
+  "door":[66,72,36,36],
+  "portals":[
+    {"center":[876,414],"arrival":[294,366]},
+    {"center":[84,414],"arrival":[582,78]},
+    {"center":[768,306],"arrival":[78,150]},
+    {"center":[300,234],"arrival":[762,42]},
+    {"center":[804,198],"retreat_to":[732,198],"arrival":[258,42]}
+  ],
+  "verified_route":"Jump right around810 into the right bottom square. Jump left around132 into the left bottom square. Fall onto the right middle bridge and jump right around714 into its square. Walk right on the left middle bridge, jump around174 across the emerging210..246 gap into the square. Land at762/78 on the tiny top bridge. Jump right to786, immediately return left to726 as the floating square retreats to732. On the last arrival hold ArrowRight to walk left slowly into the door.",
+  "distinct_comparisons":{
+    "no_right_feint":"R63/R65/R66 miss the floating square and eventually die.",
+    "no_left_return":"R64 triggers the retreat but misses it while holding798.",
+    "wrong_final_direction":"R67 holds ArrowLeft and moves right at about90px/s into the spike wall.",
+    "correct_final_direction":"R68/R69 hold ArrowRight and move left at about90px/s. R69 continues through actual door entry and returns to the purple map."
+  },
+  "wall_observation":"The vertical spike wall moves about112.5px/s. Its visible direction reverses around each square activation; exact trigger timing remains unverified.",
+  "source_version_difference":"The Bilibili candidate suggested an early left drop. The current Poki source requires a right jump to trigger the floating square retreat, followed by a left return.",
+  "remaining":["Exact portal hitboxes/transit animation","Wall/retreat/gap trigger timing","Physics/collision","Native complete route","Actor/door/HUD","Phone"],
+  "ready_for_1_to_1":false
+}

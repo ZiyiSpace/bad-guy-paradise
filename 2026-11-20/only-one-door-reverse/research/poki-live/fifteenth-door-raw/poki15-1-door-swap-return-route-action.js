@@ -1,0 +1,11 @@
+if(state==='start'){send('space',true);mark('prepare');}
+if(state==='prepare'&&count>arrivalFrame+2){release();mark('ready');}
+if(state==='ready'&&pl&&pl.x>495&&pl.x<540&&pl.y>175&&pl.y<220&&pl.w<30){
+capture('initial');send('right',true);mark('first-right-lap');}
+if(state==='first-right-lap'&&pl&&pl.x<100){capture('first-horizontal-wrap');mark('left-side');}
+if(state==='left-side'&&pl&&pl.x>=422){capture('door-swapped');send('right',false);send('left',true);mark('retreat-from-spikes');}
+if(state==='retreat-from-spikes'&&pl&&pl.x>850){capture('second-horizontal-wrap');mark('right-side');}
+if(state==='right-side'&&pl&&pl.x<=510){release();capture('new-door-arrival');mark('right-door-wait');}
+if(state==='right-door-wait'&&missing>2){capture('exit-transition');mark('exit-transition');}
+if(state==='exit-transition'&&pl&&pl.w<35&&pl.h<45&&stateAge()>900){capture('next-stage-initial');stop=true;}
+if(!['prepare','ready','exit-transition'].includes(state)&&pl&&(pl.w>42||pl.h>48)){capture('death-burst');stop=true;}

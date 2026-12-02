@@ -1,0 +1,229 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 44,
+      "state": "start",
+      "player": {
+        "x": 78,
+        "y": 114,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 168,
+          "ranges": [
+            [
+              0,
+              246
+            ],
+            [
+              354,
+              462
+            ],
+            [
+              570,
+              678
+            ],
+            [
+              786,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 180,
+          "ranges": [
+            [
+              174,
+              210
+            ],
+            [
+              354,
+              390
+            ],
+            [
+              426,
+              462
+            ],
+            [
+              570,
+              678
+            ]
+          ]
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 294,
+          "ranges": []
+        },
+        {
+          "y": 300,
+          "ranges": []
+        },
+        {
+          "y": 306,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 342,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "door": {
+        "x": 825,
+        "y": 114,
+        "w": 27,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki3-sixth-door-fourth-source-entry-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 34163423.900000006
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 34163432
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 34163442.599999994
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 34163423.900000006,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 34163432,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 34163442.599999994,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": false,
+    "solidRgb": [
+      153,
+      70,
+      38
+    ],
+    "every": 0,
+    "duration": 1000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      168,
+      180,
+      216,
+      240,
+      252,
+      288,
+      294,
+      300,
+      306,
+      324,
+      342,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-sixth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-visible-entry-only-action.js",
+    "tag": "poki3-sixth-door-fourth-source-entry",
+    "nativeCdp": true,
+    "nativeOnly": true,
+    "directDomKeys": false,
+    "nativeJump": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "frameClock": true,
+    "nativeReset": false
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

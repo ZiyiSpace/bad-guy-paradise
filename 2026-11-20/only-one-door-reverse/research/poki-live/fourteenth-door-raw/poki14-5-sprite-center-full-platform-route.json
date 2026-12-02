@@ -1,0 +1,7582 @@
+{
+  "state": "death",
+  "records": [
+    {
+      "frame": 1,
+      "at": 72.09999990463257,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 1077.0999999046326,
+      "state": "ready",
+      "player": null,
+      "input": [
+        "space"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 1107.2999999523163,
+      "state": "ready",
+      "player": null,
+      "input": [
+        "space"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 1150.2000000476837,
+      "state": "ready",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 1182,
+      "state": "ready",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 1215.2999999523163,
+      "state": "ready",
+      "player": {
+        "x": 666,
+        "y": 116,
+        "w": 106,
+        "h": 106
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 7,
+      "at": 1246.0999999046326,
+      "state": "ready",
+      "player": {
+        "x": 666,
+        "y": 116,
+        "w": 106,
+        "h": 106
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 8,
+      "at": 1265,
+      "state": "ready",
+      "player": {
+        "x": 668,
+        "y": 118,
+        "w": 104,
+        "h": 104
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 9,
+      "at": 1308,
+      "state": "ready",
+      "player": {
+        "x": 668,
+        "y": 118,
+        "w": 102,
+        "h": 104
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 10,
+      "at": 1370.2999999523163,
+      "state": "ready",
+      "player": {
+        "x": 672,
+        "y": 122,
+        "w": 96,
+        "h": 94
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 11,
+      "at": 1397.7000000476837,
+      "state": "ready",
+      "player": {
+        "x": 678,
+        "y": 126,
+        "w": 84,
+        "h": 84
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 12,
+      "at": 1429.7999999523163,
+      "state": "ready",
+      "player": {
+        "x": 688,
+        "y": 134,
+        "w": 66,
+        "h": 66
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 13,
+      "at": 1467.4000000953674,
+      "state": "ready",
+      "player": {
+        "x": 704,
+        "y": 146,
+        "w": 36,
+        "h": 36
+      },
+      "input": [
+        "space"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 14,
+      "at": 1524.7999999523163,
+      "state": "ready",
+      "player": {
+        "x": 716,
+        "y": 152,
+        "w": 18,
+        "h": 24
+      },
+      "input": [
+        "space"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 15,
+      "at": 1565.7999999523163,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 16,
+      "at": 1591.7000000476837,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 17,
+      "at": 1622.9000000953674,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 18,
+      "at": 1655.2999999523163,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 19,
+      "at": 1698.7000000476837,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 20,
+      "at": 1751.5999999046326,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 21,
+      "at": 1778,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 22,
+      "at": 1810.2999999523163,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 23,
+      "at": 1861,
+      "state": "start-wait",
+      "player": {
+        "x": 720,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 24,
+      "at": 1893.9000000953674,
+      "state": "edge-1",
+      "player": {
+        "x": 712,
+        "y": 150,
+        "w": 14,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 25,
+      "at": 1924.4000000953674,
+      "state": "edge-1",
+      "player": {
+        "x": 706,
+        "y": 148,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 26,
+      "at": 1933.7999999523163,
+      "state": "edge-1",
+      "player": {
+        "x": 700,
+        "y": 148,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 27,
+      "at": 1977.4000000953674,
+      "state": "edge-1",
+      "player": {
+        "x": 694,
+        "y": 148,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 28,
+      "at": 2012.4000000953674,
+      "state": "edge-1",
+      "player": {
+        "x": 692,
+        "y": 148,
+        "w": 16,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 29,
+      "at": 2040.7000000476837,
+      "state": "edge-1",
+      "player": {
+        "x": 686,
+        "y": 150,
+        "w": 10,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 30,
+      "at": 2107.2000000476837,
+      "state": "jump-1",
+      "player": {
+        "x": 672,
+        "y": 150,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 31,
+      "at": 2141.4000000953674,
+      "state": "jump-1",
+      "player": {
+        "x": 666,
+        "y": 142,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 32,
+      "at": 2159.2999999523163,
+      "state": "jump-1",
+      "player": {
+        "x": 660,
+        "y": 136,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 33,
+      "at": 2194.9000000953674,
+      "state": "jump-1",
+      "player": {
+        "x": 654,
+        "y": 136,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 34,
+      "at": 2227.4000000953674,
+      "state": "jump-1",
+      "player": {
+        "x": 648,
+        "y": 142,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 35,
+      "at": 2262.5,
+      "state": "jump-1",
+      "player": {
+        "x": 642,
+        "y": 152,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 36,
+      "at": 2352.7000000476837,
+      "state": "jump-1",
+      "player": {
+        "x": 626,
+        "y": 184,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 37,
+      "at": 2376.2000000476837,
+      "state": "jump-1",
+      "player": {
+        "x": 620,
+        "y": 184,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 38,
+      "at": 2388.9000000953674,
+      "state": "landing-1",
+      "player": {
+        "x": 622,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 39,
+      "at": 2479.2000000476837,
+      "state": "landing-1",
+      "player": {
+        "x": 616,
+        "y": 186,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 40,
+      "at": 2506.0999999046326,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 41,
+      "at": 2536.5999999046326,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 42,
+      "at": 2565,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 43,
+      "at": 2613.9000000953674,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 44,
+      "at": 2638.2999999523163,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 45,
+      "at": 2676.5999999046326,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 46,
+      "at": 2708.9000000953674,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 47,
+      "at": 2734.5,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 48,
+      "at": 2779.5999999046326,
+      "state": "land-1",
+      "player": {
+        "x": 614,
+        "y": 186,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 49,
+      "at": 2817.7000000476837,
+      "state": "jump-2",
+      "player": {
+        "x": 604,
+        "y": 186,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 50,
+      "at": 2836.9000000953674,
+      "state": "jump-2",
+      "player": {
+        "x": 598,
+        "y": 178,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 51,
+      "at": 2878,
+      "state": "jump-2",
+      "player": {
+        "x": 592,
+        "y": 172,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 52,
+      "at": 2913.7000000476837,
+      "state": "jump-2",
+      "player": {
+        "x": 586,
+        "y": 172,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 53,
+      "at": 2944.5999999046326,
+      "state": "jump-2",
+      "player": {
+        "x": 580,
+        "y": 178,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 54,
+      "at": 2983.2000000476837,
+      "state": "jump-2",
+      "player": {
+        "x": 574,
+        "y": 188,
+        "w": 18,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 55,
+      "at": 3030.7999999523163,
+      "state": "jump-2",
+      "player": {
+        "x": 564,
+        "y": 212,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 56,
+      "at": 3060.7000000476837,
+      "state": "jump-2",
+      "player": {
+        "x": 560,
+        "y": 224,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 57,
+      "at": 3103.2999999523163,
+      "state": "jump-2",
+      "player": {
+        "x": 552,
+        "y": 220,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 58,
+      "at": 3130.7999999523163,
+      "state": "jump-2",
+      "player": {
+        "x": 546,
+        "y": 220,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 59,
+      "at": 3161.2999999523163,
+      "state": "landing-2",
+      "player": {
+        "x": 546,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 60,
+      "at": 3210.7999999523163,
+      "state": "landing-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 61,
+      "at": 3260.7000000476837,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 62,
+      "at": 3293.5,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 63,
+      "at": 3339.5999999046326,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 64,
+      "at": 3373,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 65,
+      "at": 3412.5,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 66,
+      "at": 3447.4000000953674,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 67,
+      "at": 3504.4000000953674,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 68,
+      "at": 3525.9000000953674,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 69,
+      "at": 3555.5,
+      "state": "land-2",
+      "player": {
+        "x": 540,
+        "y": 224,
+        "w": 10,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 70,
+      "at": 3589.2999999523163,
+      "state": "jump-3",
+      "player": {
+        "x": 528,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 71,
+      "at": 3631.5,
+      "state": "jump-3",
+      "player": {
+        "x": 522,
+        "y": 214,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 72,
+      "at": 3655,
+      "state": "jump-3",
+      "player": {
+        "x": 516,
+        "y": 208,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 73,
+      "at": 3696.0999999046326,
+      "state": "jump-3",
+      "player": {
+        "x": 510,
+        "y": 208,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 74,
+      "at": 3729.2000000476837,
+      "state": "jump-3",
+      "player": {
+        "x": 504,
+        "y": 214,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 75,
+      "at": 3759.4000000953674,
+      "state": "jump-3",
+      "player": {
+        "x": 498,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 76,
+      "at": 3792.2999999523163,
+      "state": "jump-3",
+      "player": {
+        "x": 492,
+        "y": 240,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 77,
+      "at": 3821.4000000953674,
+      "state": "jump-3",
+      "player": {
+        "x": 486,
+        "y": 260,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 78,
+      "at": 3870.5,
+      "state": "jump-3",
+      "player": {
+        "x": 476,
+        "y": 256,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 79,
+      "at": 3918.7000000476837,
+      "state": "landing-3",
+      "player": {
+        "x": 476,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 80,
+      "at": 3951.7999999523163,
+      "state": "landing-3",
+      "player": {
+        "x": 472,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 81,
+      "at": 3977.9000000953674,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 82,
+      "at": 4010.2999999523163,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 83,
+      "at": 4040.5,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 84,
+      "at": 4081.2000000476837,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 85,
+      "at": 4110.799999952316,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 86,
+      "at": 4148.599999904633,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 87,
+      "at": 4180.5,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 88,
+      "at": 4202.400000095367,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 89,
+      "at": 4246,
+      "state": "land-3",
+      "player": {
+        "x": 470,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 90,
+      "at": 4287.599999904633,
+      "state": "jump-4",
+      "player": {
+        "x": 460,
+        "y": 258,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 91,
+      "at": 4305.700000047684,
+      "state": "jump-4",
+      "player": {
+        "x": 454,
+        "y": 250,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 92,
+      "at": 4353.400000095367,
+      "state": "jump-4",
+      "player": {
+        "x": 448,
+        "y": 244,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 93,
+      "at": 4388.5,
+      "state": "jump-4",
+      "player": {
+        "x": 442,
+        "y": 244,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 94,
+      "at": 4412.799999952316,
+      "state": "jump-4",
+      "player": {
+        "x": 436,
+        "y": 250,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 95,
+      "at": 4442,
+      "state": "jump-4",
+      "player": {
+        "x": 430,
+        "y": 260,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 96,
+      "at": 4503,
+      "state": "jump-4",
+      "player": {
+        "x": 420,
+        "y": 286,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 97,
+      "at": 4526.5,
+      "state": "jump-4",
+      "player": {
+        "x": 416,
+        "y": 294,
+        "w": 16,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 98,
+      "at": 4562.5,
+      "state": "jump-4",
+      "player": {
+        "x": 408,
+        "y": 292,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 99,
+      "at": 4604.700000047684,
+      "state": "jump-4",
+      "player": {
+        "x": 402,
+        "y": 292,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 100,
+      "at": 4633.200000047684,
+      "state": "landing-4",
+      "player": {
+        "x": 402,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 101,
+      "at": 4659.799999952316,
+      "state": "landing-4",
+      "player": {
+        "x": 398,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 102,
+      "at": 4696.799999952316,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 103,
+      "at": 4734.299999952316,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 104,
+      "at": 4795.099999904633,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 105,
+      "at": 4826.700000047684,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 106,
+      "at": 4863,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 107,
+      "at": 4891,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 108,
+      "at": 4924.700000047684,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 109,
+      "at": 4970,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 110,
+      "at": 4991.5,
+      "state": "land-4",
+      "player": {
+        "x": 396,
+        "y": 294,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 111,
+      "at": 5012.700000047684,
+      "state": "jump-5",
+      "player": {
+        "x": 388,
+        "y": 294,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 112,
+      "at": 5027.900000095367,
+      "state": "jump-5",
+      "player": {
+        "x": 384,
+        "y": 290,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 113,
+      "at": 5109.599999904633,
+      "state": "jump-5",
+      "player": {
+        "x": 370,
+        "y": 280,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left",
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 114,
+      "at": 5178.700000047684,
+      "state": "jump-5",
+      "player": {
+        "x": 358,
+        "y": 296,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 115,
+      "at": 5214.5,
+      "state": "jump-5",
+      "player": {
+        "x": 352,
+        "y": 312,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 116,
+      "at": 5250.200000047684,
+      "state": "jump-5",
+      "player": {
+        "x": 346,
+        "y": 332,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 117,
+      "at": 5279.900000095367,
+      "state": "jump-5",
+      "player": {
+        "x": 342,
+        "y": 330,
+        "w": 14,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 118,
+      "at": 5304.200000047684,
+      "state": "jump-5",
+      "player": {
+        "x": 334,
+        "y": 328,
+        "w": 20,
+        "h": 26
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 119,
+      "at": 5321.099999904633,
+      "state": "landing-5",
+      "player": {
+        "x": 334,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 120,
+      "at": 5363.099999904633,
+      "state": "landing-5",
+      "player": {
+        "x": 330,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 121,
+      "at": 5408.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 122,
+      "at": 5450.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 123,
+      "at": 5529.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 124,
+      "at": 5567.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 125,
+      "at": 5612.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 126,
+      "at": 5649.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 127,
+      "at": 5703.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 128,
+      "at": 5746.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 129,
+      "at": 5788.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 130,
+      "at": 5862.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 131,
+      "at": 5924.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 132,
+      "at": 5989.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 133,
+      "at": 6068.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 134,
+      "at": 6093.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 135,
+      "at": 6106.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 136,
+      "at": 6143.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 137,
+      "at": 6181.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 138,
+      "at": 6212,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 139,
+      "at": 6240.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 140,
+      "at": 6283.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 141,
+      "at": 6300.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 142,
+      "at": 6353.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 143,
+      "at": 6398.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 144,
+      "at": 6424.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 145,
+      "at": 6485.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 146,
+      "at": 6504.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 147,
+      "at": 6565.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 148,
+      "at": 6603.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 149,
+      "at": 6625.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 150,
+      "at": 6672,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 151,
+      "at": 6712.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 152,
+      "at": 6745.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 153,
+      "at": 6771.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 154,
+      "at": 6815.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 155,
+      "at": 6846.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 156,
+      "at": 6873.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 157,
+      "at": 6919,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 158,
+      "at": 6957.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 159,
+      "at": 6998.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 160,
+      "at": 7025.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 161,
+      "at": 7061.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 162,
+      "at": 7105.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 163,
+      "at": 7129.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 164,
+      "at": 7185.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 165,
+      "at": 7232.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 166,
+      "at": 7260.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 167,
+      "at": 7330.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 168,
+      "at": 7351.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 169,
+      "at": 7408.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 170,
+      "at": 7430.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 171,
+      "at": 7486.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 172,
+      "at": 7512.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 173,
+      "at": 7552.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 174,
+      "at": 7568.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 175,
+      "at": 7594.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 176,
+      "at": 7621.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 177,
+      "at": 7643.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 178,
+      "at": 7676.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 179,
+      "at": 7709.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 180,
+      "at": 7747.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 181,
+      "at": 7777.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 182,
+      "at": 7835.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 183,
+      "at": 7869.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 184,
+      "at": 7885.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 185,
+      "at": 7928.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 186,
+      "at": 7968.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 187,
+      "at": 7986.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 188,
+      "at": 8026.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 189,
+      "at": 8073.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 190,
+      "at": 8093,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 191,
+      "at": 8124.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 192,
+      "at": 8156.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 193,
+      "at": 8199.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 194,
+      "at": 8246.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 195,
+      "at": 8284.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 196,
+      "at": 8307.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 197,
+      "at": 8341.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 198,
+      "at": 8382.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 199,
+      "at": 8420.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 200,
+      "at": 8499.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 201,
+      "at": 8578.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 202,
+      "at": 8602.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 203,
+      "at": 8625,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 204,
+      "at": 8658.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 205,
+      "at": 8700.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 206,
+      "at": 8724.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 207,
+      "at": 8763.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 208,
+      "at": 8802,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 209,
+      "at": 8844.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 340,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 210,
+      "at": 8885,
+      "state": "leftmost-land",
+      "player": {
+        "x": 322,
+        "y": 338,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 211,
+      "at": 8918.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 346,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 212,
+      "at": 8938.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 348,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 213,
+      "at": 8978.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 352,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 214,
+      "at": 9017.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 356,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 215,
+      "at": 9041.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 358,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 216,
+      "at": 9098.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 326,
+        "y": 364,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 217,
+      "at": 9135.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 322,
+        "y": 364,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 218,
+      "at": 9167,
+      "state": "leftmost-land",
+      "player": {
+        "x": 324,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 219,
+      "at": 9195.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 320,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 220,
+      "at": 9237.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 316,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 221,
+      "at": 9255,
+      "state": "leftmost-land",
+      "player": {
+        "x": 314,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 222,
+      "at": 9276.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 312,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 223,
+      "at": 9331.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 306,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 224,
+      "at": 9358.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 304,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 225,
+      "at": 9402.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 300,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 226,
+      "at": 9457.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 296,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 227,
+      "at": 9465.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 292,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 228,
+      "at": 9517.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 288,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 229,
+      "at": 9549.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 286,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 230,
+      "at": 9568.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 282,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 231,
+      "at": 9626.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 278,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 232,
+      "at": 9671.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 274,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 233,
+      "at": 9756,
+      "state": "leftmost-land",
+      "player": {
+        "x": 266,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 234,
+      "at": 9808.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 260,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 235,
+      "at": 9841.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 256,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 236,
+      "at": 9893.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 250,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 237,
+      "at": 9925.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 248,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 238,
+      "at": 9986,
+      "state": "leftmost-land",
+      "player": {
+        "x": 244,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 239,
+      "at": 10013.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 240,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 240,
+      "at": 10043.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 236,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 241,
+      "at": 10089.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 232,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 242,
+      "at": 10117.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 230,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 243,
+      "at": 10173.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 224,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 244,
+      "at": 10198.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 222,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 245,
+      "at": 10225.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 218,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 246,
+      "at": 10295.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 212,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 247,
+      "at": 10305.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 210,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 248,
+      "at": 11317.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 200,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 249,
+      "at": 11362,
+      "state": "leftmost-land",
+      "player": {
+        "x": 194,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 250,
+      "at": 11391.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 192,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 251,
+      "at": 11422.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 188,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 252,
+      "at": 11443.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 186,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 253,
+      "at": 11499.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 182,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 254,
+      "at": 11524.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 178,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 255,
+      "at": 11569.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 174,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 256,
+      "at": 11593,
+      "state": "leftmost-land",
+      "player": {
+        "x": 172,
+        "y": 366,
+        "w": 10,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 257,
+      "at": 11631.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 366,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 258,
+      "at": 11673.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 364,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 259,
+      "at": 11698.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 360,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 260,
+      "at": 11730.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 358,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 261,
+      "at": 11770.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 356,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 262,
+      "at": 11785.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 354,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 263,
+      "at": 11851.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 350,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 264,
+      "at": 11885.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 348,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 265,
+      "at": 11927.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 346,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 266,
+      "at": 11965.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 342,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 267,
+      "at": 12011.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 340,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 268,
+      "at": 12071.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 336,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 269,
+      "at": 12115.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 334,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 270,
+      "at": 12141.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 271,
+      "at": 12164.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 332,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 272,
+      "at": 12218.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 326,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 273,
+      "at": 12244.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 324,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 274,
+      "at": 12310.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 320,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 275,
+      "at": 12322.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 318,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 276,
+      "at": 12342.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 320,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 277,
+      "at": 12381.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 314,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 278,
+      "at": 12427.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 312,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 279,
+      "at": 12434,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 310,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 280,
+      "at": 12489.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 308,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 281,
+      "at": 12535.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 306,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 282,
+      "at": 12560.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 302,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 283,
+      "at": 12595.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 300,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 284,
+      "at": 12633.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 298,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 285,
+      "at": 12651.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 296,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 286,
+      "at": 12700.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 294,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 287,
+      "at": 12748.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 292,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 288,
+      "at": 12776.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 288,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 289,
+      "at": 12809.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 286,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 290,
+      "at": 12835.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 286,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 291,
+      "at": 12859.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 282,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 292,
+      "at": 12897.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 280,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 293,
+      "at": 12927,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 278,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 294,
+      "at": 12962.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 276,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 295,
+      "at": 12992.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 274,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 296,
+      "at": 13022.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 272,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 297,
+      "at": 13068.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 268,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 298,
+      "at": 13125.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 266,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 299,
+      "at": 13149.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 264,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 300,
+      "at": 13173.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 260,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 301,
+      "at": 13207.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 258,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 302,
+      "at": 13244.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 256,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 303,
+      "at": 13273.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 254,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 304,
+      "at": 13309.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 252,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 305,
+      "at": 13353.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 250,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 306,
+      "at": 13373.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 248,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 307,
+      "at": 13411.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 246,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 308,
+      "at": 13446.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 244,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 309,
+      "at": 13478,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 240,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 310,
+      "at": 13510.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 238,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 311,
+      "at": 13554.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 236,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 312,
+      "at": 13576.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 234,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 313,
+      "at": 13609.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 232,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 314,
+      "at": 13647.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 230,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 315,
+      "at": 13701.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 226,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 316,
+      "at": 13736.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 224,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 317,
+      "at": 13771.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 224,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 318,
+      "at": 13786.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 220,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 319,
+      "at": 13826.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 218,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 320,
+      "at": 13874.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 214,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 321,
+      "at": 13893.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 212,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 322,
+      "at": 13923.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 210,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 323,
+      "at": 13957.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 208,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 324,
+      "at": 13982.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 210,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 325,
+      "at": 14009.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 204,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 326,
+      "at": 14064.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 202,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 327,
+      "at": 14113.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 198,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 328,
+      "at": 14189.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 194,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 329,
+      "at": 14227.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 190,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 330,
+      "at": 14260.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 188,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 331,
+      "at": 14289.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 186,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 332,
+      "at": 14344.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 182,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 333,
+      "at": 14387,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 180,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 334,
+      "at": 14419.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 178,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 335,
+      "at": 14476.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 174,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 336,
+      "at": 14542.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 170,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 337,
+      "at": 14603.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 166,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 338,
+      "at": 14659.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 162,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 339,
+      "at": 14701.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 160,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 340,
+      "at": 14774.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 154,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 341,
+      "at": 14785.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 152,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 342,
+      "at": 14830.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 150,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 343,
+      "at": 14847.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 148,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 344,
+      "at": 14882.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 148,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 345,
+      "at": 14907.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 144,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 346,
+      "at": 14940.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 142,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 347,
+      "at": 14979.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 140,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 348,
+      "at": 15010.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 138,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 349,
+      "at": 15043.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 136,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 350,
+      "at": 15081.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 132,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 351,
+      "at": 15101.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 130,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 352,
+      "at": 15146.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 128,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 353,
+      "at": 15188.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 126,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 354,
+      "at": 15211.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 124,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 355,
+      "at": 15259.299999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 122,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 356,
+      "at": 15303.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 118,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 357,
+      "at": 15328.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 116,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 358,
+      "at": 15350.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 118,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 359,
+      "at": 15415.5,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 112,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 360,
+      "at": 15435,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 108,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 361,
+      "at": 15503.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 106,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 362,
+      "at": 15573.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 102,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 363,
+      "at": 15590.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 98,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 364,
+      "at": 15634.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 96,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 365,
+      "at": 15658,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 94,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 366,
+      "at": 15704.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 90,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 367,
+      "at": 15737.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 90,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 368,
+      "at": 15778.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 86,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 369,
+      "at": 15838.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 82,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 370,
+      "at": 15869.900000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 80,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 371,
+      "at": 15911.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 76,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 372,
+      "at": 15952,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 74,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 373,
+      "at": 15995.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 374,
+      "at": 16022.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 28
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 375,
+      "at": 16071.799999952316,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 376,
+      "at": 16105.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 22
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 377,
+      "at": 16147,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 20
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 378,
+      "at": 16176,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 18
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 379,
+      "at": 16212.099999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 16
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 380,
+      "at": 16256.200000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 14
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 381,
+      "at": 16279.700000047684,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 10
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 382,
+      "at": 16310.599999904633,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 8
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 383,
+      "at": 16382.400000095367,
+      "state": "leftmost-land",
+      "player": {
+        "x": 168,
+        "y": 70,
+        "w": 12,
+        "h": 6
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 384,
+      "at": 17387.900000095367,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 385,
+      "at": 17424.400000095367,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 386,
+      "at": 17442.200000047684,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 387,
+      "at": 17473.299999952316,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 388,
+      "at": 17532.5,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 389,
+      "at": 17556.200000047684,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 390,
+      "at": 17579.299999952316,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 391,
+      "at": 17652.599999904633,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 392,
+      "at": 17679.099999904633,
+      "state": "leftmost-land",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "land-1",
+      "file": "poki14-5-sprite-center-full-platform-route-0-land-1.png"
+    },
+    {
+      "state": "land-2",
+      "file": "poki14-5-sprite-center-full-platform-route-1-land-2.png"
+    },
+    {
+      "state": "land-3",
+      "file": "poki14-5-sprite-center-full-platform-route-2-land-3.png"
+    },
+    {
+      "state": "land-4",
+      "file": "poki14-5-sprite-center-full-platform-route-3-land-4.png"
+    },
+    {
+      "state": "leftmost-land",
+      "file": "poki14-5-sprite-center-full-platform-route-4-leftmost-land.png"
+    },
+    {
+      "state": "leftmost-frame-120",
+      "file": "poki14-5-sprite-center-full-platform-route-5-leftmost-frame-120.png"
+    },
+    {
+      "state": "leftmost-frame-144",
+      "file": "poki14-5-sprite-center-full-platform-route-6-leftmost-frame-144.png"
+    },
+    {
+      "state": "leftmost-frame-168",
+      "file": "poki14-5-sprite-center-full-platform-route-7-leftmost-frame-168.png"
+    },
+    {
+      "state": "leftmost-frame-192",
+      "file": "poki14-5-sprite-center-full-platform-route-8-leftmost-frame-192.png"
+    },
+    {
+      "state": "leftmost-frame-216",
+      "file": "poki14-5-sprite-center-full-platform-route-9-leftmost-frame-216.png"
+    },
+    {
+      "state": "leftmost-frame-240",
+      "file": "poki14-5-sprite-center-full-platform-route-10-leftmost-frame-240.png"
+    },
+    {
+      "state": "leftmost-frame-264",
+      "file": "poki14-5-sprite-center-full-platform-route-11-leftmost-frame-264.png"
+    },
+    {
+      "state": "leftmost-frame-288",
+      "file": "poki14-5-sprite-center-full-platform-route-12-leftmost-frame-288.png"
+    },
+    {
+      "state": "leftmost-frame-312",
+      "file": "poki14-5-sprite-center-full-platform-route-13-leftmost-frame-312.png"
+    },
+    {
+      "state": "leftmost-frame-336",
+      "file": "poki14-5-sprite-center-full-platform-route-14-leftmost-frame-336.png"
+    },
+    {
+      "state": "leftmost-frame-360",
+      "file": "poki14-5-sprite-center-full-platform-route-15-leftmost-frame-360.png"
+    },
+    {
+      "state": "leftmost-frame-384",
+      "file": "poki14-5-sprite-center-full-platform-route-16-leftmost-frame-384.png"
+    },
+    {
+      "state": "death",
+      "file": "poki14-5-sprite-center-full-platform-route-17-death.png"
+    }
+  ]
+}

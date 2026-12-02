@@ -1,0 +1,802 @@
+[
+  {
+    "file": "poki4-stage5-center-ride-1-initial.png",
+    "frame": 30,
+    "state": "initial",
+    "at_ms": 996.6000000014901,
+    "center": [
+      82.5,
+      413.5
+    ],
+    "angle_degrees": -0.0,
+    "observed_length": 210.0,
+    "thickness": 20.0,
+    "cropped_left": true,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-2-stop-walking.png",
+    "frame": 35,
+    "state": "stop-walking",
+    "at_ms": 1175.5,
+    "center": [
+      107.09,
+      413.34
+    ],
+    "angle_degrees": 2.93,
+    "observed_length": 235.18,
+    "thickness": 22.67,
+    "cropped_left": true,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-3-frame-48.png",
+    "frame": 48,
+    "state": "frame-48",
+    "at_ms": 1547,
+    "center": [
+      173.03,
+      413.4
+    ],
+    "angle_degrees": 13.75,
+    "observed_length": 255.48,
+    "thickness": 22.43,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-4-frame-72.png",
+    "frame": 72,
+    "state": "frame-72",
+    "at_ms": 2382.10000000149,
+    "center": [
+      318.76,
+      413.32
+    ],
+    "angle_degrees": 29.4,
+    "observed_length": 254.35,
+    "thickness": 22.19,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-5-frame-96.png",
+    "frame": 96,
+    "state": "frame-96",
+    "at_ms": 4184.5,
+    "center": [
+      476.33,
+      413.49
+    ],
+    "angle_degrees": 28.87,
+    "observed_length": 254.23,
+    "thickness": 22.11,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-6-before-lower-right-gear.png",
+    "frame": 115,
+    "state": "before-lower-right-gear",
+    "at_ms": 4807.9000000059605,
+    "center": [
+      589.6,
+      414.37
+    ],
+    "angle_degrees": 28.29,
+    "observed_length": 248.11,
+    "thickness": 22.77,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-7-frame-120.png",
+    "frame": 120,
+    "state": "frame-120",
+    "at_ms": 4973.30000000447,
+    "center": [
+      616.47,
+      413.7
+    ],
+    "angle_degrees": 28.28,
+    "observed_length": 255.22,
+    "thickness": 22.28,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-8-after-hop.png",
+    "frame": 130,
+    "state": "after-hop",
+    "at_ms": 5293.80000000447,
+    "center": [
+      672.82,
+      413.54
+    ],
+    "angle_degrees": 27.76,
+    "observed_length": 256.65,
+    "thickness": 22.37,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-9-frame-144.png",
+    "frame": 144,
+    "state": "frame-144",
+    "at_ms": 5766,
+    "center": [
+      755.28,
+      413.34
+    ],
+    "angle_degrees": 28.3,
+    "observed_length": 253.87,
+    "thickness": 22.44,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-10-frame-168.png",
+    "frame": 168,
+    "state": "frame-168",
+    "at_ms": 6595.20000000298,
+    "center": [
+      873.15,
+      401.46
+    ],
+    "angle_degrees": 24.0,
+    "observed_length": 223.44,
+    "thickness": 22.51,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-11-frame-192.png",
+    "frame": 192,
+    "state": "frame-192",
+    "at_ms": 7426.10000000149,
+    "center": [
+      873.86,
+      307.34
+    ],
+    "angle_degrees": -26.54,
+    "observed_length": 223.92,
+    "thickness": 22.25,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-12-frame-216.png",
+    "frame": 216,
+    "state": "frame-216",
+    "at_ms": 8255.60000000149,
+    "center": [
+      873.34,
+      213.39
+    ],
+    "angle_degrees": -32.27,
+    "observed_length": 232.08,
+    "thickness": 22.21,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-13-frame-240.png",
+    "frame": 240,
+    "state": "frame-240",
+    "at_ms": 9082.10000000149,
+    "center": [
+      873.26,
+      198.27
+    ],
+    "angle_degrees": -32.26,
+    "observed_length": 232.08,
+    "thickness": 22.2,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-14-upper-right-arrival.png",
+    "frame": 247,
+    "state": "upper-right-arrival",
+    "at_ms": 9325.60000000149,
+    "center": [
+      873.26,
+      198.27
+    ],
+    "angle_degrees": -32.26,
+    "observed_length": 232.08,
+    "thickness": 22.2,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-15-frame-264.png",
+    "frame": 264,
+    "state": "frame-264",
+    "at_ms": 9916.60000000149,
+    "center": [
+      848.42,
+      197.88
+    ],
+    "angle_degrees": -20.4,
+    "observed_length": 245.96,
+    "thickness": 22.4,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-center-ride-16-stable-upper-right.png",
+    "frame": 282,
+    "state": "stable-upper-right",
+    "at_ms": 10533.40000000596,
+    "center": [
+      812.31,
+      197.66
+    ],
+    "angle_degrees": -2.45,
+    "observed_length": 254.63,
+    "thickness": 22.64,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-0-initial.png",
+    "frame": 29,
+    "state": "initial",
+    "at_ms": 964.8999999985099,
+    "center": [
+      82.5,
+      413.5
+    ],
+    "angle_degrees": -0.0,
+    "observed_length": 210.0,
+    "thickness": 20.0,
+    "cropped_left": true,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-1-stop-walking.png",
+    "frame": 34,
+    "state": "stop-walking",
+    "at_ms": 1143.2999999970198,
+    "center": [
+      107.15,
+      413.37
+    ],
+    "angle_degrees": 3.42,
+    "observed_length": 235.32,
+    "thickness": 22.79,
+    "cropped_left": true,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-2-frame-72.png",
+    "frame": 72,
+    "state": "frame-72",
+    "at_ms": 2457,
+    "center": [
+      339.16,
+      413.22
+    ],
+    "angle_degrees": 29.37,
+    "observed_length": 254.83,
+    "thickness": 22.09,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-3-frame-108.png",
+    "frame": 108,
+    "state": "frame-108",
+    "at_ms": 3699.2999999970198,
+    "center": [
+      558.6,
+      412.74
+    ],
+    "angle_degrees": 28.61,
+    "observed_length": 255.67,
+    "thickness": 22.24,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-4-before-lower-right-gear.png",
+    "frame": 112,
+    "state": "before-lower-right-gear",
+    "at_ms": 3832.10000000149,
+    "center": [
+      585.91,
+      416.05
+    ],
+    "angle_degrees": 28.43,
+    "observed_length": 244.92,
+    "thickness": 22.21,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-5-after-lower-hop.png",
+    "frame": 125,
+    "state": "after-lower-hop",
+    "at_ms": 4280.29999999702,
+    "center": [
+      660.71,
+      413.28
+    ],
+    "angle_degrees": 28.01,
+    "observed_length": 255.6,
+    "thickness": 22.22,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-6-frame-144.png",
+    "frame": 144,
+    "state": "frame-144",
+    "at_ms": 4943.29999999702,
+    "center": [
+      776.18,
+      413.53
+    ],
+    "angle_degrees": 28.1,
+    "observed_length": 253.83,
+    "thickness": 22.42,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-7-frame-180.png",
+    "frame": 180,
+    "state": "frame-180",
+    "at_ms": 6182,
+    "center": [
+      873.29,
+      338.49
+    ],
+    "angle_degrees": -9.25,
+    "observed_length": 213.42,
+    "thickness": 22.6,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-8-frame-216.png",
+    "frame": 216,
+    "state": "frame-216",
+    "at_ms": 7434.60000000149,
+    "center": [
+      873.26,
+      198.27
+    ],
+    "angle_degrees": -32.26,
+    "observed_length": 232.08,
+    "thickness": 22.2,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-9-frame-252.png",
+    "frame": 252,
+    "state": "frame-252",
+    "at_ms": 8672.29999999702,
+    "center": [
+      862.6,
+      198.22
+    ],
+    "angle_degrees": -27.74,
+    "observed_length": 239.08,
+    "thickness": 22.25,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-10-upper-return.png",
+    "frame": 259,
+    "state": "upper-return",
+    "at_ms": 8916.10000000149,
+    "center": [
+      848.42,
+      197.88
+    ],
+    "angle_degrees": -20.4,
+    "observed_length": 245.96,
+    "thickness": 22.4,
+    "cropped_left": false,
+    "cropped_right": true,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-11-frame-288.png",
+    "frame": 288,
+    "state": "frame-288",
+    "at_ms": 9914.39999999851,
+    "center": [
+      789.95,
+      197.85
+    ],
+    "angle_degrees": -1.58,
+    "observed_length": 251.43,
+    "thickness": 22.77,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-12-before-upper-gear-1-at-732.png",
+    "frame": 288,
+    "state": "before-upper-gear-1-at-732",
+    "at_ms": 9914.39999999851,
+    "center": [
+      789.95,
+      197.85
+    ],
+    "angle_degrees": -1.58,
+    "observed_length": 251.43,
+    "thickness": 22.77,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-13-after-upper-hop-1.png",
+    "frame": 300,
+    "state": "after-upper-hop-1",
+    "at_ms": 10332.29999999702,
+    "center": [
+      764.5,
+      198.02
+    ],
+    "angle_degrees": -1.69,
+    "observed_length": 254.36,
+    "thickness": 22.76,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-14-frame-324.png",
+    "frame": 324,
+    "state": "frame-324",
+    "at_ms": 11157,
+    "center": [
+      716.49,
+      197.72
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.71,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-15-recentered-1.png",
+    "frame": 344,
+    "state": "recentered-1",
+    "at_ms": 11847,
+    "center": [
+      675.07,
+      197.39
+    ],
+    "angle_degrees": -1.58,
+    "observed_length": 253.4,
+    "thickness": 22.16,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-16-frame-360.png",
+    "frame": 360,
+    "state": "frame-360",
+    "at_ms": 12396.39999999851,
+    "center": [
+      659.01,
+      197.34
+    ],
+    "angle_degrees": -1.25,
+    "observed_length": 219.43,
+    "thickness": 22.3,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-17-before-upper-gear-2-at-549.png",
+    "frame": 387,
+    "state": "before-upper-gear-2-at-549",
+    "at_ms": 13342.89999999851,
+    "center": [
+      584.52,
+      198.08
+    ],
+    "angle_degrees": -1.73,
+    "observed_length": 254.34,
+    "thickness": 22.78,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-18-frame-396.png",
+    "frame": 396,
+    "state": "frame-396",
+    "at_ms": 13640.79999999702,
+    "center": [
+      566.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-19-after-upper-hop-2.png",
+    "frame": 400,
+    "state": "after-upper-hop-2",
+    "at_ms": 13783.29999999702,
+    "center": [
+      557.51,
+      197.73
+    ],
+    "angle_degrees": -1.45,
+    "observed_length": 254.3,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-20-recentered-2.png",
+    "frame": 427,
+    "state": "recentered-2",
+    "at_ms": 14716.10000000149,
+    "center": [
+      503.32,
+      197.19
+    ],
+    "angle_degrees": -1.66,
+    "observed_length": 254.21,
+    "thickness": 22.12,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-21-frame-432.png",
+    "frame": 432,
+    "state": "frame-432",
+    "at_ms": 14880.29999999702,
+    "center": [
+      491.65,
+      197.4
+    ],
+    "angle_degrees": -1.58,
+    "observed_length": 254.18,
+    "thickness": 22.21,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-22-frame-468.png",
+    "frame": 468,
+    "state": "frame-468",
+    "at_ms": 16144.89999999851,
+    "center": [
+      416.49,
+      197.74
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.48,
+    "thickness": 22.76,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-23-frame-504.png",
+    "frame": 504,
+    "state": "frame-504",
+    "at_ms": 17373.79999999702,
+    "center": [
+      359.73,
+      196.73
+    ],
+    "angle_degrees": -1.68,
+    "observed_length": 223.08,
+    "thickness": 22.14,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-24-before-middle-return-dodge-at-392.png",
+    "frame": 504,
+    "state": "before-middle-return-dodge-at-392",
+    "at_ms": 17373.79999999702,
+    "center": [
+      359.73,
+      196.73
+    ],
+    "angle_degrees": -1.68,
+    "observed_length": 223.08,
+    "thickness": 22.14,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-25-after-middle-return-dodge.png",
+    "frame": 515,
+    "state": "after-middle-return-dodge",
+    "at_ms": 17747,
+    "center": [
+      320.52,
+      197.69
+    ],
+    "angle_degrees": -1.43,
+    "observed_length": 254.27,
+    "thickness": 22.74,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-26-frame-540.png",
+    "frame": 540,
+    "state": "frame-540",
+    "at_ms": 18615,
+    "center": [
+      269.49,
+      198.03
+    ],
+    "angle_degrees": -1.72,
+    "observed_length": 254.22,
+    "thickness": 22.69,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-27-frame-576.png",
+    "frame": 576,
+    "state": "frame-576",
+    "at_ms": 19861.69999999553,
+    "center": [
+      227.49,
+      197.74
+    ],
+    "angle_degrees": -1.46,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-28-frame-612.png",
+    "frame": 612,
+    "state": "frame-612",
+    "at_ms": 21107.69999999553,
+    "center": [
+      227.49,
+      197.74
+    ],
+    "angle_degrees": -1.46,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-29-frame-648.png",
+    "frame": 648,
+    "state": "frame-648",
+    "at_ms": 22348.79999999702,
+    "center": [
+      227.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-30-frame-684.png",
+    "frame": 684,
+    "state": "frame-684",
+    "at_ms": 23592.5,
+    "center": [
+      227.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-31-frame-720.png",
+    "frame": 720,
+    "state": "frame-720",
+    "at_ms": 24832.69999999553,
+    "center": [
+      227.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-32-frame-756.png",
+    "frame": 756,
+    "state": "frame-756",
+    "at_ms": 26083.29999999702,
+    "center": [
+      227.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  },
+  {
+    "file": "poki4-stage5-short-return-dodge-33-frame-792.png",
+    "frame": 792,
+    "state": "frame-792",
+    "at_ms": 27321.5,
+    "center": [
+      227.49,
+      197.76
+    ],
+    "angle_degrees": -1.47,
+    "observed_length": 254.33,
+    "thickness": 22.79,
+    "cropped_left": false,
+    "cropped_right": false,
+    "method": "PNG terrain mask; circular gears excluded; minimum-area oriented rectangle."
+  }
+]

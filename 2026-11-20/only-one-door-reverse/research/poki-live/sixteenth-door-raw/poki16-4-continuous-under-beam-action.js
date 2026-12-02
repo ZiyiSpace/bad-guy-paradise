@@ -1,0 +1,10 @@
+if(state==='start'){send('up',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+4){release();mark('prepare');}
+if(state==='prepare'&&count>=arrivalFrame+20){capture('retry-idle');send('right',true);mark('run-on-beam');}
+if(state==='run-on-beam'&&pl&&pl.x>=150&&pl.w<32){release();send('up',true);mark('test-jump');capture('before-jump');}
+if(state==='test-jump'&&count>=arrivalFrame+4){release();mark('observe-jump');}
+if(state==='observe-jump'&&count>=arrivalFrame+12){capture('after-jump');send('right',true);mark('continue-right');}
+if(state==='continue-right'&&pl&&pl.x>=780&&pl.w<32){release();send('up',true);capture('right-end-gravity-toggle');mark('toggle-down');}
+if(state==='toggle-down'&&count>=arrivalFrame+4){release();mark('observe-right-end');}
+if(state==='observe-right-end'&&pl&&pl.y>=216&&pl.y<=228&&pl.w<32){send('right',true);mark('right-wall-approach');capture('back-on-top');}
+if(state==='right-wall-approach'&&count>=arrivalFrame+50){release();capture('right-wall-result');stop=true;}

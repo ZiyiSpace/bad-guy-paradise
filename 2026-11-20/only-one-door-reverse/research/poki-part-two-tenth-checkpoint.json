@@ -1,0 +1,51 @@
+{
+  "source_passed": [
+    "2-10-1",
+    "2-10-2",
+    "2-10-3",
+    "2-10-4",
+    "2-10-5"
+  ],
+  "replica_passed": [
+    "2-10-1",
+    "2-10-2",
+    "2-10-3",
+    "2-10-4",
+    "2-10-5"
+  ],
+  "ready_for_1_to_1": false,
+  "active": "2-11-1",
+  "phase": "eleventh-source-entry",
+  "current_original": {
+    "task_space": 11,
+    "page": "p1",
+    "state": "Reload recovered the maps. Clicked yellow second-chapter group11 at normalized690/319 and observed stable first-room actor222/114 and one filled progress box; no gameplay route sent."
+  },
+  "latest_source_evidence": "poki-part-two-tenth-1-source-pass.json",
+  "pending": "Continue remaining source groups; retain original4/5 single-capture gaps, exact dynamics, native RGB, HUD/map and phone work.",
+  "verification": {
+    "original_passed": 5,
+    "full_single_captures": [
+      "2-10-1",
+      "2-10-2",
+      "2-10-3"
+    ],
+    "segmented_captures": [
+      "2-10-4",
+      "2-10-5"
+    ],
+    "frozen_file_hashes_verified": 277,
+    "method_comparison": "Visible trace geometry and actor paths compared with independent native successor PNGs; failed direct walk, early jump, static roof target and left third-portal approaches retained in/tmp.",
+    "local_tenth_passed": 5,
+    "exact_1_to_1_passed": false,
+    "local_continuous_successor": "2-11-1",
+    "local_boundary_checks": 5
+  },
+  "reconstruction_revision": "tenth-20261126-r1",
+  "latest_local_evidence": "poki-part-two-tenth-reconstruction.json",
+  "current_local": {
+    "task_space": 11,
+    "page": "p2",
+    "successor_observed": "2-11-1"
+  }
+}

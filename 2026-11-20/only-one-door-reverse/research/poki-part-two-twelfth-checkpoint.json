@@ -1,0 +1,270 @@
+{
+  "active": "2-12-5",
+  "phase": "five-rooms-passed-next-mainline-pending",
+  "task_space": 13,
+  "source_page": "p1",
+  "local_page": "p2",
+  "source_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4",
+    "2-12-5"
+  ],
+  "replica_passed": [
+    "2-12-1",
+    "2-12-2",
+    "2-12-3",
+    "2-12-4",
+    "2-12-5"
+  ],
+  "ready_for_1_to_1": false,
+  "prior_group": "poki-part-two-eleventh-fifth-reconstruction.json",
+  "source_state": "Original main map after fifth passage; next selected mainline door still to inspect.",
+  "geometry": {
+    "spawn": [
+      42,
+      402
+    ],
+    "left_wall": [
+      0,
+      0,
+      30,
+      540
+    ],
+    "right_wall": [
+      930,
+      0,
+      30,
+      540
+    ],
+    "spawn_ledge": [
+      0,
+      432,
+      66,
+      36
+    ],
+    "middle_left": [
+      0,
+      252,
+      462,
+      72
+    ],
+    "middle_right": [
+      498,
+      252,
+      462,
+      72
+    ],
+    "middle_gap": [
+      462,
+      498
+    ],
+    "top_saw_centers": [
+      192,
+      264,
+      336,
+      408,
+      480,
+      552,
+      624,
+      696,
+      768
+    ],
+    "top_saw_y": 18,
+    "top_saw_radius_estimate": 36,
+    "door": "hidden",
+    "second_saw_row_world_y": -234,
+    "second_saw_centers": [
+      66,
+      138,
+      210,
+      282,
+      678,
+      750,
+      822,
+      894
+    ],
+    "second_row_gap": [
+      318,
+      642
+    ],
+    "camera": "Visible scene movement; world y estimates use the middle bar and saw row as markers.",
+    "second_row_closed_centers": [
+      228,
+      300,
+      372,
+      444,
+      516,
+      588,
+      660,
+      732
+    ],
+    "upper_button_block": [
+      462,
+      -432,
+      36,
+      36
+    ],
+    "upper_button_cap": [
+      468,
+      -447,
+      24,
+      15
+    ],
+    "upper_bar": [
+      0,
+      -576,
+      960,
+      36
+    ],
+    "upper_bar_after_button_right_edge": 858,
+    "upper_bar_teeth": [
+      30,
+      -588,
+      900,
+      12
+    ],
+    "upper_roof": [
+      0,
+      -720,
+      960,
+      36
+    ],
+    "second_bar_left_opening": [
+      30,
+      102
+    ],
+    "second_floating_button_block": [
+      462,
+      -828,
+      36,
+      36
+    ],
+    "upper_corridor_two_shot_bands": [
+      [
+        -678,
+        -651
+      ],
+      [
+        -642,
+        -615
+      ]
+    ],
+    "upper_corridor_floor_teeth_top": -588,
+    "estimated_camera_focus_y": 255,
+    "estimated_camera_follow_rate": 3.6,
+    "middle_teeth_y": 240,
+    "maze_side_walls": [
+      426,
+      534
+    ],
+    "maze_baffles": [
+      [
+        426,
+        -1080,
+        72,
+        36
+      ],
+      [
+        462,
+        -1188,
+        72,
+        36
+      ],
+      [
+        426,
+        -1296,
+        72,
+        36
+      ],
+      [
+        462,
+        -1404,
+        72,
+        36
+      ]
+    ],
+    "maze_entrance_gate": [
+      498,
+      -1080,
+      36,
+      36
+    ],
+    "second_maze_baffle_after_trigger": [
+      462,
+      -1296,
+      72,
+      36
+    ],
+    "final_chamber": [
+      354,
+      -1476,
+      180,
+      72
+    ],
+    "final_door": [
+      390,
+      -1440,
+      36,
+      36
+    ],
+    "camera_max_observed": 1512,
+    "maze_chaser": {
+      "x": 480,
+      "radius_estimate": 72,
+      "vertical_speed_estimate": 90
+    }
+  },
+  "observed_mechanics": {
+    "flight": "Holding ArrowUp accelerates upward and sustains ascent; releasing it falls. Pulsed100ms inputs did not cross the gap. R3 sustained flight reached the right shore.",
+    "physics_estimates": "Vertical speed caps approximately225 each way, vertical acceleration approximately900. Horizontal run approximately180, air braking approximately360 inferred from45px drift; unverified.",
+    "buttons": [
+      "1: ceiling center732, extends from roof72 to84; pressing spawns left-wall button",
+      "2: left-wall face102, protrudes to117 around369\u2013387; depressed extent about108",
+      "3: right-wall face858, protrudes left to843 around369\u2013387; depressed extent about852",
+      "4: ceiling center480 around468\u2013492 at72\u201384; pressing spawns teeth roughly462\u2013498 and kills if still held upward",
+      "5: ceiling center228 around216\u2013240 at72\u201384; unplayed"
+    ],
+    "door": "Still hidden after fourth button; no pass asserted."
+  },
+  "recordings": {
+    "pulsed_failure": "poki-live/twelfth-first/poki2-twelfth1-native-air-jump-r1.json",
+    "sustained_crossing": "poki-live/twelfth-first/poki2-twelfth1-native-held-jump-r3.json",
+    "first_button_probe": "poki-live/twelfth-first/poki2-twelfth1-native-ceiling-r4.json",
+    "three_buttons": "poki-live/twelfth-first/poki2-twelfth1-native-buttons-r7.json",
+    "fourth_death": "poki-live/twelfth-first/poki2-twelfth1-native-fourth-r8.json"
+  },
+  "next": "Normal Space on selected next mainline map door; play and reconstruct all remaining mainline.",
+  "capture_notes": [
+    "Original only native ordinary inputs and visible canvas pixels; no engine or storage reads.",
+    "R press may start a delayed advertisement. Earlier R2/R5 capture froze an obscured source; do not use them as gameplay evidence. Runner now skips a visible ordinary Skip Ad, but inspect if it appears after capture starts.",
+    "Native controller resets its own q state on count1. Control using visible velocity and stopping-distance prediction; fixed positions otherwise drift about45px.",
+    "Button press is detected by full protrusion shrinking, not complete disappearance. Left active requires b>111 at row375; right active requires a<849.",
+    "Jetpack smoke makes black-pixel bounds wider/taller. Death particles can create actor-sized false boxes; correlate with input/geometry and a native screen."
+  ],
+  "reconstruction_revision": "twelfth-fifth-20261126-r1",
+  "latest_local_evidence": "poki-part-two-twelfth-fifth-reconstruction.json",
+  "first_room_observed": {
+    "geometry": "Roof0..960 y0..72; left0..102 and right858..960 y324..540; spawn81/294.",
+    "thrust": "Holding up sustains ascent; release falls; directions remain controllable in the air.",
+    "buttons": "Ceiling732, left wall near375, right wall near375, ceiling480, ceiling228. Fourth retracts on approach then emerges into roof teeth; immediately release and leave.",
+    "door": "After fifth, hidden door slides in from the right to858/288; settled grey inner region864/294/24/30."
+  },
+  "latest_source_evidence": "poki-part-two-twelfth-fifth-source.json",
+  "second_room_observed": [
+    "First movement removes the spawn island and starts the hanging column extending.",
+    "Five gate bars open after successive buttons. First four sides are left/right/left/right.",
+    "The fifth initially appears on the left, then relocates to the right as the player approaches below the column.",
+    "Buttons and pressed nubs move down with the extending column; later buttons appear above earlier ones.",
+    "Descend just below the current column end, then hold thrust against its underside while crossing.",
+    "On final relocation, turn immediately before finishing the left crossing, climb on the right, press fifth and enter the open cage."
+  ],
+  "geometry_room": "2-12-5",
+  "third_room_observed": [
+    "Solid T requires an outside flight path over the top teeth.",
+    "Descending to the right approach makes the door retreat through the stem to the left.",
+    "A delayed saw emerges near the right ledge, grows, travels right then upward, crosses left over the T, then descends toward the left ledge.",
+    "Turn immediately after relocation, return above the T and descend left, then enter the relocated door ahead of the saw."
+  ]
+}

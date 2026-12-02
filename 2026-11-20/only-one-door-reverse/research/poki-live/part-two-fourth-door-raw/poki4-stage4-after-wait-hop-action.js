@@ -1,0 +1,14 @@
+if(state==='start'){capture('lower-after-first-switch');send('right',true);mark('approach');}
+if(state==='approach'&&count%12===0){send('right',false);send('right',true);}
+if(state==='approach'&&pl&&pl.x>=246){send('jump',true);capture('board-hop');mark('hop');}
+if(state==='hop'&&stateAge()>90){send('jump',false);}
+if(state==='hop'&&count%12===0){send('right',false);send('right',true);}
+if(state==='hop'&&pl&&pl.x>=420){capture('past-board');mark('exit');}
+if(state==='exit'&&count%12===0){send('right',false);send('right',true);}
+if(state==='exit'&&pl&&pl.x>=438){send('jump',true);capture('gap-hop');mark('door');}
+if(state==='door'&&stateAge()>90){send('jump',false);}
+if(state==='door'&&count%12===0){send('right',false);send('right',true);}
+if(state==='door'&&pl&&pl.x>=498){release();capture('door-arrival');mark('observe');}
+if(state==='observe'&&stateAge()>2400){capture('stable-result');stop=true;}
+if(['approach','hop','exit','door'].includes(state)&&pl&&pl.y>485){release();capture('fallen');mark('failure');}
+if(state==='failure'&&stateAge()>1500){capture('stable-failure');stop=true;}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "2-3-1",
+    "terrain_iou": 1.0,
+    "changed_pixels": 0,
+    "source": "poki-live/part-two-tunnels-raw/poki4-tunnels-stage1-jump-1-initial.png",
+    "local": "../../only-one-door-replica/tests/2-3-1-browser-main-start.png",
+    "comparison": "poki-2-3-1-source-local.png",
+    "hud_rows_excluded": 72,
+    "exclusions": [
+      [
+        744,
+        354,
+        792,
+        399
+      ],
+      [
+        420,
+        234,
+        540,
+        255
+      ],
+      [
+        600,
+        450,
+        720,
+        471
+      ]
+    ],
+    "limit": "Initial terrain mask only; excludes HUD, door and spike tips. Does not verify dynamic motion or exact 1:1.",
+    "ready_for_1_to_1": false
+  },
+  {
+    "id": "2-3-2",
+    "terrain_iou": 1.0,
+    "changed_pixels": 0,
+    "source": "poki-live/part-two-tunnels-raw/poki4-tunnels-stage2-entry-6-stable-current-room.png",
+    "local": "../../only-one-door-replica/tests/2-3-2-browser-main-start.png",
+    "comparison": "poki-2-3-2-source-local.png",
+    "hud_rows_excluded": 72,
+    "exclusions": [
+      [
+        816,
+        318,
+        864,
+        363
+      ]
+    ],
+    "limit": "Initial terrain mask only; excludes HUD, door and spike tips. Does not verify dynamic motion or exact 1:1.",
+    "ready_for_1_to_1": false
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "state": "missing-player",
+  "records": [
+    {
+      "frame": 1,
+      "at": 45.10000014305115,
+      "state": "start",
+      "player": null
+    },
+    {
+      "frame": 2,
+      "at": 1053.4000000953674,
+      "state": "initial",
+      "player": null
+    }
+  ],
+  "images": [
+    {
+      "state": "initial",
+      "file": "poki10-2-midair-reverse-0-initial.png"
+    },
+    {
+      "state": "missing-player",
+      "file": "poki10-2-midair-reverse-1-missing-player.png"
+    }
+  ]
+}

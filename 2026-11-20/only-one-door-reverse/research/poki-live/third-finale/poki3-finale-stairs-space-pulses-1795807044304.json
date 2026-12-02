@@ -1,0 +1,364 @@
+{
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-0-entry.png"
+    },
+    {
+      "label": "target-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-1-target-0.png"
+    },
+    {
+      "label": "phase-1-179",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-2-phase-1-179.png"
+    },
+    {
+      "label": "phase-end-1",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-3-phase-end-1.png"
+    },
+    {
+      "label": "pulse-entry",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-4-pulse-entry.png"
+    },
+    {
+      "label": "pulse-down-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-5-pulse-down-0.png"
+    },
+    {
+      "label": "pulse-up-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-6-pulse-up-0.png"
+    },
+    {
+      "label": "pulse-final",
+      "file": "poki3-finale-stairs-space-pulses-1795807044304-7-pulse-final.png"
+    }
+  ],
+  "entry": {
+    "at": 2498.5999999940395,
+    "label": "pulse-entry",
+    "actor": {
+      "x": 477,
+      "y": 403,
+      "w": 11,
+      "h": 29
+    },
+    "scrollOffset": 413,
+    "worldX": 890,
+    "ceiling": [
+      142,
+      -1,
+      429
+    ],
+    "doorVisible": false
+  },
+  "rows": [
+    {
+      "at": 2532.5,
+      "label": "pulse-down-0",
+      "actor": {
+        "x": 473,
+        "y": 403,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 417,
+      "worldX": 890,
+      "ceiling": [
+        139,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2565.699999988079,
+      "label": "pulse-up-0",
+      "actor": {
+        "x": 474,
+        "y": 391,
+        "w": 21,
+        "h": 24
+      },
+      "scrollOffset": 421,
+      "worldX": 895,
+      "ceiling": [
+        134,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2598.5999999940395,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 381,
+        "w": 19,
+        "h": 24
+      },
+      "scrollOffset": 427,
+      "worldX": 903,
+      "ceiling": [
+        129,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2631.5,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 373,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 432,
+      "worldX": 908,
+      "ceiling": [
+        123,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2666.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 367,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 438,
+      "worldX": 914,
+      "ceiling": [
+        118,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2707.199999988079,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 363,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 446,
+      "worldX": 920,
+      "ceiling": [
+        110,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2740.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 360,
+        "w": 19,
+        "h": 25
+      },
+      "scrollOffset": 451,
+      "worldX": 927,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2773.699999988079,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 360,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 456,
+      "worldX": 932,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2807,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 362,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 463,
+      "worldX": 939,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2832.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 480,
+        "y": 367,
+        "w": 15,
+        "h": 29
+      },
+      "scrollOffset": 467,
+      "worldX": 947,
+      "ceiling": [
+        -1,
+        390,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3848.199999988079,
+      "label": null,
+      "actor": {
+        "x": 458,
+        "y": 369,
+        "w": 23,
+        "h": 19
+      },
+      "scrollOffset": 501,
+      "worldX": 959,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4850.199999988079,
+      "label": null,
+      "actor": {
+        "x": 419,
+        "y": 329,
+        "w": 95,
+        "h": 60
+      },
+      "scrollOffset": 487,
+      "worldX": 906,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    }
+  ],
+  "final": {
+    "at": 4899,
+    "label": "pulse-final",
+    "actor": {
+      "x": 390,
+      "y": 316,
+      "w": 121,
+      "h": 84
+    },
+    "scrollOffset": 489,
+    "worldX": 879,
+    "ceiling": [
+      -1,
+      429,
+      429
+    ],
+    "doorVisible": false
+  },
+  "outcome": "dead",
+  "method": "Trusted native Right and repeated Space; visible canvas pixels only."
+}

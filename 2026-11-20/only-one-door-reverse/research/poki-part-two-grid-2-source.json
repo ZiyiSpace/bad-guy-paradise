@@ -1,0 +1,57 @@
+{
+  "id": "2-5-2",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard input, visible canvas pixels and progress squares only.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "initial_spawn": [
+    510,
+    438,
+    12,
+    30
+  ],
+  "initial_image": "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-1-initial.png",
+  "success_image": "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-28-third-stage-confirmed.png",
+  "source_run": "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route.json",
+  "observations": [
+    "Initially only a short lower room at426,432..570,468 and the isolated door room at462,72..570,108 are open.",
+    "Moving right expands a corridor to606..642; rising opens a long leftward passage at360..396.",
+    "The connector to the288..324 passage shifts from282..318 to318..354. Trigger it, return right, then rise.",
+    "The upper solid block426..534 drops from144..216 into216..288; retreat to the534..570 column, rise above it, then cross left.",
+    "The final door lies in the72..108 cell row; passing it produces the three-filled-square maze scene."
+  ],
+  "movement": {
+    "type": "committed-grid-steps",
+    "cell_size_observed": 36,
+    "keys_verified": [
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp"
+    ],
+    "release": "Movement completes the current cell after key release.",
+    "timing": "Uncalibrated. Captures run around24..30fps and cannot establish native timing.",
+    "comparison": "Continuous hover and ordinary jump physics do not reproduce the observed36-pixel stop positions and repeated cell pauses."
+  },
+  "reference_colors": {
+    "background": "#c7d98e",
+    "solid": "#308176"
+  },
+  "evidence": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-1-initial.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-28-third-stage-confirmed.png"
+  ],
+  "name": "通道逐段生长，错位缝折返与上块下砸",
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser.json",
+  "negative_browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-grid-retry.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-grid-five-continuous.json",
+  "static_pixels": "../../only-one-door-replica/tests/poki-part-two-grid-pixel-comparison.json",
+  "pending": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。"
+}

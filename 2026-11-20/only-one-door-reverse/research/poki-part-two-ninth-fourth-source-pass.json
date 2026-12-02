@@ -1,0 +1,440 @@
+{
+  "id": "2-9-4",
+  "source_passed": true,
+  "original_success_observed": true,
+  "replica_passed": true,
+  "single_capture_complete": true,
+  "ready_for_1_to_1": false,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels; independent later native screenshot. No original engine or storage API.",
+  "continuous_input_capture": "poki2-ninth4-return-hurdle-route.json",
+  "successor": "2-9-5",
+  "independent_successor": "poki2-ninth5-independent-entry-native.png",
+  "observed_route": "Jump from54 to126 and climb eight jumps tofoot108. Jump from150 across174..210 to234, runright to450 and fall belowhead324, then run516 oncentralfoot396. Jump from522 to594 and climb eight right jumps. Jump618 to702 over642..678, approachright843 to trigger the door relocation, turnleft, jump over the raised750..786 block, continueleft through the right stair rows and fall near516; turnleft low into480 afterhead324 and enter the central door.",
+  "observed_mechanics": [
+    "Left wall grows across the left room with right-facing teeth; idling on the upper left bar dies.",
+    "Central hanging wall462..498 ends at324, allowing the tested low crossing.",
+    "Near the far right upper approach, the door and its supporting base move left from894 toward462.",
+    "A block750..786 rises from108 to72 and obstructs the left return; the tested small jump clears it.",
+    "Right wall grows leftward with teeth; the successful return reaches the central door before it catches the character."
+  ],
+  "termination_note": "Capture ends with actor disappearance and door closure. Later native image confirms all five progress boxes and a different central-spawn, central-door room.",
+  "geometry_candidates": {
+    "coordinate_system": "960x540 visible pixels; not original collision data",
+    "palette": {
+      "background": [
+        200,
+        131,
+        93
+      ],
+      "solid": [
+        34,
+        50,
+        159
+      ]
+    },
+    "spawn": [
+      42,
+      366
+    ],
+    "door_initial": [
+      894,
+      360,
+      36,
+      36
+    ],
+    "door_final": [
+      462,
+      360,
+      36,
+      36
+    ],
+    "spawn_base": [
+      30,
+      396,
+      36,
+      36
+    ],
+    "middle_base": [
+      426,
+      396,
+      108,
+      36
+    ],
+    "door_base_initial": [
+      894,
+      396,
+      36,
+      36
+    ],
+    "central_wall": [
+      462,
+      0,
+      36,
+      324
+    ],
+    "left_bar": [
+      210,
+      108,
+      216,
+      36
+    ],
+    "right_bar": [
+      678,
+      108,
+      216,
+      36
+    ],
+    "left_stairs": [
+      [
+        102,
+        108,
+        72,
+        6
+      ],
+      [
+        102,
+        144,
+        72,
+        6
+      ],
+      [
+        102,
+        180,
+        72,
+        6
+      ],
+      [
+        102,
+        216,
+        72,
+        6
+      ],
+      [
+        102,
+        252,
+        72,
+        6
+      ],
+      [
+        102,
+        288,
+        72,
+        6
+      ],
+      [
+        102,
+        324,
+        72,
+        6
+      ],
+      [
+        102,
+        360,
+        72,
+        6
+      ]
+    ],
+    "right_stairs": [
+      [
+        570,
+        108,
+        72,
+        6
+      ],
+      [
+        570,
+        144,
+        72,
+        6
+      ],
+      [
+        570,
+        180,
+        72,
+        6
+      ],
+      [
+        570,
+        216,
+        72,
+        6
+      ],
+      [
+        570,
+        252,
+        72,
+        6
+      ],
+      [
+        570,
+        288,
+        72,
+        6
+      ],
+      [
+        570,
+        324,
+        72,
+        6
+      ],
+      [
+        570,
+        360,
+        72,
+        6
+      ]
+    ],
+    "return_block": [
+      750,
+      72,
+      36,
+      36
+    ],
+    "manual_jump_height_candidate": 36,
+    "run_speed_candidate": 180,
+    "gravity_candidate": 1800,
+    "fall_cap_candidate": 450
+  },
+  "quality": {
+    "first": "Upper-left idle dies; the direct right descent loses the moving door and falls.",
+    "comparison": "Visible door trajectory establishes relocation, and the retained return screenshot shows a new raised block physically obstructing the character.",
+    "revision": "Run through the left section without idle, trigger the door at the far right, jump the return block and descend back to the middle.",
+    "second": "One continuous original capture covers both climbs, low central crossing, relocation, hurdle and closing central door. Later independent native screenshot confirms the fifth room.",
+    "local_build": {
+      "first": "Initial runtime routes passed four rooms; third fell before the final door. Browser first-pass captured old cached modules and premature initial frames.",
+      "comparison": "Frozen source long-gap positions locate the late edge takeoff; independent PNG masks expose missing lower shaft walls and an intermediate rather than settled hurdle screenshot.",
+      "revision": "Preserve source collision uncertainty; reach the late edge by ordinary run input, add visible lower side walls, decode wall teeth, require current browser module revision, settle initial screenshots before driving and require both actual shaft-floor landings. Original frames183..191 show late saw emergence near the bridge and about twice actor speed; move its reconstructed trigger later and speed to360.",
+      "second": "Current browser main wins and R resets, independent thirteen PNG masks, explicit alternative outcomes, five-room successor and222 local routes verified."
+    }
+  },
+  "uncertain": [
+    "Exact wall triggers/speed/collision, native dynamic pixels, full HUD, local reconstruction and phone."
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-0-initial.png",
+      "sha256": "1c8d2ad9ee8b564ecbd9ca4351b2e5f17ff24f01cf37adbb1a1cde3e7a7d9c83"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-1-stable-spawn.png",
+      "sha256": "2725e679f3b14617d0d238cff90b33d3e967159ad66c8f3b85267d23b3d5ba97"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-10-side-0-land-5.png",
+      "sha256": "6416242a060f9864675eca3a20761165073dde612cc6f53edb5267e7a374ce13"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-11-frame-90.png",
+      "sha256": "725caf94c1f85c294000747ae674d872089f1f9eaa5bdbd7abc8d237aa6bd6b5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-12-side-0-land-6.png",
+      "sha256": "4465e795c0010b066973d95059833a08f95a6749be859321f2c1a06f5e8b1f71"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-13-side-0-land-7.png",
+      "sha256": "2a1972c667289fc4b1e18ab8061bdfd93ae0be731b5d3debff66b3bf7eb714ba"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-14-bar-takeoff-0.png",
+      "sha256": "d4c3a9ee135660103bedb047e797278f880a6ca2bf803d76f66c5d1a0f3913b5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-15-frame-120.png",
+      "sha256": "77b507a5bc1b51a9cad226dde53f80a1cbaedf2c6bb4abaaea3e4819a6e8d604"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-16-bar-land-0.png",
+      "sha256": "f578a42039a1b429bc35158a9ec0c97289af12db087a5dc9449ae44008e39de8"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-17-frame-150.png",
+      "sha256": "d4384a506dc910a3d58cace8dddafb2a0615077c28e1b50b7efa3de6dfd34c18"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-18-below-center-wall.png",
+      "sha256": "af1e345fc7d80b58ce7bef3ed93687b9ff81a71dcf13e5b946202cc89e96957f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-19-frame-180.png",
+      "sha256": "45ed6b7acebab88609300ebf3919d0ba36f4f08b15f29486effd3c32ac4a28a1"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-2-first-takeoff.png",
+      "sha256": "0c234df1ebf366e418bf363e453f097aa517f59c41f902fc7c9038204afcbf13"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-20-middle-floor-right.png",
+      "sha256": "1948df86974d0c92ffcd8360f97b1a1431d45cbdd21a12d3c3f8905009a7ce38"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-21-right-first-takeoff.png",
+      "sha256": "399d4cd7222d92bc154d8fc38c7b7a932078af8a59902ea81f1de7d9f184cdf1"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-22-side-1-land-0.png",
+      "sha256": "8b1ce3ab050325f98d6c3fe29ca899855ba4f58fe27c0af51b74152f2b9eeb57"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-23-frame-210.png",
+      "sha256": "ccdd8af70baa887454d1c15d78f279d813fe524224c42835d649958ba976d780"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-24-side-1-land-1.png",
+      "sha256": "a6b8c11c68d01cbd268f97d8e8b4c9163fc8b26e297ad45fe23886cff1b60405"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-25-side-1-land-2.png",
+      "sha256": "61c0769d79a696d04e0494b1a0f0488f08c9fdc496c7377321ed816f8df7b7a5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-26-side-1-land-3.png",
+      "sha256": "c53dc02176b4aa5fbdf00f4237d0daa4ec82944b8dcc8760a95044d9c38f8169"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-27-frame-240.png",
+      "sha256": "7b85e3c353d7183539746d0476c5fe27d6bdd417cceafa0738bcb9be5b49c2f2"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-28-side-1-land-4.png",
+      "sha256": "0e2e3caeea17426b34e5ea9487bd4f98dc7c2ba24a8711b257b3698456989f3c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-29-side-1-land-5.png",
+      "sha256": "0acc8d499ef55e7a4e5f847496aacb4414f4cb372d5876020d46dcf063bfbd21"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-3-side-0-land-0.png",
+      "sha256": "175bcad9acef2fa8a188177ee4977992a2491fee1d26ed47dcd7ec8269984167"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-30-frame-270.png",
+      "sha256": "7b8e0b58306a0e1b5fb05199262153c13322810b3cf690f9f79ac8beff11e5ec"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-31-side-1-land-6.png",
+      "sha256": "4126428f548d26a2f2de44746b3132b9bdd994f3fd05f3a628f23b095fed9616"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-32-side-1-land-7.png",
+      "sha256": "30a6f3bf265a96d1f4cd8ca9991db6af88d0e2c2b25057652fcb0f1516c6879e"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-33-bar-takeoff-1.png",
+      "sha256": "a88ce881749a259166d70ee5a7ca8553c392e32f1e7669f0ba1843157a90577a"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-34-frame-300.png",
+      "sha256": "ea14fa4aa77f60b93589a779771044ba2b9d916e3958326b0dc629006d9ce3b1"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-35-bar-land-1.png",
+      "sha256": "80246c7ba528c4299729353b5ad78872ed3a370917bcddc522f8990b62e8f19f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-36-frame-330.png",
+      "sha256": "3c46aa94f6e0c213c0e92df432d69c070034050b4c9881b57cc54f70e5e9bc46"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-37-door-moving-left-turn.png",
+      "sha256": "c49ab0941b158fe6220dad57b6fa3508f555cd83fa7d30cccc03ac8a17ddcbdb"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-38-raised-return-block-takeoff.png",
+      "sha256": "4b795fde9677bff85e339bdea757c03cc22c9be912177bfc28e3d33242ea99b5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-39-raised-return-block-cleared.png",
+      "sha256": "f6a8757021a21f86c5b98961773de4b031d44cbe538d0cc768b6eb4eea18045c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-4-frame-30.png",
+      "sha256": "a1f23390a19c34eee34bcc34ccce3fed78d7a17cdafc73ed202086d2bbc48f45"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-40-frame-360.png",
+      "sha256": "bb3bf06145b854a9f25499719210b5b41e4a34c989d21783f436b19092652b62"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-41-frame-390.png",
+      "sha256": "febba45d8ec7e58ab7146dddce318b90dab942876652ecbd7261e2c3a6b3899f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-42-actor-missing.png",
+      "sha256": "233dd83e29b53dac19ab82fdd9e13e1d4f989822bbb59d532b52db8cc48cf06c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-43-frame-420.png",
+      "sha256": "b888d0cf0157f48cfe4782eac0c4a03786182fdcdf5e70242f405da83937f66b"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-44-terminal.png",
+      "sha256": "da9d15403b2b8789e996fdc9305389a5afcd3430e8efcf97789b1281b41ca7b9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-45-final.png",
+      "sha256": "da9d15403b2b8789e996fdc9305389a5afcd3430e8efcf97789b1281b41ca7b9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-5-side-0-land-1.png",
+      "sha256": "0ad7cd216adb428ab39efb904c0dd8f9c22c54c1713ae08684d438f74b9c0b9c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-6-side-0-land-2.png",
+      "sha256": "bc89d68770dfa2cf2aa5c7cd16a086d8bc89f6248e2461a57d5fab6b150f6234"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-7-frame-60.png",
+      "sha256": "d1e40cb18e5eb1c319366dbcba8d511841a3e0406fce50221a71bdc688e853be"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-8-side-0-land-3.png",
+      "sha256": "9aa40d5fa09edb96e20a3fadef9e6440dfa145b6b90ab7cabd0cac76ca8b6253"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-9-side-0-land-4.png",
+      "sha256": "a4f2baa55f6ae70378db47dea46da14c41c0f2b235ceb994403b2d895c68a9bd"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route-action.js",
+      "sha256": "1da2386adac8c200b81131c897ec42b5a9462c08f4f9af0ffafb00e2f4248a2d"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth4-return-hurdle-route.json",
+      "sha256": "b4b0688ab0212ef991fd73ea2a2ed748761d0a9f78523246ba3495c08764d946"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-independent-entry-native.png",
+      "sha256": "c5cf40dc8b9ec109e7e7761a060bb321904a8a5193e220e8406beb1fdf2b1ff5"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "pending": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。",
+  "local_evidence": {
+    "main": "../../only-one-door-replica/tests/poki-part-two-stair-browser-current-main.json",
+    "initial_two": "../../only-one-door-replica/tests/poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "../../only-one-door-replica/tests/poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-stair-browser-continuous.json",
+    "pixels": "../../only-one-door-replica/tests/poki-part-two-stair-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-stair-all-routes.log"
+  },
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-4",
+      "variant": "no-hurdle",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-4",
+      "variant": "bar-idle",
+      "end": "dead",
+      "cause": "crusher"
+    }
+  ]
+}

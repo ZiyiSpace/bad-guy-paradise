@@ -1,0 +1,152 @@
+{
+  "done": false,
+  "state": "transition",
+  "frameNo": 187,
+  "records": [
+    {
+      "tag": "spawn",
+      "at": 587,
+      "player": {
+        "x": 79,
+        "y": 295,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-0.png"
+    },
+    {
+      "tag": "first-24",
+      "at": 1347.3999998569489,
+      "player": {
+        "x": 214,
+        "y": 293,
+        "w": 21,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-1.png"
+    },
+    {
+      "tag": "first-48",
+      "at": 2178.7999999523163,
+      "player": {
+        "x": 314,
+        "y": 234,
+        "w": 19,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-2.png"
+    },
+    {
+      "tag": "jump-empty-second",
+      "at": 2612.7000000476837,
+      "player": {
+        "x": 398,
+        "y": 295,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-3.png"
+    },
+    {
+      "tag": "second-72",
+      "at": 3047.2999999523163,
+      "player": {
+        "x": 472,
+        "y": 281,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-4.png"
+    },
+    {
+      "tag": "third-pit",
+      "at": 3891.5,
+      "player": {
+        "x": 621,
+        "y": 305,
+        "w": 21,
+        "h": 25
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-5.png"
+    },
+    {
+      "tag": "third-bounce-96",
+      "at": 3963.2000000476837,
+      "player": {
+        "x": 625,
+        "y": 340,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-6.png"
+    },
+    {
+      "tag": "return-at-apex",
+      "at": 4312.700000047684,
+      "player": {
+        "x": 625,
+        "y": 244,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-7.png"
+    },
+    {
+      "tag": "wait-raised-spring",
+      "at": 4579.099999904633,
+      "player": {
+        "x": 578,
+        "y": 256,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-8.png"
+    },
+    {
+      "tag": "raised-spring-bounce",
+      "at": 4679.5,
+      "player": {
+        "x": 567,
+        "y": 257,
+        "w": 21,
+        "h": 24
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-9.png"
+    },
+    {
+      "tag": "exit-120",
+      "at": 4764.200000047684,
+      "player": {
+        "x": 581,
+        "y": 210,
+        "w": 19,
+        "h": 25
+      },
+      "file": "/tmp/poki7-2-controller-1795516434623-10.png"
+    },
+    {
+      "tag": "door-or-death",
+      "at": 5509.200000047684,
+      "player": null,
+      "file": "/tmp/poki7-2-controller-1795516434623-11.png"
+    },
+    {
+      "tag": "transition-144",
+      "at": 5563.299999952316,
+      "player": null,
+      "file": "/tmp/poki7-2-controller-1795516434623-12.png"
+    },
+    {
+      "tag": "transition-168",
+      "at": 6565.700000047684,
+      "player": null,
+      "file": "/tmp/poki7-2-controller-1795516434623-13.png"
+    },
+    {
+      "tag": "failure",
+      "at": 7329.799999952316,
+      "player": null,
+      "file": "/tmp/poki7-2-controller-1795516434623-14.png"
+    }
+  ]
+}

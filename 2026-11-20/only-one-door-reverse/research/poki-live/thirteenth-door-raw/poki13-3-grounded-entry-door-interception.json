@@ -1,0 +1,6028 @@
+{
+  "state": "exit-transition",
+  "records": [
+    {
+      "frame": 1,
+      "at": 896.4000000953674,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1921.7000000476837,
+      "state": "ready",
+      "player": {
+        "x": 22,
+        "y": 329,
+        "w": 89,
+        "h": 111
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 3,
+      "at": 2948.7999999523163,
+      "state": "ready",
+      "player": {
+        "x": 4,
+        "y": 338,
+        "w": 96,
+        "h": 90
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 4,
+      "at": 2977.4000000953674,
+      "state": "ready",
+      "player": {
+        "x": 17,
+        "y": 350,
+        "w": 68,
+        "h": 63
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 5,
+      "at": 3046.2000000476837,
+      "state": "ready",
+      "player": {
+        "x": 30,
+        "y": 362,
+        "w": 39,
+        "h": 36
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 6,
+      "at": 4024,
+      "state": "ready",
+      "player": {
+        "x": 38,
+        "y": 367,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 7,
+      "at": 4080.5,
+      "state": "ready",
+      "player": {
+        "x": 47,
+        "y": 367,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 8,
+      "at": 5088,
+      "state": "up-1",
+      "player": {
+        "x": 63,
+        "y": 367,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 9,
+      "at": 5141.400000095367,
+      "state": "up-1",
+      "player": {
+        "x": 69,
+        "y": 375,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 10,
+      "at": 5179.299999952316,
+      "state": "up-1",
+      "player": {
+        "x": 75,
+        "y": 385,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 11,
+      "at": 5211.900000095367,
+      "state": "up-1",
+      "player": {
+        "x": 81,
+        "y": 391,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 12,
+      "at": 5240.099999904633,
+      "state": "up-1",
+      "player": {
+        "x": 87,
+        "y": 395,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 13,
+      "at": 5258.200000047684,
+      "state": "up-1",
+      "player": {
+        "x": 93,
+        "y": 397,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 14,
+      "at": 5301.799999952316,
+      "state": "up-1",
+      "player": {
+        "x": 99,
+        "y": 396,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 15,
+      "at": 5326.5,
+      "state": "up-1",
+      "player": {
+        "x": 105,
+        "y": 393,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 16,
+      "at": 5350.5,
+      "state": "up-1",
+      "player": {
+        "x": 111,
+        "y": 387,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 17,
+      "at": 5428.599999904633,
+      "state": "up-1",
+      "player": {
+        "x": 121,
+        "y": 374,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 18,
+      "at": 5459.400000095367,
+      "state": "up-1",
+      "player": {
+        "x": 126,
+        "y": 361,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 19,
+      "at": 5490.799999952316,
+      "state": "up-1",
+      "player": {
+        "x": 129,
+        "y": 347,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 20,
+      "at": 5522,
+      "state": "up-1",
+      "player": {
+        "x": 131,
+        "y": 330,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 21,
+      "at": 5544.400000095367,
+      "state": "up-1",
+      "player": {
+        "x": 127,
+        "y": 311,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 22,
+      "at": 5584.900000095367,
+      "state": "up-1",
+      "player": {
+        "x": 122,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 23,
+      "at": 5610.599999904633,
+      "state": "up-1",
+      "player": {
+        "x": 119,
+        "y": 273,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 24,
+      "at": 5640.200000047684,
+      "state": "up-1",
+      "player": {
+        "x": 122,
+        "y": 255,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 25,
+      "at": 5664.799999952316,
+      "state": "up-1",
+      "player": {
+        "x": 127,
+        "y": 236,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 26,
+      "at": 5705.400000095367,
+      "state": "up-1",
+      "player": {
+        "x": 131,
+        "y": 218,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 27,
+      "at": 5742.799999952316,
+      "state": "up-1",
+      "player": {
+        "x": 127,
+        "y": 198,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 28,
+      "at": 5778.900000095367,
+      "state": "up-1",
+      "player": {
+        "x": 122,
+        "y": 180,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 29,
+      "at": 5802,
+      "state": "up-1",
+      "player": {
+        "x": 119,
+        "y": 161,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 30,
+      "at": 5858.5,
+      "state": "up-1",
+      "player": {
+        "x": 122,
+        "y": 143,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 31,
+      "at": 5889.200000047684,
+      "state": "up-1",
+      "player": {
+        "x": 127,
+        "y": 124,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 32,
+      "at": 5934.5,
+      "state": "up-1",
+      "player": {
+        "x": 132,
+        "y": 96,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 33,
+      "at": 5954.599999904633,
+      "state": "up-1",
+      "player": {
+        "x": 128,
+        "y": 77,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 34,
+      "at": 6017.099999904633,
+      "state": "up-1",
+      "player": {
+        "x": 128,
+        "y": 72,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 35,
+      "at": 6047.900000095367,
+      "state": "down-1",
+      "player": {
+        "x": 118,
+        "y": 77,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 36,
+      "at": 6073,
+      "state": "down-1",
+      "player": {
+        "x": 122,
+        "y": 75,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 37,
+      "at": 6087,
+      "state": "down-1",
+      "player": {
+        "x": 125,
+        "y": 76,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 38,
+      "at": 6124,
+      "state": "down-1",
+      "player": {
+        "x": 131,
+        "y": 80,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 39,
+      "at": 6158.400000095367,
+      "state": "down-1",
+      "player": {
+        "x": 138,
+        "y": 87,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 40,
+      "at": 6209.200000047684,
+      "state": "down-1",
+      "player": {
+        "x": 147,
+        "y": 102,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 41,
+      "at": 6231.099999904633,
+      "state": "down-1",
+      "player": {
+        "x": 153,
+        "y": 115,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 42,
+      "at": 6280.900000095367,
+      "state": "down-1",
+      "player": {
+        "x": 159,
+        "y": 131,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 43,
+      "at": 6307.400000095367,
+      "state": "down-1",
+      "player": {
+        "x": 165,
+        "y": 149,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 44,
+      "at": 6357.200000047684,
+      "state": "down-1",
+      "player": {
+        "x": 171,
+        "y": 168,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 45,
+      "at": 6378.5,
+      "state": "down-1",
+      "player": {
+        "x": 180,
+        "y": 196,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 46,
+      "at": 6430.900000095367,
+      "state": "down-1",
+      "player": {
+        "x": 186,
+        "y": 215,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 47,
+      "at": 6449.200000047684,
+      "state": "down-1",
+      "player": {
+        "x": 189,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 48,
+      "at": 6479.400000095367,
+      "state": "down-1",
+      "player": {
+        "x": 195,
+        "y": 243,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 49,
+      "at": 6511.799999952316,
+      "state": "down-1",
+      "player": {
+        "x": 201,
+        "y": 261,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 50,
+      "at": 6529.299999952316,
+      "state": "down-1",
+      "player": {
+        "x": 208,
+        "y": 280,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 51,
+      "at": 6589.5,
+      "state": "down-1",
+      "player": {
+        "x": 214,
+        "y": 299,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 52,
+      "at": 6635.299999952316,
+      "state": "down-1",
+      "player": {
+        "x": 223,
+        "y": 327,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 53,
+      "at": 6668.700000047684,
+      "state": "down-1",
+      "player": {
+        "x": 232,
+        "y": 355,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 54,
+      "at": 6718.200000047684,
+      "state": "down-1",
+      "player": {
+        "x": 237,
+        "y": 374,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 55,
+      "at": 6766.5,
+      "state": "down-1",
+      "player": {
+        "x": 231,
+        "y": 402,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 56,
+      "at": 6812.299999952316,
+      "state": "down-1",
+      "player": {
+        "x": 229,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 57,
+      "at": 6828.599999904633,
+      "state": "up-2",
+      "player": {
+        "x": 222,
+        "y": 403,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 58,
+      "at": 6892.400000095367,
+      "state": "up-2",
+      "player": {
+        "x": 225,
+        "y": 401,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 59,
+      "at": 6930,
+      "state": "up-2",
+      "player": {
+        "x": 234,
+        "y": 396,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 60,
+      "at": 6954.700000047684,
+      "state": "up-2",
+      "player": {
+        "x": 241,
+        "y": 389,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 61,
+      "at": 6977.900000095367,
+      "state": "up-2",
+      "player": {
+        "x": 247,
+        "y": 380,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 62,
+      "at": 7026.400000095367,
+      "state": "up-2",
+      "player": {
+        "x": 253,
+        "y": 368,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 63,
+      "at": 7054.900000095367,
+      "state": "up-2",
+      "player": {
+        "x": 259,
+        "y": 353,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 64,
+      "at": 7096.599999904633,
+      "state": "up-2",
+      "player": {
+        "x": 265,
+        "y": 337,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 65,
+      "at": 7110.700000047684,
+      "state": "up-2",
+      "player": {
+        "x": 271,
+        "y": 318,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 66,
+      "at": 7162.200000047684,
+      "state": "up-2",
+      "player": {
+        "x": 277,
+        "y": 299,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 67,
+      "at": 7185.599999904633,
+      "state": "up-2",
+      "player": {
+        "x": 283,
+        "y": 280,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 68,
+      "at": 7235.700000047684,
+      "state": "up-2",
+      "player": {
+        "x": 289,
+        "y": 262,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 69,
+      "at": 7247.900000095367,
+      "state": "up-2",
+      "player": {
+        "x": 295,
+        "y": 243,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 70,
+      "at": 7287.799999952316,
+      "state": "up-2",
+      "player": {
+        "x": 302,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 71,
+      "at": 7325.200000047684,
+      "state": "up-2",
+      "player": {
+        "x": 308,
+        "y": 205,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 72,
+      "at": 7354.799999952316,
+      "state": "up-2",
+      "player": {
+        "x": 314,
+        "y": 187,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 73,
+      "at": 7387,
+      "state": "up-2",
+      "player": {
+        "x": 320,
+        "y": 168,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 74,
+      "at": 7432.900000095367,
+      "state": "up-2",
+      "player": {
+        "x": 326,
+        "y": 149,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 75,
+      "at": 7454.799999952316,
+      "state": "up-2",
+      "player": {
+        "x": 332,
+        "y": 131,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 76,
+      "at": 7514.400000095367,
+      "state": "up-2",
+      "player": {
+        "x": 341,
+        "y": 103,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 77,
+      "at": 7531.400000095367,
+      "state": "up-2",
+      "player": {
+        "x": 346,
+        "y": 84,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 78,
+      "at": 7580.299999952316,
+      "state": "up-2",
+      "player": {
+        "x": 346,
+        "y": 72,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 79,
+      "at": 7615.099999904633,
+      "state": "down-2",
+      "player": {
+        "x": 339,
+        "y": 77,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 80,
+      "at": 7641.400000095367,
+      "state": "down-2",
+      "player": {
+        "x": 341,
+        "y": 75,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 81,
+      "at": 7669.700000047684,
+      "state": "down-2",
+      "player": {
+        "x": 347,
+        "y": 78,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 82,
+      "at": 7715.700000047684,
+      "state": "down-2",
+      "player": {
+        "x": 354,
+        "y": 83,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 83,
+      "at": 7750.299999952316,
+      "state": "down-2",
+      "player": {
+        "x": 360,
+        "y": 91,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 84,
+      "at": 7781.200000047684,
+      "state": "down-2",
+      "player": {
+        "x": 366,
+        "y": 102,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 85,
+      "at": 7813.299999952316,
+      "state": "down-2",
+      "player": {
+        "x": 372,
+        "y": 115,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 86,
+      "at": 7830.700000047684,
+      "state": "down-2",
+      "player": {
+        "x": 378,
+        "y": 131,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 87,
+      "at": 7875.400000095367,
+      "state": "down-2",
+      "player": {
+        "x": 384,
+        "y": 149,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 88,
+      "at": 7903.099999904633,
+      "state": "down-2",
+      "player": {
+        "x": 390,
+        "y": 168,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 89,
+      "at": 7940.900000095367,
+      "state": "down-2",
+      "player": {
+        "x": 396,
+        "y": 186,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 90,
+      "at": 7964.700000047684,
+      "state": "down-2",
+      "player": {
+        "x": 402,
+        "y": 205,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 91,
+      "at": 8006,
+      "state": "down-2",
+      "player": {
+        "x": 408,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 92,
+      "at": 8058.900000095367,
+      "state": "down-2",
+      "player": {
+        "x": 417,
+        "y": 252,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 93,
+      "at": 8088.599999904633,
+      "state": "down-2",
+      "player": {
+        "x": 423,
+        "y": 271,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 94,
+      "at": 8111.599999904633,
+      "state": "down-2",
+      "player": {
+        "x": 430,
+        "y": 290,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 95,
+      "at": 8167.299999952316,
+      "state": "down-2",
+      "player": {
+        "x": 436,
+        "y": 308,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 96,
+      "at": 8184,
+      "state": "down-2",
+      "player": {
+        "x": 442,
+        "y": 327,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 97,
+      "at": 8220.200000047684,
+      "state": "down-2",
+      "player": {
+        "x": 448,
+        "y": 346,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 98,
+      "at": 8246.900000095367,
+      "state": "down-2",
+      "player": {
+        "x": 453,
+        "y": 364,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 99,
+      "at": 8297.200000047684,
+      "state": "down-2",
+      "player": {
+        "x": 450,
+        "y": 383,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 100,
+      "at": 8325.400000095367,
+      "state": "down-2",
+      "player": {
+        "x": 445,
+        "y": 402,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 101,
+      "at": 8367.200000047684,
+      "state": "down-2",
+      "player": {
+        "x": 446,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 102,
+      "at": 8389.099999904633,
+      "state": "up-3",
+      "player": {
+        "x": 440,
+        "y": 403,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 103,
+      "at": 8421.400000095367,
+      "state": "up-3",
+      "player": {
+        "x": 444,
+        "y": 401,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 104,
+      "at": 8462.599999904633,
+      "state": "up-3",
+      "player": {
+        "x": 450,
+        "y": 398,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 105,
+      "at": 8495,
+      "state": "up-3",
+      "player": {
+        "x": 456,
+        "y": 393,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 106,
+      "at": 8525.5,
+      "state": "up-3",
+      "player": {
+        "x": 462,
+        "y": 385,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 107,
+      "at": 8546.700000047684,
+      "state": "up-3",
+      "player": {
+        "x": 468,
+        "y": 374,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 108,
+      "at": 8602.200000047684,
+      "state": "up-3",
+      "player": {
+        "x": 474,
+        "y": 361,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 109,
+      "at": 8613.099999904633,
+      "state": "up-3",
+      "player": {
+        "x": 480,
+        "y": 346,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 110,
+      "at": 8666.799999952316,
+      "state": "up-3",
+      "player": {
+        "x": 486,
+        "y": 327,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 111,
+      "at": 8709,
+      "state": "up-3",
+      "player": {
+        "x": 496,
+        "y": 299,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 112,
+      "at": 8736.799999952316,
+      "state": "up-3",
+      "player": {
+        "x": 502,
+        "y": 280,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 113,
+      "at": 8780.799999952316,
+      "state": "up-3",
+      "player": {
+        "x": 508,
+        "y": 262,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 114,
+      "at": 8810.900000095367,
+      "state": "up-3",
+      "player": {
+        "x": 514,
+        "y": 243,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 115,
+      "at": 8828.200000047684,
+      "state": "up-3",
+      "player": {
+        "x": 520,
+        "y": 224,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 116,
+      "at": 8895.400000095367,
+      "state": "up-3",
+      "player": {
+        "x": 526,
+        "y": 205,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 117,
+      "at": 8951.599999904633,
+      "state": "up-3",
+      "player": {
+        "x": 538,
+        "y": 168,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 118,
+      "at": 8964.400000095367,
+      "state": "up-3",
+      "player": {
+        "x": 544,
+        "y": 149,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 119,
+      "at": 9036.299999952316,
+      "state": "up-3",
+      "player": {
+        "x": 550,
+        "y": 131,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 120,
+      "at": 9092.700000047684,
+      "state": "up-3",
+      "player": {
+        "x": 560,
+        "y": 103,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 121,
+      "at": 9133.599999904633,
+      "state": "up-3",
+      "player": {
+        "x": 551,
+        "y": 79,
+        "w": 21,
+        "h": 25
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 122,
+      "at": 9182.099999904633,
+      "state": "up-3",
+      "player": {
+        "x": 549,
+        "y": 72,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 123,
+      "at": 9221.599999904633,
+      "state": "down-3",
+      "player": {
+        "x": 542,
+        "y": 77,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 124,
+      "at": 9244.799999952316,
+      "state": "down-3",
+      "player": {
+        "x": 549,
+        "y": 76,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 125,
+      "at": 9280.299999952316,
+      "state": "down-3",
+      "player": {
+        "x": 552,
+        "y": 78,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 126,
+      "at": 9312.5,
+      "state": "down-3",
+      "player": {
+        "x": 558,
+        "y": 83,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 127,
+      "at": 9347,
+      "state": "down-3",
+      "player": {
+        "x": 564,
+        "y": 91,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 128,
+      "at": 9373.900000095367,
+      "state": "down-3",
+      "player": {
+        "x": 570,
+        "y": 102,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 129,
+      "at": 9423.099999904633,
+      "state": "down-3",
+      "player": {
+        "x": 579,
+        "y": 123,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 130,
+      "at": 9451.799999952316,
+      "state": "down-3",
+      "player": {
+        "x": 585,
+        "y": 140,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 131,
+      "at": 9496.200000047684,
+      "state": "down-3",
+      "player": {
+        "x": 591,
+        "y": 158,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 132,
+      "at": 9516.900000095367,
+      "state": "down-3",
+      "player": {
+        "x": 597,
+        "y": 177,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 133,
+      "at": 9561.5,
+      "state": "down-3",
+      "player": {
+        "x": 604,
+        "y": 196,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 134,
+      "at": 9589.599999904633,
+      "state": "down-3",
+      "player": {
+        "x": 610,
+        "y": 215,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 135,
+      "at": 9631.599999904633,
+      "state": "down-3",
+      "player": {
+        "x": 616,
+        "y": 233,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 136,
+      "at": 9649.900000095367,
+      "state": "down-3",
+      "player": {
+        "x": 622,
+        "y": 252,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 137,
+      "at": 9701.400000095367,
+      "state": "down-3",
+      "player": {
+        "x": 628,
+        "y": 271,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 138,
+      "at": 9723.900000095367,
+      "state": "down-3",
+      "player": {
+        "x": 634,
+        "y": 290,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 139,
+      "at": 9761.599999904633,
+      "state": "down-3",
+      "player": {
+        "x": 640,
+        "y": 308,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 140,
+      "at": 9787.5,
+      "state": "down-3",
+      "player": {
+        "x": 646,
+        "y": 327,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 141,
+      "at": 9822.200000047684,
+      "state": "down-3",
+      "player": {
+        "x": 652,
+        "y": 346,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 142,
+      "at": 9867.5,
+      "state": "down-3",
+      "player": {
+        "x": 658,
+        "y": 364,
+        "w": 21,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 143,
+      "at": 9889.900000095367,
+      "state": "down-3",
+      "player": {
+        "x": 664,
+        "y": 383,
+        "w": 19,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 144,
+      "at": 9923.599999904633,
+      "state": "down-3",
+      "player": {
+        "x": 667,
+        "y": 402,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 145,
+      "at": 9944.799999952316,
+      "state": "down-3",
+      "player": {
+        "x": 666,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 146,
+      "at": 9995.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 658,
+        "y": 403,
+        "w": 21,
+        "h": 24
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 147,
+      "at": 10038.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 661,
+        "y": 401,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 148,
+      "at": 10073.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 667,
+        "y": 398,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 149,
+      "at": 10102.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 677,
+        "y": 389,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "jump",
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 150,
+      "at": 10149.400000095367,
+      "state": "up-4",
+      "player": {
+        "x": 683,
+        "y": 380,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 151,
+      "at": 10181.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 689,
+        "y": 368,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 152,
+      "at": 10223.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 695,
+        "y": 353,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 153,
+      "at": 10305,
+      "state": "up-4",
+      "player": {
+        "x": 707,
+        "y": 318,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 154,
+      "at": 10352.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 719,
+        "y": 280,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 155,
+      "at": 10388.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 728,
+        "y": 252,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 156,
+      "at": 10433.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 734,
+        "y": 233,
+        "w": 21,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 157,
+      "at": 10480.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 744,
+        "y": 205,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 158,
+      "at": 10525.5,
+      "state": "up-4",
+      "player": {
+        "x": 753,
+        "y": 178,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 159,
+      "at": 10588.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 759,
+        "y": 158,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 160,
+      "at": 10635,
+      "state": "up-4",
+      "player": {
+        "x": 771,
+        "y": 121,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 364,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 161,
+      "at": 10665.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 780,
+        "y": 93,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 361,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 162,
+      "at": 10705.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 788,
+        "y": 77,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 359,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 163,
+      "at": 10738,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 87,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 357,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 164,
+      "at": 10773.5,
+      "state": "up-4",
+      "player": {
+        "x": 802,
+        "y": 82,
+        "w": 11,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 355,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 165,
+      "at": 10805.5,
+      "state": "up-4",
+      "player": {
+        "x": 797,
+        "y": 86,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 353,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 166,
+      "at": 10865.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 88,
+        "w": 11,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 350,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 167,
+      "at": 10884.099999904633,
+      "state": "up-4",
+      "player": {
+        "x": 789,
+        "y": 93,
+        "w": 12,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 348,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 168,
+      "at": 10925.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 96,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 346,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 169,
+      "at": 10949.400000095367,
+      "state": "up-4",
+      "player": {
+        "x": 795,
+        "y": 106,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 344,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 170,
+      "at": 10990.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 804,
+        "y": 102,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 342,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 171,
+      "at": 11027.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 799,
+        "y": 105,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 340,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 172,
+      "at": 11061.5,
+      "state": "up-4",
+      "player": {
+        "x": 797,
+        "y": 108,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 337,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 173,
+      "at": 11087.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 793,
+        "y": 111,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 336,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 174,
+      "at": 11121.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 114,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 334,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 175,
+      "at": 11160.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 793,
+        "y": 117,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 331,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 176,
+      "at": 11195.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 800,
+        "y": 120,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 329,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 177,
+      "at": 11226.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 804,
+        "y": 123,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 327,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 178,
+      "at": 11244.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 798,
+        "y": 126,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 325,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 179,
+      "at": 11307,
+      "state": "up-4",
+      "player": {
+        "x": 795,
+        "y": 129,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 323,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 180,
+      "at": 11346.299999952316,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 132,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 320,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 181,
+      "at": 11369.099999904633,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 136,
+        "w": 16,
+        "h": 30
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 318,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 182,
+      "at": 11409.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 799,
+        "y": 140,
+        "w": 12,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 316,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 183,
+      "at": 11440.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 803,
+        "y": 142,
+        "w": 11,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 314,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 184,
+      "at": 11480.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 797,
+        "y": 146,
+        "w": 16,
+        "h": 28
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 312,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 185,
+      "at": 11509.5,
+      "state": "up-4",
+      "player": {
+        "x": 794,
+        "y": 149,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 310,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 186,
+      "at": 11527.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 151,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 308,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 187,
+      "at": 11589.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 155,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 306,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 188,
+      "at": 11628.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 801,
+        "y": 157,
+        "w": 11,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 303,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 189,
+      "at": 11654.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 796,
+        "y": 162,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 301,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 190,
+      "at": 11690.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 793,
+        "y": 165,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 299,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 191,
+      "at": 11713.099999904633,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 165,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 297,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 192,
+      "at": 11752.099999904633,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 170,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 295,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 193,
+      "at": 11794.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 799,
+        "y": 173,
+        "w": 12,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 293,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 194,
+      "at": 11811,
+      "state": "up-4",
+      "player": {
+        "x": 804,
+        "y": 176,
+        "w": 11,
+        "h": 30
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 290,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 195,
+      "at": 11844.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 801,
+        "y": 176,
+        "w": 16,
+        "h": 30
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 289,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 196,
+      "at": 11881.799999952316,
+      "state": "up-4",
+      "player": {
+        "x": 793,
+        "y": 188,
+        "w": 20,
+        "h": 25
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 287,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 197,
+      "at": 11913,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 185,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 285,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 198,
+      "at": 11935.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 789,
+        "y": 188,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 283,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 199,
+      "at": 11990.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 198,
+        "w": 19,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 280,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 200,
+      "at": 12023.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 797,
+        "y": 202,
+        "w": 19,
+        "h": 25
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 278,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 201,
+      "at": 12066.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 806,
+        "y": 198,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 276,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 202,
+      "at": 12084.099999904633,
+      "state": "up-4",
+      "player": {
+        "x": 801,
+        "y": 201,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 274,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 203,
+      "at": 12128.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 793,
+        "y": 211,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 272,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 204,
+      "at": 12155.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 792,
+        "y": 207,
+        "w": 12,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 269,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 205,
+      "at": 12194.400000095367,
+      "state": "up-4",
+      "player": {
+        "x": 789,
+        "y": 210,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 268,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 206,
+      "at": 12224.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 790,
+        "y": 213,
+        "w": 16,
+        "h": 29
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 266,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 207,
+      "at": 12245.599999904633,
+      "state": "up-4",
+      "player": {
+        "x": 794,
+        "y": 223,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 263,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 208,
+      "at": 12289,
+      "state": "up-4",
+      "player": {
+        "x": 803,
+        "y": 219,
+        "w": 12,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 262,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 209,
+      "at": 12328.200000047684,
+      "state": "up-4",
+      "player": {
+        "x": 799,
+        "y": 222,
+        "w": 15,
+        "h": 29
+      },
+      "input": [
+        "left"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 259,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 210,
+      "at": 12366.900000095367,
+      "state": "up-4",
+      "player": {
+        "x": 794,
+        "y": 225,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 256,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 211,
+      "at": 12413.700000047684,
+      "state": "up-4",
+      "player": {
+        "x": 791,
+        "y": 230,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 254,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 212,
+      "at": 12453.5,
+      "state": "down-4",
+      "player": {
+        "x": 790,
+        "y": 233,
+        "w": 11,
+        "h": 28
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 252,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 213,
+      "at": 12483.799999952316,
+      "state": "down-4",
+      "player": {
+        "x": 786,
+        "y": 242,
+        "w": 24,
+        "h": 20
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 250,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 214,
+      "at": 12513,
+      "state": "down-4",
+      "player": {
+        "x": 790,
+        "y": 243,
+        "w": 24,
+        "h": 19
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 248,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 215,
+      "at": 12552.5,
+      "state": "down-4",
+      "player": {
+        "x": 797,
+        "y": 245,
+        "w": 24,
+        "h": 20
+      },
+      "input": [
+        "jump"
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 246,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 216,
+      "at": 12580.400000095367,
+      "state": "down-4",
+      "player": {
+        "x": 806,
+        "y": 249,
+        "w": 24,
+        "h": 19
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 244,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 217,
+      "at": 12631.200000047684,
+      "state": "down-4",
+      "player": {
+        "x": 818,
+        "y": 252,
+        "w": 24,
+        "h": 19
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 242,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 218,
+      "at": 12653.200000047684,
+      "state": "down-4",
+      "player": {
+        "x": 841,
+        "y": 251,
+        "w": 24,
+        "h": 20
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 239,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 219,
+      "at": 12710.900000095367,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 236,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 220,
+      "at": 12731.799999952316,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 234,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 221,
+      "at": 12774.599999904633,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 863,
+        "y": 231,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 222,
+      "at": 12796.5,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 861,
+        "y": 229,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 223,
+      "at": 12847.799999952316,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 861,
+        "y": 228,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 224,
+      "at": 12870.900000095367,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 863,
+        "y": 225,
+        "w": 27,
+        "h": 32
+      }
+    },
+    {
+      "frame": 225,
+      "at": 12918.299999952316,
+      "state": "down-4",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 862,
+        "y": 224,
+        "w": 27,
+        "h": 32
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "ready",
+      "file": "poki13-3-grounded-entry-door-interception-0-ready.png"
+    },
+    {
+      "state": "up-1",
+      "file": "poki13-3-grounded-entry-door-interception-1-up-1.png"
+    },
+    {
+      "state": "frame-20",
+      "file": "poki13-3-grounded-entry-door-interception-2-frame-20.png"
+    },
+    {
+      "state": "down-1",
+      "file": "poki13-3-grounded-entry-door-interception-3-down-1.png"
+    },
+    {
+      "state": "frame-40",
+      "file": "poki13-3-grounded-entry-door-interception-4-frame-40.png"
+    },
+    {
+      "state": "up-2",
+      "file": "poki13-3-grounded-entry-door-interception-5-up-2.png"
+    },
+    {
+      "state": "frame-60",
+      "file": "poki13-3-grounded-entry-door-interception-6-frame-60.png"
+    },
+    {
+      "state": "down-2",
+      "file": "poki13-3-grounded-entry-door-interception-7-down-2.png"
+    },
+    {
+      "state": "frame-80",
+      "file": "poki13-3-grounded-entry-door-interception-8-frame-80.png"
+    },
+    {
+      "state": "frame-100",
+      "file": "poki13-3-grounded-entry-door-interception-9-frame-100.png"
+    },
+    {
+      "state": "up-3",
+      "file": "poki13-3-grounded-entry-door-interception-10-up-3.png"
+    },
+    {
+      "state": "frame-120",
+      "file": "poki13-3-grounded-entry-door-interception-11-frame-120.png"
+    },
+    {
+      "state": "down-3",
+      "file": "poki13-3-grounded-entry-door-interception-12-down-3.png"
+    },
+    {
+      "state": "frame-140",
+      "file": "poki13-3-grounded-entry-door-interception-13-frame-140.png"
+    },
+    {
+      "state": "up-4",
+      "file": "poki13-3-grounded-entry-door-interception-14-up-4.png"
+    },
+    {
+      "state": "frame-160",
+      "file": "poki13-3-grounded-entry-door-interception-15-frame-160.png"
+    },
+    {
+      "state": "frame-180",
+      "file": "poki13-3-grounded-entry-door-interception-16-frame-180.png"
+    },
+    {
+      "state": "frame-200",
+      "file": "poki13-3-grounded-entry-door-interception-17-frame-200.png"
+    },
+    {
+      "state": "down-4",
+      "file": "poki13-3-grounded-entry-door-interception-18-down-4.png"
+    },
+    {
+      "state": "frame-220",
+      "file": "poki13-3-grounded-entry-door-interception-19-frame-220.png"
+    },
+    {
+      "state": "exit-transition",
+      "file": "poki13-3-grounded-entry-door-interception-20-exit-transition.png"
+    }
+  ]
+}

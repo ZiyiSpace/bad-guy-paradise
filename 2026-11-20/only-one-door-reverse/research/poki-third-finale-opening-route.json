@@ -1,0 +1,12 @@
+{
+  "reset": true, "trackScroll": true, "tag": "poki3-finale-opening",
+  "solidRgb": [152,12,11], "captureMs": 180, "doorBox": [0,100,36,36],
+  "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+  "phases": [
+    {"keys":["ArrowRight"],"untilX":220,"duration":3000,"sampleMs":10},
+    {"keys":["ArrowRight","ArrowUp"],"untilX":380,"duration":2000,"sampleMs":20},
+    {"keys":["ArrowRight"],"untilY":{"to":165},"duration":3000,"sampleMs":20},
+    {"keys":["ArrowLeft","ArrowUp"],"untilX":430,"duration":1500,"sampleMs":20},
+    {"keys":["ArrowRight"],"untilWorldX":680,"duration":6000,"sampleMs":10,"stopOnTarget":true}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "levels": 222,
+  "remainingLevelsCovered": 221,
+  "geometryLevels": 43,
+  "removedCeilings": 28,
+  "removedSidewalls": 62,
+  "overheadBeams": 14,
+  "routeExactPassed": 222,
+  "missedJumpVariants": 170,
+  "drawnFrames": 585,
+  "pixelMasks": 342,
+  "pixelMismatches": 0,
+  "backgroundUnique": 222,
+  "keyboardPassed": {
+    "1-2-5": 5.308,
+    "1-3-2": 1.25,
+    "1-4-1": 1.417,
+    "1-1-1": 1.467,
+    "1-1-2": 1.75,
+    "1-12-1": 2.267,
+    "2-7-3": 18.033
+  },
+  "families": {
+    "开放云海": 91,
+    "高低平台": 75,
+    "密集机关": 27,
+    "飞行远景": 20,
+    "水平长路线": 1,
+    "垂直长路线": 8
+  },
+  "changedFiles": [
+    "index.html",
+    "js/clockwork-art.js",
+    "js/levels.js",
+    "js/render.js",
+    "js/open-scenery.js"
+  ],
+  "newAssets": [],
+  "unchangedBaselineFiles": 68,
+  "localService": {
+    "index.html": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/clockwork-art.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/levels.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/render.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/open-scenery.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "assets/cloud-clocktower-background.png": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/core.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/game.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/player-store.js": {
+      "status": 200,
+      "matchesLocal": true
+    }
+  },
+  "progress": "173 / 222",
+  "phonePhysicalTest": false,
+  "publicDeployment": false
+}

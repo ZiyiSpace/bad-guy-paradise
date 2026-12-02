@@ -1,0 +1,398 @@
+{
+  "url": "https://poki.com/zh/g/level-devil",
+  "build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "status": "All five tenth-door stages source/local verified; source entered next saw door; exact fidelity remains unverified.",
+  "stages": [
+    {
+      "id": "1-10-1",
+      "mechanic": "门向右逃两次，原位置各留地刺；随后短暂消失再回到左边，玩家折返跨刺，首刺在回程向左追来。",
+      "geometry": {
+        "room": [
+          102,
+          252,
+          756,
+          108
+        ],
+        "spawn_visible": [
+          223,
+          331
+        ],
+        "door": [
+          462,
+          324,
+          36,
+          36
+        ],
+        "floor_top": 360,
+        "spikes": [
+          [
+            462,
+            348,
+            36,
+            12
+          ],
+          [
+            570,
+            348,
+            36,
+            12
+          ]
+        ],
+        "first_retreat_door": [
+          570,
+          324,
+          36,
+          36
+        ],
+        "returned_door": [
+          210,
+          324,
+          36,
+          36
+        ],
+        "return_spike_target": [
+          246,
+          348,
+          36,
+          12
+        ]
+      },
+      "solution": "向右跨过两处旧门口地刺，等待门回到左边，再向左跳过两刺，继续向左进门。原作成功路线在右侧另跳两次；这些额外跳跃是否必要尚未确认。",
+      "failure": "直接追门踩中第一刺；只跨第一刺继续跑，会踩中第二刺。",
+      "original_solution_verified": true,
+      "successor_verified": "第一关进门后的第二关画面有两个黑进度格、右起点、左侧长刺和位于534的门。",
+      "evidence": [
+        "poki-live/tenth-door-raw/poki10-1-door-probe.json",
+        "poki-live/tenth-door-raw/poki10-1-jump-probe.json",
+        "poki-live/tenth-door-raw/poki10-1-four-jumps.json",
+        "poki-live/tenth-door-raw/poki10-1-return.json",
+        "poki-live/tenth-door-raw/poki10-1-return-result-1-idle-result.png"
+      ],
+      "unverified": [
+        "第二次逃门终点只见移动中间值，678是网格推测；尚无终点停留画面。",
+        "各触发位置、移动速度、消失时长、首刺回程触发与速度需要逐帧补测。",
+        "565跳速/4000重力、12宽29高及碰撞边缘是本地调校值。",
+        "手机真机与精确1:1尚未验收。"
+      ],
+      "ready_for_1_to_1": false
+    },
+    {
+      "id": "1-10-2",
+      "mechanic": "从右侧起步，逐个跳过左侧长刺上的承载门顶；踩到最左门后右侧真门出现，整排踏脚门缓慢下沉，必须及时沿门顶跳回右侧。",
+      "geometry": {
+        "room": [
+          102,
+          216,
+          756,
+          144
+        ],
+        "spawn_visible": [
+          798,
+          331
+        ],
+        "initial_door": [
+          534,
+          324,
+          36,
+          36
+        ],
+        "spike_strip_visible": [
+          102,
+          348,
+          504,
+          12
+        ],
+        "appearing_doors_x": [
+          462,
+          390,
+          318,
+          246,
+          174,
+          102
+        ],
+        "right_exit_x": 786
+      },
+      "solution": "从右起点跳上534门顶，依次跳到462/390/318/246/174/102。踩最左门触发右侧786出口和整排门下沉；立即反向逐门跳回534，再跨到606右侧安全地面，向右进入出口。",
+      "failure": "在初始长刺上直接向左走会死；只到174门顶就折返不会出现右出口；到最左门后原地久等会随下沉门掉入地刺。",
+      "original_solution_verified": true,
+      "successor_verified": "右侧786门出现开门动画后，独立截图与无输入采样均确认第三关蛇形长廊、起点474/43和三个黑进度格。",
+      "evidence": [
+        "poki-live/tenth-door-raw/poki10-2-strip-walk.json",
+        "poki-live/tenth-door-raw/poki10-2-land-at-door.json",
+        "poki-live/tenth-door-raw/poki10-2-separated-door-hops.json",
+        "poki-live/tenth-door-raw/poki10-2-leftmost-door.json",
+        "poki-live/tenth-door-raw/poki10-2-letters-door-hops.json",
+        "poki-live/tenth-door-raw/poki10-2-final-jump-early-reverse.json",
+        "poki-live/tenth-door-raw/poki10-2-final-roof-instant-return.json",
+        "poki-live/tenth-door-raw/poki10-2-complete-roof-outbound.json",
+        "poki-live/tenth-door-raw/poki10-2-final-and-live-return.json",
+        "poki-live/tenth-door-raw/poki10-2-fast-return-preparation.json",
+        "poki-live/tenth-door-raw/poki10-2-fast-return-win.json",
+        "poki-live/tenth-door-raw/poki10-2-fast-return-win-final.png",
+        "poki-live/tenth-door-raw/poki10-2-successor-confirmation.json",
+        "poki-live/tenth-door-raw/poki10-2-successor-confirmation-final.png",
+        "poki-live/tenth-door-raw/poki10-2-roof-reset-final.png",
+        "../../only-one-door-replica/tests/poki-doors-second-browser.json",
+        "../../only-one-door-replica/tests/1-10-2-door-end.png",
+        "../../only-one-door-replica/tests/poki-doors-fidelity-second.log"
+      ],
+      "unverified": [
+        "门出现及最左门的精确碰撞触发范围、下沉速度、全部物理常量仍需逐帧标定；本地下沉速度8是调校值。",
+        "早折返样本在空中x142未出现右门，回到174门顶后仍可站立；不能据此认定真门触发仅按x坐标。",
+        "门全部消失的样本发生在死亡之后；此前口头判断其为机关自身消失不成立。",
+        "最终立即返回样本第一帧起跳没有生效，不能当作有效的回程失败。门顶起跳需先释放跳键并让若干游戏帧处理。",
+        "原生按键采样受工具往返延时影响，错过起跳点；这不证明原作路线不可行。",
+        "fast-return-win原始控制器在门前玩家消失三帧时误标failed；其最终画面实际为开门动画，独立后继采样确认通关，保留原始记录不改写。",
+        "没有跳关，原作通过第二关并进入第三关；全主线、手机真机和精确1:1仍未完成。"
+      ],
+      "ready_for_1_to_1": false
+    },
+    {
+      "id": "1-10-3",
+      "mechanic": "上层连续四次蛇形折返，门从底部偏左缓慢移到右侧长刺上；下到最后一层后，追门路线中间另冒短刺。",
+      "geometry": {
+        "spawn_visible": [
+          474,
+          43
+        ],
+        "ceiling": 36,
+        "room_left": 102,
+        "room_right": 858,
+        "dividers": [
+          [
+            102,
+            72,
+            720,
+            36
+          ],
+          [
+            138,
+            144,
+            720,
+            36
+          ],
+          [
+            102,
+            216,
+            720,
+            36
+          ],
+          [
+            138,
+            288,
+            720,
+            36
+          ]
+        ],
+        "floor_top": 432,
+        "door_initial": [
+          354,
+          396,
+          36,
+          36
+        ],
+        "door_final": [
+          678,
+          396,
+          36,
+          36
+        ],
+        "middle_spike": [
+          462,
+          420,
+          36,
+          12
+        ],
+        "exit_spike_strip": [
+          678,
+          420,
+          180,
+          12
+        ]
+      },
+      "solution": "沿上层通道右、左、右、左折返下到底层，向右跨过462..498的突现短刺，再从长刺前起跳进入678处的门；独立后继确认第四关。",
+      "failure": "底层不跳直接向右追门，会在462..498的突现短刺处死亡。",
+      "original_solution_verified": true,
+      "successor_verified": "进门后一度出现恶魔脸；独立无输入采样确认四个黑进度格、新关左侧高台和起点115/115。",
+      "evidence": [
+        "poki-live/tenth-door-raw/poki10-3-resume-state.json",
+        "poki-live/tenth-door-raw/poki10-3-maze-walk-a.json",
+        "poki-live/tenth-door-raw/poki10-3-maze-walk-b.json",
+        "poki-live/tenth-door-raw/poki10-3-maze-bottom.json",
+        "poki-live/tenth-door-raw/poki10-3-maze-bottom-final.png",
+        "poki-live/tenth-door-raw/poki10-3-complete-route.json",
+        "poki-live/tenth-door-raw/poki10-3-complete-route-3-jump-to-door.png",
+        "poki-live/tenth-door-raw/poki10-3-complete-route-final.png",
+        "poki-live/tenth-door-raw/poki10-3-after-face-confirmation.json",
+        "poki-live/tenth-door-raw/poki10-3-after-face-confirmation-final.png",
+        "../../only-one-door-replica/tests/poki-doors-third-browser.json",
+        "../../only-one-door-replica/tests/1-10-3-door-end.png",
+        "../../only-one-door-replica/tests/poki-doors-fidelity-third.log"
+      ],
+      "unverified": [
+        "门启动条件/速度40、短刺触发、碰撞/物理仍为本地调校；过门恶魔脸仅单次观察，尚未核实固定还是随机及持续时间。本地未重建该过渡。精确1:1和手机仍未验收。",
+        "第二跳采样在x647发出跳键，下一帧可见玩家666/403后消失；未观测完整腾空过程，不能用它精标跳跃参数。",
+        "本地不跳踏入右长刺会死，原作本轮未单独重测这一分支。",
+        "旧窄灰像素条件漏掉门的浅色填充；后续已扩大阈值并用实际门画面核对。"
+      ],
+      "ready_for_1_to_1": false
+    },
+    {
+      "id": "1-10-4",
+      "mechanic": "从左侧高台掉到门顶后自动弹起；门与下方36宽底座一起右移，沿门顶连续自动弹跳，末段旧底座下坠，右岸出现新门。",
+      "geometry": {
+        "spawn_visible": [
+          115,
+          115
+        ],
+        "room_left": 66,
+        "room_right": 930,
+        "ceiling": 72,
+        "high_left_floor": [
+          66,
+          144,
+          216,
+          396
+        ],
+        "initial_door": [
+          282,
+          360,
+          36,
+          36
+        ],
+        "moving_base": [
+          282,
+          396,
+          36,
+          36
+        ],
+        "right_ground": [
+          858,
+          396,
+          72,
+          144
+        ],
+        "final_carrier_x": null,
+        "appearing_right_door": [
+          894,
+          360,
+          36,
+          36
+        ],
+        "falling_carrier_visible_gray_left": 741,
+        "local_drop_left": 738
+      },
+      "solution": "从高台向右下落，落到门顶后不按跳也会反复被弹起；向右调整落点跟上门。最后一次弹起时（本样本门填充x717、玩家721/314开始上升）持续向右跑，越过858边缘落到右岸，再进894的新门。",
+      "failure": "落到初始门顶后原地不动，会在底座右移后第二次下落时落空。末段只盯旧门位置的控制样本也掉落，但灰色组件合并导致跟随目标滞后，不能把它泛化为所有跟随路线必败。",
+      "original_solution_verified": true,
+      "local_reconstruction_verified": true,
+      "successor_verified": "右岸玩家884/365后消失、恶魔脸过渡；独立采样确认五黑格及新关起点150/331、门786/324。",
+      "evidence": [
+        "poki-live/tenth-door-raw/poki10-3-after-face-confirmation-final.png",
+        "poki-live/tenth-door-raw/poki10-4-left-door-drop.json",
+        "poki-live/tenth-door-raw/poki10-4-left-door-drop-final.png",
+        "poki-live/tenth-door-raw/poki10-4-follow-moving-door.json",
+        "poki-live/tenth-door-raw/poki10-4-follow-moving-door-1-right-half-door-follow.png",
+        "poki-live/tenth-door-raw/poki10-4-current-state-confirmation.json",
+        "poki-live/tenth-door-raw/poki10-4-final-leap-route.json",
+        "poki-live/tenth-door-raw/poki10-4-final-leap-route-1-final-run-to-right-ground.png",
+        "poki-live/tenth-door-raw/poki10-4-final-leap-route-final.png",
+        "poki-live/tenth-door-raw/poki10-4-successor-confirmation.json",
+        "poki-live/tenth-door-raw/poki10-4-successor-confirmation-final.png",
+        "../../only-one-door-replica/tests/poki-doors-fourth-browser.json",
+        "../../only-one-door-replica/tests/1-10-4-door-start.png",
+        "../../only-one-door-replica/tests/1-10-4-door-final-bounce.png",
+        "../../only-one-door-replica/tests/1-10-4-door-collapse.png",
+        "../../only-one-door-replica/tests/1-10-4-door-end.png",
+        "../../only-one-door-replica/tests/poki-doors-fidelity-fourth.log"
+      ],
+      "unverified": [
+        "弹力1040、移速168、下坠左缘738及碰撞/重力仍为本地调校；恶魔脸过渡、手机和精确1:1未验收。",
+        "原先把750记为底座左缘不成立：实际下坠灰填充左缘固定约741，门框左缘约736..738；750可能是中心触发阈值，未确认。",
+        "首个完整反弹弧用门X位移拟合得到约230脚部最低高度，支持本地弹跳幅度；墙钟采样受掉帧影响，不能据此精标移速或重力。",
+        "原作跟随失败受旧/新门灰组件合并干扰；本地一直追随旧门的失败只说明当前本地分支，不泛化为原作全部跟随必败。",
+        "第三、四关过门均见恶魔脸；固定/随机、长度及其他关范围仍未核验，本地尚未重建。",
+        "手机与全主线精确1:1未验收。"
+      ],
+      "ready_for_1_to_1": false
+    },
+    {
+      "id": "1-10-5",
+      "mechanic": "角色留在左端，左右和跳键转而控制门；让门左行跳过中央地刺，回到角色才过关。",
+      "geometry": {
+        "room_left": 102,
+        "room_right": 858,
+        "ceiling": 72,
+        "spawn_visible": [
+          150,
+          331
+        ],
+        "door_initial": [
+          786,
+          324,
+          36,
+          36
+        ],
+        "floor": [
+          138,
+          360,
+          684,
+          180
+        ],
+        "middle_spike": [
+          570,
+          348,
+          36,
+          12
+        ]
+      },
+      "solution": "向左移门，在门左缘约634附近按跳，让门跨过570..606地刺；落地后继续左移到150处角色，门与角色重叠后通关并返回地图。",
+      "failure": "右移门会掉出822右地板；不跳直接左移会撞中央地刺。两种输入都没有移动150处的角色。",
+      "original_solution_verified": true,
+      "local_reconstruction_verified": true,
+      "successor_verified": "返回地图，旧门已着色、下一门黄色并显示0/5；正常点击/Space进入后，独立首格、142/331起点与地板上的圆锯确认下一门。",
+      "evidence": [
+        "poki-live/tenth-door-raw/poki10-4-successor-confirmation-final.png",
+        "poki-live/tenth-door-raw/poki10-5-direct-walk.json",
+        "poki-live/tenth-door-raw/poki10-5-direct-walk-final.png",
+        "poki-live/tenth-door-raw/poki10-5-native-left-and-follow.json",
+        "poki-live/tenth-door-raw/poki10-5-door-spike-failure.json",
+        "poki-live/tenth-door-raw/poki10-5-door-spike-failure-1-door-collision-explosion.png",
+        "poki-live/tenth-door-raw/poki10-5-door-jump-delayed-start.json",
+        "poki-live/tenth-door-raw/poki10-5-door-jump-delayed-start-1-door-cleared-spike.png",
+        "poki-live/tenth-door-raw/poki10-5-door-return-route.json",
+        "poki-live/tenth-door-raw/poki10-5-door-return-route-final.png",
+        "poki-live/tenth-door-raw/poki10-5-after-face-confirmation.json",
+        "poki-live/tenth-door-raw/poki10-5-after-face-confirmation-final.png",
+        "poki-live/tenth-door-raw/poki11-1-ready-confirmation.json",
+        "poki-live/tenth-door-raw/poki11-1-ready-confirmation-final.png",
+        "../../only-one-door-replica/tests/poki-doors-fifth-browser.json",
+        "../../only-one-door-replica/tests/1-10-5-door-start.png",
+        "../../only-one-door-replica/tests/1-10-5-door-jump.png",
+        "../../only-one-door-replica/tests/1-10-5-door-cleared.png",
+        "../../only-one-door-replica/tests/1-10-5-door-end.png",
+        "../../only-one-door-replica/tests/poki-doors-fidelity-fifth.log",
+        "poki-doors-fifth-initial-comparison.json"
+      ],
+      "unverified": [
+        "565跳速/4000重力、400移速、门碰撞边界仍为本地调校；恶魔脸、完成地图和下一门入口过渡、手机及精确1:1未验收。",
+        "jump-probe首两帧仍有上一轮爆炸/重绘，door-jump-failed标签无效；延迟等五黑格和窄角色后再输入的样本才用于跳刺判定。",
+        "灰门右落死亡与爆炸在direct-walk原记录中仍叫walk-toward-door，标签不表示角色实际移动，原记录保留。",
+        "第五关新初始图先等两帧重绘；首次直接截图保存了旧锯关画面，已拒绝该图并重新通过当前路线和对照。",
+        "36x12地刺色遮罩对照中，阶梯轮廓差25像素，光滑三角差57像素；当前地形主色严格差1244像素集中于地板边缘/末行，不是整体玩法评分。",
+        "地图墓碑可见182，但未作两条独立全量计数；verified_total_levels继续为null。"
+      ],
+      "ready_for_1_to_1": false
+    }
+  ],
+  "input_notes": [
+    "长采样超过CDP超时后可能残留原生方向键；须释放ArrowLeft/Right/Up、Space、a/d/w再用正常输入继续。",
+    "恢复输入后A/D/W在可见canvas事件流已重新验证首门顶落地和五次向左跳跃。",
+    "循环首帧立即起跳存在未生效样本；延迟八帧起跳的五次门顶跳跃已成功。",
+    "离开requestAnimationFrame读取原作WebGL canvas可能全黑，已将该原生采样方法判为无效。",
+    "逐跳toDataURL编码曾产生约1秒采样停顿；已改为操作时只存必要像素，释放按键后编码，不能把带捕获停顿的失败归因于原作路线。",
+    "原作进门动画会短暂隐藏玩家；必须核对开门画面及后继进度，不能只按玩家消失判断死亡。",
+    "未读取或修改原引擎、未调用原关卡接口、未绕过403资源。"
+  ]
+}

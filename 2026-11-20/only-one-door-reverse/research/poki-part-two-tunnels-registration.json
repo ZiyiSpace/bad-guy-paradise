@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "canonical_source_and_local_routes": 91,
+    "reference_implementations": 92,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "browser_main_wins": 2,
+  "browser_wrong_route_deaths": 3,
+  "browser_resets": 5,
+  "wiki_local_links": 316,
+  "broken_links": [],
+  "terrain_ious": {
+    "2-3-1": 1.0,
+    "2-3-2": 1.0
+  },
+  "ready_for_1_to_1": false,
+  "next": {
+    "id": "2-3-3",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "geometry": {
+      "spawn": [
+        906,
+        258,
+        12,
+        30
+      ],
+      "door": [
+        30,
+        252,
+        36,
+        36
+      ],
+      "platforms": [
+        [
+          0,
+          288,
+          174,
+          72
+        ],
+        [
+          210,
+          288,
+          144,
+          72
+        ],
+        [
+          390,
+          288,
+          144,
+          72
+        ],
+        [
+          570,
+          288,
+          144,
+          72
+        ],
+        [
+          750,
+          288,
+          210,
+          72
+        ]
+      ],
+      "measurement_resolution": 3
+    },
+    "observed_wrong_route": "盲左跨714..750首缺口时，678..714细柱从邻台升到约234；角色掉进缺口，未通过。",
+    "latest_source": "poki4-tunnels-stage3-walk.json",
+    "remaining": "先R，在首缺口前向左跳，确认细柱与后续四段台的重组；发现完整主路后再替换2-3-3，并继续全部后续主线。"
+  }
+}

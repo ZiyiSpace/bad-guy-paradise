@@ -1,0 +1,401 @@
+{
+  "done": true,
+  "state": "door",
+  "top": 252,
+  "k": 5,
+  "frames": 250,
+  "last": {
+    "x": 705,
+    "y": 223,
+    "w": 15,
+    "h": 29
+  },
+  "records": [
+    {
+      "tag": "reset-frame-12",
+      "at": 347.19999980926514,
+      "player": null,
+      "file": "/tmp/poki6-3-controller-000.png"
+    },
+    {
+      "tag": "spawn",
+      "at": 449.59999990463257,
+      "player": {
+        "x": 223,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-001.png"
+    },
+    {
+      "tag": "approach-frame-24",
+      "at": 715.6999998092651,
+      "player": {
+        "x": 269,
+        "y": 223,
+        "w": 16,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-002.png"
+    },
+    {
+      "tag": "entry-jump",
+      "at": 1047.2999999523163,
+      "player": {
+        "x": 328,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-003.png"
+    },
+    {
+      "tag": "entry-frame-36",
+      "at": 1080.6999998092651,
+      "player": {
+        "x": 334,
+        "y": 217,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-004.png"
+    },
+    {
+      "tag": "entry-frame-48",
+      "at": 1464.1999998092651,
+      "player": {
+        "x": 404,
+        "y": 209,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki6-3-controller-005.png"
+    },
+    {
+      "tag": "entry-stop",
+      "at": 1820.3999998569489,
+      "player": {
+        "x": 468,
+        "y": 362,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-006.png"
+    },
+    {
+      "tag": "ground-frame-60",
+      "at": 1886,
+      "player": {
+        "x": 477,
+        "y": 392,
+        "w": 19,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-007.png"
+    },
+    {
+      "tag": "ground-432",
+      "at": 1920.5999999046326,
+      "player": {
+        "x": 483,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-008.png"
+    },
+    {
+      "tag": "takeoff-0",
+      "at": 1954.0999999046326,
+      "player": {
+        "x": 484,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-009.png"
+    },
+    {
+      "tag": "slab-jump-frame-72",
+      "at": 2286.5999999046326,
+      "player": {
+        "x": 474,
+        "y": 367,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-010.png"
+    },
+    {
+      "tag": "slab-land-1",
+      "at": 2288.5999999046326,
+      "player": {
+        "x": 474,
+        "y": 367,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-011.png"
+    },
+    {
+      "tag": "arrival-frame-84",
+      "at": 2697.5,
+      "player": {
+        "x": 499,
+        "y": 364,
+        "w": 16,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-012.png"
+    },
+    {
+      "tag": "arrival-frame-96",
+      "at": 3064.899999856949,
+      "player": {
+        "x": 471,
+        "y": 364,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki6-3-controller-013.png"
+    },
+    {
+      "tag": "arrival-frame-108",
+      "at": 3433.699999809265,
+      "player": {
+        "x": 468,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-014.png"
+    },
+    {
+      "tag": "takeoff-1",
+      "at": 3436.699999809265,
+      "player": {
+        "x": 468,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-015.png"
+    },
+    {
+      "tag": "slab-jump-frame-120",
+      "at": 3832.899999856949,
+      "player": {
+        "x": 507,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-016.png"
+    },
+    {
+      "tag": "slab-land-2",
+      "at": 3835.199999809265,
+      "player": {
+        "x": 507,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-017.png"
+    },
+    {
+      "tag": "arrival-frame-132",
+      "at": 4248.899999856949,
+      "player": {
+        "x": 499,
+        "y": 329,
+        "w": 15,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-018.png"
+    },
+    {
+      "tag": "arrival-frame-144",
+      "at": 4616.399999856949,
+      "player": {
+        "x": 448,
+        "y": 329,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-019.png"
+    },
+    {
+      "tag": "takeoff-2",
+      "at": 4732.299999952316,
+      "player": {
+        "x": 431,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-020.png"
+    },
+    {
+      "tag": "slab-jump-frame-156",
+      "at": 5030.799999952316,
+      "player": {
+        "x": 415,
+        "y": 290,
+        "w": 21,
+        "h": 25
+      },
+      "file": "/tmp/poki6-3-controller-021.png"
+    },
+    {
+      "tag": "slab-land-3",
+      "at": 5064.699999809265,
+      "player": {
+        "x": 420,
+        "y": 295,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-022.png"
+    },
+    {
+      "tag": "arrival-frame-168",
+      "at": 5415.899999856949,
+      "player": {
+        "x": 471,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-023.png"
+    },
+    {
+      "tag": "takeoff-3",
+      "at": 5749.299999952316,
+      "player": {
+        "x": 468,
+        "y": 295,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-024.png"
+    },
+    {
+      "tag": "slab-jump-frame-180",
+      "at": 5782.299999952316,
+      "player": {
+        "x": 458,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-025.png"
+    },
+    {
+      "tag": "slab-land-4",
+      "at": 7034,
+      "player": {
+        "x": 477,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-026.png"
+    },
+    {
+      "tag": "arrival-frame-192",
+      "at": 7165.399999856949,
+      "player": {
+        "x": 503,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-027.png"
+    },
+    {
+      "tag": "arrival-frame-204",
+      "at": 7568.599999904633,
+      "player": {
+        "x": 503,
+        "y": 257,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki6-3-controller-028.png"
+    },
+    {
+      "tag": "takeoff-4",
+      "at": 7916,
+      "player": {
+        "x": 497,
+        "y": 259,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-029.png"
+    },
+    {
+      "tag": "slab-jump-frame-216",
+      "at": 7982.599999904633,
+      "player": {
+        "x": 500,
+        "y": 247,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki6-3-controller-030.png"
+    },
+    {
+      "tag": "slab-land-5",
+      "at": 8318.599999904633,
+      "player": {
+        "x": 543,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-031.png"
+    },
+    {
+      "tag": "exit-takeoff",
+      "at": 8320.699999809265,
+      "player": {
+        "x": 543,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-032.png"
+    },
+    {
+      "tag": "exit-jump-frame-228",
+      "at": 8381.099999904633,
+      "player": {
+        "x": 550,
+        "y": 213,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki6-3-controller-033.png"
+    },
+    {
+      "tag": "exit-jump-frame-240",
+      "at": 8782.799999952316,
+      "player": {
+        "x": 625,
+        "y": 223,
+        "w": 16,
+        "h": 29
+      },
+      "file": "/tmp/poki6-3-controller-034.png"
+    },
+    {
+      "tag": "door-animation",
+      "at": 9300.299999952316,
+      "player": null,
+      "file": "/tmp/poki6-3-controller-035.png"
+    }
+  ]
+}

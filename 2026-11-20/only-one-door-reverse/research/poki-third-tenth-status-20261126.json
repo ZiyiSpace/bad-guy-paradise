@@ -1,0 +1,114 @@
+{
+  "active": "tenth-all-five-guide-rebuild-native-local-won-source-ad-preparing",
+  "nativeSourceVerified": false,
+  "exactFidelityVerified": false,
+  "source": "Space17/p1 is chapter3 map after9. Visible Poki preparing advertisement has not finished. Do not reset/reload/skip or send repeated gameplay input while it covers the game.",
+  "guide": {
+    "page": "Space17/p3",
+    "duration": 1858,
+    "currentTime": 804.2,
+    "captureHelper": "poki-third-tenth-guide.mjs",
+    "captures": "poki-live/third-ninth/guide-tenth-*.png, contact-first/contact-remaining/contact-actor-entry/fifth-contact-detail. Extra half/quarter-second captures734.5..746.5,747..762,778..785 and793..808 plus fifth801.6/.7/.8/.9 and803.8/.9/804.1/.2 are saved.",
+    "observations": [
+      "735 stage10-1: four visible actors stacked on the first four horizontal lanes, same x near212. A fifth lower lane is empty. Door is on third lane near858/252. Do not assume five actors merely because there are five lanes.",
+      "740 stage10-1: four actors all airborne atsamex near575. Paired gear hazards straddle several lanes near780. Third-lane floorteeth near570.",
+      "745 stage10-1: four actors near808, gears have vanished; fourth-lane36px block at462 and teeth near786 are visible. Recorded route proceeds to10-2 by750.",
+      "750 stage10-2: three visible same-height actors spaced72px, x near480/552/624; no conclusion about total count because760showsfour. Upperright obstruction, three square stepping blocks, left floorteeth, lowerleft door.",
+      "760 stage10-2: four actors airborne on lowerlane, x near246/318/390/462; upperlane opened at606, lowerpit318..354, gear atfar right. 770shows10-3.",
+      "770 stage10-3: two actors on left/right symmetrical maze branches with two gears and lower square hazards. Relative direction/mirroring is not yet measured.",
+      "780 stage10-4: overlapping actors appear as one on the upperleft beam.781.1 shows six distinct bodies. Independent tracks support different speeds, rather than delayed copies. Count changes can result from overlapping silhouettes."
+    ]
+  },
+  "implementation": "3-10-1/2 use four actors;3-10-3 uses two mirrored bodies;3-10-4 uses six overlapping bodies with independent motion physics;3-10-5 uses five bodies in parallel shafts with slow falling and a large jump. All five integrated guide candidates have won using native local keyboard input. Native source fidelity remains pending.3-11..16 remain generated unverified placeholders.",
+  "firstRoom": {
+    "sourceVerified": false,
+    "geometry": "Guide-derived candidate: lanes72/180/288/396, four actors114/43+108i, leftwalls102/66/102/66 andright894; third-lane door858/252; initialthird-floor teeth354..390 shift570..606; second-lane ceilingteeth570..606; fourthblock462/360/36/36; fourthexit teeth786..822; fourwheel centers90/198/306/414 withr36.",
+    "pixelMeasurements": "poki-tenth-guide-measurements.json. Coordinates are video half-resolution, not native source calibration. Actual initial floor teeth354, correcting prior approximate396 claim. scipy installed for component measurement.",
+    "behaviorCandidate": "Firstteeth appear300, shift450. Ceilingteeth appear510 andhide afterleftretreat. Wheels appear726 andmoveleft180 to552; fourthblock appears onretreat414; wheels returnright360 afterrecross450; finalteeth reveal750. These thresholds and rules are reconstructed and not native verified.",
+    "runtime": "../../only-one-door-replica/tests/poki-third-tenth-first-current-verification.json",
+    "runtimeResult": "30/60/120Hz wins, reset/alltrap changes; continuousRight kills thirdbody, omitfinaljump kills fourthbody, idle remains safe.120Hz revealed jumps tooearly; corrected start546right/618left/762final without changing physics or hazards.",
+    "nativeLocal": "../../only-one-door-replica/tests/poki-third-tenth-first-native-1795823830282.json",
+    "nativeLocalResult": "Integrated actual animation loop wins9.9083333s,20 recorded trustednativekeys. Fourphysicalactors andfourvisibleactors observed. Initial andend PNGs inspected. This is the first room, not an injected fixture; no world mutation after normal local level selection.",
+    "regression": "multiple-actors, ninthfifth andthirdfirst runtime checks pass after registration.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false
+  },
+  "framework": {
+    "sourcePixelProbe": "poki-visible-actors.js and opt-in multiActor/actorId in poki-seventh-third-probe.mjs. Native source live validation remains pending.",
+    "pixelVerification": "poki-visible-actors-verification.json: four visible actors at735/740/745, four at760, two at770/790. HUD excluded while retaining top-lane actors. Stable IDs survive temporary visibility loss; no invented fifth actor. Old global bbox rejects the actual four-actor735 frame.",
+    "runtime": "../../only-one-door-replica/tests/multiple-actors-verification.json",
+    "runtimeResults": "30/60/120Hz synchronized jump, shared clock/wheel once, reset; independent collision, mirrored input edge, secondary trigger, death before door and third actor door pass. New independent speed/jump/fall-cap, shared gravity action, immutable level profile and profile reset also pass.",
+    "native": "../../only-one-door-replica/tests/multiple-actors-native-1795823188368.json",
+    "nativeResult": "Actual local fixture wins4.1666667s with3 recorded trusted native events; final release follows result. All four bodies visible during initial jump. This is framework evidence, not source tenth-room verification.",
+    "nativeHarnessCorrection": "Earlier1795823017143 expected all actors still rising at.2s. Lower actors had correctly struck the upper-lane ceilings and first actor clipped the screen. Changed observation to initial.08s jump; no physics or collision changed.",
+    "regression": "Existing ninth1..5/finale plus third first/second/third, fourth-fifth, sixth-fifth and seventh-third runtime routes pass. Current native ninth5 with occlusion also wins11.55s at1795823097813.",
+    "pending": "Source count/death/completion rules, live multiple-actor probe, fully overlapping sprites, dynamic actor spawning and other actor-specific special modes need source evidence."
+  },
+  "secondRoomGuide": {
+    "measurements": "poki-tenth-guide-second-measurements.json",
+    "actors": "749 one visible657/48;749.5 two569/642;750 three475/548/620;752 four164/235/307/380;753 four75/147/219/290 atY89;754 four149/221/293/365 atY154;754.25 allfourjump114/115;754.5 allfour154;755 four307/379/451/523;757 four653/725/797/869;758 bottom518/595/667/734;759 bottom356/428/500/572;760 allfour225;761 allfour224. Regular72px spacing and simultaneous jumps support independent offset bodies rather than delayed jump inputs.",
+    "geometryCandidate": "Walls30; upperfloor318..930 at72, blocks102/174/246 at72/36x36, upperwall678..930 at0..72. Middlefloor180, teeth30/102/174/246, rightfloorbutton906. By758 middlefloor ends606 and allactors below onfloor288. Door66/252. By760 pit318..354 and lowerrightwheel are visible.",
+    "unresolved": "Actual initial spawn/count:749..750 actors may be hidden behind upperwall. No source entry evidence. Initial659 plus offset72 insidewall or offscreen spawn must not be asserted as native. Floorbutton/contact timing, exact gap and tooth rules, wheel control and actor goal/death rules pending."
+  },
+  "secondRoom": {
+    "sourceVerified": false,
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "candidateAssumptions": "Initial660+72i atY43, upperwall678..930 oneWay with sprite occlusion. No source-native evidence for these spawn and contact rules. Fully solid initially overlapping wall ejects later actors and contradicts observed spacing; this rejects that local candidate but does not prove original pass-through behavior.",
+    "runtime": "../../only-one-door-replica/tests/poki-third-tenth-second-current-verification.json",
+    "runtimeResult": "30/60/120Hz routes win10.70/10.48/10.49s, four independent bodies, floorbutton fired once, middlefloor shrinks900 to576, pit opens318..354 and reset restores all. Missed first lower jump dies. Fixed timed jumps rejected because later bodies missed stepping blocks. Landing-based upper/middle jumps and later378px lower jump preserve geometry and physics.",
+    "nativeLocal": "../../only-one-door-replica/tests/poki-third-tenth-second-native-1795824850074.json",
+    "nativeLocalResult": "Integrated actual local loop wins10.5667s through44 recorded trusted native keys. Four physical actors and four visible actors observed. End PNG inspected; all held keys released. No injected runtime fixture or world mutation after normal local level selection.",
+    "regression": "Tenth-first and multiple-actors runtime checks pass. Source-ad remains visibly preparing in latest ordinary snapshot.",
+    "pending": "Original source spawn/count, upper-wall contact rule, per-body collision/goal, trigger thresholds, moving wheel silhouette/timing, native colors/animation and physical phone."
+  },
+  "thirdRoom": {
+    "sourceVerified": false,
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "candidateAssumptions": "Two physical bodies at444/504,Y79, opposite horizontal input. Right body starts behind upper-column and ignores only that column until outside; subsequent re-entry collides normally. Geometry and wheel controls are guide candidates, not source-native proof.",
+    "runtime": "../../only-one-door-replica/tests/poki-third-tenth-third-current-verification.json",
+    "runtimeResult": "30/60/120Hz routes win9.67/9.62/9.68s; all7 trap changes, opt-in entry state exit/reset. Omitted second-lane jump kills mirrored right body; omitting final jump cannot reach elevated door.",
+    "nativeLocal": "../../only-one-door-replica/tests/poki-third-tenth-third-native-1795825567649.json",
+    "nativeLocalResult": "Current integrated actual animation loop wins10.075s with20 recorded trusted native key events, two physical/rendered actors. Initial upper-lane and end PNGs inspected. Final square sprite eye/feet mask included. No runtime fixture injection or world mutation after normal local level selection.",
+    "nativeCorrection": "Earlier1795825333547 dies from square during phase18 stopped descent; head cleared the lower arm too late after input latency. Retain right input untilY360 then continue toward door. Current1795825464842 and1795825567649 win; hazard speed, size and physics unchanged.",
+    "framework": "Per-body entryPassThrough list opt-in; resolveX/Y ignore only initially overlapping listed platform until outside, then permanently restore contact. solidPlatforms still renders complete geometry. Entry escape, later re-entry blocking and reset fixtures pass.",
+    "regression": "Multiple-actors, tenth1/2, third-first/second/third and ninth-fifth runtime checks pass after core change.",
+    "pending": "Original spawn, wall entry, mirroring, wheel control, native pixel masks, actor/goal rules and physical phone remain pending."
+  },
+  "fourthRoomGuide": {
+    "measurements": "poki-tenth-guide-fourth-measurements.json",
+    "observations": "780 oneactor78/119;780.5 three101/133/150;781 six fragments meetingbodybounds;783 six visible acrossupperlane andrightdescent;784 six;785 five;790 two;793 fourlowerlane. Do not freeze count from a singleframe or assume only2actors. Fully overlapping sprites and moving bodies can merge/split components.",
+    "newEvidence": "Fine entry779.8..781.4 and existing781..782 are measured in poki-tenth-guide-fourth-entry-measurements.json and poki-tenth-fourth-physics-fit.json. Upper paths independently fit359.85/270.43/184.19 px/s with residuals3.02/3.54/.24px; a common speed with separate start times leaves54.65/52.39px error for fast/normal, so identical movement delayed in time is rejected. At781.1 six components at165/184/220/220/294/365 have Y50/17/71/116/86/116. Single-frame108/135/180/180/270/360 candidates fit these X within3px from78 and onset780.3, but slow slope actually fits115px/s; do not freeze108 solely from that one frame.",
+    "wheelEvidence": "At video row136 leftwheel spans36..64 at781,142..171 at783,301..329 at786,514..542 at790. This supports center18 moving right54px/s. Rightwheel edge592 remains fixed through791, placing center606 behind its column. This rejected the earlier guessed left pingpong and center588 candidate.",
+    "unresolved": "Six initially overlapping bodies are implemented as a guide candidate. Per-body jump/gravity versus delayed jumps, exact speeds, source control/death/goal rules and later right-wheel movement remain native unverified."
+  },
+  "fourthRoom": {
+    "sourceVerified": false,
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "candidateAssumptions": "Six actors overlap at78/115. Motion profiles are180,115,135,180,270,360. Slow jump565/fallcap200; high jump630; second normal-speed jump500/fallcap90. These vertical parameters and initial overlap are candidates, not source-native evidence.",
+    "runtime": "../../only-one-door-replica/tests/poki-third-tenth-fourth-current-verification.json",
+    "runtimeResult": "30/60/120Hz win, six independent bodies, event/reset and omitted-jump death pass. Fixed periodic jumps fail. Earlier native routes also fail; current projected landing input brakes only when a descending body cannot clear the column, without changing physics or hazards.",
+    "nativeLocal": "../../only-one-door-replica/tests/poki-third-tenth-fourth-native-1795827274671.json",
+    "nativeLocalResult": "Current integrated animation loop wins12.3s through39 recorded trusted key events. Six visible physical actors captured at1.1583s; that image and end PNG inspected. No injected fixture or world mutation after normal local level selection.",
+    "regression": "Multiple-actor framework and tenth1/2/3/4 pass. Prior fourth-fifth, sixth-second and finale routes pass. A helper was inadvertently overwritten while creating the new input policy; restored byte-for-byte from the pre-edit task snapshot and verified exact equality. New policy is isolated in tenth-fourth-input.js.",
+    "pending": "Native source actor/jump/movement/goal rules, wheel silhouette and later controls, exact animation/colors, full source fidelity and physical phone."
+  },
+  "fifthRoom": {
+    "sourceVerified": false,
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "guideMeasurements": "poki-tenth-guide-fifth-measurements.json",
+    "guideResult": "Five actors spaced180.798..801 first descent advances66px/s; lower blocks show at138+180i/y288.801.6 standing,801.7/801.8/801.9 ascent208/169/134 proves jump rather than reset. First floor teeth persist through ascent;804.1 lower blocks shift to102+180i and reveal center teeth, floor teeth retract.806 four bodies remain on floor while fifth falls into door.",
+    "candidateAssumptions": "Five108px chambers66+180i..174+180i, upper block102+180i/y72, side blocks shift36px right, spawn162+180i/y43,540 jump/1080 gravity/66 maxFall. Wheel366/y198 and trigger thresholds are candidates, not native proof.",
+    "runtime": "../../only-one-door-replica/tests/poki-third-tenth-fifth-current-verification.json",
+    "runtimeResult": "30/60/120Hz wins7.27/7.32/7.34s. All events, independent five bodies and reset pass. Omitted jump remains stranded on lower block; staying right dies. Early leftward jump hits fifth overhead teeth; turn after ascent and hold horizontal position instead of drifting correct input without removing hazards.",
+    "nativeLocal": "../../only-one-door-replica/tests/poki-third-tenth-fifth-native-1795827830201.json",
+    "nativeLocalResult": "Actual integrated animation loop wins7.4416667s with54 trusted native key events. Five physical/rendered actors observed; initial and end PNGs inspected. No runtime stepping or world mutation after normal local level selection; held keys released.",
+    "regression": "Tenth fourth passes after fifth integration.",
+    "pending": "Source geometry, physics, traps, exact colors/tooth masks/animation, goal timing and physical phone."
+  },
+  "firstRoomGuideSequence": "Pixel measurements correct initial teeth to354..390 at735.5, then570..606 by736.5.737 second-lane ceiling teeth570..606;738 gone. Wheels864 at739.5,780 at740,696 at740.5,612 at741,552 at741.5/742,564 at742.5,732 at743,900 at743.5, absent744. Fourth-lane block appears741; finalteeth786 by745. Native trap controls and input rules remain pending.",
+  "next": "P1 ordinary DOM still shows preparingad. No reset/reload/skip/repeatedinput. When ad finishes use ordinary mapselection and inspect10-1 withmultiActor/observedactorId, then nativeplay and correct guidecandidates. Continue3-11..16 and full earlier fidelity. Physical phone remains pending."
+}

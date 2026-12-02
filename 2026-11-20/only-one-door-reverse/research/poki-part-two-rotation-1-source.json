@@ -1,0 +1,170 @@
+{
+  "id": "2-4-1",
+  "name": "左墙旋转扫房，及早折返进左门",
+  "geometry": {
+    "spawn": [
+      186,
+      330,
+      12,
+      30
+    ],
+    "door": [
+      750,
+      324,
+      36,
+      36
+    ],
+    "real_door": [
+      30,
+      324,
+      36,
+      36
+    ],
+    "right_wall": [
+      822,
+      0,
+      138,
+      540
+    ],
+    "visible_initial_floor": [
+      138,
+      360,
+      684,
+      72
+    ],
+    "initial_left_wall_edge_x": 138,
+    "rotating_wall_fit": {
+      "center": [
+        12.003595653480383,
+        197.2495312620803
+      ],
+      "half_width": 125.9801653753969,
+      "sum_squared_residual": 0.02373329398644855,
+      "edge_fits": [
+        {
+          "file": "poki4-stage1-straight-3-frame-36.png",
+          "angle_degrees": 14.191664891602336,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-4-frame-48.png",
+          "angle_degrees": 24.01340581156546,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-5-frame-60.png",
+          "angle_degrees": 33.79645644581579,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-6-frame-72.png",
+          "angle_degrees": 43.92828723542392,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-7-frame-84.png",
+          "angle_degrees": 53.6448673367735,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-8-frame-96.png",
+          "angle_degrees": 63.79769744554245,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-9-frame-108.png",
+          "angle_degrees": 73.57050672327509,
+          "samples": 74
+        },
+        {
+          "file": "poki4-stage1-straight-10-frame-120.png",
+          "angle_degrees": 83.31141276132739,
+          "samples": 30
+        }
+      ]
+    },
+    "offscreen_wall_height_unmeasured": true,
+    "measurement_resolution": 3
+  },
+  "mechanic": "左墙围绕可见拟合点(12,198)顺时针旋转，露出左门；右侧原门仍可见。转过水平后长墙扫过角色所在的空间。",
+  "solution": "向右到可见x360附近立即折返；左墙逐渐退开，继续靠左进入30..66的新门。后继整条薄地板及右门布局确认通过。",
+  "fail_conditions": [
+    "持续向右或走到x576后才折返，扫墙覆盖角色并使其消失；本轮未记录原作死亡提示。"
+  ],
+  "successor": "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-18-final.png",
+  "evidence": [
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-0-frame-18.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-1-initial.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-10-frame-162.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-11-frame-180.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-12-frame-198.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-13-frame-216.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-14-frame-234.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-15-approach-new-left-door.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-16-frame-252.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-17-frame-270.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-18-final.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-2-frame-36.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-3-frame-54.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-4-early-fold.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-5-frame-72.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-6-frame-90.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-7-frame-108.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-8-frame-126.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-9-frame-144.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold-action.js",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-early-fold.json",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-0-frame-18.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-1-initial.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-10-frame-180.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-11-frame-198.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-12-frame-216.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-13-frame-234.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-14-frame-252.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-15-frame-270.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-16-frame-288.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-17-frame-306.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-18-frame-324.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-19-frame-342.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-2-frame-36.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-20-frame-360.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-21-frame-378.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-22-frame-396.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-23-final.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-3-frame-54.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-4-frame-72.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-5-frame-90.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-6-turn-at-door-swap.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-7-frame-108.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-8-frame-126.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-9-frame-162.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold-action.js",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-fold.json",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-0-initial.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-1-frame-12.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-10-frame-120.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-11-frame-132.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-12-frame-144.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-13-final.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-2-frame-24.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-3-frame-36.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-4-frame-48.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-5-frame-60.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-6-frame-72.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-7-frame-84.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-8-frame-96.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-9-frame-108.png",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-action.js",
+    "poki-live/part-two-fourth-door-raw/poki4-stage1-straight.json"
+  ],
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "pending": "原作通过与稳定后继已记录；本地两条主路、四条失败路线、六次R及222路线通过。初态地形匹配，角速度/触发点/斜面承载/挤压与门、HUD、手机仍未精确核验。",
+  "browser": "../../only-one-door-replica/tests/poki-part-two-rotations-browser.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-rotations-retry.json",
+  "pixels": "poki-part-two-rotations-pixels.json",
+  "successor_confirmation": "Visually inspected a stable different layout after the visible input route."
+}

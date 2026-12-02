@@ -1,0 +1,15 @@
+if(count===1){mark('final-jump');send('jump',true);}
+if(state==='final-jump'){
+ if(count-arrivalFrame>3)steer(111);
+ if(count-arrivalFrame>13)send('jump',false);
+ if(count%2===0)images.push({state:'out-'+count,png:copy.toDataURL('image/png')});
+ if(pl&&pl.x<135&&pl.y>=293&&pl.y<310&&count-arrivalFrame>16){
+  release();send('jump',true);send('right',true);mark('instant-return-jump');
+ }
+}
+if(state==='instant-return-jump'){
+ steer(183);
+ if(count-arrivalFrame>13)send('jump',false);
+ if((count-arrivalFrame)%2===0)images.push({state:'back-'+(count-arrivalFrame),png:copy.toDataURL('image/png')});
+ if(count-arrivalFrame>32){release();mark('return-result');stop=true;}
+}

@@ -1,0 +1,120 @@
+{
+  "active": "2-8-1",
+  "phase": "seventh-browser-complete-continue-eighth",
+  "source_passed": [
+    "2-7-1",
+    "2-7-2",
+    "2-7-3",
+    "2-7-4",
+    "2-7-5"
+  ],
+  "replica_passed": [
+    "2-7-1",
+    "2-7-2",
+    "2-7-3",
+    "2-7-4",
+    "2-7-5"
+  ],
+  "original_success_observed": true,
+  "ready_for_1_to_1": false,
+  "current_original": {
+    "task_space": 4,
+    "page": "p1",
+    "url": "https://poki.com/zh/g/level-devil",
+    "state": "Eighth group independently visible: orange room, four hanging columns,360 floor and one filled box. All seventh source passages retained; replica pending."
+  },
+  "current_local": {
+    "task_space": 4,
+    "page": "p8",
+    "url": "http://127.0.0.1:8775/",
+    "state": "Current browser main and five-room continuous chain passed; eighth replica remains placeholder."
+  },
+  "counts": {
+    "canonical": 114,
+    "reference": 115,
+    "local_routes": 222
+  },
+  "entry_capture": "poki-live/part-two-seventh-door-raw/poki2-seventh1-neutral-entry.json",
+  "palette": {
+    "background": [
+      219,
+      195,
+      108
+    ],
+    "solid": [
+      17,
+      87,
+      144
+    ]
+  },
+  "visible_initial": {
+    "player": [
+      42,
+      222,
+      12,
+      30
+    ],
+    "door_grey": [
+      897,
+      330,
+      27,
+      30
+    ],
+    "progress": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "remaining": "第七组五关原作通过、本地浏览器主路和五关连续链通过；初始蓝色地形像素核对通过。第一关用独立后继确认通过，第五关出口为两段无重置续接；整组原作单段、射击时序和转向、精确碰撞、动态原生像素、门/角色轮廓、HUD、手机仍待核，精确1:1未通过。继续第八组与主线余关。",
+  "recovery": "Ordinary reload and chapter-map touches restored visible play. Stale preparation text had an opacity0 ancestor; source capture guard now checks ancestor opacity/visibility. Never collect hidden game pixels beneath a visible ad.",
+  "palette_note": "The earlier neutral-entry palette was not the steady visible color; retained files are unchanged.",
+  "partial_observations": [
+    "poki2-seventh1-platform-probe.json",
+    "poki2-seventh1-burst-retreat.json",
+    "poki2-seventh1-cleared-gap.json",
+    "poki2-seventh1-lower-button.json"
+  ],
+  "geometry": "poki-part-two-seventh-geometry.json",
+  "observation_manifest": "poki-part-two-seventh-observation-manifest.json",
+  "quality": {
+    "first_round": "Direct second-stage exit running died; first safe projectile removed only36px of wall.",
+    "comparison": "Repeated button shots versus straight pursuit showed four-step removal; jumping over the button did not prevent the last extra shot.",
+    "revision": "Retreat after final approach, cross the last projectile in the open left corridor, then follow it.",
+    "second_round": "Current continuous route reaches three filled progress boxes; independent successor shows distinct five-floor geometry and actor906,42. Pillow compares initial removal and final wall reappearance. Replica and exact1:1 pending.",
+    "third": {
+      "first_round": "Original snake path failed after third gap relocation.",
+      "comparison": "Idle near726 does not move gap; visible-pixel turn at483 does. Recentering fourth visible gap still stands over empty pixels.",
+      "revision": "Turn immediately on third gap relocation, wait for crossing shot, run left on fourth, then reverse at bottom door relocation.",
+      "second_round": "Current R route reaches actor60,330 at relocated left door. Separate fourth canvas and four filled progress boxes, independent PNG gap comparisons and retained file hashes prove source passage only."
+    },
+    "fourth": {
+      "first_round": "Early button touch and uninterrupted upper-left sweep both failed in ordinary play.",
+      "comparison": "Direct right passage reaches launch pads; upper footholds require short separate jumps and central stairs.",
+      "revision": "Use a deliberate fall to the252 pad, then distinct jump presses up the central stairs and leftward exit pads.",
+      "second_round": "Current route reaches138,78 at exit; independent fifth geometry, all five black progress pixels and separately verified SHA256 records establish original passage only."
+    },
+    "fifth": {
+      "first_round": "Both uninterrupted upper return and lower return died after two contacts.",
+      "comparison": "Visible projectile position isolates central462 launch as the lower interception; short jump over it is tested against the failed route.",
+      "revision": "Drop at630, short jump at519, touch the left button a third time and ride left launch pads to the door.",
+      "second_round": "Independent PNGs show180→144→108→0 sidewalls, unchanged lower block, retained map and distinct eighth geometry. Passage is split across two captures; local and exact1:1 remain false."
+    },
+    "build": {
+      "first_round": "Initial runtime checks found missed spring contacts, unsafe projectile jumping, moving gaps cutting later floors, and observer conditions waiting after landing.",
+      "comparison": "Frozen original trajectories distinguish finite initial volleys, instantaneous bounded-depth gap swap, invisible support and springs touching the body from either direction. Independent PNG masks compare drawing separately from collision and timing.",
+      "revision": "Replace all five saw placeholders with projectile lifecycle, repeat ground buttons, shot impacts, fake floor drawing, sequence walls and multi-level launch pads.",
+      "second_round": "Current browser five main wins,11 counterexamples including two supported non-winning states,R restoration from tested rooms,five-room automatic chain and222 local routes pass. Initial drawing masks match; exact projectile steering and timing remain reconstructed."
+    }
+  },
+  "continuous_successor": "2-8-1",
+  "local_evidence": {
+    "browser": "poki-part-two-projectile-browser-main.json",
+    "counterexamples": "poki-part-two-projectile-browser-negative.json",
+    "continuous": "poki-part-two-projectile-browser-continuous.json",
+    "pixel_comparison": "poki-part-two-projectile-comparison.json"
+  },
+  "source_fifth_single_capture_complete": false
+}

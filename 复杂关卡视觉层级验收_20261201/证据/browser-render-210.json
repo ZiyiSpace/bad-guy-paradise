@@ -1,0 +1,187 @@
+{
+  "results": [
+    {
+      "id": "3-14-4",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 1,
+      "ok": true,
+      "styleChanged": false,
+      "time": "12.82",
+      "mode": "flight"
+    },
+    {
+      "id": "3-14-5",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.29999998211860657,
+      "ok": true,
+      "styleChanged": false,
+      "time": "13.43",
+      "mode": "flight"
+    },
+    {
+      "id": "3-15-1",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.19999998807907104,
+      "ok": true,
+      "styleChanged": false,
+      "time": "17.31",
+      "mode": "flight"
+    },
+    {
+      "id": "3-15-2",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.29999998211860657,
+      "ok": true,
+      "styleChanged": false,
+      "time": "11.54",
+      "mode": "flight"
+    },
+    {
+      "id": "3-15-3",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.10000002384185791,
+      "ok": true,
+      "styleChanged": false,
+      "time": "12.02",
+      "mode": "flight"
+    },
+    {
+      "id": "3-15-4",
+      "frames": 3,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.5,
+      "ok": true,
+      "styleChanged": false,
+      "time": "40.72",
+      "mode": "flight"
+    },
+    {
+      "id": "3-15-5",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.20000001788139343,
+      "ok": true,
+      "styleChanged": false,
+      "time": "12.32",
+      "mode": "flight"
+    },
+    {
+      "id": "3-16-1",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.09999999403953552,
+      "ok": true,
+      "styleChanged": false,
+      "time": "19.58",
+      "mode": "room"
+    },
+    {
+      "id": "3-16-2",
+      "frames": 3,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.30000001192092896,
+      "ok": true,
+      "styleChanged": false,
+      "time": "25.27",
+      "mode": "open"
+    },
+    {
+      "id": "3-16-3",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.5999999940395355,
+      "ok": true,
+      "styleChanged": false,
+      "time": "11.19",
+      "mode": "room"
+    },
+    {
+      "id": "3-16-4",
+      "frames": 2,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.30000001192092896,
+      "ok": true,
+      "styleChanged": false,
+      "time": "13.99",
+      "mode": "open"
+    },
+    {
+      "id": "3-16-5",
+      "frames": 3,
+      "mutation": false,
+      "empty": false,
+      "maxDrawMs": 0.5999999940395355,
+      "ok": true,
+      "styleChanged": false,
+      "time": "73.91",
+      "mode": "dense"
+    }
+  ],
+  "samples": [
+    {
+      "id": "3-14-4",
+      "time": "0.00"
+    },
+    {
+      "id": "3-14-4",
+      "time": "12.82"
+    },
+    {
+      "id": "3-16-2",
+      "time": "0.00"
+    },
+    {
+      "id": "3-16-2",
+      "time": "25.00"
+    },
+    {
+      "id": "3-16-2",
+      "time": "25.27"
+    },
+    {
+      "id": "3-16-3",
+      "time": "0.00"
+    },
+    {
+      "id": "3-16-3",
+      "time": "11.19"
+    },
+    {
+      "id": "3-16-4",
+      "time": "0.00"
+    },
+    {
+      "id": "3-16-4",
+      "time": "13.99"
+    },
+    {
+      "id": "3-16-5",
+      "time": "0.00"
+    },
+    {
+      "id": "3-16-5",
+      "time": "45.00"
+    },
+    {
+      "id": "3-16-5",
+      "time": "73.91"
+    }
+  ],
+  "errors": []
+}

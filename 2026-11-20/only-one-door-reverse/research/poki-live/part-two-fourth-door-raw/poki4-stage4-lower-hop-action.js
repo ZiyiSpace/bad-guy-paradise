@@ -1,0 +1,11 @@
+if(state==='start'){capture('lower-initial');send('right',true);mark('right');}
+if(state==='right'&&count%12===0){send('right',false);send('right',true);}
+if(state==='right'&&pl&&pl.x>=156){send('jump',true);capture('jump-before-lower-bump');mark('hop');}
+if(state==='hop'&&stateAge()>100){send('jump',false);}
+if(state==='hop'&&count%12===0){send('right',false);send('right',true);}
+if(state==='hop'&&pl&&pl.x>=249){capture('past-bump');mark('exit');}
+if(state==='exit'&&count%12===0){send('right',false);send('right',true);}
+if(state==='exit'&&pl&&pl.x>=480){release();capture('at-door');mark('observe');}
+if(state==='observe'&&stateAge()>2000){capture('stable-result');stop=true;}
+if(['right','hop','exit'].includes(state)&&pl&&pl.y>480){release();capture('fallen');mark('failure');}
+if(state==='failure'&&stateAge()>1500){capture('stable-failure');stop=true;}

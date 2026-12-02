@@ -1,0 +1,11 @@
+if(count===1)mark('ready');
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x<80&&pl.y>=365){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>300){send('right',true);send('jump',true);mark('jump-first-gap');}
+if(state==='jump-first-gap'&&count-arrivalFrame>3)send('jump',false);
+if(state==='jump-first-gap'&&pl&&pl.w<30&&pl.x>200){release();mark('first-gap-result');}
+if(state==='first-gap-result'&&stateAge()>800){release();mark('probe-end');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%12===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

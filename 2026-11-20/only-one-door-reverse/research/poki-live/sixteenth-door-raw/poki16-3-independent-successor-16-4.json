@@ -1,0 +1,81 @@
+{
+  "state": "death-prompt",
+  "records": [
+    {
+      "frame": 1,
+      "at": 35.200000000186265,
+      "state": "start",
+      "player": null,
+      "input": [],
+      "platforms": [
+        {
+          "x": 30,
+          "y": 252,
+          "w": 400,
+          "h": 50
+        },
+        {
+          "x": 474,
+          "y": 252,
+          "w": 384,
+          "h": 60
+        }
+      ],
+      "door": null,
+      "saws": [],
+      "ceilingTrapPixels": 342,
+      "deathPromptPixels": 266,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "colors": [
+        [
+          "204,117,70",
+          107862
+        ],
+        [
+          "46,20,8",
+          20855
+        ],
+        [
+          "0,0,0",
+          310
+        ],
+        [
+          "251,248,100",
+          194
+        ],
+        [
+          "170,97,58",
+          44
+        ],
+        [
+          "102,59,35",
+          44
+        ],
+        [
+          "212,139,75",
+          37
+        ],
+        [
+          "175,101,60",
+          16
+        ]
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "next-stage-initial",
+      "file": "poki16-3-independent-successor-16-4-0-next-stage-initial.png"
+    },
+    {
+      "state": "death-prompt",
+      "file": "poki16-3-independent-successor-16-4-1-death-prompt.png"
+    }
+  ]
+}

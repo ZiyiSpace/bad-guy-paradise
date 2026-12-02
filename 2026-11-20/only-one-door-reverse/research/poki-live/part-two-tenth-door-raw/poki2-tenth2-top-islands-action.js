@@ -1,0 +1,62 @@
+if(state==='start'){
+  send('retry',true);mark('reset');
+}
+if(state==='reset'&&stateAge()>160){send('retry',false);mark('ready');}
+if(state==='ready'&&stateAge()>1000&&pl&&pl.w<=27&&pl.h>=18&&pl.x>=327&&pl.x<=342&&pl.y>=357&&pl.y<=366){
+  capture('entry');send('right',true);send('jump',true);mark('lower-jump');
+}
+if(state==='ready'&&stateAge()>1200&&!options.entered&&(!pl||pl.w>40)){
+  options.entered=true;options.enterTime=performance.now();send('enter',true);
+}
+if(options.entered&&performance.now()-options.enterTime>180)send('enter',false);
+if(state==='lower-jump'&&stateAge()>150){send('jump',false);mark('lower-right');}
+if(state==='middle-jump'&&stateAge()>150){send('jump',false);mark('middle-left');}
+if(state==='upper-jump'){
+  const target=[474,546,624][options.topStep||0];
+  steer(target);send('jump',stateAge()<160);
+  const landed=pl&&pl.w<=27&&Math.abs(pl.x-target)<=9&&pl.y>=105&&pl.y<=114&&stateAge()>400;
+  options.topStable=landed?(options.topStable||0)+1:0;
+  if(options.topStable>=3){
+    capture('top-island-'+(options.topStep||0));release();mark('top-settle');
+  }
+}
+if(state==='top-settle'){
+  steer([474,546,624][options.topStep||0]);
+  if(stateAge()>150){
+    options.topStep=(options.topStep||0)+1;options.topStable=0;
+    if(options.topStep>=3){send('right',true);mark('door');}
+    else{send('jump',true);mark('upper-jump');}
+  }
+}
+if(state==='middle-left'&&pl&&pl.w<40&&pl.x<=624&&pl.x>=609&&pl.y>=249&&pl.y<=258){
+  send('jump',true);capture('middle-teeth-jump');mark('middle-jump');
+}
+if(state==='upper-right'&&pl&&pl.w<40&&pl.x>=399&&pl.x<=414&&pl.y>=105&&pl.y<=114){
+  options.topStep=0;send('jump',true);capture('upper-teeth-jump');mark('upper-jump');
+}
+if(state==='lower-right'&&pl&&pl.w<40&&pl.x>=624){
+  send('right',false);mark('right-rise');
+}
+if(state==='right-rise'){
+  steer(636);
+}
+if(state==='right-rise'&&pl&&pl.w<40&&pl.y<=255){
+  send('right',false);send('left',true);capture('right-rise');mark('middle-left');
+}
+if(state==='middle-left'&&pl&&pl.w<40&&pl.x<=363){
+  send('left',false);mark('left-rise');
+}
+if(state==='left-rise'){steer(342);}
+if(state==='left-rise'&&pl&&pl.w<40&&pl.y<=111){
+  send('left',false);send('right',true);capture('left-rise');mark('upper-right');
+}
+if(progress[2]){release();mark('next-room');capture(state);stop=true;}
+if(!['start','reset','ready'].includes(state)&&pl&&pl.w>60){
+  release();mark('death-animation');capture(state);stop=true;
+}
+if(pl&&pl.w<40&&pl.y<10&&!['start'].includes(state)){
+  release();mark('fell-up');capture(state);stop=true;
+}
+if(!stop&&!['reset','ready'].includes(state)){
+  for(const name of ['left','right'])if(held.has(name)){held.delete(name);send(name,true);}
+}

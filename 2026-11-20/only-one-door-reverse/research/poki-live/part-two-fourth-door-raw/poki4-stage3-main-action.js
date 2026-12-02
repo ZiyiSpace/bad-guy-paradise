@@ -1,0 +1,24 @@
+if(state==='start'){send('retry',true);mark('reset');}
+if(state==='reset'&&stateAge()>90){send('retry',false);mark('ready');}
+if(state==='ready'&&stateAge()>800&&pl&&pl.x<100){capture('initial');send('right',true);mark('bridge');}
+if(['bridge','hop','square','to-door','exit-hop'].includes(state)&&count%12===0){send('right',false);send('right',true);}
+if(state==='bridge'&&pl&&pl.x>=285){send('jump',true);capture('bridge-tip-hop');mark('hop');}
+if(state==='hop'&&stateAge()>250){send('jump',false);mark('square');}
+if(state==='square'&&pl&&pl.x>=490){release();capture('rotation-start');mark('wait-square');}
+if(state==='wait-square'){
+ if(count%12===0){send('left',false);send('right',false);}
+ steer(495);
+ if(count%90===0)capture('waiting-'+count);
+ const lastGap=floorGaps.length?floorGaps[floorGaps.length-1]:null;
+ if(stateAge()>9000&&lastGap&&lastGap.x+lastGap.w<=663){
+  release();send('right',true);capture('exit-bridge-extended');mark('to-door');
+ }
+}
+if(state==='to-door'&&pl&&pl.x>=615&&pl.x<690&&pl.y<300){send('jump',true);capture('exit-hop');mark('exit-hop');}
+if(state==='exit-hop'&&stateAge()>300){send('jump',false);mark('enter-bridge');}
+if(state==='enter-bridge'&&count%12===0){send('right',false);send('right',true);}
+if(['to-door','exit-hop','enter-bridge'].includes(state)&&pl&&pl.x>=846&&pl.w<30){capture('door-approach');mark('enter-door');}
+if(state==='enter-door'&&(!pl||pl.w>40)){release();capture('transition');mark('settle');}
+if(state==='settle'&&stateAge()>2000){capture('successor');stop=true;}
+if(['bridge','hop','square','wait-square','to-door','exit-hop','enter-bridge'].includes(state)&&(!pl||pl.y>480||pl.w>60)){release();capture('failed');mark('failure');}
+if(state==='failure'&&stateAge()>1500){capture('stable-failure');stop=true;}

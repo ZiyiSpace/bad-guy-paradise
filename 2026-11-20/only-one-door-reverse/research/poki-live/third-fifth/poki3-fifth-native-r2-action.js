@@ -1,0 +1,9 @@
+if(state==='start'){
+  release();capture('entry');mark('gap-fifth-forward');
+}
+if(state==='gap-fifth-forward'&&pl&&pl.w<=45){
+  send('right',true);send('left',false);send('jump',false);
+  if(pl.x>800&&pl.y>180&&pl.y<260)capture('door-approach');
+}
+if(pl&&pl.w>45){release();capture('death-particles');stop=true;}
+if(!pl&&stateAge()>600){release();capture('actor-absent');stop=true;}

@@ -1,0 +1,46 @@
+{
+  "method": "Actual current-browser RGB terrain-mask comparison against frozen original initial PNGs.",
+  "results": [
+    {
+      "id": "1-6-1",
+      "source": "poki2-2-1-stay-left-final-ferry-0-initial.png",
+      "local": "1-6-1-shapes-main-start.png",
+      "initial_terrain_mask_iou": 1.0,
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "1-6-2",
+      "source": "poki2-2-2-reversal-left-jumps-main-0-initial.png",
+      "local": "1-6-2-shapes-main-start.png",
+      "initial_terrain_mask_iou": 1.0,
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "1-6-3",
+      "source": "poki2-2-3-alternating-stack-edge-jump-main-0-initial.png",
+      "local": "1-6-3-shapes-main-start.png",
+      "initial_terrain_mask_iou": 0.9995981186503599,
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "1-6-4",
+      "source": "poki2-2-4-forward-jumping-probe-0-initial.png",
+      "local": "1-6-4-shapes-main-start.png",
+      "initial_terrain_mask_iou": 0.9992354377250845,
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "1-6-5",
+      "source": "poki2-2-5-first-stair-change-probe-0-initial.png",
+      "local": "1-6-5-shapes-main-start.png",
+      "initial_terrain_mask_iou": 0.9990589121023904,
+      "full_frame_exact_match": false
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limitations": [
+    "Input timing, colliders, spawn animation and HUD remain reconstructed.",
+    "Initial terrain agreement does not establish motion agreement.",
+    "Historical 2-2 raw filenames are Platforms replays from the first campaign, now mapped to 1-6."
+  ]
+}

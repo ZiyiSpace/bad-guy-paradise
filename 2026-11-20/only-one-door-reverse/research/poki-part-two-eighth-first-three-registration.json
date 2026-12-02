@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "canonical": 117,
+    "reference": 118,
+    "local_routes": 222
+  },
+  "active": "2-8-4",
+  "ready_for_1_to_1": false,
+  "evidence": {
+    "browser": "poki-part-two-bounce-browser-main.json",
+    "counterexamples": "poki-part-two-bounce-browser-negative.json",
+    "continuous": "poki-part-two-bounce-browser-continuous.json",
+    "pixel_comparison": "poki-part-two-bounce-comparison.json"
+  },
+  "build_hashes": {
+    "outputs/js/core.js": "381bd8f74e414eb8630d96823ffb633c9396fc9b21c8e75463acfbc739764c64",
+    "outputs/js/render.js": "e82fd2dfc49c4f96b281f91d661daa57786cdb80b0f49dc1a2f1c62a5756e146",
+    "outputs/js/levels.js": "91e08c57a683d8917f444b6d640777f0dae44a955e6dacfd65a416f940be33d6",
+    "outputs/js/part-two-bounces.js": "9a91d2b404f4bfde753365dc89a5fa8a2768c9b3889bb9ffd62be7b1e280aa77",
+    "outputs/js/part-two-bounce-pixels.js": "88a505458209a2209514af368bf5e99de1b3de6ade6cb8654f9b64f89f837149",
+    "outputs/index.html": "ed5f66c87ddbf63362f3f58a6988ce96686432fb58571444865d371c1a3ecc38"
+  },
+  "source_single_capture_complete": [
+    false,
+    false,
+    true
+  ],
+  "explicit_fidelity_gap": "第八组前三关原作过门、本地浏览器主路与三关连续进入第四关通过，初始蓝色地形像素匹配。第一关本地直走在末坑坠落、提前过末柱后未入门，原作失败位置/死法不同；具体时序和碰撞仍有差距。第一、二关原作单段、第三关第六触点后完整弹跳、动态原生像素、HUD、门/角色轮廓与手机待核，精确1:1未通过。第四原作尚未过门。"
+}

@@ -1,0 +1,48 @@
+{
+  "done": false,
+  "state": "shift-left",
+  "frameNo": 99,
+  "records": [
+    {
+      "tag": "drop-24",
+      "at": 819.2000000476837,
+      "player": null,
+      "file": "/tmp/poki7-4-controller-1795517355001-0.png"
+    },
+    {
+      "tag": "follow-first-left",
+      "at": 1437.7999999523163,
+      "player": {
+        "x": 147,
+        "y": 508,
+        "w": 16,
+        "h": 31
+      },
+      "file": "/tmp/poki7-4-controller-1795517355001-1.png"
+    },
+    {
+      "tag": "shift-left-48",
+      "at": 1637.5999999046326,
+      "player": null,
+      "file": "/tmp/poki7-4-controller-1795517355001-2.png"
+    },
+    {
+      "tag": "shift-left-72",
+      "at": 2436.4000000953674,
+      "player": null,
+      "file": "/tmp/poki7-4-controller-1795517355001-3.png"
+    },
+    {
+      "tag": "shift-left-96",
+      "at": 3286.5,
+      "player": null,
+      "file": "/tmp/poki7-4-controller-1795517355001-4.png"
+    },
+    {
+      "tag": "failure",
+      "at": 3386.4000000953674,
+      "player": null,
+      "file": "/tmp/poki7-4-controller-1795517355001-5.png"
+    }
+  ]
+}

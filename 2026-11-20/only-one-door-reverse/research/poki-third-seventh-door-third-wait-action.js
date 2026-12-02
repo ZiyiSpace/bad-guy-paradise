@@ -1,0 +1,15 @@
+if(state==='start'){release();capture('entry');mark('gap-seventh-third-wait-walk');}
+if(state==='gap-seventh-third-wait-walk'&&pl&&pl.w<=24&&pl.h<=35){
+  send('right',pl.x<246);
+  if(pl.x>=246){release();capture('wait-entry');mark('gap-seventh-third-wait');}
+}
+if(state==='gap-seventh-third-wait'&&stateAge()>=4000){
+  release();capture('wait-ended');mark('gap-seventh-third-wait-exit');
+}
+if(state==='gap-seventh-third-wait-exit'&&pl&&pl.w<=24&&pl.h<=35)send('right',pl.x<890);
+if((!pl||pl.w>24||pl.h>35)&&stateAge()>100&&state!=='gap-seventh-third-absent'){
+  release();capture('absent');mark('gap-seventh-third-absent');
+}
+if(state==='gap-seventh-third-absent'&&stateAge()>700){
+  release();capture('absent-settled');stop=true;
+}

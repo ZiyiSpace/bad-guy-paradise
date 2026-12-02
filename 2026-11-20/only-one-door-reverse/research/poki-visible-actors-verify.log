@@ -1,0 +1,27 @@
+{
+  counts: [
+    { file: 'guide-tenth-735.png', count: 4 },
+    { file: 'guide-tenth-740.png', count: 4 },
+    { file: 'guide-tenth-745.png', count: 4 },
+    { file: 'guide-tenth-750.png', count: 3 },
+    { file: 'guide-tenth-760.png', count: 4 },
+    { file: 'guide-tenth-770.png', count: 2 },
+    { file: 'guide-tenth-780.png', count: 1 },
+    { file: 'guide-tenth-790.png', count: 2 },
+    { file: 'poki3-ninth5-complete-route-r2-1-target-0.png', count: 1 },
+    {
+      file: 'poki3-ninth5-complete-route-r2-15-phase-3-232.png',
+      count: 1
+    }
+  ],
+  comparison: {
+    oldWholeFrameBox: { x: 204, y: 30, w: 330, h: 364 },
+    oldRejected: true,
+    newActorCount: 4
+  },
+  secondRound: {
+    stableIds: true,
+    temporaryOcclusion: true,
+    noInventedFifthActor: true
+  }
+}

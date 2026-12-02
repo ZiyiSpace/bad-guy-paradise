@@ -1,0 +1,11 @@
+if(count===1){release();mark('middle-wait');}
+if(state==='middle-wait'&&stateAge()>300){send('right',true);mark('middle-button-run');}
+if(state==='middle-button-run')send('right',true);
+if(state==='middle-button-run'&&pl&&pl.w<30&&pl.x>465){release();send('left',true);mark('middle-return-left');}
+if(state==='middle-return-left')send('left',true);
+if(state==='middle-return-left'&&pl&&pl.w<30&&pl.y>=365&&pl.y<371){release();mark('lower-wait');}
+if(state==='lower-wait'&&stateAge()>300){send('right',true);mark('lower-door-run');}
+if(state==='lower-door-run')send('right',true);
+if(state==='lower-door-run'&&missing>5){release();mark('exit-transition');stop=true;}
+if(missing>8){release();mark('death');stop=true;}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

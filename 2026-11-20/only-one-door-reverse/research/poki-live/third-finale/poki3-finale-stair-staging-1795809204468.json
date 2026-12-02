@@ -1,0 +1,361 @@
+{
+  "records": [
+    {
+      "at": 1004.0999999940395,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2013.7999999821186,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2030.699999988079,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2032.199999988079,
+      "label": "entry",
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2129.699999988079,
+      "label": null,
+      "actor": {
+        "x": 468,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 435,
+      "worldX": 903,
+      "ceiling": [
+        121,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2164.5999999940395,
+      "label": null,
+      "actor": {
+        "x": 467,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 430,
+      "worldX": 897,
+      "ceiling": [
+        126,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2165.9000000059605,
+      "label": "target-0",
+      "actor": {
+        "x": 467,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 430,
+      "worldX": 897,
+      "ceiling": [
+        126,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2230,
+      "label": null,
+      "actor": {
+        "x": 473,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "scrollOffset": 420,
+      "worldX": 893,
+      "ceiling": [
+        135,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2271.5,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 416,
+      "worldX": 890,
+      "ceiling": [
+        139,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2305,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "scrollOffset": 415,
+      "worldX": 891,
+      "ceiling": [
+        141,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2329.5,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 415,
+      "worldX": 891,
+      "ceiling": [
+        141,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2363.4000000059605,
+      "label": "phase-1-180",
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 414,
+      "worldX": 890,
+      "ceiling": [
+        142,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 2365.7999999821186,
+      "label": "phase-end-1",
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 414,
+      "worldX": 890,
+      "ceiling": [
+        142,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-stair-staging-1795809204468-0-entry.png"
+    },
+    {
+      "label": "target-0",
+      "file": "poki3-finale-stair-staging-1795809204468-1-target-0.png"
+    },
+    {
+      "label": "phase-1-180",
+      "file": "poki3-finale-stair-staging-1795809204468-2-phase-1-180.png"
+    },
+    {
+      "label": "phase-end-1",
+      "file": "poki3-finale-stair-staging-1795809204468-3-phase-end-1.png"
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 2077.2999999821186
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 2177.9000000059605
+    }
+  ],
+  "options": {
+    "reset": false,
+    "trackScroll": true,
+    "tag": "poki3-finale-stair-staging-1795809204468",
+    "initialScrollOffset": 443,
+    "solidRgb": [
+      152,
+      12,
+      11
+    ],
+    "captureMs": 150,
+    "doorBox": [
+      0,
+      100,
+      36,
+      36
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+    "phases": [
+      {
+        "keys": [
+          "ArrowLeft"
+        ],
+        "untilWorldX": 902,
+        "duration": 1500,
+        "sampleMs": 10
+      },
+      {
+        "keys": [],
+        "duration": 170,
+        "sampleMs": 10
+      }
+    ],
+    "screenshot": false
+  },
+  "phases": [
+    {
+      "at": 2164.5999999940395,
+      "label": null,
+      "actor": {
+        "x": 467,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 430,
+      "worldX": 897,
+      "ceiling": [
+        126,
+        429,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false,
+      "reason": "target"
+    },
+    {
+      "at": 2365.7999999821186,
+      "label": "phase-end-1",
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 414,
+      "worldX": 890,
+      "ceiling": [
+        142,
+        -1,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false,
+      "reason": "duration"
+    }
+  ],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

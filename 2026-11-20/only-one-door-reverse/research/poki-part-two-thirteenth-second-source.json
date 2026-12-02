@@ -1,0 +1,27 @@
+{
+  "level": "2-13-2",
+  "source_passed": true,
+  "ready_for_1_to_1": false,
+  "recording": "poki-live/thirteenth-part-two/poki2-thirteenth2-full-toe-jump-r26.json",
+  "successor": "poki-live/thirteenth-part-two/poki2-thirteenth2-transition-r27-1-third-entry.png",
+  "method": "Ordinary window keyboard events and visible pixels on the isolated agent-owned page; no engine, storage or game-resource inspection.",
+  "recording_from_retry": true,
+  "retry_first_sample": [873, 258],
+  "native_full_route_verified": false,
+  "initial": {"floor": [0, 288, 960, 252], "door": [66, 252, 36, 36], "tooth": [474, 276, 12, 12]},
+  "mountain": {
+    "peak": [462, 126, 36, 162],
+    "columns": [[318, 270, 36, 18], [354, 234, 36, 54], [390, 198, 36, 90], [426, 162, 36, 126], [462, 126, 36, 162], [498, 162, 36, 126], [534, 198, 36, 90], [570, 234, 36, 54], [606, 270, 36, 18]],
+    "toe_banks": [[282, 282, 36, 6], [642, 282, 36, 6]],
+    "reference_frame": "poki-live/thirteenth-part-two/poki2-thirteenth2-peak-probe-r24-0-mountain-entry.png",
+    "rise_observation": "The center emerges first; the exposed width expands in 36px columns. Showing all columns at the same initial y is contradicted by the early reveal frame."
+  },
+  "floating_teeth": {
+    "baseline": [[294,234],[330,198],[366,162],[402,126],[438,90],[474,54],[510,90],[546,126],[582,162],[618,198],[654,234]],
+    "motion_unresolved": "Full-size captured frames show different vertical positions. Near-peak frames have most teeth about36px above baseline; a downhill frame has further upward movement on the left. Exact motion and activation are not yet established."
+  },
+  "successful_route": ["Walk left to540 and jump as the mountain reveals.", "Wait beside the peak around504 until the mountain settles.", "Jump left across the peak, release jump, stop near456 and land on the left upper step.", "Walk down to336 and wait to land on the low step.", "Jump left across the toe bank to246, then walk through the left door."],
+  "negative_route": "Walking down without the toe jump dies around300/258. Holding jump while crossing the peak caused an extra jump and collision near450/96.",
+  "gaps": ["Exact floating-tooth motion", "Rise speed and trigger", "Initial spawn versus retry input drift", "Exact physics and collision", "Native complete source route", "HUD and dynamic pixels", "Phone"],
+  "next": "Implement and verify the source mountain expansion; continue source2-13-3."
+}

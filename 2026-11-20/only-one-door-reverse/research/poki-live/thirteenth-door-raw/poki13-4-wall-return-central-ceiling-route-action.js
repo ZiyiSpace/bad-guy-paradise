@@ -1,0 +1,32 @@
+if(count===1)mark('ready');
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<16&&pl.h>=27&&pl.y===475){release();mark('start-wait');}
+}
+const sequence=[
+ ['start-wait','first-ceiling',166,36,'first-ceiling-wait'],
+ ['first-ceiling-wait','first-down',125,367,'left-ledge-wait'],
+ ['left-ledge-wait','wall-up',34,36,'hidden-ceiling-wait'],
+ ['hidden-ceiling-wait','return-down',125,367,'return-ledge-wait'],
+ ['return-ledge-wait','return-up',196,36,'return-ceiling-wait'],
+ ['return-ceiling-wait','middle-down',400,403,'middle-wait'],
+ ['middle-wait','center-up',479,36,'center-ceiling-wait'],
+ ['center-ceiling-wait','middle-right-down',560,403,'middle-right-wait'],
+ ['middle-right-wait','right-up',730,36,'right-ceiling-wait'],
+ ['right-ceiling-wait','door-down',875,367,'door']
+];
+for(const leg of sequence){
+ if(state===leg[0]&&stateAge()>250){send('jump',true);mark(leg[1]);}
+ if(state===leg[1]){
+  steer(leg[2]);if(count-arrivalFrame===4)send('jump',false);
+  if(pl&&pl.w<16&&pl.h>=27&&Math.abs(pl.y-leg[3])<2&&Math.abs(pl.x-leg[2])<10){
+   release();mark(leg[4]);
+  }
+ }
+}
+if(state==='door')send('right',true);
+if(state==='door-down'||state==='door'){
+ if(missing>5&&lastSeen&&lastSeen.x>830&&lastSeen.y>310){release();mark('exit-transition');stop=true;}
+}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(count===650){release();mark('route-end');stop=true;}

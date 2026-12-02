@@ -1,0 +1,122 @@
+{
+  "comparisons": [
+    {
+      "state": "initial-board",
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage5-short-return-dodge-0-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-5-plank-browser-main-start.png",
+      "comparison": "2-4-5-plank-initial-board-source-local.png",
+      "roi": [
+        0,
+        390,
+        225,
+        430
+      ],
+      "excluded_circles": [],
+      "terrain_iou": 1.0,
+      "source_fit": {
+        "center": [
+          103.5,
+          413.5
+        ],
+        "angle": -0.0,
+        "length": 210.0,
+        "thickness": 20.0
+      },
+      "local_fit": {
+        "center": [
+          103.5,
+          413.5
+        ],
+        "angle": -0.0,
+        "length": 210.0,
+        "thickness": 20.0
+      },
+      "angle_delta": 0.0
+    },
+    {
+      "state": "lower-angle30",
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage5-short-return-dodge-2-frame-72.png",
+      "local": "../../only-one-door-replica/tests/2-4-5-plank-browser-main-lower-angle30.png",
+      "comparison": "2-4-5-plank-lower-angle30-source-local.png",
+      "roi": [
+        210,
+        330,
+        465,
+        495
+      ],
+      "excluded_circles": [
+        [
+          264,
+          450,
+          24
+        ],
+        [
+          480,
+          342,
+          24
+        ]
+      ],
+      "terrain_iou": 0.5501312335958005,
+      "source_fit": {
+        "center": [
+          339.16,
+          413.22
+        ],
+        "angle": 29.37,
+        "length": 254.83,
+        "thickness": 22.09
+      },
+      "local_fit": {
+        "center": [
+          330.0,
+          413.5
+        ],
+        "angle": 30.07,
+        "length": 255.57,
+        "thickness": 22.64
+      },
+      "angle_delta": 0.7
+    },
+    {
+      "state": "stopped-board",
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage5-short-return-dodge-27-frame-576.png",
+      "local": "../../only-one-door-replica/tests/2-4-5-plank-browser-main-board-stopped.png",
+      "comparison": "2-4-5-plank-stopped-board-source-local.png",
+      "roi": [
+        95,
+        180,
+        361,
+        216
+      ],
+      "excluded_circles": [
+        [
+          264,
+          198,
+          24
+        ]
+      ],
+      "terrain_iou": 0.9580983078162773,
+      "source_fit": {
+        "center": [
+          227.51,
+          197.73
+        ],
+        "angle": -1.45,
+        "length": 254.2,
+        "thickness": 22.79
+      },
+      "local_fit": {
+        "center": [
+          227.52,
+          197.17
+        ],
+        "angle": -1.87,
+        "length": 254.42,
+        "thickness": 22.89
+      },
+      "angle_delta": -0.42
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limits": "Initial board mask matches. Dynamic screenshots are similar states, not synchronized times. Fits have aliasing and circle-exclusion bias. Gears, player, doors, HUD, exact timing and phone are not validated here."
+}

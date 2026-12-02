@@ -1,0 +1,362 @@
+{
+  "id": "2-9-5",
+  "source_passed": true,
+  "original_success_observed": true,
+  "replica_passed": true,
+  "single_capture_complete": true,
+  "ready_for_1_to_1": false,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels; independent later native map screenshot. No original engine or storage API.",
+  "continuous_input_capture": "poki2-ninth5-edge-saw-jump.json",
+  "successor": "2-10-1",
+  "independent_successor": "poki2-ninth-complete-map-native.png",
+  "observed_route": "Jump left from the central396 base to444 on360; jump to378 on324 and climb through288 and252. Jump right to450 on the central252 block, move510 then jump594 on the right252 row. Jump654 on216, climb654 on180, align630 then jump594 on144. Walkleft until the visible actor is about570 and jump to516 on144 to clear the emerging saw at the apex; jump486 into the upper central door.",
+  "observed_mechanics": [
+    "The initial left-to378 jump catches the324 row directly, above the360 solid base.",
+    "The tested left jump onto216 fails despite its visible dashed pixels; crossing the central252 block and using the right upper stairs survives.",
+    "Approaching the upper central door from the right produces a round moving saw near the144 bridge.",
+    "Earlier takeoffs near594 and585 die during descent beside the saw; the edge takeoff near570 clears it and reaches the bridge.",
+    "The upper door is entered on the next small jump, followed by return to the map.",
+    "After retry, particle bounds can resemble a spawn. The successful capture waits for three stable 12x30 actor samples at366 and releases the held Space key before starting the route."
+  ],
+  "termination_note": "Capture calls the disappearance at the upper door terminal. Independent later native screenshot shows the chapter map with the next door highlighted and a press-space prompt. After ordinary Space on the highlighted next door, a later native screenshot independently shows the new upside-down first room with one filled box, a left live actor and a right inverted door.",
+  "geometry_candidates": {
+    "coordinate_system": "960x540 visible pixels; not original collision data",
+    "palette": {
+      "background": [
+        200,
+        131,
+        93
+      ],
+      "solid": [
+        34,
+        50,
+        159
+      ]
+    },
+    "spawn": [
+      474,
+      366
+    ],
+    "door": [
+      462,
+      72,
+      36,
+      36
+    ],
+    "door_base": [
+      462,
+      108,
+      36,
+      36
+    ],
+    "spawn_base": [
+      462,
+      396,
+      36,
+      36
+    ],
+    "left_low_base": [
+      354,
+      360,
+      36,
+      36
+    ],
+    "right_low_base": [
+      570,
+      360,
+      36,
+      36
+    ],
+    "middle_block": [
+      426,
+      252,
+      108,
+      36
+    ],
+    "dashed_rows": [
+      [
+        426,
+        360,
+        36,
+        6
+      ],
+      [
+        498,
+        360,
+        72,
+        6
+      ],
+      [
+        318,
+        324,
+        72,
+        6
+      ],
+      [
+        318,
+        288,
+        72,
+        6
+      ],
+      [
+        318,
+        252,
+        72,
+        6
+      ],
+      [
+        570,
+        324,
+        72,
+        6
+      ],
+      [
+        570,
+        288,
+        72,
+        6
+      ],
+      [
+        570,
+        252,
+        72,
+        6
+      ],
+      [
+        282,
+        216,
+        72,
+        6
+      ],
+      [
+        282,
+        180,
+        72,
+        6
+      ],
+      [
+        606,
+        216,
+        72,
+        6
+      ],
+      [
+        606,
+        180,
+        72,
+        6
+      ],
+      [
+        354,
+        144,
+        36,
+        6
+      ],
+      [
+        426,
+        144,
+        36,
+        6
+      ],
+      [
+        498,
+        144,
+        36,
+        6
+      ],
+      [
+        570,
+        144,
+        36,
+        6
+      ]
+    ],
+    "saw_spawn_candidate": [
+      522,
+      126,
+      18
+    ],
+    "saw_direction_candidate": "right",
+    "manual_jump_height_candidate": 36,
+    "run_speed_candidate": 180,
+    "gravity_candidate": 1800,
+    "fall_cap_candidate": 450
+  },
+  "quality": {
+    "first": "The left upper jump fails and the initial full approach dies beside the emerging round saw.",
+    "comparison": "The cross-center/right-upper route reaches the final144 row; two earlier jump takeoffs fail while retained frames show saw emergence during descent.",
+    "revision": "Require a stable spawn after retry, cross the middle and move to the right platform edge before jumping toward the door bridge.",
+    "second": "One current continuous capture clears the saw, lands the144 bridge and enters the upper door; an independently later native map screenshot confirms the group exit.",
+    "local_build": {
+      "first": "Initial runtime routes passed four rooms; third fell before the final door. Browser first-pass captured old cached modules and premature initial frames.",
+      "comparison": "Frozen source long-gap positions locate the late edge takeoff; independent PNG masks expose missing lower shaft walls and an intermediate rather than settled hurdle screenshot.",
+      "revision": "Preserve source collision uncertainty; reach the late edge by ordinary run input, add visible lower side walls, decode wall teeth, require current browser module revision, settle initial screenshots before driving and require both actual shaft-floor landings. Original frames183..191 show late saw emergence near the bridge and about twice actor speed; move its reconstructed trigger later and speed to360.",
+      "second": "Current browser main wins and R resets, independent thirteen PNG masks, explicit alternative outcomes, five-room successor and222 local routes verified."
+    }
+  },
+  "uncertain": [
+    "Exact false-platform collision and saw trigger/speed/collision, native dynamic pixels, HUD, local reconstruction and phone."
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-0-initial.png",
+      "sha256": "637a79cabaecf2635a70cd5f3237e2c84bc6e06588478e000c08871238ea8260"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-1-frame-30.png",
+      "sha256": "7f8e7a20c5c4d79e1084cda23eeb25e353ecd8fcd9dce5e1ac6c2edda1d50868"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-10-central-right-takeoff.png",
+      "sha256": "ed3778bb7ba2f6f7c195a20ffcd9b51df66232eab8fe1297df9177f12f89efc5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-11-frame-120.png",
+      "sha256": "ee54f5b8b341b61f76e6f40907c2a5a03dbdf1e6a5c9a40b2dee95eef1231dde"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-12-stair-land-5.png",
+      "sha256": "d2e976d5159eb69bbf7d04a27047fd5d2ca9c2ed04d8067cc4d2c718985b4340"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-13-stair-land-6.png",
+      "sha256": "c7fdba1b9f5956fc566941545ff00329c73838b4b74e8d43e2e452ca0fc53893"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-14-frame-150.png",
+      "sha256": "c11a7990e775f69e057f83c361445c509f0448e1e8fbc574692c0010f2bf11cc"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-15-stair-land-7.png",
+      "sha256": "c11a7990e775f69e057f83c361445c509f0448e1e8fbc574692c0010f2bf11cc"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-16-upper-right-takeoff.png",
+      "sha256": "de4364d9d321f4eca413e722d49ca28747dc3e23e013823cafdcd09e5e4c025a"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-17-stair-land-8.png",
+      "sha256": "7a4b1ff289b7043787eec3cbd61d996106acd89f20c3018f9b10b519a6d52700"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-18-saw-clearance-takeoff.png",
+      "sha256": "f857dbf0d5c58d181ca478dcde0805a5144ee708d87aa844d9061ac6ed28e2a0"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-19-frame-180.png",
+      "sha256": "8fca3d30e194ef15a2fcbc49384faea019b3aeed95cf65ce533cc8772e07215f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-2-stable-spawn.png",
+      "sha256": "7f8e7a20c5c4d79e1084cda23eeb25e353ecd8fcd9dce5e1ac6c2edda1d50868"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-20-stair-land-9.png",
+      "sha256": "f0b063918581813e172f14dda8507a36489ac7844e1632fffdaacc5d413ff854"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-21-actor-missing.png",
+      "sha256": "c8b7d3bb8479c0d694dce43e5a846c5cbbca50385ded4e9ec717d690d021b80c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-22-frame-210.png",
+      "sha256": "31bf20939173bd2e443cb42e662684b3e854248ae24d448b0b5ae48ae84056f9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-23-terminal.png",
+      "sha256": "84449bbf66407258b981d151355fbd9c06824afa768fbbbed7eec7c6843575d5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-24-final.png",
+      "sha256": "84449bbf66407258b981d151355fbd9c06824afa768fbbbed7eec7c6843575d5"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-3-stair-land-0.png",
+      "sha256": "d2b49cf46bce709bfb7fda5466b54948287b7261bfac2c8435b18bed3d028046"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-4-stair-land-1.png",
+      "sha256": "59082ffcd54a1709ed3ab0c91148c7a4096d66d50381d91f01ece5e44deb4db3"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-5-frame-60.png",
+      "sha256": "d1529406a814621e88cae80ab83ac33435230afabdfbab9c397fbf109de8866c"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-6-stair-land-2.png",
+      "sha256": "a38e13ed7644090b389d8468cd8ad220e719c54babac04efc6b026cd705d632a"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-7-stair-land-3.png",
+      "sha256": "2ec1e1bc8fcbbdafc4c5801574ebd2a0534e3b75f574a4839470ea238de38d39"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-8-frame-90.png",
+      "sha256": "b00252de252d558306c542769fb1fe3b07fe3abed0678372935af7deb69fe985"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-9-stair-land-4.png",
+      "sha256": "0c07cc16ca385887212c8481bb4e59e3afcd748bc6a958885d42d5121dbd22bc"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump-action.js",
+      "sha256": "d75284e3d8e8531dfa7f4dc5a794631b162dd26f6308df8ef6e3921bf81b3342"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth5-edge-saw-jump.json",
+      "sha256": "1edfdd0ef9f884638cfba31492ac5cc0c4563b2486c59670118ea0e144ca70ae"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth-complete-map-native.png",
+      "sha256": "f4bc1cea03e29cbffe40827c9d12ecc961e34a1ac731661443033d64aafcc20f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-tenth1-independent-entry-native.png",
+      "sha256": "d521aa49bd60d20acc7e7c321887f8729744b72ceb78bdea47f3777facfc3d2f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/ninth-visible-capture.mjs",
+      "sha256": "799b0264f6118efd9e3beeb1f007e8ac079164768878d5f76b6055c943915236"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/ninth-native-current.mjs",
+      "sha256": "dc25d20ecf36b326045353e5df65525b8d7f9019b52b54ec29a7e3e491200382"
+    }
+  ],
+  "independent_next_room": "poki2-tenth1-independent-entry-native.png",
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "pending": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。",
+  "local_evidence": {
+    "main": "../../only-one-door-replica/tests/poki-part-two-stair-browser-current-main.json",
+    "initial_two": "../../only-one-door-replica/tests/poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "../../only-one-door-replica/tests/poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-stair-browser-continuous.json",
+    "pixels": "../../only-one-door-replica/tests/poki-part-two-stair-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-stair-all-routes.log"
+  },
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-5",
+      "variant": "left-upper",
+      "end": "playing",
+      "cause": ""
+    },
+    {
+      "id": "2-9-5",
+      "variant": "early-saw",
+      "end": "dead",
+      "cause": "saw"
+    },
+    {
+      "id": "2-9-5",
+      "variant": "held-jump",
+      "end": "playing",
+      "cause": ""
+    }
+  ]
+}

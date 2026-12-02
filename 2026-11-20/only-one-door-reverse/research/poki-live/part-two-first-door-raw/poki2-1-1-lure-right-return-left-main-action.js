@@ -1,0 +1,15 @@
+if(state==='start'){send('right',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+3){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.w<35&&pl.x>700&&pl.y>350){
+capture('initial');send('left',true);mark('button-approach');}
+if(state==='button-approach'&&pl&&pl.w<35&&pl.x<=154){
+release();send('right',true);capture('button-contact');mark('lure-right');}
+if(state==='lure-right'&&pl&&pl.w<35&&pl.x>=714){
+release();send('left',true);capture('right-turn');mark('return-left');}
+if(state==='return-left'&&pl&&pl.w<35&&pl.x<=42){
+release();capture('left-safe-gap');mark('left-wait');}
+if(['return-left','left-wait'].includes(state)&&door&&door.y>350&&door.h>24&&pl&&pl.w<35){
+capture('door-revealed');mark('enter-door');}
+if(state==='enter-door'&&door&&pl&&pl.w<35){steer(door.x+6);}
+if(state==='enter-door'&&!pl){release();capture('door-entry');mark('transition');}
+if(state==='transition'&&progress[1]){capture('second-stage');mark('successor');stop=true;}

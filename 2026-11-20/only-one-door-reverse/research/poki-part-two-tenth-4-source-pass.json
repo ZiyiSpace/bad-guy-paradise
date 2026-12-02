@@ -1,0 +1,335 @@
+{
+  "id": "2-10-4",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "recording_complete": false,
+  "method": "Ordinary keyboard/mouse and visible canvas pixels only; independent successor PNG.",
+  "observed": "The actor moves slowly left while the door retreats in stages and releases fast horizontal saws from alternating sides. Early jumps had about48 visible-pixel rise; the final jump only about18..21, including the successful stationary jump. Pausing near336 and jumping later cleared the final saw. Five filled progress boxes and live fifth-room actor independently confirm passage.",
+  "route": "Walk left from765; jump approaching fast saws on either side; follow door relocations648→540→432→324→252; at actor<=345 hold336, wait for final right-origin saw within66 visible pixels, jump stationary, wait until ground; walk left into252 door. Evidence resumes from522 after the first two saws because the first capture spent time recovering from an advertisement.",
+  "successor": "2-10-5",
+  "native_size": [
+    1672,
+    940
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump.json",
+      "sha256": "03df34b284baea044b07554df1207c8b4b3aa442a180e6386d38663469fae1ab"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-action.js",
+      "sha256": "f7caa135865b319da10fd8bbe2788b349e73bf2b8752984d3d8a3c70fa595be2"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-0-stable-entry.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-1-frame-18.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-2-frame-36.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-3-frame-54.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-4-frame-72.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-5-frame-90.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-6-frame-108.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-7-frame-126.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-8-frame-144.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-9-frame-162.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-10-frame-180.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-11-frame-198.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-12-frame-216.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-13-frame-234.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-14-frame-252.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-15-frame-270.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-16-frame-288.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-17-frame-306.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-18-frame-324.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-19-frame-342.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-20-frame-360.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-21-frame-378.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-22-frame-396.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-23-frame-414.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-24-frame-432.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-25-frame-450.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-26-frame-468.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-27-frame-486.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-28-frame-504.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-29-frame-522.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-30-frame-540.png",
+      "sha256": "4339ec3388e9b973ca4464fde1c190c2f2b6b54f9e8a1a38da5d156078c9bf7e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-31-entry.png",
+      "sha256": "b97c086ebba396eeffcc0c6d4abd54e37f319c3da33294bef168ccb61de4677a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-32-frame-558.png",
+      "sha256": "e62da11e21633ac6f8c821ad3274135b78be48bf5f349a107f878348698fdb1f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-33-frame-576.png",
+      "sha256": "c8924a9890ff4ee3cdc4354289c6514a8b648b91a0221a2442e108d43604d766"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-34-frame-594.png",
+      "sha256": "4d8f3f67ed027e7e6f1c30353326007848014b39a2ea58b92cbc820f0f500eab"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-35-frame-612.png",
+      "sha256": "5a05da0e2c00ddc5e78d55f19b5d7818a08f67dcae19580ffbf1057522ddffae"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-36-fast-saw-jump.png",
+      "sha256": "6e3e52247f2d7a07256f25647a1515e45a1e4fdfb4fddba62451a33750019ba2"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-37-frame-630.png",
+      "sha256": "0ee38c033a29072e92f227f621443ab525ddf5fdb164f15c31aed6183a728895"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-38-fast-saw-cleared.png",
+      "sha256": "66bf9c4b4064d8e86792cd83ba0f5bedb602739407220acac722fce9a1c96e07"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-39-frame-648.png",
+      "sha256": "bd1e2b3a56084059f2942b03d834b512b4b311eed0d4126bc7cf2e7efefe0cb1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-40-frame-666.png",
+      "sha256": "539af8ba6fe38dd63a2bd40c9a835c63c9cab7fd991e493d2d2fb62d258dc622"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-41-fast-saw-jump.png",
+      "sha256": "a4e3a0aa48ed8311fb5b4bdfe0534a381a99783d616d376fc70794c60c829f2d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-42-frame-684.png",
+      "sha256": "e37e33e43a9c11c876e38769b65071e32c45e708b898ec0ffe32cc7e179f05da"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-43-fast-saw-cleared.png",
+      "sha256": "653151842b2a9cc7c482e0f476c2777ccb4c83e21343f7df45bb7471fbb6e2b8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-44-frame-702.png",
+      "sha256": "dc2158d19814b619df6c89a06cc8113ad7438bd4b2d5fc5dfadac0198320b02e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-jump-45-final.png",
+      "sha256": "ad1af0a6e19449db9f4993524f4716df4b24eae779d4f4ce15446bd4513a4861"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation.json",
+      "sha256": "2c56ded0beb75350b6167072911981b3f50ed05f98d94f102ba5f58a344bae8c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-action.js",
+      "sha256": "c68189981e9530e1a1b901094010d28a6c7e3aa4cffcd1e514469c04d2f70934"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-0-continuation-entry.png",
+      "sha256": "e221c34baf09320870dfd63c89a738964b80b88124bd628b8b3da4469ff6aeb7"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-1-frame-18.png",
+      "sha256": "dd6f87488fa61c16fcca6767c636f94d88e2c7078e14d0c71740195bb067a8fe"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-2-frame-36.png",
+      "sha256": "6b727d5caf1d4796040132ae70bf03d5f947cc7e80f3ebbe2b746735bd80205f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-3-fast-saw-jump.png",
+      "sha256": "6b727d5caf1d4796040132ae70bf03d5f947cc7e80f3ebbe2b746735bd80205f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-4-fast-saw-cleared.png",
+      "sha256": "50d5bf6336e5c05789c6cb90ac3df831a000d72d1ccb8e9f8d54cc7f42eb1abe"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-5-fast-saw-jump.png",
+      "sha256": "b147232ae27b9e7f7869882527519b801caa57c74a51f52f29380a519c0a41f9"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-6-frame-54.png",
+      "sha256": "603c8d411668aea9ad4f2dca8de58537ceddd56ff258cfe1c0fe8fdd65fda0af"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-7-fast-saw-cleared.png",
+      "sha256": "ca532b87f1fb3798a3df78a45531344e7e2840d39fcc10a86938149d0acb4649"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-8-frame-72.png",
+      "sha256": "9687545d8a85ac4c6dee34ee9f01a53e06e6d061f8a8a1eec5dcb17375af4343"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-9-frame-90.png",
+      "sha256": "345ef3885d70cd63be268ddb05e7e57643c1b5979aebc7a529498f388b592f86"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-10-frame-108.png",
+      "sha256": "d99af0666a8001ccb48f993c8a6b47589ece9992248aa1dfaa813bb2af6b8cb9"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-11-frame-126.png",
+      "sha256": "0c54681132ef3de692463ff613981e3efecfa37b00f1de848ece9666a0dbcc67"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-12-frame-144.png",
+      "sha256": "476ccb94b5b5007970004fd51ada38ef175dcc4696d4494cbc684d7d12bb7f22"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-13-fast-saw-jump.png",
+      "sha256": "476ccb94b5b5007970004fd51ada38ef175dcc4696d4494cbc684d7d12bb7f22"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-14-fast-saw-cleared.png",
+      "sha256": "2f660caccbb4d8b1e6ed2d5f543ce8046021631a72a5467901cdab5617c1b265"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-15-frame-162.png",
+      "sha256": "5998e07020f822dd06d620133219d9b7c01ff89dd72a898a79c1614b35cf10c2"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-16-frame-180.png",
+      "sha256": "e714848ffb8692a630119c296f852503e85acfda886e27d51ba906f4e3d286e6"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-17-frame-198.png",
+      "sha256": "f41adc02f3e95b64eff1d1e1aeb1972ba2554c622d9d7e66819c9a64f14b5518"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-18-door-contact.png",
+      "sha256": "333272327a5b360bed5be2b2fa636ded11648aa726d4edeff45060bb6993700d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-19-frame-216.png",
+      "sha256": "9c292927342e92df636ede3cb6395cd4b85ba5f12b6d7c8403b8e0ae3e4726dc"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-20-frame-234.png",
+      "sha256": "c4bd48a55a23edf7664d4251845ec25cfa2bcb97825cc577729e82fa8910dc21"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-21-frame-252.png",
+      "sha256": "df5f5433698ad6d81bc887f63a0158e12449a9f00c9f37df4e8c4ff14106a38a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-22-frame-270.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-23-frame-288.png",
+      "sha256": "99d5aa559785ad26b88e0e67bad76679917efecdf807de259b113cfcee8cad36"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-24-frame-306.png",
+      "sha256": "9c3b2329f5aa79b58f111a94102c6dfe9d6279b7cca26fb098fc164322c4b3ee"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-25-next-room.png",
+      "sha256": "7fe1312cba94e7e5e1ab585c8956061af2ea0d8a12dd8ff4d075ccfb084ec87b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-hold-final-continuation-26-final.png",
+      "sha256": "7fe1312cba94e7e5e1ab585c8956061af2ea0d8a12dd8ff4d075ccfb084ec87b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-independent-successor-native.png",
+      "sha256": "1d80b28036a280b96c4c145dc649081d23d8f92c99b58a86c42927cf51e3ffe0"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth4-independent-successor-960.png",
+      "sha256": "af95a85a7768ecc5d1ce1d8a3e8b5803b9e5d131dfd2b8f857b0e86c2bc331ed"
+    }
+  ],
+  "limits": "Room4 passage is two continuous segments with matching live522/252 handoff. Last jump remains shorter even away from the door, so proximity does not explain the short arc; underlying cause remains unknown. Exact timing and collision, full single-capture room4, local remake and exact1:1 remain unverified.",
+  "replica_evidence": "poki-part-two-tenth-reconstruction.json"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2-3-4",
+  "terrain_iou": 1.0,
+  "changed_pixels": 0,
+  "source": "poki-live/part-two-tunnels-raw/poki4-tunnels-stage4-center-jump-1-initial.png",
+  "local": "../../only-one-door-replica/tests/2-3-4-browser-main-start.png",
+  "comparison": "poki-2-3-4-source-local.png",
+  "hud_rows_excluded": 72,
+  "exclusions": [
+    [
+      855,
+      285,
+      897,
+      327
+    ]
+  ],
+  "limit": "Initial terrain and spike silhouette only. Door/HUD excluded; source contact boundaries, physics and phone play unverified.",
+  "ready_for_1_to_1": false
+}

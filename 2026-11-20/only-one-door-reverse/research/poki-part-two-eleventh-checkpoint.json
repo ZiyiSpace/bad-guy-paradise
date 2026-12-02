@@ -1,0 +1,121 @@
+{
+  "active": "2-12-1",
+  "phase": "twelfth-source-capture",
+  "task_space": 11,
+  "source_page": "p1",
+  "local_page": "p2",
+  "source_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4",
+    "2-11-5"
+  ],
+  "replica_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4",
+    "2-11-5"
+  ],
+  "reconstruction_revision": "eleventh-fifth-20261126-r1",
+  "ready_for_1_to_1": false,
+  "source_state": "Alive at twelfth first-room left spawn, one filled HUD box. Orange background, purple roof and two end platforms separated by a giant gap; door initially hidden.",
+  "capture_issue": "Source native capture now releases keys before pressing replacement keys; observes pixel-defined successors rather than relying on transient HUD fill. Guard visible advertisements; prepare verifies stable spawn.",
+  "second_room_observed": {
+    "floors": [
+      [
+        0,
+        108,
+        822,
+        36
+      ],
+      [
+        894,
+        108,
+        66,
+        36
+      ],
+      [
+        0,
+        216,
+        66,
+        36
+      ],
+      [
+        138,
+        216,
+        822,
+        36
+      ],
+      [
+        0,
+        324,
+        822,
+        36
+      ],
+      [
+        894,
+        324,
+        66,
+        36
+      ],
+      [
+        0,
+        432,
+        462,
+        36
+      ],
+      [
+        606,
+        432,
+        354,
+        36
+      ]
+    ],
+    "spawn": [
+      81,
+      78
+    ],
+    "door": [
+      66,
+      396,
+      36,
+      36
+    ],
+    "spike": [
+      678,
+      96,
+      36,
+      12
+    ],
+    "speed": "Visible alternating ~450 and ~75; timing/reset phase unverified",
+    "middle_saw": "Appears after first right descent, row213 interval width30–33, center y216; visible ping-pong near390–606 at ~250px/s",
+    "passed_partial": "Complete source route passed to room3.",
+    "third_gap": [
+      534,
+      606
+    ],
+    "gap_edge_speed": 225
+  },
+  "latest_local_evidence": "poki-part-two-eleventh-fifth-reconstruction.json",
+  "third_room_observed": {
+    "bridges": "Three bridge rows at396/324/252 extend gaps of36 with approximately225px/s edge motion, approximately2.4s cycle.",
+    "moving_stair": "Low step at570/288 moves to606, returns after about1.2s, and repeats. Exact activation/reset phase remains reconstructed.",
+    "raised_step": "Block at750/252 rises/extends toward216 after approaching from the left; stays raised during the five-second probe.",
+    "top_bar": "Source jump passes upward through606/180/216/36. Landing on raised216 step then jumping onto180 roof succeeds."
+  },
+  "fourth_room_observed": {
+    "floor_geometry": "Upper base180 with high ledges144, lower base360 with high ledges324; four spike crossings in each corridor.",
+    "spike_cycle": "Lower full-retraction edges observed roughly2.4s apart. Full-on spans roughly1.08s and off spans roughly1.32s; reset phase remains reconstructed.",
+    "upper_pillar": "The initial390..426 high pillar moves left to354..390 at roughly225px/s as the player approaches from the right.",
+    "lower_trap": "Near480 on the lower corridor, the354..498 spike bank ceases appearing, the498 pillar sprouts teeth, and a new step rises in the588 region. Exact activation threshold and a few pixels of final position remain uncertain.",
+    "solution": "Cross the upper banks after full retraction, use the shifted pillar, fall through the left gap, cross the first lower bank, wait near480 in the cleared bank, leap past the trapped pillar onto the right low floor, then climb the new step and continue to the door."
+  },
+  "fifth_room_observed": {
+    "geometry": "One platform row at288–360. Start0..138, six72-wide islands beginning174/282/390/498/606/714, end822..960. All seven gaps are36 wide.",
+    "spawn_door": "Spawn42/258; door858/252/36/36.",
+    "inversion": "Same held right key moves right then left. Native feedback swaps directional keys after observing reversed displacement; repeated switches also occur in mid-jump. Period and reset phase are not precisely measured.",
+    "solution": "Jump sequential gaps and swap direction keys as controls reverse. No visible saws or projectiles occur in this room."
+  }
+}

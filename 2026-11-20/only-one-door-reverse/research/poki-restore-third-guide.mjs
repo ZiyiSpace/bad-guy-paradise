@@ -1,0 +1,11 @@
+const fs=await import('node:fs/promises');
+const path='/tmp/poki-browser-session.json';
+const session=JSON.parse(await fs.readFile(path,'utf8'));
+if(session.guide)throw Error('Guide already recorded; use its existing page.');
+const task=await taskSpace(session.taskSpaceId);
+const p=await task.newPage();
+session.guide=p.label;
+await fs.writeFile(path,JSON.stringify(session));
+await p.goto('https://www.bilibili.com/video/BV1JpuE6kErU/',{timeout:30000});
+console.log({space:task.spaceId,guide:p.label,url:await p.url()});
+console.log(await p.snapshot());

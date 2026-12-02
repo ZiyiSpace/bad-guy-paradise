@@ -1,0 +1,59 @@
+{
+  "id": "2-5-3",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard input, visible canvas pixels and progress squares only.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "initial_spawn": [
+    474,
+    438,
+    12,
+    30
+  ],
+  "initial_image": "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-1-initial.png",
+  "success_image": "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-23-fourth-stage-confirmed.png",
+  "source_run": "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route.json",
+  "observations": [
+    "Spawn at474,438 on the36x36 block462,468; a many-branch maze fills the room.",
+    "Entering the central390..570 lower room seals its exits; the outermost right column also becomes a dead end.",
+    "The side column750..786 rises to the180..216 room. Entering this room rewrites the upper maze.",
+    "Continue right to the894..930 column, rise to108..144, then run left to390..426.",
+    "The right side below the door closes. Rise through the left column and enter the door from the left.",
+    "Multiple staggered circular gears move upwards from below the canvas; exact radii, rates and trigger times remain uncalibrated.",
+    "ArrowDown caused no movement during the recorded test in the upper right room."
+  ],
+  "movement": {
+    "type": "committed-grid-steps",
+    "cell_size_observed": 36,
+    "keys_verified": [
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp"
+    ],
+    "release": "Movement completes the current cell after key release.",
+    "timing": "Uncalibrated. Captures run around24..30fps and cannot establish native timing.",
+    "comparison": "Continuous hover and ordinary jump physics do not reproduce the observed36-pixel stop positions and repeated cell pauses."
+  },
+  "reference_colors": {
+    "background": "#c7d98e",
+    "solid": "#308176"
+  },
+  "evidence": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-1-initial.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-23-fourth-stage-confirmed.png"
+  ],
+  "name": "上升齿轮迷宫改写，从左侧上升进门",
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser.json",
+  "negative_browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-grid-retry.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-grid-five-continuous.json",
+  "static_pixels": "../../only-one-door-replica/tests/poki-part-two-grid-pixel-comparison.json",
+  "pending": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "test": "pit-death",
+    "status": "dead",
+    "cause": "fall",
+    "time": 1.6499999999999966,
+    "deaths": {
+      "1-1-1": 2
+    }
+  },
+  {
+    "test": "keyboard-respawn",
+    "status": "playing",
+    "x": 150,
+    "y": 331
+  },
+  {
+    "test": "keyboard-door",
+    "status": "won",
+    "time": 47.59999999999794,
+    "x": 752.3888888888878,
+    "y": 331,
+    "challenge": {
+      "levelId": "1-1-1",
+      "runId": "run-affff061-e778-46a6-84b1-58d3ba9df774",
+      "started": true,
+      "finished": true,
+      "cancelled": false,
+      "deaths": 1,
+      "timeMs": 49512
+    },
+    "progress": "1 / 222"
+  }
+]

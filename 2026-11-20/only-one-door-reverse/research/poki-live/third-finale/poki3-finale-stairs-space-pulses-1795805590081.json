@@ -1,0 +1,213 @@
+{
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-0-entry.png"
+    },
+    {
+      "label": "target-0",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-1-target-0.png"
+    },
+    {
+      "label": "phase-end-1",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-2-phase-end-1.png"
+    },
+    {
+      "label": "phase-end-2",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-3-phase-end-2.png"
+    },
+    {
+      "label": "pulse-down-0",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-4-pulse-down-0.png"
+    },
+    {
+      "label": "pulse-up-0",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-5-pulse-up-0.png"
+    },
+    {
+      "label": "pulse-final",
+      "file": "poki3-finale-stairs-space-pulses-1795805590081-6-pulse-final.png"
+    }
+  ],
+  "entry": {
+    "at": 3505.9000000059605,
+    "label": "pulse-entry",
+    "actor": null,
+    "invalidFrame": true,
+    "scrollOffset": 414,
+    "worldX": null,
+    "doorVisible": false
+  },
+  "rows": [
+    {
+      "at": 5521.199999988079,
+      "label": "pulse-down-0",
+      "actor": {
+        "x": 469,
+        "y": 373,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 444,
+      "worldX": 913,
+      "ceiling": [
+        112,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 5606.5999999940395,
+      "label": "pulse-up-0",
+      "actor": {
+        "x": 475,
+        "y": 360,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 456,
+      "worldX": 931,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 5671.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 362,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 467,
+      "worldX": 943,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 5737.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 364,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 479,
+      "worldX": 955,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 5795.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 478,
+        "y": 364,
+        "w": 19,
+        "h": 21
+      },
+      "scrollOffset": 486,
+      "worldX": 964,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 5871.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 453,
+        "y": 325,
+        "w": 54,
+        "h": 61
+      },
+      "scrollOffset": 490,
+      "worldX": 943,
+      "ceiling": [
+        429,
+        429,
+        429
+      ],
+      "doorVisible": false
+    }
+  ],
+  "final": {
+    "at": 5938,
+    "label": "pulse-final",
+    "actor": {
+      "x": 439,
+      "y": 304,
+      "w": 72,
+      "h": 88
+    },
+    "scrollOffset": 491,
+    "worldX": 930,
+    "ceiling": [
+      -1,
+      429,
+      429
+    ],
+    "doorVisible": false
+  },
+  "outcome": "dead",
+  "method": "Trusted native Right and repeated Space; visible canvas pixels only."
+}

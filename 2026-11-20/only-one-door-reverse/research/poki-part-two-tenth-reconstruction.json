@@ -1,0 +1,337 @@
+{
+  "ids": [
+    "2-10-1",
+    "2-10-2",
+    "2-10-3",
+    "2-10-4",
+    "2-10-5"
+  ],
+  "revision": "tenth-20261126-r1",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "method": "Current browser animation loop received document keyboard events for a continuous five-room passage; source/local visible RGB masks checked separately.",
+  "successor": "2-11-1",
+  "all_route_checks": "222 / 222",
+  "corrections": [
+    "Saw scan row264 is not its center: the ceiling half-saw center is252.",
+    "Room4 side blocks are30x36, not full-height walls."
+  ],
+  "limits": [
+    "Rooms4/5 original source recordings remain segmented.",
+    "Final short jump is reconstructed from visible arc; cause is unknown.",
+    "Door and actor pixel animation, native dynamic RGB, timing/collision, HUD/map and phone remain unverified.",
+    "Source/local initial terrain match excludes dynamic saw positions and the top66px HUD; this is not exactness approval."
+  ],
+  "native_keyboard": {
+    "movement": "81 → 117.75",
+    "inverted_jump": "324 → 359.875",
+    "retry": "81 / 324, events clear"
+  },
+  "files": [
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/browser-continuous-final.json",
+      "sha256": "449d72a9912239ab49952667f97d06477a29c68a66cea8eadbd5e0005e64b888"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/browser-boundaries-r1.json",
+      "sha256": "d2c64073083946252cf3b8b45d326a09315e18f3c2d4fde49fa9d75b7eff99bf"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/source-local-comparison.json",
+      "sha256": "ccff23928c00a974ca53c6555fe7efa08721893897b2a5402d3be3482a5974e4"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/native-input.json",
+      "sha256": "05284310a3959a846fde208ec47fdb4448d723f416eae311803864a4931cacb6"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-0-tenth-browser-continuous.png",
+      "sha256": "a51c55768344ac376a17f7751ff08dcdecb38d96c5f1ed4b880b4655ae2c6a6c"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-13-tenth-browser-continuous.png",
+      "sha256": "c68b3c6cd342d3fdd3094d10104db19dc707431dcd771ad1f9fc2e0201988e60"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-1-tenth-browser-continuous.png",
+      "sha256": "ad5865e6ac604475e6556c238963e4325ae9fe1450a18317a9c3996ad0eb2e31"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/native-inverted-jump.png",
+      "sha256": "e4343275ab98d79d5a80d352c67709784c80243bbb8d7f000aea7196a2514d9e"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-4-phase-1-tenth-browser-continuous.png",
+      "sha256": "10375c581a65e2729ec7ecab2317dcee3b342fadd3b5eab9d9be564f94b7e696"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-2-tenth-browser-continuous.png",
+      "sha256": "f223a62269dbbe5c3d2055d2e3b3c93f6336f28a2c1ec3329e2db09e958224af"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-2-tenth-browser-continuous.png",
+      "sha256": "da5858f741cd98368b0d69efc03564b8c845804620ef54e0b5ad1298ea9e57e7"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-1-tenth-browser-continuous.png",
+      "sha256": "3e210cb3772fd32fe5b064312ff577a67591f228f537e001a3f5efcb91f9b0be"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-4-source-local-comparison.png",
+      "sha256": "c75df18e758cc09f36129410ae4891ed8ebdfda71f32c99b5c72b733a99f0b36"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-1-tenth-browser-continuous.png",
+      "sha256": "1f505b71c4a03044434acf2f1fbc2ce4fb0b27ac551d0407513e2a167e6a5938"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-10-tenth-browser-continuous.png",
+      "sha256": "857fff724a87097501b7e5da24557355e2fecfe83b54c53d8db2ac634ca2c284"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-10-tenth-browser-continuous.png",
+      "sha256": "e827dbc2e40d27dd6e98a1eb15e492a191cb5ec221e88c54e8835c43171f7ece"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-end-tenth-browser-continuous.png",
+      "sha256": "97e6667835f9fdebd40e03e71867c1fadf06d1f547f888682291a3e6bd685544"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-source-local-comparison.png",
+      "sha256": "2e56baff10d866d2a2b02ad9cb762e45a626a3e54f219cc245677d3c6e3bb8a9"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-10-tenth-browser-continuous.png",
+      "sha256": "48274ee2458e05905481b67cebb9b4a698dea534d1143dda9629aba216faca4a"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-3-tenth-browser-continuous.png",
+      "sha256": "c4d4bb981e98c613c51506a0349d4f9abe8a997d31750b17f497a5c908e5b47d"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-10-tenth-browser-continuous.png",
+      "sha256": "c8b9e49b4331b0d54a061737b4144712546500599e416fcda91039b82b1fcd15"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-2-tenth-browser-continuous.png",
+      "sha256": "f6610e7087a83e5a53e3e1dd5f011775c9300fe688a143989a4ec6381683cac3"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-4-end-tenth-browser-continuous.png",
+      "sha256": "5420821e48e4468652beecea7509a5c72e7e5b3a66568969e6b9fbfeed4585ea"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-9-tenth-browser-continuous.png",
+      "sha256": "4310a319f00785ef099965c6d22796d7275183d14762b1824bba145434fc7fcd"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-7-tenth-browser-continuous.png",
+      "sha256": "2aa7c6da5fa7431ccc4b6543952e5cd17a1ea6693795715b8788153e124a3dfb"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-7-tenth-browser-continuous.png",
+      "sha256": "ce5f244529df0566e489c0ba606edfe9b1d584b1655a7e251458e8acb1e2ac93"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-9-tenth-browser-continuous.png",
+      "sha256": "b178b71e9a8b87a9e87b4304b722ea1df371651f727831594e769d19db2d8622"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-4-tenth-browser-continuous.png",
+      "sha256": "d5d8f3b90054fd98e4dd8f265aff2d7889ebeb165e930811c1aa2feacf67d1cd"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-5-tenth-browser-continuous.png",
+      "sha256": "951611aa301f8890b565c47d34a8232748322c424416d3409eb1d44bf18e9ed7"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-7-tenth-browser-continuous.png",
+      "sha256": "87fe877c3e0f809674d146f64579057dcc2f7cc15075a5e9e8ff79ddbf23a0c4"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-9-tenth-browser-continuous.png",
+      "sha256": "ca7ccf9480e9208abfdb2e79077f951ea881727bf7a148b1dc9f0c5e0764c0fd"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-6-tenth-browser-continuous.png",
+      "sha256": "2e3bd63aa0ab022b275a93e99134630be23a612e0ca07c160d172474141bac6c"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-8-tenth-browser-continuous.png",
+      "sha256": "7c9d055d1d4ebc6a7a32df03a74cce82f73c3b8aadf8536d94299770e419ddcc"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-source-local-comparison.png",
+      "sha256": "f962558653963b7526434ecfc7b20d273ccb0dc3c51aaf52ed1e5fed3cfb872a"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-initial-tenth-browser-continuous.png",
+      "sha256": "a94c4a1be2a70d99720aeeabddc6374805372e6d4a3ff215e88d83ee9ac781e1"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-4-tenth-browser-continuous.png",
+      "sha256": "61a8c00955860e28898cea27a1bb1d2b99467b97066cd4cde8462a214ab8b7cd"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-4-tenth-browser-continuous.png",
+      "sha256": "9e558c29043d32f9747e97e136d79eadf4d458bb77e7951bf46d14000966e828"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-9-tenth-browser-continuous.png",
+      "sha256": "2cecf80dda45006d5abbe2f6ac8f50764488de362bc9939c72b5a29384e0fea8"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-7-tenth-browser-continuous.png",
+      "sha256": "165b8c069e57c600ec385599a47b43e9d0821934a797241fb64057d0263090e5"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-end-tenth-browser-continuous.png",
+      "sha256": "317ebcf1b5e760d61db77221e4a2509dfdb8689552ef8cb9d098a471912ebc90"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-8-tenth-browser-continuous.png",
+      "sha256": "45b2700d1727677ae94672f2247c6d7de5050e4e5c740c88b0e2d671b91b6b8b"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-6-tenth-browser-continuous.png",
+      "sha256": "50a69db90f60edac61bdf09779d015712d6570ee4f30fe7db4e049dba86dfc85"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-5-tenth-browser-continuous.png",
+      "sha256": "992321f8ad8392db2168efbef497668d545aaa84edd0755ad70547718cef348a"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-source-local-comparison.png",
+      "sha256": "8e287c432b69da41510184bff6a81167386dd792dda22ac6e72a99865bec7f16"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-initial-tenth-browser-continuous.png",
+      "sha256": "b628e50bfa5ba8d5cf87d4d1469fa2b964375ac39ba51a11759d95378d65fece"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-5-tenth-browser-continuous.png",
+      "sha256": "262f8ce9e5ef34a666c0abaf72979fa7106fa532b0b6bbcd9f97c165a0cea766"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-4-initial-tenth-browser-continuous.png",
+      "sha256": "c4cb7f460b7ed2fff2fc950eb9ca5c146813ef4147fa68777f20fcdd56d13189"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-8-tenth-browser-continuous.png",
+      "sha256": "14c8713c17b8da82c1c7fe95cde7a7cf8580066a552a778e17de89d986c03e47"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-6-tenth-browser-continuous.png",
+      "sha256": "0b2514a97237c4f00e71ce1380651cd5b81dead3454ff4cb744192b92dfaf7a3"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-6-tenth-browser-continuous.png",
+      "sha256": "722d8dc924cc77afeb753370ba85462ce66742b3c7cc2bca51dc326780e79337"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-8-tenth-browser-continuous.png",
+      "sha256": "810b6c6e0b096280201178fde9f44137457744b9d40221bdd41283aa4660d3a3"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-4-tenth-browser-continuous.png",
+      "sha256": "37808412edc97d2267bcb02ae009a8b297d73dd7ea1fc3f7510d2ff936974617"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-initial-tenth-browser-continuous.png",
+      "sha256": "70cc0612bf8c1dd5c510ee0ece8ff67634eae13fcf5f61cfb5684a3146b6d693"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-initial-tenth-browser-continuous.png",
+      "sha256": "7698d92b4bb9695835ae7726fe2e1f9490f6b8ca94ee5997b56400411ae82c27"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-5-tenth-browser-continuous.png",
+      "sha256": "b00ba486cfd90751c8aeca4d08526f608ff33bfe6dee86be29e6aed7923b1b42"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-source-local-comparison.png",
+      "sha256": "5f6ca117c5c8387c289aa0d1074571875d2f40f1d5f1f1906740bc140b74d215"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-11-tenth-browser-continuous.png",
+      "sha256": "ad9e71a77bbac82c3dd29110d4ca3aff6d94600d0cc5f2f7d3e4cab7f9a49c5b"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-0-tenth-browser-continuous.png",
+      "sha256": "c5dc772a67b7475f4179111656e213939c6a53ef9a25d6ae72214aaf4d04c88e"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-0-tenth-browser-continuous.png",
+      "sha256": "8f6a57ed4118af8582e56a84636e3b2a631ebf40562c98059914ea6e7e1b6c5c"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-3-tenth-browser-continuous.png",
+      "sha256": "7554d25c8b45a4e604a88a1fd210b7acc6d9d955e60628da803bce016703568c"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-11-tenth-browser-continuous.png",
+      "sha256": "06f9daec3dd33de6627f864533f57035ae68338f594474477f2f874923749222"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/successor-tenth-browser-continuous.png",
+      "sha256": "09fa6d9c11ce53a927c94ca153bcf8eda533bd7fb43384907406dbb89caa4a51"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-2-tenth-browser-continuous.png",
+      "sha256": "815096f16922798f92eddb86d96ba1e7dc5d6659fbbf5c750be99d20c7e4ebf7"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-11-tenth-browser-continuous.png",
+      "sha256": "5a79e43785f23f43e4c340daa088a3bb548e8299fc2b49ead6a2d3f156042402"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-4-phase-0-tenth-browser-continuous.png",
+      "sha256": "73cb633b9e7dc43da55010372c34d052748eef3fc52cd6a0dbb51e890a5d8ec9"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-3-phase-0-tenth-browser-continuous.png",
+      "sha256": "e46d3b0a83b21b68686a80abd9b88695b1ad05ae87cd0710d4acf0dc1ec473d0"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-end-tenth-browser-continuous.png",
+      "sha256": "dd272260b5a7245a241c74de0edf3a982498264e84874b9be0393414c9458b63"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-12-tenth-browser-continuous.png",
+      "sha256": "90dd1489a88a217fb006dd53f94efac993abb36e7f256a8ccdb1eb07ea577978"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-1-phase-1-tenth-browser-continuous.png",
+      "sha256": "5065f6d7003820605c64ae40e35b7f3ff727bf218982c2736e60b875f831f56f"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-12-tenth-browser-continuous.png",
+      "sha256": "31de14f0f6c16ce33354b5362cdf24901cb19bcb4e0d0b6849dab1d53b8894e3"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-2-phase-3-tenth-browser-continuous.png",
+      "sha256": "79464832e2bf3d70179a3584dd7fcaf976c7ee817206d9b07e1354efc15ac914"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-end-tenth-browser-continuous.png",
+      "sha256": "5f41812e8c0288b3537063a527f7d616204a01ffa4a249cf3274c4540fbf8fb5"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/2-10-5-phase-3-tenth-browser-continuous.png",
+      "sha256": "4c674bd14505e15d5d484608005f5b210150239baf9f53f83058dab173222a64"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/browser-runner.mjs",
+      "sha256": "79e068f50120399738d3c743e40c2551c825ff61beac34b405e0ed9362dcd07b"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/compare.py",
+      "sha256": "b9deb30ba6cd9d9f500507bdaf8d54c295b32178a1b8ae3ab937d1eabc6f96a1"
+    },
+    {
+      "file": "only-one-door-replica/tests/poki-tenth-final/all-routes-final.log",
+      "sha256": "83f04d48b352a051569f016783ec33ced329ae844dcec6960a62221afb9759d9"
+    }
+  ]
+}

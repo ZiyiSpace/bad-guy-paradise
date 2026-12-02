@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "at": 33.80000001192093,
+      "label": null,
+      "actor": {
+        "x": 484,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1634,
+      "worldX": 2118,
+      "ceiling": [
+        179,
+        179,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 66.90000000596046,
+      "label": null,
+      "actor": {
+        "x": 484,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1641,
+      "worldX": 2125,
+      "ceiling": [
+        179,
+        179,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 108.5,
+      "label": null,
+      "actor": {
+        "x": 482,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1650,
+      "worldX": 2132,
+      "ceiling": [
+        179,
+        179,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 110,
+      "label": "entry",
+      "actor": {
+        "x": 482,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1650,
+      "worldX": 2132,
+      "ceiling": [
+        179,
+        179,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-ladder-entry-1795810344988-0-entry.png"
+    }
+  ],
+  "audit": [],
+  "options": {
+    "reset": false,
+    "trackScroll": true,
+    "initialScrollOffset": 1825,
+    "solidRgb": [
+      152,
+      12,
+      11
+    ],
+    "tag": "poki3-finale-ladder-entry-1795810344988",
+    "phases": [],
+    "screenshot": false,
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/"
+  },
+  "phases": [],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

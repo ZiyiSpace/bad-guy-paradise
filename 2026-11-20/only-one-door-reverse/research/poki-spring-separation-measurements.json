@@ -1,0 +1,413 @@
+{
+  "method": "Independent Pillow RGB runs in frozen 960x540 visible frames",
+  "conclusion": "Bar/stem continues right while base retreats left. Base itself supports a player in failed trace; it no longer bounces.",
+  "not_calibrated": "Exact separation trigger and motion law; reconstructed runtime thresholds remain provisional.",
+  "measurements": [
+    {
+      "tag": "spawn",
+      "time_ms": 22.199999809265137,
+      "file": "poki7-3-controller-1795516826578-0.png",
+      "player": {
+        "x": 115,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "bar_row_390": [
+        [
+          237,
+          291
+        ]
+      ],
+      "stem_row_394": [
+        [
+          257,
+          271
+        ]
+      ],
+      "base_row_398": [
+        [
+          246,
+          282
+        ]
+      ]
+    },
+    {
+      "tag": "board-moving-spring",
+      "time_ms": 1496.8999998569489,
+      "file": "poki7-3-controller-1795516826578-1.png",
+      "player": {
+        "x": 220,
+        "y": 264,
+        "w": 20,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          237,
+          291
+        ]
+      ],
+      "stem_row_394": [
+        [
+          257,
+          271
+        ]
+      ],
+      "base_row_398": [
+        [
+          246,
+          282
+        ]
+      ]
+    },
+    {
+      "tag": "follow-24",
+      "time_ms": 1729.2999999523163,
+      "file": "poki7-3-controller-1795516826578-2.png",
+      "player": {
+        "x": 263,
+        "y": 341,
+        "w": 20,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          251,
+          305
+        ]
+      ],
+      "stem_row_394": [
+        [
+          271,
+          285
+        ]
+      ],
+      "base_row_398": [
+        [
+          260,
+          296
+        ]
+      ]
+    },
+    {
+      "tag": "follow-48",
+      "time_ms": 2562.7999999523163,
+      "file": "poki7-3-controller-1795516826578-3.png",
+      "player": {
+        "x": 348,
+        "y": 344,
+        "w": 20,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          338,
+          391
+        ]
+      ],
+      "stem_row_394": [
+        [
+          358,
+          371
+        ]
+      ],
+      "base_row_398": [
+        [
+          347,
+          382
+        ]
+      ]
+    },
+    {
+      "tag": "follow-72",
+      "time_ms": 3362.5999999046326,
+      "file": "poki7-3-controller-1795516826578-4.png",
+      "player": {
+        "x": 432,
+        "y": 336,
+        "w": 20,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          421,
+          475
+        ]
+      ],
+      "stem_row_394": [
+        [
+          441,
+          454
+        ]
+      ],
+      "base_row_398": [
+        [
+          430,
+          466
+        ]
+      ]
+    },
+    {
+      "tag": "follow-96",
+      "time_ms": 4180.199999809265,
+      "file": "poki7-3-controller-1795516826578-5.png",
+      "player": {
+        "x": 519,
+        "y": 335,
+        "w": 19,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          506,
+          560
+        ]
+      ],
+      "stem_row_394": [
+        [
+          526,
+          539
+        ]
+      ],
+      "base_row_398": [
+        [
+          430,
+          466
+        ]
+      ]
+    },
+    {
+      "tag": "follow-120",
+      "time_ms": 4998.699999809265,
+      "file": "poki7-3-controller-1795516826578-6.png",
+      "player": {
+        "x": 602,
+        "y": 335,
+        "w": 20,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          591,
+          645
+        ]
+      ],
+      "stem_row_394": [
+        [
+          611,
+          624
+        ]
+      ],
+      "base_row_398": [
+        [
+          295,
+          331
+        ]
+      ]
+    },
+    {
+      "tag": "follow-144",
+      "time_ms": 5818.699999809265,
+      "file": "poki7-3-controller-1795516826578-7.png",
+      "player": {
+        "x": 689,
+        "y": 334,
+        "w": 19,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          676,
+          730
+        ]
+      ],
+      "stem_row_394": [
+        [
+          696,
+          709
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-168",
+      "time_ms": 6630.799999952316,
+      "file": "poki7-3-controller-1795516826578-8.png",
+      "player": {
+        "x": 720,
+        "y": 333,
+        "w": 19,
+        "h": 25
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-192",
+      "time_ms": 7469.599999904633,
+      "file": "poki7-3-controller-1795516826578-9.png",
+      "player": {
+        "x": 720,
+        "y": 340,
+        "w": 19,
+        "h": 25
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-216",
+      "time_ms": 8282.899999856949,
+      "file": "poki7-3-controller-1795516826578-10.png",
+      "player": {
+        "x": 720,
+        "y": 340,
+        "w": 19,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-240",
+      "time_ms": 9081.899999856949,
+      "file": "poki7-3-controller-1795516826578-11.png",
+      "player": {
+        "x": 720,
+        "y": 332,
+        "w": 19,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-264",
+      "time_ms": 9900.399999856949,
+      "file": "poki7-3-controller-1795516826578-12.png",
+      "player": {
+        "x": 720,
+        "y": 331,
+        "w": 19,
+        "h": 24
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    },
+    {
+      "tag": "follow-312",
+      "time_ms": 11531.799999952316,
+      "file": "poki7-3-controller-1795516826578-14.png",
+      "player": {
+        "x": 720,
+        "y": 322,
+        "w": 19,
+        "h": 25
+      },
+      "bar_row_390": [
+        [
+          705,
+          750
+        ]
+      ],
+      "stem_row_394": [
+        [
+          725,
+          738
+        ]
+      ],
+      "base_row_398": [
+        [
+          211,
+          230
+        ]
+      ]
+    }
+  ]
+}

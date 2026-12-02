@@ -1,0 +1,13 @@
+{
+  "previous": "Ninth-door stage five: visible door closed after final spring exit, followed by the eye transition.",
+  "current": "taskSpace6 p1; next door first stage, idle",
+  "correction": "poki9-completed-map.png was named as a map capture, but actually shows the next door's first playable stage. The image was moved to poki10-1-entry-final.png.",
+  "geometry_visible": {
+    "room": [102, 252, 756, 108],
+    "floor_top": 360,
+    "spawn": [223, 331],
+    "door": [462, 324, 36, 36]
+  },
+  "original_solution_verified": false,
+  "next": "Observe the escaping-door mechanics and counterexamples after completing local reconstruction of ninth door."
+}

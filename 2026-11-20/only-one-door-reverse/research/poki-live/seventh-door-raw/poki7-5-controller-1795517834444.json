@@ -1,0 +1,113 @@
+{
+  "done": false,
+  "state": "aim",
+  "frameNo": 158,
+  "records": [
+    {
+      "tag": "spawn",
+      "at": 880.2000000476837,
+      "player": {
+        "x": 115,
+        "y": 295,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-0.png"
+    },
+    {
+      "tag": "jump-to-shifted-first-spring",
+      "at": 1434.9000000953674,
+      "player": {
+        "x": 214,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-1.png"
+    },
+    {
+      "tag": "aim-24",
+      "at": 1551.7999999523163,
+      "player": {
+        "x": 236,
+        "y": 265,
+        "w": 19,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-2.png"
+    },
+    {
+      "tag": "aim-48",
+      "at": 2202.100000143051,
+      "player": {
+        "x": 328,
+        "y": 290,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-3.png"
+    },
+    {
+      "tag": "stable-spring-bounce-0",
+      "at": 2285,
+      "player": {
+        "x": 320,
+        "y": 258,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-4.png"
+    },
+    {
+      "tag": "aim-72",
+      "at": 2890.600000143051,
+      "player": {
+        "x": 403,
+        "y": 366,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-5.png"
+    },
+    {
+      "tag": "stable-spring-bounce-1",
+      "at": 3102.2999999523163,
+      "player": {
+        "x": 392,
+        "y": 257,
+        "w": 19,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-6.png"
+    },
+    {
+      "tag": "aim-96",
+      "at": 3534.9000000953674,
+      "player": {
+        "x": 474,
+        "y": 298,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-5-controller-1795517834444-7.png"
+    },
+    {
+      "tag": "aim-120",
+      "at": 5268.200000047684,
+      "player": null,
+      "file": "/tmp/poki7-5-controller-1795517834444-8.png"
+    },
+    {
+      "tag": "aim-144",
+      "at": 5734.400000095367,
+      "player": null,
+      "file": "/tmp/poki7-5-controller-1795517834444-9.png"
+    },
+    {
+      "tag": "failure",
+      "at": 5967.299999952316,
+      "player": null,
+      "file": "/tmp/poki7-5-controller-1795517834444-10.png"
+    }
+  ]
+}

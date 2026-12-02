@@ -1,0 +1,13 @@
+if(state==='start'){capture('central-lip');send('left',true);send('jump',true);mark('mount-central-cap');}
+if(state==='mount-central-cap'&&stateAge()>180){send('jump',false);mark('central-walk');}
+if(state==='central-walk'&&pl&&pl.x<=354&&pl.y>=75&&pl.y<=81){release();capture('central-left-edge');mark('central-settle');}
+if(state==='central-settle'&&stateAge()>550){send('left',true);capture('drop-left');mark('left-arrive');}
+if(state==='left-arrive'&&pl&&pl.x<=210&&pl.y>=252&&pl.y<=261){release();capture('on-left-shape');mark('left-settle');}
+if(state==='left-settle'&&stateAge()>550){send('left',true);send('jump',true);capture('toward-left-door');mark('door-hop');}
+if(state==='door-hop'&&stateAge()>180){send('jump',false);mark('door-arrive');}
+if(state==='door-arrive'&&pl&&pl.x<=81){release();capture('door-approach');mark('door-settle');}
+if(progress[3]&&state!=='success'){
+  release();capture('four-hud-marks');mark('success');
+}
+if(state==='success'&&stateAge()>750){capture('stable-next-room');stop=true;}
+if(pl&&pl.y>490&&state!=='success'){release();capture('fell');stop=true;}

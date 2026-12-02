@@ -1,0 +1,11 @@
+{
+  "id": "1-10-5",
+  "static_terrain_mismatch_pixels": 1244,
+  "spike_patch_mismatch_pixels": {
+    "triangles": 57,
+    "steps": 25
+  },
+  "chosen": "steps",
+  "exclusions": "HUD, protagonist, door and spike for static-terrain comparison",
+  "limitation": "Only a 36x12 spike patch and terrain are compared; physics, timing, UI and transitions unverified."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "2-6-4",
+  "status": "source_and_current_browser_passed",
+  "original_success_observed": true,
+  "replica_rebuilt": true,
+  "ready_for_1_to_1": false,
+  "source_page": {
+    "task_space": 4,
+    "page": "p1",
+    "state": "Historical fourth exploration; live source is now fifth. See checkpoint.",
+    "spawn_visible": [
+      906,
+      366,
+      12,
+      30
+    ],
+    "door_grey": [
+      36,
+      366,
+      27,
+      30
+    ],
+    "floor": [
+      30,
+      396,
+      900,
+      144
+    ],
+    "small_bump_row_runs": [
+      [
+        684,
+        393,
+        24,
+        3
+      ],
+      [
+        687,
+        384,
+        18,
+        9
+      ],
+      [
+        690,
+        381,
+        12,
+        3
+      ]
+    ]
+  },
+  "confirmed_observations": [
+    "R resets the stage and returns the player at the right spawn.",
+    "Left input initially moves left about190px/s. After the early trigger, left input moves right about66px/s; right input moves left about66px/s, and releasing both stops motion.",
+    "Repeated jumping after the reversal does not restore the initial horizontal speed.",
+    "A first left jump near visible x747 clears the bump visually but reversal still happens. Later jumps at726 and738 also reverse; bump contact is not proven as the cause.",
+    "Four row patterns precede a fifth diagonally staggered row from right to left. Ignoring the diagonal row as if four rows ended the hazard causes death.",
+    "A reproducible partial route reaches first gap588, second gap390 and third gap534. Ordinary reversed direction inputs suffice.",
+    "Transferring from third gap toward642 too early dies in third-row shattering. Third/fourth safe gaps overlap at534.",
+    "Standing still at534 survives the fourth row but dies after the fifth middle pot shatters.",
+    "Jumping right in world coordinates from534 when the fifth pot near504 reaches y333 dies near the already shattering576 pot.",
+    "Exit before fifth finishes from534 reaches around399 and dies near the leftward staggered impact front."
+  ],
+  "partial_route": "/tmp/poki2-sixth4-wait-diagonal.js",
+  "current_runner": "/tmp/poki2-run-capture.mjs",
+  "current_config": "/tmp/poki2-capture-next.json",
+  "temporary_evidence": "/tmp/poki-part-two-sixth-door-raw/",
+  "useful_captures": [
+    "poki2-sixth4-overlap-last",
+    "poki2-sixth4-wait-diagonal",
+    "poki2-sixth4-jump-diagonal",
+    "poki2-sixth4-switch-input",
+    "poki2-sixth4-middle-jump"
+  ],
+  "fifth_row_positions": {
+    "teal_lefts": [
+      72,
+      144,
+      216,
+      288,
+      360,
+      432,
+      504,
+      576,
+      648,
+      720,
+      792,
+      864
+    ],
+    "adjacent_vertical_offset": 18,
+    "fall_speed_approximate": 108,
+    "direction": "right side lands before left side",
+    "notes": "Screen shake offsets visible coordinates near impacts; native rates and exact collisions unverified."
+  },
+  "public_comparison": {
+    "url": "https://level-devil.org/images/tips/level-devil-walkthrough/chapter-2/6-4.jpg",
+    "local": "/tmp/poki2-public-sixth4.jpg",
+    "basis": "Secondary mobile still confirms terrain, bump and right-side spawn only. It does not supply a Poki success route."
+  },
+  "remaining": "第六门前四关原作与本地通关、连续进入第五关已通过；继续第五关原作实玩。原生下落时速、碎片轨迹、触发边界、精确碰撞、角色、HUD、地图脸、真实总数和手机仍待核验；第五关单段来源、Balls首关和16-1连续来源仍待补。精确1:1未通过。",
+  "success_capture": "poki2-sixth4-fourth-column-clear",
+  "independent_successor_capture": "poki2-sixth5-independent-arrival",
+  "source_file": "poki-part-two-sixth-4-source.json",
+  "corrections": [
+    "The initial bump is a button, and a second button appears at648. Its successful contact changes controls and speed.",
+    "Trying to survive the fifth row in the middle misses the button-assisted exit route.",
+    "Some narrow black death fragments resemble actor bounds; isolated motion alone is insufficient. Success is confirmed by door entry and independent fifth progress.",
+    "Row4 must be tracked by its108 column; using the globally lowest pot after it clears accidentally waits for row5."
+  ],
+  "browser_evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-main.json",
+    "counterexamples": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-negative.json",
+    "retry": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-retry-negative.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-browser-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-falling-fourth-comparison.json"
+  }
+}

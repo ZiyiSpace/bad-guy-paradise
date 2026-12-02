@@ -1,0 +1,34 @@
+{
+  "active":"3-1-3",
+  "source_state":"p1 PLAYING 3-1-3 after second-r19, keys released, input gate persists. source-entry-after-second-r19.png confirms three filled progress squares. p2 local is first-map1-1-1 ready. Do not run the second runner against the current third stage. Do not change focus while a source recorder is running.",
+  "entry":"poki-live/third-first/source-after-door-r14.png",
+  "recordings":"poki-live/third-second/poki3-second-continuous-r{1..9}.json",
+  "scripts":["poki-third-second-run.mjs","poki-third-second-action.js","poki-thirteenth-capture.mjs"],
+  "current_config":"Second runner tagr19,duration45000, topDirectionleft, thirdLaddertrue,bottomFoot324. /tmp/poki13-request.json is still SECOND-stage config. A new third-stage runner must replace the tag, action, foot, direction and ladder options before use.",
+  "geometry":{
+    "left_wall":[66,0,36,432],
+    "right_wall":[858,0,36,432],
+    "top_beam":[138,108,720,36],
+    "partition":[174,144,36,144],
+    "floor":[102,324,756,108],
+    "visual_ladder":[[104,180,32,4],[140,216,32,4],[104,252,32,4],[140,288,32,4]],
+    "spawn_approx":[834,79],
+    "door":[786,288,36,36]
+  },
+  "motion_hypotheses":"Displayed-pixel fits in source-second-orbit-visible-fit.json confirm initial center660/90 radius144, later radius108 and centers138/90,138/306,804/306. Later fits with at least four full stars have subpixel residuals. Exact trigger positions and normalized timing remain unverified; three-point fits are weaker and should not anchor timing.",
+  "route_evidence":{
+    "r1":"Jump-based top route died nearx480. High stars are unsafe to jump through.",
+    "r2":"Following immediately at reset died nearinitial star803/90; old door-range exclusion also mistakenly excluded a top star.",
+    "r3":"Wait initial right star clear rows72/96 and present18/36; crossleft to755; follow nearest star's right edge about105px behind without jumping. Continuously passed whole top beam but ran into wall102 during drop and died on first rung.",
+    "r4":"Waiting atx741 for whole wave to disappear failed: ring center never shifted until approaching farther left. Do not repeat stationary wave wait at741.",
+    "r5_r6":"Stop top run atx145, steer128 for cliff descent. Passed landing but first-rung right transfer still died.",
+    "r7":"Brake before y144, first rung wait, then right transfer. Died after staying right untily175. Atframe186 row198 wall66..120 looked clear but next star moved right across126..147 by189,138..159 by190.",
+    "r8":"First rung right step immediately turns LEFT once pl.y>150. Skip second rung by steering122 untily215, then continue lower ladder. This continuously PASSED ladder and reachedbottom at238. Bottom atx130/y291 was falsely classified high danger because fixed partition174..210 atrow288. Waited and died at277. This is the best partial source route.",
+    "r9":"Added fixed partition range174..210 exclusion. Top passed; first-rung timing drift died after early-left transition nearframe201.",
+    "r10_r13":"Removed cliff oscillation, require four shaft-clear frames and last-rung floor-clear wait. Passed ladder; bottom failures exposed fixed dash and partition misclassification, blocked jumps and high/low star timing.",
+    "r14_r18":"Earlier exit jump rose but hit a later star. Same-frame clear departure in r16 passed the initial bottom circle; a newly raised498/288/36/36 block was falsely classified as a star. Wall-side first-rung waiting avoids the earlier landing collision.",
+    "r19":"CONTINUOUS SOURCE PASS:118/118 trusted native inputs,actionError null. Three progress squares and third-stage geometry confirmed independently in third-third/source-entry-after-second-r19.png. First rung wait nearx102; require four clear row198 frames; last rung wait four clear row306/312 frames; drop left then return right immediately; wait first bottom cycle atx198, depart with right+jump in the same clear action; track later high stars84px behind and jump at clear. Exclude exact fixed ladder dashes, partition, raised block and doorway ranges."
+  },
+  "local":"3-1-2 replaced the flat staircase placeholder with measured room, four dashed rungs, eight orbital stars with moving centers, shrink/speed actions and hidden block. Inferred/timing reconstructed remains explicit. tests/poki-third-second-browser.json:won/completedtrue, native Rightx846/Spacey38.01/Rx834. Full local browser route uses DOM keys, not a continuous native route. tests/poki-third-second-fidelity.log:30/60/120 display rates with fixed120 physics win, straight-left saw negative and reset pass. First-stage regression passes after new orbit support. Pixel round2:436543/436543 fixed room pixels equal after excluding HUD,actor,door,moving stars.",
+  "next":"Continue native source3-1-3..5, then replace remaining first-door placeholders and validate in browser. The public guide stage2 image confirms entry geometry only, not an intended continuous route. Source3-1-2 and local route are passed but exact orbit triggers/timing/star animation/native local route remain pending."
+}

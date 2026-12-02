@@ -1,0 +1,85 @@
+{
+  "levels": 222,
+  "chapters": {
+    "1": 80,
+    "2": 66,
+    "3": 76
+  },
+  "drawnFrames": 585,
+  "routePassed": 222,
+  "maskSets": 342,
+  "maskMismatches": 0,
+  "endingFrames": 14,
+  "backgroundUnique": 222,
+  "families": {
+    "开阔云海": 69,
+    "高低平台": 65,
+    "拱廊与室内": 32,
+    "密集机关": 27,
+    "飞行远景": 20,
+    "水平长路线": 1,
+    "垂直长路线": 8
+  },
+  "keyboardPassed": {
+    "1-1-1": 1.542,
+    "1-3-2": 1.275,
+    "1-4-1": 1.417,
+    "2-7-3": 18.258,
+    "1-12-1": 2.267
+  },
+  "changedFiles": [
+    "css/style.css",
+    "js/clockwork-art.js",
+    "js/layout.js",
+    "js/render.js"
+  ],
+  "unchangedBaselineFiles": 68,
+  "localService": {
+    "css/style.css": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/clockwork-art.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/layout.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/render.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "assets/cloud-clocktower-background.png": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/core.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "js/game.js": {
+      "status": 200,
+      "matchesLocal": true
+    },
+    "/": {
+      "status": 200
+    }
+  },
+  "phonePhysicalTest": false,
+  "publicDeployment": false,
+  "serviceCleanup": {
+    "main8775": 200,
+    "temporary8780Closed": true
+  },
+  "后续第一关开放构图": {
+    "changedLevel": "1-1-1",
+    "changedFile": "js/levels.js",
+    "otherLevelsUnchanged": 221,
+    "allRoutesPassed": 222,
+    "firstOriginalRouteExactMatch": true,
+    "firstKeyboardSeconds": 1.508,
+    "previous585Frames": "上一轮全关绘制基线；第一关当前画面与键盘证据以本次开放构图记录为准"
+  }
+}

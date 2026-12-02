@@ -1,0 +1,117 @@
+{
+  "source": "poki-live/twelfth-door-raw/poki12-1-hold-probe.json",
+  "method": "Quadratic fit of visible y(x), independent of slowed sampler wall clock.",
+  "samples": [
+    {
+      "x": 104,
+      "y": 297,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 109,
+      "y": 290,
+      "w": 19,
+      "h": 25
+    },
+    {
+      "x": 113,
+      "y": 286,
+      "w": 20,
+      "h": 25
+    },
+    {
+      "x": 118,
+      "y": 285,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 123,
+      "y": 286,
+      "w": 20,
+      "h": 25
+    },
+    {
+      "x": 128,
+      "y": 290,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 133,
+      "y": 296,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 138,
+      "y": 305,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 145,
+      "y": 322,
+      "w": 20,
+      "h": 25
+    },
+    {
+      "x": 150,
+      "y": 337,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "x": 155,
+      "y": 354,
+      "w": 19,
+      "h": 25
+    },
+    {
+      "x": 159,
+      "y": 374,
+      "w": 21,
+      "h": 24
+    },
+    {
+      "x": 165,
+      "y": 396,
+      "w": 19,
+      "h": 25
+    },
+    {
+      "x": 169,
+      "y": 421,
+      "w": 20,
+      "h": 25
+    },
+    {
+      "x": 174,
+      "y": 448,
+      "w": 20,
+      "h": 25
+    }
+  ],
+  "quadratic": [
+    0.053260635278187946,
+    -12.645920556597371,
+    1035.6753067324357
+  ],
+  "rmse_visible_y": 1.1629941894351064,
+  "visible_apex": {
+    "x": 118.71732744592617,
+    "y": 285.03036094606614
+  },
+  "inferred_bird_run_vs_normal": "5/6; original constants not read or verified",
+  "candidate_local_physics": {
+    "runSpeed": 333.3333333333333,
+    "gravity": 11835.696728486208,
+    "continuousJump": 1043.1516731140653,
+    "jumpSpeedAt60Hz": 1141.7824791847836,
+    "maxFall": 2200
+  },
+  "scope": "One initial held-jump arc, black sprite pixels; not collision or all flap phases.",
+  "exact_source_constants_verified": false,
+  "local_validation_pending": true
+}

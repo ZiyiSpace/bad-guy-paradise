@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-25",
+  "task": "按指定Poki原作逐关复刻机关、主路线和错路，继续所有主线。",
+  "current_reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "completed_batch": {
+    "working_ids": [
+      "1-6-1",
+      "1-6-2",
+      "1-6-3",
+      "1-6-4",
+      "1-6-5"
+    ],
+    "code": "../../only-one-door-replica/outputs/js/shapes.js",
+    "browser_results": "../../only-one-door-replica/tests/poki-platforms-refresh-browser.json",
+    "browser_main_wins": 5,
+    "browser_wrong_route_deaths": 10,
+    "browser_resets": 5,
+    "current_all_routes": "See current mapping route log; historical222 includes duplicated2-2 implementations",
+    "shared_support_checks": 9,
+    "initial_terrain_iou_min": 0.9990589121023904,
+    "original_routes": "前3关连续留证；第4/5关完整路径和成功后继/回图分段留证。",
+    "exact_1_to_1_verified": false,
+    "canonical_source_and_local_routes": 84,
+    "reference_implementations": 85,
+    "wiki_local_links": 278
+  },
+  "source_outcome_correction": {
+    "rejected_success": "poki2-2-5-ascending-staircase-probe.json: 旧动作脚本误标successor，实际在768附近随最上阶下落。",
+    "confirmed_success": "poki2-2-5-raised-step-running-jump-main.json: death为x>785判断过严；角色在774/93附近消失，随后poki2-2-5-running-jump-followup-map.json真实返回主地图。",
+    "confirming_map": "poki-live/part-two-second-door-raw/poki2-2-5-running-jump-followup-map-6-map-after-second-door.png"
+  },
+  "next_source_entry": {
+    "id": "2-5-5",
+    "name": "控制脚下方块，横移不携带角色",
+    "source_url": "https://poki.com/zh/g/level-devil",
+    "observed_at": "2026-11-25",
+    "method": "Keyboard inputs with visible player and36px block measurements.",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "replica_browser_success": false,
+    "ready_for_1_to_1": false,
+    "initial_spawn": [
+      438,
+      294,
+      12,
+      30
+    ],
+    "initial_door": [
+      606,
+      360,
+      36,
+      36
+    ],
+    "initial_controlled_block": [
+      426,
+      324,
+      36,
+      36
+    ],
+    "door_base": [
+      606,
+      396,
+      36,
+      36
+    ],
+    "room": [
+      282,
+      72,
+      396,
+      468
+    ],
+    "stable_image": "poki-live/part-two-fifth-door-raw/poki2-fifth5-reset-initial-4-stable-initial.png",
+    "latest_source": "poki-live/part-two-fifth-door-raw/poki2-fifth5-lift-right.json",
+    "observations": [
+      "ArrowRight moves the36px block right while the player's x stays435..438 and the player falls.",
+      "ArrowUp moves the block up and pushes the standing player upwards; the recorded released positions are block426,144 and player438,114.",
+      "Space also moved the block upwards; D+W did not move the falling character horizontally.",
+      "ArrowDown at the door column left the block at606,324; no downward motion or passage was observed.",
+      "Raising the block to216, waiting, and then holding right also caused the player to fall; horizontal carriage is not restored by the lift.",
+      "The top444,72 and left282,306 nubs and exact falling/collision rules remain under investigation.",
+      "No successful source route yet; do not substitute a normal jumping template."
+    ],
+    "source_passed_in_this_door": [
+      "2-5-1",
+      "2-5-2",
+      "2-5-3",
+      "2-5-4"
+    ],
+    "replica_pending_in_this_door": [
+      "2-5-1",
+      "2-5-2",
+      "2-5-3",
+      "2-5-4",
+      "2-5-5"
+    ],
+    "reference_colors": {
+      "background": "#c7d98e",
+      "solid": "#308176"
+    },
+    "evidence": [
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-reset-initial-4-stable-initial.png",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-right-down.json",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-up-test.json",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-wasd-test.json",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-space-test.json",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-block-right-down.json",
+      "poki-live/part-two-fifth-door-raw/poki2-fifth5-lift-right.json"
+    ],
+    "remaining": "实玩2-5-5；以格子步进和方块控制重建2-5，浏览器通关/反例/R及独立图像对照后批量六Wiki注册；继续全部后续主线，再补Balls首关、16-1连续来源、精确动态、地图脸/总数、HUD和手机。"
+  },
+  "browser_interruption": {
+    "previous_task_space_id": 1,
+    "error": "Error: task space not found: 1",
+    "observed_spaces_after_error": [
+      0,
+      3
+    ],
+    "original_space_exists": false,
+    "entry_command_completed": false,
+    "new_space_created": false,
+    "other_spaces_operated": false,
+    "restored_task_space_id": 4
+  },
+  "remaining": [
+    "实玩2-5-5；以格子步进和方块控制重建2-5，浏览器通关/反例/R及独立图像对照后批量六Wiki注册；继续全部后续主线，再补Balls首关、16-1连续来源、精确动态、地图脸/总数、HUD和手机。",
+    "第二门4/5原作通关补连续录像并核对真实地图编号。",
+    "Balls首关完整原作输入与追随近身机制。",
+    "16-1整段、全部精确参数和支路、地图脸与真实总数。",
+    "手机实测。"
+  ],
+  "mapping_correction": {
+    "detail": "旧2-2-1至5是误返第一组地图后重玩的Platforms，已归1-6-1至5，不增加来源通关计数。原始文件名保留作追溯。真正Part II第二门已经通过紫箭头进入：绿色房间、两个方柱和两段刺坑，首关出生78/222、门858/216；与Platforms布局不同。Balls位于已留证的紫色Part II地图，2-1映射保留。",
+    "evidence": [
+      "poki-live/sixth-door-raw/poki6-completed-map-check.png",
+      "poki-live/part-two-second-door-raw/poki2-2-5-running-jump-followup-map-6-map-after-second-door.png",
+      "poki-live/part-two-shapes-raw/part-two-map.png",
+      "poki-live/part-two-shapes-raw/true-second-native-initial.png",
+      "poki-live/part-two-shapes-raw/true-second-canvas-initial.png"
+    ]
+  },
+  "actual_part_two_first": {
+    "id": "2-2-1",
+    "source_and_local_routes": 85,
+    "reference_implementations": 86,
+    "actual_runtime_routes": 218,
+    "evidence": "poki-part-two-shapes-live-observations.json"
+  },
+  "actual_part_two_second": {
+    "id": "2-2-2",
+    "source_and_local_routes": 86,
+    "reference_implementations": 87,
+    "actual_runtime_routes": 219,
+    "evidence": "poki-part-two-shapes-live-observations.json"
+  },
+  "source_only_third_fourth": {
+    "ids": [
+      "2-2-3",
+      "2-2-4"
+    ],
+    "continuous_original_success": true,
+    "replica_rebuilt": true,
+    "evidence": "poki-part-two-source-third-fourth-checkpoint.json",
+    "replica_browser_success": true
+  },
+  "actual_part_two_third_fourth": {
+    "canonical_source_and_local_routes": 88,
+    "reference_implementations": 89,
+    "actual_runtime_routes": 221,
+    "additional_original_only_routes": 0,
+    "ids": [
+      "2-2-3",
+      "2-2-4"
+    ],
+    "evidence": "poki-part-two-source-third-fourth-checkpoint.json"
+  },
+  "completed_part_two_fifth": {
+    "evidence": "poki-part-two-fifth-checkpoint.json",
+    "canonical_source_and_local_routes": 89,
+    "reference_implementations": 90,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "completed_part_two_tunnels": {
+    "ids": [
+      "2-3-1",
+      "2-3-2",
+      "2-3-3",
+      "2-3-4",
+      "2-3-5"
+    ],
+    "evidence": "poki-part-two-tunnels-checkpoint.json",
+    "canonical_source_and_local_routes": 94,
+    "reference_implementations": 95,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "completed_part_two_rotations": {
+    "ids": [
+      "2-4-1",
+      "2-4-2",
+      "2-4-3",
+      "2-4-4",
+      "2-4-5"
+    ],
+    "evidence": "poki-part-two-fourth-door-checkpoint.json",
+    "canonical_source_and_local_routes": 99,
+    "reference_implementations": 100,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  }
+}

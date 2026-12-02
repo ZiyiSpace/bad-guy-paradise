@@ -1,0 +1,14 @@
+if(state==='start'){send('retry',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+3){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.w<30&&pl.x<200&&pl.y<180){capture('initial');send('right',true);mark('edge');}
+if(state==='edge'&&pl&&pl.x>=210){send('jump',true);capture('first-jump');mark('seat-first');}
+if(state==='seat-first'&&pl&&pl.w<30){
+steer(303);
+if(stateAge()>280)send('jump',false);
+if(Math.abs(pl.y+pl.h-circles[0].top)<12&&pl.x>275){capture('first-circle-contact');mark('ride-first');}
+}
+if(state==='ride-first'&&pl&&pl.w<30){steer(303);if(circles[0].top<=135&&pl.y<140){release();capture('first-circle-upper-position');mark('support-confirmed');stop=true;}}
+if(['edge','seat-first','ride-first'].includes(state)){
+if(pl&&pl.w>65){release();capture('collision');mark('death');stop=true;}
+if(!pl){release();capture('player-disappeared');mark('death');stop=true;}
+}

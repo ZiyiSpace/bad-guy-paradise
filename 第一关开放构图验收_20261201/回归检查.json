@@ -1,0 +1,20 @@
+{
+  "changed": [
+    "1-1-1"
+  ],
+  "unchangedOtherLevels": 221,
+  "routesPassed": 222,
+  "firstRouteExactMatch": true,
+  "firstRouteTime": 1.6166666666666634,
+  "missedJump": {
+    "status": "dead",
+    "cause": "fall"
+  },
+  "worldEdge": {
+    "x": 0,
+    "status": "playing",
+    "grounded": true
+  },
+  "highestNormalJump": 281.12109375,
+  "oldCeilingBottom": 252
+}

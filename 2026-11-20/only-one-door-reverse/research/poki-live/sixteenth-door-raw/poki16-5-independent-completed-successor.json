@@ -1,0 +1,269 @@
+{
+  "state": "observe-successor",
+  "records": [
+    {
+      "frame": 1,
+      "at": 37.59999999962747,
+      "state": "start",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 6.3999999994412065,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 67.20000000018626,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 2.7999999998137355,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 116.09999999962747,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 1.599999999627471,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 149.40000000037253,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 1.7000000001862645,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 185,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 3.599999999627471,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 199.40000000037253,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 1.6000000005587935,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "frame": 7,
+      "at": 250,
+      "state": "observe-successor",
+      "player": {
+        "x": 150,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 216
+        }
+      ],
+      "door": {
+        "x": 864,
+        "y": 294,
+        "w": 24,
+        "h": 6
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "readMs": 1.599999999627471,
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "next-stage-initial",
+      "frame": 1,
+      "file": "poki16-5-independent-completed-successor-0-next-stage-initial.png"
+    },
+    {
+      "state": "final",
+      "frame": 7,
+      "file": "poki16-5-independent-completed-successor-1-final.png"
+    }
+  ]
+}

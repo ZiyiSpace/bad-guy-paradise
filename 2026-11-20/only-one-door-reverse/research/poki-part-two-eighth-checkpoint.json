@@ -1,0 +1,88 @@
+{
+  "active": "2-9-2-original",
+  "phase": "all-five-browser-complete-continue-ninth",
+  "source_passed": [
+    "2-8-1",
+    "2-8-2",
+    "2-8-3",
+    "2-8-4",
+    "2-8-5"
+  ],
+  "replica_passed": [
+    "2-8-1",
+    "2-8-2",
+    "2-8-3",
+    "2-8-4",
+    "2-8-5"
+  ],
+  "ready_for_1_to_1": false,
+  "current_original": {
+    "task_space": 4,
+    "page": "p1",
+    "url": "https://poki.com/zh/g/level-devil",
+    "state": "Ninth second room, two filled boxes, live left actor and right door. No further gameplay input sent."
+  },
+  "palette": {
+    "background": [
+      228,
+      171,
+      72
+    ],
+    "solid": [
+      40,
+      75,
+      140
+    ]
+  },
+  "remaining": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。",
+  "geometry": "poki-part-two-eighth-geometry.json",
+  "observation_manifest": "poki-part-two-eighth-observation-manifest.json",
+  "counts": {
+    "canonical": 119,
+    "reference": 120,
+    "local_routes": 222
+  },
+  "current_local": {
+    "task_space": 4,
+    "page": "p8",
+    "url": "http://127.0.0.1:8775/",
+    "state": "Five rebuilt bounce rooms have browser and continuous passage evidence; ninth remains pending source investigation."
+  },
+  "local_evidence": {
+    "browser": "poki-part-two-bounce-browser-last-two-main.json",
+    "alternatives": "poki-part-two-bounce-browser-last-two-negative.json",
+    "idle": "poki-part-two-bounce-browser-last-two-boundaries.json",
+    "open_sky": "poki-part-two-bounce-browser-last-two-open-sky.json",
+    "continuous": "poki-part-two-bounce-browser-five-continuous.json",
+    "pixel_comparison": "poki-part-two-bounce-last-two-comparison.json",
+    "regression": "poki-part-two-bounce-five-all-routes.log"
+  },
+  "continuous_successor": "2-9-1",
+  "quality": {
+    "build": {
+      "first": "Runtime main routes and browser sensor logs found third roof contact and premature airborne door entry.",
+      "comparison": "Retained PNGs independently check visible geometry; idle/held jump, wrong order, direct left and early final traversal test different behaviors.",
+      "revision": "Use measured blue masks, disable manual jump changes, preserve ground-contact door entries and narrow moving tooth. Mark first wrong-route collision difference explicitly.",
+      "second": "Current three browser wins,10 counterexamples,R,automatic three-room successor,three initial blue masks and222 routes pass. Exact1:1 remains false."
+    },
+    "last_two_build": {
+      "first": "Fourth runtime route passed; fifth failed at a prematurely opened central pit.",
+      "comparison": "Frozen source frames show the central edge begins expanding near landing, rather than at the high third jump. Independent PNG masks also found36 shifted-row blue pixels differ from a simple texture translation.",
+      "revision": "Open the central pit late at reconstructed108px/s; retain the separately decoded shifted-row mask. Keep alternative local successes and exact timing uncertainty explicit.",
+      "second": "Current fourth/fifth browser wins,R,blocked shaft routes,direct-fall and open-sky probes,idle,all-five successor,five exact blue geometry comparisons and222 routes verified."
+    }
+  },
+  "fourth": {
+    "source_passed": true,
+    "replica_passed": true,
+    "source_evidence": "poki-part-two-eighth-fourth-source-pass.json",
+    "remaining": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。"
+  },
+  "fifth": {
+    "source_passed": true,
+    "replica_passed": true,
+    "source_evidence": "poki-part-two-eighth-fifth-source-pass.json",
+    "remaining": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。"
+  },
+  "ninth_checkpoint": "poki-part-two-ninth-checkpoint.json"
+}

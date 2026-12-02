@@ -1,0 +1,242 @@
+{
+  "id": "2-12-5",
+  "source_passed": true,
+  "ready_for_1_to_1": false,
+  "state": "Uninterrupted native R26 reaches final door; separate native screenshot shows returned main map.",
+  "native": "poki-live/twelfth-fifth/initial-native.png",
+  "visible": "poki-live/twelfth-fifth/initial-visible.png",
+  "geometry_estimates": {
+    "spawn": [
+      42,
+      402
+    ],
+    "left_wall": [
+      0,
+      0,
+      30,
+      540
+    ],
+    "right_wall": [
+      930,
+      0,
+      30,
+      540
+    ],
+    "spawn_ledge": [
+      0,
+      432,
+      66,
+      36
+    ],
+    "middle_left": [
+      0,
+      252,
+      462,
+      72
+    ],
+    "middle_right": [
+      498,
+      252,
+      462,
+      72
+    ],
+    "middle_gap": [
+      462,
+      498
+    ],
+    "top_saw_centers": [
+      192,
+      264,
+      336,
+      408,
+      480,
+      552,
+      624,
+      696,
+      768
+    ],
+    "top_saw_y": 18,
+    "top_saw_radius_estimate": 36,
+    "door": "hidden",
+    "second_saw_row_world_y": -234,
+    "second_saw_centers": [
+      66,
+      138,
+      210,
+      282,
+      678,
+      750,
+      822,
+      894
+    ],
+    "second_row_gap": [
+      318,
+      642
+    ],
+    "camera": "Visible scene movement; world y estimates use the middle bar and saw row as markers.",
+    "second_row_closed_centers": [
+      228,
+      300,
+      372,
+      444,
+      516,
+      588,
+      660,
+      732
+    ],
+    "upper_button_block": [
+      462,
+      -432,
+      36,
+      36
+    ],
+    "upper_button_cap": [
+      468,
+      -447,
+      24,
+      15
+    ],
+    "upper_bar": [
+      0,
+      -576,
+      960,
+      36
+    ],
+    "upper_bar_after_button_right_edge": 858,
+    "upper_bar_teeth": [
+      30,
+      -588,
+      900,
+      12
+    ],
+    "upper_roof": [
+      0,
+      -720,
+      960,
+      36
+    ],
+    "second_bar_left_opening": [
+      30,
+      102
+    ],
+    "second_floating_button_block": [
+      462,
+      -828,
+      36,
+      36
+    ],
+    "upper_corridor_two_shot_bands": [
+      [
+        -678,
+        -651
+      ],
+      [
+        -642,
+        -615
+      ]
+    ],
+    "upper_corridor_floor_teeth_top": -588,
+    "estimated_camera_focus_y": 255,
+    "estimated_camera_follow_rate": 3.6,
+    "middle_teeth_y": 240,
+    "maze_side_walls": [
+      426,
+      534
+    ],
+    "maze_baffles": [
+      [
+        426,
+        -1080,
+        72,
+        36
+      ],
+      [
+        462,
+        -1188,
+        72,
+        36
+      ],
+      [
+        426,
+        -1296,
+        72,
+        36
+      ],
+      [
+        462,
+        -1404,
+        72,
+        36
+      ]
+    ],
+    "maze_entrance_gate": [
+      498,
+      -1080,
+      36,
+      36
+    ],
+    "second_maze_baffle_after_trigger": [
+      462,
+      -1296,
+      72,
+      36
+    ],
+    "final_chamber": [
+      354,
+      -1476,
+      180,
+      72
+    ],
+    "final_door": [
+      390,
+      -1440,
+      36,
+      36
+    ],
+    "camera_max_observed": 1512,
+    "maze_chaser": {
+      "x": 480,
+      "radius_estimate": 72,
+      "vertical_speed_estimate": 90
+    }
+  },
+  "stable_entry": "poki-live/twelfth-fifth/poki2-twelfth5-native-gap-r1-0-fifth-entry.png",
+  "observed": [
+    "Scene scrolls upward as the player rises; the ledge, middle bar and saws shift down together on screen.",
+    "First nine-saw row has two outer bypass lanes.",
+    "A second row above has four left and four right saws, with a wide central opening.",
+    "Continuing to climb at x108 reaches the upper left saws and dies.",
+    "Approaching the upper central opening moves both upper saw groups inward; the opening closes and the outer lanes become clear.",
+    "The upper purple silhouette is a button above a floating block, not an exit. Sustained thrust underneath is blocked.",
+    "Landing on the floating block depresses the button and opens a right-side gap in the spiked upper bar.",
+    "After pressing the button, delayed purple wall hazards appear at the floating-block height; R9 low rightward flight dies.",
+    "R10 immediate sustained thrust reaches the chamber above the opened right bar and a live pause is visibly confirmed.",
+    "The next bar opens on the left. R11 resumes and flies left along its underside, then dies near x500 as two fast purple shots cross from the left.",
+    "The upper shot spans approximately world y -678..-651 and the lower -642..-615; successive frames show approximately405 horizontal speed.",
+    "R12 improves actor sampling with visible black connected components, but the world -630 crossing still hits the lower shot.",
+    "Black death particles can produce actor-sized boxes; loss labels do not alone prove passage.",
+    "Second floating button opens the central maze entrance at x498..534.",
+    "A large saw rises behind the actor at fixed x480.",
+    "The second maze baffle initially blocks the left lane, then shifts right after a brief rightward approach.",
+    "R25 blindly alternating lanes is blocked by the shifted baffle and caught by the saw.",
+    "R26 baits the baffle, returns to the left lane and flies past the two upper right baffles to the left door.",
+    "Original camera stops at approximately1512 world-to-screen offset.",
+    "R26 terminal actor-lost occurs at door contact. The independently captured native map establishes passage; it is not a gameplay death."
+  ],
+  "failed_recordings": [
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-gap-r1.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-left-r2.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-left-r3.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-upper-r4.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-full-upper-r9.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-second-button-r11.json",
+    "poki-live/twelfth-fifth/poki2-twelfth5-native-under-block-r12.json"
+  ],
+  "capture_notes": [
+    "R7 ends over a narrow block with possible residual horizontal velocity; a later continuation began at death/spawn, not at that block.",
+    "R8 is an invalid upper continuation and must not establish upper-room motion or passage.",
+    "Pause clicks after a dead run do not confirm a saved live checkpoint.",
+    "Optical camera estimates use the original middle bar, first/second saw rows and opened upper bar; they are not engine reads.",
+    "A purple block appears only near the R11 death. Pre-impact frame80 shows no hanging block and two moving shots; do not assume a live ceiling trap."
+  ]
+}

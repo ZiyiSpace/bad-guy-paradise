@@ -1,0 +1,375 @@
+{
+  "id": "2-9-1",
+  "source_passed": true,
+  "original_success_observed": true,
+  "replica_passed": true,
+  "single_capture_complete": true,
+  "ready_for_1_to_1": false,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels; independent later native canvas screenshot. No original engine or storage API.",
+  "continuous_input_capture": "poki2-ninth1-low-return-progress-guard.json",
+  "independent_successor": "poki2-ninth2-independent-entry-native.png",
+  "successor": "2-9-2",
+  "termination_note": "Capture marks the disappearing actor terminal during the closing door. This does not establish death; the separately observed two-filled-box room with different shafts and right door establishes passage.",
+  "observed_route": "Eight small alternating right stair jumps; on the sixth left footing shift right to about738 before jumping to780 to clear the central roof underside; last hop to714 on72; cross top, jump left fromabout516 over opening462..498; descend left/right stairs to left252, low exit at216 nearhead234 then returnleft174 onto360 floor and runleft into door.",
+  "observed_mechanics": [
+    "Manual small jump; measured visible head minimum291 from330 in the short-jump probe.",
+    "Central top opening462..498 expands during left traversal.",
+    "Left wall grows right-pointing teeth during left descent.",
+    "Lowest left dashed row288 did not support the tested direct descent; low left return from252 reaches door floor."
+  ],
+  "geometry_candidates": {
+    "coordinate_system": "960x540 visible pixels; not original collision data",
+    "palette": {
+      "background": [
+        200,
+        131,
+        93
+      ],
+      "solid": [
+        34,
+        50,
+        159
+      ]
+    },
+    "spawn": [
+      870,
+      330
+    ],
+    "door": [
+      66,
+      324,
+      36,
+      36
+    ],
+    "floor": [
+      [
+        0,
+        360,
+        198,
+        72
+      ],
+      [
+        750,
+        360,
+        210,
+        72
+      ]
+    ],
+    "walls": [
+      [
+        0,
+        72,
+        138,
+        216
+      ],
+      [
+        822,
+        72,
+        138,
+        216
+      ]
+    ],
+    "central_roof": [
+      246,
+      72,
+      468,
+      36
+    ],
+    "left_stairs": [
+      [
+        210,
+        72,
+        36,
+        6
+      ],
+      [
+        138,
+        108,
+        72,
+        6
+      ],
+      [
+        210,
+        144,
+        72,
+        6
+      ],
+      [
+        138,
+        180,
+        72,
+        6
+      ],
+      [
+        210,
+        216,
+        72,
+        6
+      ],
+      [
+        138,
+        252,
+        72,
+        6
+      ],
+      [
+        210,
+        288,
+        72,
+        6
+      ]
+    ],
+    "right_stairs": [
+      [
+        714,
+        72,
+        36,
+        6
+      ],
+      [
+        750,
+        108,
+        72,
+        6
+      ],
+      [
+        678,
+        144,
+        72,
+        6
+      ],
+      [
+        750,
+        180,
+        72,
+        6
+      ],
+      [
+        678,
+        216,
+        72,
+        6
+      ],
+      [
+        750,
+        252,
+        72,
+        6
+      ],
+      [
+        678,
+        288,
+        72,
+        6
+      ],
+      [
+        750,
+        324,
+        72,
+        6
+      ]
+    ],
+    "manual_jump_height_candidate": 36,
+    "run_speed_candidate": 180,
+    "gravity_candidate": 1800,
+    "fall_cap_candidate": 450
+  },
+  "capture_corrections": [
+    "The right upper area has no HUD in this room; allowTopRightActor is required. A clipped actor height does not imply a shrinking character.",
+    "Keep allowTopCenterActor disabled: the top HUD overlaps the central jump. During that short jump, continue the predetermined ordinary key hold and verify the independently visible left landing.",
+    "The actor can blacken a progress box during the top jump. Only check successor progress after the door phase, and require an independently different room.",
+    "Wait for a stable spawn after R; retry transitions can produce blank frames and about1fps intervals."
+  ],
+  "quality": {
+    "first": "Initial climb stops at the seventh hop from under the central roof; direct top walk falls through a newly opened gap and direct lowest-left descent falls.",
+    "comparison": "Independent row masks show the upper platform stayed in place, correcting the premature moving-platform hypothesis; retained images show the actor remained alive where the HUD exclusion clipped it.",
+    "revision": "Move the takeoff to738, allow the right upper actor only, jump over the central opening, guard HUD progress by door phase and turn left low from252.",
+    "second": "One current capture covers all eight hops, central gap landing, descent and closing door; later native screenshot has two filled boxes, new shafts, left live actor and right door.",
+    "local_build": {
+      "first": "Initial runtime routes passed four rooms; third fell before the final door. Browser first-pass captured old cached modules and premature initial frames.",
+      "comparison": "Frozen source long-gap positions locate the late edge takeoff; independent PNG masks expose missing lower shaft walls and an intermediate rather than settled hurdle screenshot.",
+      "revision": "Preserve source collision uncertainty; reach the late edge by ordinary run input, add visible lower side walls, decode wall teeth, require current browser module revision, settle initial screenshots before driving and require both actual shaft-floor landings. Original frames183..191 show late saw emergence near the bridge and about twice actor speed; move its reconstructed trigger later and speed to360.",
+      "second": "Current browser main wins and R resets, independent thirteen PNG masks, explicit alternative outcomes, five-room successor and222 local routes verified."
+    }
+  },
+  "uncertain": [
+    "Exact trap activation, timing, native dynamic pixels, collision, full HUD/actor/door, local reconstruction and phone."
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard.json",
+      "sha256": "e14e7a47258d1bc779e17aa21ec462a60539183f83885248a577cedc73db9a0e"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-action.js",
+      "sha256": "ecbb1be5dacd046fd962f8698c8c549a21c24933aeda2c4b6cdd442fd3430dbd"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-0-initial.png",
+      "sha256": "65427aa84ac714314d66b551741a377f1e3e41ebd382bf1a4a6fc6852bd2f060"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-1-spawn.png",
+      "sha256": "fea0b9d69c1aadb12fcf5bcf19e62d1e31ca77d80e6db69245f9d4f182703834"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-2-first-hop.png",
+      "sha256": "512bd7da873cdfaa859f8534f434ab878a4661f0cbb91db28336ebf1b2f2f0a1"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-3-climb-land-0.png",
+      "sha256": "c250af07191d4d1d9d5adedbfd3ddcda147b6a865665d8cbc95fd79884eea7c6"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-4-climb-land-1.png",
+      "sha256": "0b476c3049eb1bf61d1b841bca2f3745a013da6c342d1de086e3a65537f87a15"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-5-climb-land-2.png",
+      "sha256": "674e7f5f35866c946a50919557d51c18fbf919eefef5206210cbf45c44d3ff69"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-6-climb-land-3.png",
+      "sha256": "8d8fdba61c4dc5da5e82b5e24276959b831fd01f54a46f361a5b6fce5dac0658"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-7-climb-land-4.png",
+      "sha256": "9f01f9b12db8129960471ead983f3ed04ddd307d5ed1bf08013d95ec815a7f71"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-8-frame-120.png",
+      "sha256": "a95c1e7ed9b0847be2388bf1d4a9d78ffa938cbdf6a69ffadc2427a6aba74933"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-9-climb-land-5.png",
+      "sha256": "87e8e8958b6be9cd3f21b285d90242837208231da013e8e105e6dce8bcbb201b"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-10-edge-clear-of-roof.png",
+      "sha256": "cf896f9c962a00db2a145a5f6f167d8c35f2162ad05f0b9f251b9c82ae89e515"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-11-climb-land-6.png",
+      "sha256": "96eb4e17b77c36decead4402c2bf3c95b4ef3ff5ab0ae9c935f940d8341463e9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-12-frame-140.png",
+      "sha256": "9e425051b73c0887ed5d77d8896517e00ea782c9c429455dd5e133cfb920ef99"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-13-climb-land-7.png",
+      "sha256": "f2ffb3885339c717a4169fc2883a880e5c0bb75122fa1202984e47b2081f63fc"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-14-frame-160.png",
+      "sha256": "dff733c520aa25ad636f9688a5b3c7b2de65288a4138ffb9e51c710755ce7b17"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-15-frame-180.png",
+      "sha256": "f590ae7e8ac9fbcc10491a87d54c699b3a44cb915533ea95a715fa40cc7187f8"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-16-central-gap-takeoff.png",
+      "sha256": "2f31e84eefac13c8cb373b0404b89d07f3657b2cbad26783498f0ee9a075f5a9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-17-central-gap-left-landing.png",
+      "sha256": "d69ae38cffa12bd3c2d0ecb5fb6e63bf24d90827cdf6e0b0f372b775c4a22e23"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-18-frame-200.png",
+      "sha256": "a829a5b215f65d53d50a44483459853d1d0c4f4fc4277514242358332b3d326e"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-19-frame-220.png",
+      "sha256": "671ab59770a060be3ff109a5826d8802b9feb5ea270566f8b89ae9f1e59106e6"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-20-left-top.png",
+      "sha256": "e7c476a9e79525abb883d58b638dceaa93bcb92f5c1becd817332a2ae70b790f"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-21-frame-240.png",
+      "sha256": "09a921ffc4eebf6e679fabb317670c992dfad00356de1619544bf4b18d0f1837"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-22-descend-land-0.png",
+      "sha256": "09a921ffc4eebf6e679fabb317670c992dfad00356de1619544bf4b18d0f1837"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-23-descend-land-1.png",
+      "sha256": "6daa1264f898941cc9bccdebddf52db08ab3b8cddebbad9d3b14e895948828ae"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-24-frame-260.png",
+      "sha256": "709e4dce5f4b58ad09cee65c3c8b9f3426157081a1a6c4cc17a3a5c83c1768ab"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-25-descend-land-2.png",
+      "sha256": "d316000c0d0138e9bc682d728a8671f03a7d6a0aa6ccfd0b69904e6e60b0d874"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-26-frame-280.png",
+      "sha256": "51796418af39d88b9b943ccb9859ddf8cc5c4b2152b9425b7a97a91d15925dd9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-27-descend-land-3.png",
+      "sha256": "58c0e0d0d1654c0817bab07b4d67415631eb384c92a434dd067e15a76574cdf0"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-28-frame-300.png",
+      "sha256": "dc2b89d7044caa47edade0da43a1ceca37a5c9158174efe1b35a6c1ca0f9d815"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-29-descend-land-4.png",
+      "sha256": "dc2b89d7044caa47edade0da43a1ceca37a5c9158174efe1b35a6c1ca0f9d815"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-30-descend-land-5.png",
+      "sha256": "3c7b20493d5f8ac1250a9902eaff7962f452b42686e7fb1aa6e2684a1ec094b9"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-31-descend-land-6.png",
+      "sha256": "1fcee2e43ba671e92653341734dee2c09835eabb3fef8a581f527c1c275aa200"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-32-actor-missing.png",
+      "sha256": "33cece33b33128af012100de5c6373710896c530f607b909faeca4e15b4e5404"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-33-terminal.png",
+      "sha256": "ca7b2748d95dfc6344e518ea47cfa929da734b35fb43e7b2a5728a039d0a9a64"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth1-low-return-progress-guard-34-final.png",
+      "sha256": "ca7b2748d95dfc6344e518ea47cfa929da734b35fb43e7b2a5728a039d0a9a64"
+    },
+    {
+      "file": "poki-live/part-two-ninth-door-raw/poki2-ninth2-independent-entry-native.png",
+      "sha256": "5743634250d11f662c474473c75796d1dc95aa8954f958437ec2e6dabb26d495"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "pending": "第九组五关原作已过门，第三关原作仍为三段连续接续证据；五关本地浏览器主路、机关复位和五关连续后继均验证。十三项初始/机关蓝色地形掩码匹配，第二关原生PNG经最近邻缩放作几何对照；本地18宽角色、420起跳速度及墙体/圆锯/门/假台触发均为重建参数，失败窗口、精确碰撞和时序、原生动态全RGB、HUD、门与角色、地图、真实总数及手机待核；精确1:1未通过。",
+  "local_evidence": {
+    "main": "../../only-one-door-replica/tests/poki-part-two-stair-browser-current-main.json",
+    "initial_two": "../../only-one-door-replica/tests/poki-part-two-stair-browser-initial-two.json",
+    "left_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-left.json",
+    "right_alternatives": "../../only-one-door-replica/tests/poki-part-two-stair-browser-alternatives-right.json",
+    "corrected_gaps": "../../only-one-door-replica/tests/poki-part-two-stair-browser-corrected-gaps.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-stair-browser-continuous.json",
+    "pixels": "../../only-one-door-replica/tests/poki-part-two-stair-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-stair-all-routes.log"
+  },
+  "local_alternative_outcomes": [
+    {
+      "id": "2-9-1",
+      "variant": "top-walk",
+      "end": "dead",
+      "cause": "fall"
+    }
+  ]
+}

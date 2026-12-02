@@ -1,0 +1,18 @@
+{
+  "tag":"poki2-twelfth2-native-dynamic-r11",
+  "taskSpaceId":11,
+  "page":"p1",
+  "action":"/tmp/poki2-twelfth2-dynamic.js",
+  "captureModule":"/tmp/poki2-native-capture.mjs",
+  "keyHeartbeat":true,
+  "duration":45000,
+  "outputDirectory":"/tmp/poki-twelfth-raw/",
+  "solidRgb":[78,13,105],
+  "floorY":420,
+  "doorScanTop":60,
+  "doorScanBottom":420,
+  "rowMasks":[69,72,75,78,81,84,105,108,141,144,177,180,213,216,249,252,285,288,321,324,357,360,369,372,375,378,381,384,387,393,396,405,408,417,420,429,432,465,468],
+  "allowTopLeftActor":true,
+  "allowTopRightActor":false,
+  "every":20
+}

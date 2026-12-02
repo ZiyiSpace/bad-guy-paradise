@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "canonical": 119,
+    "reference": 120,
+    "local_routes": 222
+  },
+  "active": "2-9-1",
+  "ready_for_1_to_1": false,
+  "evidence": {
+    "browser": "poki-part-two-bounce-browser-last-two-main.json",
+    "alternatives": "poki-part-two-bounce-browser-last-two-negative.json",
+    "idle": "poki-part-two-bounce-browser-last-two-boundaries.json",
+    "open_sky": "poki-part-two-bounce-browser-last-two-open-sky.json",
+    "continuous": "poki-part-two-bounce-browser-five-continuous.json",
+    "pixel_comparison": "poki-part-two-bounce-last-two-comparison.json",
+    "regression": "poki-part-two-bounce-five-all-routes.log"
+  },
+  "build_hashes": {
+    "outputs/js/core.js": "381bd8f74e414eb8630d96823ffb633c9396fc9b21c8e75463acfbc739764c64",
+    "outputs/js/render.js": "bfe422c61da30131eee5d3289c78c6cde668ec2b40057b5df87aea773cb360f4",
+    "outputs/js/levels.js": "91e08c57a683d8917f444b6d640777f0dae44a955e6dacfd65a416f940be33d6",
+    "outputs/js/part-two-bounces.js": "16cdc6fb4f107ee3dc9d860c3d1876350f34f861fe4d1779967968e6cd4db2b2",
+    "outputs/js/part-two-bounce-pixels.js": "19c1d75563c0a9d21acf6dc39a34c507b0f929ed3467b8c62eeea8238c20495c",
+    "outputs/index.html": "ed5f66c87ddbf63362f3f58a6988ce96686432fb58571444865d371c1a3ecc38"
+  },
+  "source_single_capture_complete": [
+    true,
+    true
+  ],
+  "explicit_fidelity_gap": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。"
+}

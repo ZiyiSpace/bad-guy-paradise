@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "canonical": 114,
+    "reference": 115,
+    "local_routes": 222
+  },
+  "active": "2-8-1",
+  "ready_for_1_to_1": false,
+  "evidence": {
+    "browser": "poki-part-two-projectile-browser-main.json",
+    "counterexamples": "poki-part-two-projectile-browser-negative.json",
+    "continuous": "poki-part-two-projectile-browser-continuous.json",
+    "pixel_comparison": "poki-part-two-projectile-comparison.json"
+  },
+  "wiki_pages": 6,
+  "build_hashes": {
+    "outputs/js/core.js": "906cfc75d034d387bfabb47a0cb81785359b343c28c571846708e457e92f9b32",
+    "outputs/js/render.js": "0e83eece6239ee6c858d50436800069db32c2a2a122d82fb7fc74921f4bda750",
+    "outputs/js/levels.js": "6ca73dce384b68ef83d2eaf09961a66875292e8c846c567c4da95eec99361842",
+    "outputs/js/projectiles.js": "f213919df96d0634542e1aee2f5c269a5d02678c5406725b52919702ed14b78d",
+    "outputs/js/part-two-projectiles.js": "19d606c618c64c47c7269eef61c113d2b1bde52f4eb3e68cf02036ec6bdfcfbe",
+    "outputs/js/part-two-projectile-pixels.js": "395a19792213babc6783025b4b17dbf5c7b975352dc3c521c3631811f0f368dd",
+    "outputs/index.html": "4020318f72debe8013ed1dff2d7e95319113a352b26b639461aa9ec6e1449350"
+  }
+}

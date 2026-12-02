@@ -1,0 +1,187 @@
+{
+  "id": "2-10-2",
+  "source_passed": true,
+  "replica_passed": true,
+  "ready_for_1_to_1": false,
+  "recording_complete": true,
+  "method": "Ordinary keyboard/mouse and visible canvas pixels only; independent successor PNG.",
+  "observed": "Initial right movement revealed ceiling teeth on all three corridor rows. The passed route jumped the bottom teeth, held right turn636 during upward fall, jumped middle teeth leftward, held left turn342, and used three controlled top landings. Additional top teeth appeared and middle teeth relocated. Independently visible three progress boxes confirm room3.",
+  "route": "Immediate right jump from330; stop and hold636 after624 to rise to252; left jump near620 across570..606; hold342 after363 to rise to108; jump right near402 and land474, jump to546, jump to624; walk right into660 door.",
+  "successor": "2-10-3",
+  "native_size": [
+    1672,
+    940
+  ],
+  "files": [
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands.json",
+      "sha256": "4c109237a53cbd0ec3d48d174f2e720fcd4bfb815b2af2f65e1fe33c6f6b9b76"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-action.js",
+      "sha256": "619df23727e4d06e45597bfc102b9f8dce9c48dc4d1c7b72b0075eb34f947cc9"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-0-frame-12.png",
+      "sha256": "04d56241ce8e9a34465f05986942cae99b64377008356180721611c003b3ee58"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-1-frame-24.png",
+      "sha256": "64db946a1a29d8ea734b8eddc493cabc8fcda8157ad60b3d505134dcc1f56a48"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-2-frame-36.png",
+      "sha256": "64db946a1a29d8ea734b8eddc493cabc8fcda8157ad60b3d505134dcc1f56a48"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-3-entry.png",
+      "sha256": "64db946a1a29d8ea734b8eddc493cabc8fcda8157ad60b3d505134dcc1f56a48"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-4-frame-48.png",
+      "sha256": "581a50cc5df67aac5a017e43a452228b0a74971116ff416cdb90ffc92c6b6666"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-5-frame-60.png",
+      "sha256": "10ba7bfe47eab73dd56b0a61742b5c2872f1dff69f93d3e1e4d03cdc8ee1165b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-6-frame-72.png",
+      "sha256": "c84a7b4f3da5fab8ab75f0fffc81869dca690fb1c1138fbdaa5ebed192655f2c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-7-frame-84.png",
+      "sha256": "9052202d73fb87b13935dafbc01765c5f19e6945edc4da20054dc21506d33e62"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-8-right-rise.png",
+      "sha256": "e9debbb104ebdbd031123a37f07f9c81dc8be59505a625f2cd40ee6eba049a8c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-9-middle-teeth-jump.png",
+      "sha256": "68e45c9c82a78cb5fd983cb91b5ae667190960045a9df792032911f548e623ef"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-10-frame-96.png",
+      "sha256": "c277557cd593b42e08ba29780033c8e0ca026def41983322c156b1aa5616465a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-11-frame-108.png",
+      "sha256": "dbe8c8197bbb8d70700f9f50ba816b88c0b967a4d3d032e54069d2b3b1cb6f36"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-12-frame-120.png",
+      "sha256": "1fa93ca13cd8389bf1808627e9a872e7852fc3882b34ea94b05b80f1b4900964"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-13-frame-132.png",
+      "sha256": "7f7601ff3646a0cf014ea49c91e91db51c4cd81dbd99e953ca48b8eda40a011b"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-14-frame-144.png",
+      "sha256": "356f683fd9df3996bd6a843f29b29035c598c35b8dac57faec86ee88e9396232"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-15-left-rise.png",
+      "sha256": "891704cfd7d73323af70ea7a8e908311957ca83531ccb19f7ae5631caacf35c2"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-16-frame-156.png",
+      "sha256": "30c04b3c5e9ffbf658b99c75592fa12c46bc7e7f946e74077d9bc512673e051e"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-17-upper-teeth-jump.png",
+      "sha256": "424b3d41bb5e6c32775c6a3540fb751fa7e83d1ad9457b585277e37fdcaae215"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-18-frame-168.png",
+      "sha256": "3beb12fd84e2a5053a424d7765fd1dba987e5f56d29ccacc0925f93d604e689d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-19-top-island-0.png",
+      "sha256": "6c0a18561a2186f942ae434f754263e703b0b9b0866c67294877243f4b753d4f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-20-frame-180.png",
+      "sha256": "76aec979c884a60d06659dbf70aafd9d31521cbfa876a51f75b457c2703ea3a1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-21-frame-192.png",
+      "sha256": "ddbf93cdb1a689811b81992ab4f4f4c7bd0abaafa6a9218b521bfdeb58987ed2"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-22-top-island-1.png",
+      "sha256": "693fbf766669150dbed1c1dc7dda0d2525bcaf829b24d6bce38288f4a65e19e8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-23-frame-204.png",
+      "sha256": "5acfd5fafdd18c52ad4d098eaf0e261de5b2b0e5dd2d9513841420c90b658d5a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-24-frame-216.png",
+      "sha256": "fed741818ff5a195c69574d23e143eedd5140433a0739bfd8c42b4b232a0172f"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-25-top-island-2.png",
+      "sha256": "cbab7079c721ce413289aad4619780d002e266e48a107ebf150d059c0877035d"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-26-frame-228.png",
+      "sha256": "20bdfbc6af9a757da2f94414353c29e68809fba7d3c60763d15c20832b338e95"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-27-frame-240.png",
+      "sha256": "0437f60461c067b78ae438862adf8f16b08844551f41943b0fe63ecba89e6124"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-28-frame-252.png",
+      "sha256": "0d1fa30b87abd5fa65e832e80ff4d24994667665a28e85b0d01f686dcc5cba84"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-29-frame-264.png",
+      "sha256": "06e1a3818db97faefc9763475a58e1b5a04794f77f59dc7a422ae2384bb8f5d1"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-30-frame-276.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-31-frame-288.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-32-frame-300.png",
+      "sha256": "cedb3484ffef6eb649916c7851ffb8b55ea5de476afc00c76f71cb51a436e873"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-33-frame-312.png",
+      "sha256": "01492167e6f384f6a9c2306b437d342b32dcbabfbf094e84b72a9e6d2aeb24f8"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-34-frame-324.png",
+      "sha256": "be16bdbfb5e75af5fe8dfd8ffaf31376fb2e9e22cdb13117619eaf86a3c0003c"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-35-frame-336.png",
+      "sha256": "2360022c8272851a8dd7a350b8a57ea750636d343db01af04febfeb6979c9c33"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-36-next-room.png",
+      "sha256": "dc95c802402110b4bdac26489dde411019260c786c3590ab2dea57c6eb78cb78"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-top-islands-37-final.png",
+      "sha256": "dc95c802402110b4bdac26489dde411019260c786c3590ab2dea57c6eb78cb78"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-independent-successor-native.png",
+      "sha256": "72ec501cb0e0651cf737173544e230f9e0de0ec8fef8af36932be5ae4f10f86a"
+    },
+    {
+      "file": "poki-live/part-two-tenth-door-raw/poki2-tenth2-independent-successor-960.png",
+      "sha256": "b01d18596e8a3d208bcf1a56c8dad86d6cd4050ea8c532ecebc82cba80e63fcd"
+    }
+  ],
+  "limits": "Room2 passage is one continuous capture from stable reset to three-progress successor. Jump coordinates are visible-pixel guidance, not native engine positions or exact collision. Failed probes remain in/tmp. Local remake and exact1:1 remain unverified.",
+  "replica_evidence": "poki-part-two-tenth-reconstruction.json"
+}

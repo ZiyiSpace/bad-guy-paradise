@@ -1,0 +1,346 @@
+{
+  "records": [
+    {
+      "at": 961.2000000178814,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 1958.1000000238419,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 1970.5,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 1971.800000011921,
+      "label": "entry",
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 443,
+      "worldX": 917,
+      "ceiling": [
+        113,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2036.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 467,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 436,
+      "worldX": 903,
+      "ceiling": [
+        120,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2068.7000000178814,
+      "label": null,
+      "actor": {
+        "x": 468,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 432,
+      "worldX": 900,
+      "ceiling": [
+        124,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2069.600000023842,
+      "label": "target-0",
+      "actor": {
+        "x": 468,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 432,
+      "worldX": 900,
+      "ceiling": [
+        124,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2148.9000000059605,
+      "label": null,
+      "actor": {
+        "x": 473,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 421,
+      "worldX": 894,
+      "ceiling": [
+        134,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2178.800000011921,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 403,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 419,
+      "worldX": 893,
+      "ceiling": [
+        137,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2213.7000000178814,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 418,
+      "worldX": 894,
+      "ceiling": [
+        138,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2247.2000000178814,
+      "label": "phase-1-161",
+      "actor": {
+        "x": 476,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 417,
+      "worldX": 893,
+      "ceiling": [
+        138,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2279.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 477,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "scrollOffset": 417,
+      "worldX": 894,
+      "ceiling": [
+        139,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2280.2000000178814,
+      "label": "phase-end-1",
+      "actor": {
+        "x": 477,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "scrollOffset": 417,
+      "worldX": 894,
+      "ceiling": [
+        139,
+        -1,
+        429
+      ],
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-stair-staging-1795808600844-0-entry.png"
+    },
+    {
+      "label": "target-0",
+      "file": "poki3-finale-stair-staging-1795808600844-1-target-0.png"
+    },
+    {
+      "label": "phase-1-161",
+      "file": "poki3-finale-stair-staging-1795808600844-2-phase-1-161.png"
+    },
+    {
+      "label": "phase-end-1",
+      "file": "poki3-finale-stair-staging-1795808600844-3-phase-end-1.png"
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 1982
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 2080.4000000059605
+    }
+  ],
+  "options": {
+    "reset": false,
+    "trackScroll": true,
+    "tag": "poki3-finale-stair-staging-1795808600844",
+    "initialScrollOffset": 443,
+    "solidRgb": [
+      152,
+      12,
+      11
+    ],
+    "captureMs": 150,
+    "doorBox": [
+      0,
+      100,
+      36,
+      36
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+    "phases": [
+      {
+        "keys": [
+          "ArrowLeft"
+        ],
+        "untilWorldX": 902,
+        "duration": 1500,
+        "sampleMs": 10
+      },
+      {
+        "keys": [],
+        "duration": 170,
+        "sampleMs": 10
+      }
+    ],
+    "screenshot": false
+  },
+  "phases": [
+    {
+      "at": 2068.7000000178814,
+      "label": null,
+      "actor": {
+        "x": 468,
+        "y": 401,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 432,
+      "worldX": 900,
+      "ceiling": [
+        124,
+        429,
+        429
+      ],
+      "doorVisible": false,
+      "reason": "target"
+    },
+    {
+      "at": 2280.2000000178814,
+      "label": "phase-end-1",
+      "actor": {
+        "x": 477,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "scrollOffset": 417,
+      "worldX": 894,
+      "ceiling": [
+        139,
+        -1,
+        429
+      ],
+      "doorVisible": false,
+      "reason": "duration"
+    }
+  ],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

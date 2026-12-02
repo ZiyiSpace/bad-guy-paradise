@@ -1,0 +1,16 @@
+if(count===1){send('jump',true);mark('down-to-left-ledge');}
+if(state==='down-to-left-ledge'){
+ steer(125);
+ if(count-arrivalFrame===4)send('jump',false);
+ if(count-arrivalFrame>10&&pl&&pl.w<16&&pl.h>=27&&pl.y>=365&&pl.y<=369&&pl.x>115&&pl.x<137){
+  release();send('jump',true);mark('up-to-left-wall-button');
+ }
+}
+if(state==='up-to-left-wall-button'){
+ send('right',false);send('left',true);
+ if(count-arrivalFrame===4)send('jump',false);
+ if(pl&&pl.w>pl.h&&pl.x>50){release();mark('horizontal-after-button');stop=true;}
+ if(count-arrivalFrame>=55){release();mark('wall-button-probe-end');stop=true;}
+}
+if(count%5===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(count===140){release();mark('route-end');stop=true;}

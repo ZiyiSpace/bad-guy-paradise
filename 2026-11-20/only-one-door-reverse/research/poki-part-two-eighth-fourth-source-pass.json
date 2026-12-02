@@ -1,0 +1,235 @@
+{
+  "id": "2-8-4",
+  "source_passed": true,
+  "replica_passed": true,
+  "exact_1_to_1": false,
+  "method": "Ordinary keyboard events and visible canvas pixels in current Poki game; no engine or storage API.",
+  "continuous_input_capture": "poki2-eighth4-shifting-last-row.json",
+  "capture_termination_note": "The script labels the last frame dead because the actor disappears inside the door animation. No death conclusion is inferred from this marker; the independently observed five-filled-box successor confirms passage.",
+  "independent_successor": "poki2-eighth5-independent-entry.json",
+  "successor": "2-8-5",
+  "observed_route": "Right low turn to central second gap; right third gap; x582 fourth gap; wait x300 below216 then left255; right615 on324 shifts the long row right36; return x300 at low phase and exit255; floor x300 rising hop to393, then x402 rising hop to central door.",
+  "observed_mechanics": [
+    "Small automatic bounce with visible landing dwell.",
+    "Descending blue ceiling with downward teeth.",
+    "Row324 moves right36 after right-side approach, closing right gap and opening left gap."
+  ],
+  "unverified": [
+    "Exact movement threshold/speed, bounce timing, native dynamic masks and complete HUD.",
+    "Local reconstruction and browser validation."
+  ],
+  "quality": {
+    "first": "Static right-gap strategy reaches324 but cannot leave on the right.",
+    "comparison": "Independent visible video suggests an oppositely opened gap; frame row masks test actual platform motion.",
+    "revision": "Use low-phase exits and right approach followed by left return; handle door disappearance without further gameplay input.",
+    "second": "Current continuous canvas record reaches closing door; separate fifth room shows five filled boxes, live actor, new geometry and right door.",
+    "local_build": {
+      "first": "Fourth runtime route passed; fifth failed at a prematurely opened central pit.",
+      "comparison": "Frozen source frames show the central edge begins expanding near landing, rather than at the high third jump. Independent PNG masks also found36 shifted-row blue pixels differ from a simple texture translation.",
+      "revision": "Open the central pit late at reconstructed108px/s; retain the separately decoded shifted-row mask. Keep alternative local successes and exact timing uncertainty explicit.",
+      "second": "Current fourth/fifth browser wins,R,blocked shaft routes,direct-fall and open-sky probes,idle,all-five successor,five exact blue geometry comparisons and222 routes verified."
+    }
+  },
+  "files": [
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row.json",
+      "sha256": "8ff220bbc7679fd5474455b3a98db827d98710645edeccf13b6df262598d246b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-action.js",
+      "sha256": "b8d74929491d9cec83e93e403964d612d049668b72f2209eb4245a1c6455df0f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-0-initial.png",
+      "sha256": "d82b88b21adb1862960f2995e486d6dfab6629a4dce1a47ba552b4bb650117a6"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-1-spawn.png",
+      "sha256": "16987ee53011c078dc12b870ca93c3901d5b426f6691b8dc15f8ef009f4f9e2b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-2-turn-from-right.png",
+      "sha256": "29e9204ca07e1f1671d36a06b5b059aff587bb7c68968f5d6e503780d15ed1f9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-3-caught-top.png",
+      "sha256": "77c4a20153f8a1129065b5676ff32e7bbbfe40b8c0a4a5093d9ee81624c72df9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-4-frame-60.png",
+      "sha256": "8aaddc5ade3d208c310dc4e88bb138bd12e6d5ae44bdedc7f29fc5af2fca2db4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-5-turn-from-right.png",
+      "sha256": "33fe0855711a283fe4e49a4e7fda34f871d036b1674e6c25f28bf961f0ef6e2a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-6-frame-80.png",
+      "sha256": "892de94962d36c4dbdbf8379ca04247ebd312e0ce8f2c52804112df647d85d2f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-7-below-second.png",
+      "sha256": "ca2d514f975711cdd014b3140f8dc269838a308466a750338c93b8c2c2eeffc5"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-8-frame-100.png",
+      "sha256": "ec2b5ffde34851457a09ec63773cc071a0c4b905513c3467a3cbc8f488d71688"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-9-below-third.png",
+      "sha256": "a1acd04b79ad54f0dd6d0dafa70eb2432a5b922ebf07e9859857e32d08992319"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-10-below-fourth.png",
+      "sha256": "1c868ba2f39e85bffee373c470e636df2793f6b65af58c07fe814a861e08f75a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-11-frame-120.png",
+      "sha256": "0e7fa98813b707e71ffd197404ce72ff0990fb9c0019bcd487865791a5d6e77d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-12-frame-140.png",
+      "sha256": "2be03ff42185f2d6c1d1815c5ce031c923e089356956e7fbc1b178bf4b18305f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-13-frame-160.png",
+      "sha256": "d74c9e9f0283cb6f86809d93d0f9ffef2a9338bca39a290b922c549e59c4cb40"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-14-fifth-low-exit.png",
+      "sha256": "f0985213e4593b8aae8effd21f544e9537363b2be94cd9db8a8f90d571df98bc"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-15-frame-180.png",
+      "sha256": "7af856db1df9881ceba2ed2d5894c0b2d5194a98916cbd6960a585c86e36a3d9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-16-below-fifth-and-sixth.png",
+      "sha256": "14697fb351429ef191193e265c23c48e6c68aa4006af2a193bb1255d86c5a4e9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-17-frame-200.png",
+      "sha256": "db0d1da0b113bade3be208f16cec4f63a2d9ca01293f5e97a20c7004c8b9e33e"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-18-frame-220.png",
+      "sha256": "43ee72a9df1a42341c41055a7d551e46ca03d0f6a12660f68910abf90e641abc"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-19-frame-240.png",
+      "sha256": "b393a16c7558f74d55e02ac7557120579cd5148c7acd2f84d9dd75e23313f1fd"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-20-seventh-right-shift.png",
+      "sha256": "10677c361b5730304693738abde25771bb72fc9cc2a877693f6d14853831c950"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-21-frame-260.png",
+      "sha256": "7b66709bc0d44dc50e6b7b0c394ce10165ccc86d67cb3ab9feaae92cdc15068d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-22-frame-280.png",
+      "sha256": "166f3091ea1dbfbf6447a31a70022d880e9f70d7acf281dd44ced4f315311f74"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-23-seventh-low-left-exit.png",
+      "sha256": "cb4499597e97c146048a3d62be70c10cb873d14069a36d8469d5cf5ae27a8f7a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-24-frame-300.png",
+      "sha256": "90aea3c9a2ca4b269b948ecabb1ac9d5f41a4c7ad33dd888fff05db3e8cbf12f"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-25-below-seventh.png",
+      "sha256": "3366b9244e5b6926ccb503787443d91f26e68a2fce9b9163d8461a435da16127"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-26-frame-320.png",
+      "sha256": "79ae19a185d5750ae22ac5a793e29281431353ca3d3756bc002ecad8197562e9"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-27-frame-340.png",
+      "sha256": "d656d74df586d59ec1f6e53f879653ca62b7c87371dd4ce69c2675410f6bf065"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-28-floor-first-hop.png",
+      "sha256": "e09a941872e577d73f1fd2eb9e8da1a4490327ee6ccf3b45751c7a841ea8e68b"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-29-frame-360.png",
+      "sha256": "d2d9d8850e9daf7e414ff41595a3ef01f7d464154cc21195d75aab00054095f4"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-30-middle-floor-footing.png",
+      "sha256": "99d4692ebf04a3117889ed83179837022c4aab75d6ab15915caa8068a4f36115"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-31-frame-380.png",
+      "sha256": "4a81c437c9787b37a3f0549f36a4ae21ce6e4209db2b763519e535056e5b1bc0"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-32-floor-door-hop.png",
+      "sha256": "5cb924e81262f1f2530b1d626c9e0ce9484daef12526606c45eadd55988d8f2c"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-33-lost-actor.png",
+      "sha256": "cdb8c2c0106105c68d272e9b78f5c962b78bb5bd318aff7a022a0f29fab7db6d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth4-shifting-last-row-34-final.png",
+      "sha256": "cdb8c2c0106105c68d272e9b78f5c962b78bb5bd318aff7a022a0f29fab7db6d"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry.json",
+      "sha256": "bb5f44c791e6790b0a8a92e0608c2dfe108c1a9fc7e0f6b727fc3639663c041a"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-action.js",
+      "sha256": "5070635122be3a3b03d1f99ff4b0acd6dc15d107dfce88c65ec6e4fceb1e3047"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-0-fifth-entry.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-1-frame-6.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-2-frame-12.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-3-frame-18.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-4-fifth-stable.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-5-final.png",
+      "sha256": "61fb6c6453c59da20e6827c5ae250e3fdf004cccbedd7550e9dd5051fa6d37a1"
+    },
+    {
+      "file": "poki-live/part-two-eighth-door-raw/poki2-eighth5-independent-entry-native.png",
+      "sha256": "c6fca703048808e5261eadd9d239d1794a059e66f99f05fdf8cc6d0e1b79d896"
+    }
+  ],
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "replica_success_recording_complete": true,
+  "ready_for_1_to_1": false,
+  "pending": "第八组五关原作和本地浏览器均过门，本地五关连续进入2-9-1；初始及机关前后蓝色地形掩码匹配。第四自动跳延迟、天花板/长排时序与碰撞仍为重建参数；第五中央坑由近落地才逐渐展开，晚第三跳与停中央两条本地替代路线也能过门，原作同输入尚未对齐；本地无顶空跳最高头部y=7并存活，原作同输入/上边界死法仍未对齐；前三关已有失败碰撞/单段证据缺口、动态原生全RGB、HUD、角色和门轮廓、地图、真实总数与手机待核。精确1:1未通过。",
+  "evidence": {
+    "browser": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-main.json",
+    "alternatives": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-negative.json",
+    "idle": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-boundaries.json",
+    "open_sky": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-last-two-open-sky.json",
+    "continuous": "../../only-one-door-replica/tests/poki-part-two-bounce-browser-five-continuous.json",
+    "pixel_comparison": "../../only-one-door-replica/tests/poki-part-two-bounce-last-two-comparison.json",
+    "regression": "../../only-one-door-replica/tests/poki-part-two-bounce-five-all-routes.log"
+  },
+  "original_success_observed": true,
+  "single_capture_complete": true
+}

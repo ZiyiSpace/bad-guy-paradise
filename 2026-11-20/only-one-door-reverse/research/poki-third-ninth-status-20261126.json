@@ -1,0 +1,140 @@
+{
+  "active": "ninth-fifth-native-keyboard-and-touch-won-source-ad-stuck",
+  "browser": {"space":17,"source":"p1","local":"p5","guide":"p3"},
+  "sourceCurrent": "P1 chapter3 MAP after fifth native win, FROZEN by visible Poki AD PREPARING overlay. Actual source-paused-current-1795820676011.png and source-next-door-1795821383806.png show yellow selected door450/224 with pressSpace and map celebration. Last snapshot shows text短暂休息后，我们就会回来/准备中……; one15s DOM wait timedout. OrdinarySpace was attempted once whileadpreparing and hadnoeffect; do not send repeated gameplay input untiladUIgone. Own gate present; all keys released. No sourceR whilealive. Space normally starts selected mapdoor; inspect actual geometry beforeassumingnextindex. Preserve space17 and servers8775.",
+  "localCurrent": "P5 won rebuilt3-9-5 with native controls11.55s. Final native1795821294768 has5/5 recorded trusted events; sixth release occurs in finally after audit snapshot. Both initial/shifted solid comparisons0differences;30/60/120Hz/reset/earlybottom/latetop/underdoor negatives pass; first/second/third/fourth/finale regressions passed after core physics change. Source/local browser must remain sequential.",
+  "first": {
+    "sourceProof": "poki-live/third-ninth/poki3-ninth1-gravity-cycle-route-r2.json",
+    "successorImage": "poki-live/third-ninth/source-current-1795815068188.png",
+    "result": "Native direction-only route passes both180px teeth groups and enters stage2.10/10 recorded native events trusted.",
+    "physicsEvidence": "poki3-ninth1-full-release-cycle-r1.json has two complete rising/falling cycles without further key events. Positive gravity1800 and negative180 alternate every2s. Actual movement180, jump420, fall450. The source ready/capture setup accounts for approximately.4-.5s offset from local runtime start; earlier claims about holding or releasing jump causing levitation were disproved.",
+    "rejected": [
+      "No-jump continuous Right while gravity points down dies at the upper teeth.",
+      "HeldUp, heldSpace and a second airborneSpace press give the ordinary short jump and die.",
+      "Starting the crossing merely because actorY is low can catch a downward flight and die. Require observed upward motion over90ms.",
+      "The old motionHazardBody24px sprite bounds made these floor teeth harmless while walking. This room must use the physical29px actor height for hazards; counterexample now dies correctly."
+    ],
+    "geometry": "Spawn78/187. Walls0..30 and930..960. Roof visible36; upperledge30..858 top216/h36. Motion actor ceiling visibleY38 and lowerceiling254; physical collision extends4px below visible roof/ledge. Floor396. Upperteeth390..570/y204h12; lower390..570/y384h12 movesleft108px to282 at168px/s once loweractorcenter<=510. Door66/360/36/36.",
+    "local": "../only-one-door-replica/outputs/js/levels.js3-9-1",
+    "localNative": "../only-one-door-replica/tests/poki-third-ninth-first-native-route-1795815662890.json",
+    "nativeResult": "Won16.6916667s,9/9 recorded trusted native keyboard events, released after route. EndPNG inspected.",
+    "runtime": "../only-one-door-replica/tests/poki-third-ninth-first-current-verification.json",
+    "runtimeResult": "30/60/120Hz wins/reset, autonomouscycle, fixedgravity directwalk and ordinary-jump negatives pass. Thirdhorn regression also passes.",
+    "pixels": "../only-one-door-replica/tests/poki-third-ninth-first-pixel-comparison.json",
+    "pixelResult": "Upperroom region35/60/890/290,258100pixels; sourceSolid30858/localSolid30858;0differing solid pixels after freezing actual tooth mask. Previous genericsteps218differences repaired via extract-third-ninth-first-pixels.py and part-three-ninth-first-pixels.js.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "pending": "Full actoranimation, initialcyclephase/reset, exactlowertrigger/timing, remainingframe comparisons and phone."
+  },
+  "second": {
+    "sourceEntryImage": "poki-live/third-ninth/source-current-1795815068188.png",
+    "failedNative": "poki-live/third-ninth/poki3-ninth2-right-descent-r1.json",
+    "result": "Native lower-shelter-route-r2 wins and enters stage3.10/10 recorded trusted direction events, no jumps. DirectRight death around578 comes from ceiling holes, not a completely absent roof. Immediate lower reversal also dies; parking under858..894 remnant until the next downward phase wins.",
+    "proof": "poki-live/third-ninth/poki3-ninth2-lower-shelter-route-r2.json",
+    "successorImage": "poki-live/third-ninth/source-current-1795816239623.png",
+    "visibleGeometry": "Spawn78/187 then settles295 onfloor324. Walls30. Roof panels102..354,354..606,606..930 shrink centred to210..246,462..498,750..786, triggered atcentres102/318/570, totalwidthspeed144/144/192. Visibleheight36, physical40. Leftfloor0..642/324. Shelf642..858/324 retracts at228 tozero after underside contact, fixedremnant858..894 remains. Roofright remnant then moves750->894 at228. Pit642..750/432; rightfloor750..930/396; door678/396/36/36.",
+    "physics": "Run180, air144 measured from native horizontal traces, jump420, +1800g2s/-180g2s, fall/rise450. Friction2160, exacttimingpending. killAbove0 models source death through ceiling gaps. DirectRight after local.75s setup delay dies at576, matching recorded source578; an immediate time0 input is a different phase and need not die.",
+    "route": "Right474; wait upward<=200 then downward>=290. Right762 and repeat. Right908; drop367; Left868; wait underside364 thenfloor367; Left enters lowerdoor.",
+    "local": "../only-one-door-replica/outputs/js/levels.js3-9-2",
+    "localNative": "../only-one-door-replica/tests/poki-third-ninth-second-native-route-1795816798296.json",
+    "nativeResult": "Won12.9666667s,9/9 recorded trusted key events (final release after audit read), all keys released. Earlier native1795816652692 also won.",
+    "runtime": "../only-one-door-replica/tests/poki-third-ninth-second-current-verification.json",
+    "runtimeResult": "30/60/120Hz win12.9583333/reset, late-start directRight and early lowerreversal die. Ninthfirst and thirdhorn regressions pass.",
+    "pixels": "../only-one-door-replica/tests/poki-third-ninth-second-pixel-comparison.json",
+    "pixelResult": "Actual native browser versus frozen source, region0/75/960/465. Intactshelf207088 solids each,0differences; retracted199312 each,0differences. Previously120differences repaired by frozen door and remnant edge masks. Dynamic platformvisibleheight36 added independently of physical40.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "pending": "Moving roof boundary masks, exactphase/reset and trigger/timing, fullactoranimation, phone.",
+    "guide": "P3 currently700. Captures670..700 retained; third starts672 and lasts toaround690, then fourth."
+  },
+  "third": {
+    "result": "Native third win via connected four-buttons-route-r5 then last-button-continuation-r1, with ordinary pause/resume between and no reset. Source successor4 visually confirmed by source-resume-and-pause helper.",
+    "proof": [
+      "poki-live/third-ninth/poki3-ninth3-four-buttons-route-r5.json",
+      "poki-live/third-ninth/poki3-ninth3-last-button-continuation-r1.json"
+    ],
+    "successorImage": "poki-live/third-ninth/source-paused-current-1795817785058.png",
+    "audit": "14/14 first segment plus4/4 continuation recorded trusted native directions. NativeR only from confirmeddead before r5. Own inputgate restored before pause/resume pointer controls; no source engine/state/assets/skip used.",
+    "geometry": "Spawnphysical474,centre480; floor396. Leftwall0..174/right786..960. Movingroofinitial390..570, visibley36/h36, approximatephysicalbottom76; row60 measured roofspeed90px/s withmin174/max606. Central hatch462..498 between396..432, doorvisible467/432/26/36. Four4px red bars at396,405,414,423 with5px green gaps; native roofBox462/396/36/36 excludesfirst2rows so504redinitial,360afterrightwall,216afterleftwall,72afterrightfloor,0afterleftfloor. Bars remove bottom-up. Geometry and all four native changes measured, exact moving edges/trigger/timing stillpending.",
+    "buttons": "First rightwall near774/228 reveals onapproach, then leftwall174/228, then floorright686..708/top382, then floorleft254..276/top382. Raised floorbuttons14px, pressed4px. Rightwall and leftwall appear as rounded side protrusions12pxdeep. Successful chain confirms this order; exact reveal triggers and masks needextract.",
+    "physics": "No jumps required. Same automatic2s downward/+1800 and upward/-180 gravity; source third horizontalair traces are~180, unlike second's144. Physical12x29, moving20x24/y-2; exactfriction/resetphasepending. Need top death for actual ceiling holes.",
+    "routeEvidence": "R4 presses all4 and fullyopens hatch, but lastRight474 overshoots/coasts tovisible487 (physical491..503), outside36px hole, so doesnotwin. R5 lasttarget462 fixescoast but premature wall-time phase deadlines skipleftfloor: leftphase ends379instead258. Paused3buttons with72mask. Continuation resumes, Left258 presseslastbutton, Right462 coasts tovisible480/physical484..496 insidehole, idle untilfeet403 anddoorhidden; successor4 confirmed. Use observationtargets and ampledeadlines, neveradvance a required target on duration.",
+    "acceptedPrefix": "From confirmedDEAD nativeR; waitstanding. Right764, keepRight untilvisibleY<=234 pressesrightwall. Left176 thenkeepLeftuntilY<=234 pressesleftwall. Right690 pressesrightfloor. Left486 thenRight594 as movingroof refuge; waitobservedfallingY>=90. Left258 pressesleftfloor; Right462 (not474), waitfall into door.",
+    "rejected": [
+      "Source r1 startsalreadyrising; Rightdirect dies through roof gap. Start from standing/freshphase.",
+      "Stoppingafterrightbutton atcentre499 withoutpause lets movingroof leave and source dies between browser calls; it then ordinary-key retries. Preserve with nativepause when investigating.",
+      "R2 dwells at rightfloor afterpress and fliesouttop. untilStanding is unsuitable here because button canpresswithout a29px standing frame.",
+      "R3 immediateLeft fromrightfloor to258 dies near387/Y31 because movingroof goesright at90 whileactorgoesleft180. Need roof refuge ordifferent timing.",
+      "Required observation phases with short real-time deadlines canexpire during~1sec browser/rAF stalls, giving incomplete movements. New requireTargets aborts instead of advancing."
+    ],
+    "probe": "poki-seventh-third-probe.mjs supportsnativeOnly; resetsnow nativeCDP R, onlyuseconfirmeddead. untilStanding visible12x29; untilY.motion rising/falling tracksfeet>=90ms. requireTargets abortsfailedrequiredtarget; resumeAtStart native672/216 held6rAF; pauseAtEnd native241/50 held6rAF and saves-paused.png, reapplyingonlyowninputgate.",
+    "local": "Measured3-9-3 replaces generatedwrap3. Four sensors remove hatch bars bottom-up; roof390->606->174 at90 startsfirstinput. Local spawn474/295, gravity2s cycle, physical12x29/air180/friction1080. Exactfloorbutton collision heights stillpending.",
+    "localNative": "../only-one-door-replica/tests/poki-third-ninth-third-native-route-1795818228604.json",
+    "nativeResult": "Won17.2916667s,14/14 recorded trusted native keyboard events, allkeysreleased. EndPNG inspected.",
+    "runtime": "../only-one-door-replica/tests/poki-third-ninth-third-current-verification.json",
+    "runtimeResult": "30/60/120Hz win17.2916667/reset; idleunpressedhatch, firstinputroof, continuousRightdeath and immediateleftafterthirdbuttondeath pass. First/second/finaleregressions pass.",
+    "pixels": "../only-one-door-replica/tests/poki-third-ninth-third-pixel-comparison.json",
+    "pixelResult": "Actual nativebrowser region0/100/960/440 versus source closed/threebuttons/fourbuttons:239660/239718/239440solidpixels each,0differenceseach. Buttons/door extracted fromsourcecaptures via extract-third-ninth-third-pixels.py.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false
+  },
+  "fourth": {
+    "result": "Native lower-return-r2 WINS,16/16 trusted direction events, no jumps. Final return staysbelow shelf through both safe gaps, rises outside left edge and enters finaldoor246. Successor5 visually confirmed by source-resume-and-pause helper, source-paused-current-1795819021044.png.",
+    "nativeObservation": "Native right-observation-r1 connected from third shows upperroof retractsaway. Direct-upper-door-r1 diesabove624. Leftlower-r1 stops264 but coasts283 and hits teeth; corrected leftlower-r2 stops246/coasts261 and survives. Center-shelter-r1 survives570/coasts581. Right-edge-exit-r1 triggers door movingleft; upper returns moved-door-return-r1 and connected-return-r1 both die. HeldLeft stalls after upper landing around610, movesagain whileairborne. Guide694..712 independently agrees with LOWER return route; previous assumption upperreturn rejected.",
+    "geometry": "Spawnphysical258/151 onraisedshelf246..714/top180/h72 (physical76). Roof246..714/y0h108 retractsupanddisappearsafterinput. Floor396. Door678/144/36/36 movesleft to246 onrightoutside ascent. Undersideteethy252h12: initiallynone, then gap246..282, then570..606, then246..282 restored onreturn. Source sourceSolid172187/174981/174983/174981 inregion0/120/960/420.",
+    "proof": [
+      "poki-live/third-ninth/poki3-ninth4-current-inspection-r1.json",
+      "poki-live/third-ninth/poki3-ninth4-right-observation-r1.json",
+      "poki-live/third-ninth/poki3-ninth4-direct-upper-door-r1.json",
+      "poki-live/third-ninth/poki3-ninth4-lower-return-r2.json"
+    ],
+    "sourceRoute": "FreshdeadR; waitstanding; Left212, fall360; Right246, rise275/fall360; Right570, rise275/fall360; Right726, rise190/fall360 OUTSIDE; Left600, rise275/fall360; Left270, rise275/fall360; Left212, rise190; Right258; fallintofinaldoor. Do not returnupper fromright. All required targets have ample deadlines.",
+    "local": "../only-one-door-replica/outputs/js/levels.js3-9-4",
+    "physics": "Ground/air180, +1800/-135 each2s, maxfall/rise450, friction1080. Negative135 is RECONSTRUCTED from observed freeapex~74, not exactverifiedforce. Local source rise180 diedabove screen, source actuallysurvivesoutsidewithapex74. Late post-door upperlanding reconstructedrunSpeed0/air180 from two heldLeftstalls; precise mechanismunresolved. Firstinputroof movesup360 thenHIDE wheny=-112; withoutHIDE invisibleceiling0 wronglyprevented source directdeath.",
+    "localNative": "../only-one-door-replica/tests/poki-third-ninth-fourth-native-route-1795819823914.json",
+    "nativeResult": "Won24.4416667s,16/16 recorded trusted native keyboard events, allkeysreleased. Native1795819632523 and1795819727382 also win24.4416667 with earlier rasters. Earlier1795819474749 won60s because strict falling observation missed landing betweenbrowserframes; corrected allowLanded onlyfor4floorwaits, no physicschange. Native1795819344565 overshotdoorrightboundary atphysical276/center282 and didnotwin; final localRight252 fixescoast.",
+    "runtime": "../only-one-door-replica/tests/poki-third-ninth-fourth-current-verification.json",
+    "runtimeResult": "30/60/120Hz win24.4416667/reset; directupperapproach, overshootleftgap and upperreturn negativespass. First/second/third/finaleregressionspass. Restored gapteeth assertsenabledtrue ANDstateup; show alone leavesstatehidden, so show+spikeUp required.",
+    "pixels": "../only-one-door-replica/tests/poki-third-ninth-fourth-pixel-comparison.json",
+    "pixelResult": "Current native1795819823914 versus four frozen source states, region0/120/960/420:172187/174981/174983/174981 solid pixels each,0differences each. Shelf edge144differences repaired by actual colored shelf mask; moveddoor134 repaired by initial/shifted raster; leftteeth13 repaired via stable target8 mask. extract-third-ninth-fourth-pixels.py and part-three-ninth-fourth-pixels.js registered. Render referenceDoorPixels supports array or shiftAtX/initial/shifted object.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "pending": "Exact gravityforce/phase, roof speed/mask, triggers, post-door uppermovement, dynamic toothraster and actor/phone."
+  },
+  "fifth": {
+    "proof": "poki-live/third-ninth/poki3-ninth5-complete-route-r2.json",
+    "result": "Native freshR from confirmeddead, complete route wins with6/6 trusted direction events and no jumps. Door and actor disappear; source-paused-current-1795820676011.png shows chapter3 map.",
+    "sourceRoute": "FreshdeadR; standing;30 observedrAFframes; Left630 then330; standing;20frames; Left42; standing at223; rising<=140; Right72. Final Right outcome absent is win animation; door subsequently disappears and map confirmed. The old untilY75 starts right too late and dies above0. Initial immediateLeft dies below540;55frame wait instead30 rises above0. Middle20frames required to connect first and second crossing without pauses.",
+    "geometry": "Freshretry pillars174..210 and678..714, y0..288 (physical292). Initial afterfourthtransition showed360px pillars; nativeR restores288. Roof426..462/y0..72; highright786..822/y36..72; rightroof894..960/y108..144; rightfloor894..960/y216..252. Centerblock426..462/y252..288 is passed upward natively with actorclipped by block. One-way dashes width72 atleftx320/282/246/210/174 andright498/534/570/606/642, y216/252/288/324/360. Leftlanding30..102/y252; rightbottom894..960/y396. Goal30/72 atop30/108 movesright36 to66 as left actor rises near216.",
+    "local": "../only-one-door-replica/outputs/js/levels.js3-9-5",
+    "physics": "180ground/air,+1800/-1802s phases, resetvy onphasechange and.25s initialdelay RECONSTRUCTED. Nativefalltarget629/468 matcheslocal629.25/468.175; middleoneWay required to match native upwardpass/landing4.5 and lefttarget304. Solidmiddle delays crossing. Exact force/timer notverified.",
+    "localRoute": "ground;1.25s; Left630,330; ground;.6s; Left42; ground; rise<=140; Right72. .7s middlewait won static but failed actualbrowser due~.09s observationovershoot causing topdeath; .6s verifiedbrowsermargin. Local firstsource negatives retained.",
+    "localNative": "../only-one-door-replica/tests/poki-third-ninth-fifth-native-route-1795821294768.json",
+    "nativeResult": "Won11.55s;5/5 recorded trusted events, sixth release in finally. Final corrected rasters re-won1795821294768 and actual current endPNG viewed.",
+    "runtime": "../only-one-door-replica/tests/poki-third-ninth-fifth-current-verification.json",
+    "runtimeResult": "30/60/120Hz each11.55s, resetpassed. Early rightfall/late rightascent die; directly below shifted door remainsplaying and blocked. Source native corroborates allthree failures. First/second/third/fourth/finale regressions passed before finalrender-only revision.",
+    "pixels": "../only-one-door-replica/tests/poki-third-ninth-fifth-pixel-comparison.json",
+    "pixelResult": "Nativebrowser region0/80/960/460 initial24877solids andshifted24849solids,0differences each. Missing fifthdashrow153 and reversed doorwayvariant28 repaired. extract-third-ninth-fifth-pixels.py freezes5rows; render supports optional shiftDirection:right fordoor, previousdefaultleft retained.",
+    "coreChanges": "Runtime physicsCycleIndex resetsnull, optionalphysicsCycle.delay andresetVelocity; optionalkillBelow. Onlyfifthoptsin. Chapter3 generatedwrap3stage5 removed and replaced once.",
+    "localSolutionVerified": true,
+    "exactFidelityVerified": false,
+    "occlusion": {
+      "change": "referencePlayerOccluders:['middle-block'] clips the player against actual solid bands while preserving one-way physical passage.",
+      "evidence": "../../only-one-door-replica/tests/poki-third-ninth-fifth-occlusion-native-1795823097813.json",
+      "result": "Current native route wins11.55s. Five upward overlap frames have0 black pixels inside36x36 block in both current renderer and actual displayed canvas; old draw order has11/131/212/240/48 black pixels. Source phase3-1115 shows the same behind-block occlusion.",
+      "scope": "Block occlusion verified; full actor sprite and fractional animation fidelity remain pending."
+    },
+    "pending": "Exact gravityforce/delay/reset, native entry360 versus retry288variant, movingdoor threshold/speed, fractional dynamicedges, full actor animation andphone."
+  },
+  "remaining": [
+    "Source next ordinary mapdoor after9; advertisement remains preparing even after foreground work. No source reset/reload/skip.3-10-1 is now an integrated four-actor GUIDE reconstruction, nativeLOCAL win9.9083s at1795823830282, not nativeSOURCE verification.3-10-2..5 and3-11..16 remain generated unverified placeholders. P3 guide785, expanded guidecaptures through808 retained.",
+    "Thirdhorn moving/actor/ball/ladder fidelity; third3-7 movingmasks; earlier fidelity and secondhorn roof/tail.",
+    "Physical phone and full mainline acceptance. Browser portrait/landscape native touch passes first-room win/next-room/retry/multi-finger/cancel and ninth-fifth win. See replica/tests/phone-verification-current.json. Do not declare entire task complete."
+  ],
+  "touchBrowser": {
+    "verification": "../only-one-door-replica/tests/phone-verification-current.json",
+    "nativeNinthFifth": "../only-one-door-replica/tests/poki-third-ninth-fifth-native-touch-route-1795822253024.json",
+    "result": "Native touch wins3-9-5 at11.55s; first-room wins at390x844 and844x390, normal next-room transition, touch retry, independent fingers, nativecancel. Canvas16:9 and controls outsidecanvas. Keyboard ninth5 regression wins11.55s.",
+    "physicalDeviceVerified": false
+  }
+}

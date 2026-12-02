@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "at": 18.200000017881393,
+      "label": null,
+      "actor": {
+        "x": 477,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1825,
+      "worldX": 2302,
+      "ceiling": [
+        179,
+        291,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 34.599999994039536,
+      "label": null,
+      "actor": {
+        "x": 477,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1825,
+      "worldX": 2302,
+      "ceiling": [
+        179,
+        291,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 66.90000000596046,
+      "label": null,
+      "actor": {
+        "x": 477,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1825,
+      "worldX": 2302,
+      "ceiling": [
+        179,
+        291,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 69.2000000178814,
+      "label": "entry",
+      "actor": {
+        "x": 477,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "scrollOffset": 1825,
+      "worldX": 2302,
+      "ceiling": [
+        179,
+        291,
+        429
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-ladder-entry-1795810104035-0-entry.png"
+    }
+  ],
+  "audit": [],
+  "options": {
+    "reset": false,
+    "trackScroll": true,
+    "initialScrollOffset": 1825,
+    "solidRgb": [
+      152,
+      12,
+      11
+    ],
+    "tag": "poki3-finale-ladder-entry-1795810104035",
+    "phases": [],
+    "screenshot": false,
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/"
+  },
+  "phases": [],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

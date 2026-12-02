@@ -1,0 +1,270 @@
+{
+  "records": [
+    {
+      "at": 37,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 295,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 1901,
+      "worldX": 2375,
+      "ceiling": [
+        67,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 68.80000001192093,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 295,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 1901,
+      "worldX": 2375,
+      "ceiling": [
+        67,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 101.09999999403954,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 295,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 1901,
+      "worldX": 2375,
+      "ceiling": [
+        67,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 103.5,
+      "label": "entry",
+      "actor": {
+        "x": 474,
+        "y": 295,
+        "w": 12,
+        "h": 29
+      },
+      "scrollOffset": 1901,
+      "worldX": 2375,
+      "ceiling": [
+        67,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 125.5,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 295,
+        "w": 15,
+        "h": 29
+      },
+      "scrollOffset": 1903,
+      "worldX": 2379,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 166.30000001192093,
+      "label": null,
+      "actor": {
+        "x": 474,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 1909,
+      "worldX": 2383,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 199.59999999403954,
+      "label": null,
+      "actor": {
+        "x": 475,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 1914,
+      "worldX": 2389,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 233.19999998807907,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 293,
+        "w": 19,
+        "h": 24
+      },
+      "scrollOffset": 1919,
+      "worldX": 2395,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 267.19999998807907,
+      "label": null,
+      "actor": {
+        "x": 472,
+        "y": 294,
+        "w": 24,
+        "h": 16
+      },
+      "scrollOffset": 1923,
+      "worldX": 2395,
+      "ceiling": [
+        224,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    },
+    {
+      "at": 299.80000001192093,
+      "label": "phase-0-178",
+      "actor": {
+        "x": 451,
+        "y": 277,
+        "w": 59,
+        "h": 36
+      },
+      "scrollOffset": 1927,
+      "worldX": 2378,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-end-corridor-1795810404835-0-entry.png"
+    },
+    {
+      "label": "phase-0-178",
+      "file": "poki3-finale-end-corridor-1795810404835-1-phase-0-178.png"
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 115.5
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 310.69999998807907
+    }
+  ],
+  "options": {
+    "reset": false,
+    "trackScroll": true,
+    "initialScrollOffset": 1901,
+    "solidRgb": [
+      152,
+      12,
+      11
+    ],
+    "tag": "poki3-finale-end-corridor-1795810404835",
+    "captureMs": 170,
+    "screenshot": false,
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+    "phases": [
+      {
+        "keys": [
+          "ArrowRight"
+        ],
+        "untilWorldX": 2800,
+        "duration": 5000,
+        "sampleMs": 1
+      },
+      {
+        "keys": [],
+        "duration": 120,
+        "sampleMs": 1
+      }
+    ]
+  },
+  "phases": [
+    {
+      "at": 299.80000001192093,
+      "label": "phase-0-178",
+      "actor": {
+        "x": 451,
+        "y": 277,
+        "w": 59,
+        "h": 36
+      },
+      "scrollOffset": 1927,
+      "worldX": 2378,
+      "ceiling": [
+        323,
+        429,
+        287
+      ],
+      "roofPixels": null,
+      "doorVisible": false,
+      "reason": "dead"
+    }
+  ],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

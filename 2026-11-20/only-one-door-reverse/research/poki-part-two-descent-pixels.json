@@ -1,0 +1,24 @@
+{
+  "comparisons": [
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage4-activated-retreat-1-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-4-descent-browser-main-start.png",
+      "comparison": "2-4-4-descent-initial-source-local.png",
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    },
+    {
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage4-first-lower-wait-22-frame-156.png",
+      "local": "../../only-one-door-replica/tests/2-4-4-descent-browser-main-pillar-down.png",
+      "comparison": "2-4-4-descent-pillar-down-source-local.png",
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "hud_doors_players_excluded": true,
+      "ready_for_1_to_1": false
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limits": "Two static terrain states match. This does not establish exact trigger timing, translations, offscreen pillar extent, angular speed, slope release, doors, player, HUD or phone play."
+}

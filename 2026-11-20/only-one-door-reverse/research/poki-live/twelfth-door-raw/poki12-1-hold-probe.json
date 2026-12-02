@@ -1,0 +1,435 @@
+{
+  "state": "hold-probe-ended",
+  "records": [
+    {
+      "frame": 1,
+      "at": 46.5,
+      "state": "start",
+      "player": {
+        "x": 79,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 1041.5999999046326,
+      "state": "hold-jump-and-right",
+      "player": {
+        "x": 89,
+        "y": 331,
+        "w": 20,
+        "h": 24
+      },
+      "input": [
+        "right",
+        "jump"
+      ],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 1083,
+      "state": "released-in-air",
+      "player": {
+        "x": 94,
+        "y": 317,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 1117.9000000953674,
+      "state": "released-in-air",
+      "player": {
+        "x": 99,
+        "y": 306,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 1129.2999999523163,
+      "state": "released-in-air",
+      "player": {
+        "x": 104,
+        "y": 297,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 1176.5,
+      "state": "released-in-air",
+      "player": {
+        "x": 109,
+        "y": 290,
+        "w": 19,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 7,
+      "at": 1197.2999999523163,
+      "state": "released-in-air",
+      "player": {
+        "x": 113,
+        "y": 286,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 8,
+      "at": 1244.0999999046326,
+      "state": "released-in-air",
+      "player": {
+        "x": 118,
+        "y": 285,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 9,
+      "at": 1264.2999999523163,
+      "state": "released-in-air",
+      "player": {
+        "x": 123,
+        "y": 286,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 10,
+      "at": 1305.0999999046326,
+      "state": "released-in-air",
+      "player": {
+        "x": 128,
+        "y": 290,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 11,
+      "at": 1333.2000000476837,
+      "state": "released-in-air",
+      "player": {
+        "x": 133,
+        "y": 296,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 12,
+      "at": 1373.2999999523163,
+      "state": "released-in-air",
+      "player": {
+        "x": 138,
+        "y": 305,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 13,
+      "at": 1410.9000000953674,
+      "state": "released-in-air",
+      "player": {
+        "x": 145,
+        "y": 322,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 14,
+      "at": 1459.2000000476837,
+      "state": "released-in-air",
+      "player": {
+        "x": 150,
+        "y": 337,
+        "w": 20,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 15,
+      "at": 1478.2999999523163,
+      "state": "released-in-air",
+      "player": {
+        "x": 155,
+        "y": 354,
+        "w": 19,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 16,
+      "at": 1519.7000000476837,
+      "state": "released-in-air",
+      "player": {
+        "x": 159,
+        "y": 374,
+        "w": 21,
+        "h": 24
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 17,
+      "at": 1548.7000000476837,
+      "state": "released-in-air",
+      "player": {
+        "x": 165,
+        "y": 396,
+        "w": 19,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 18,
+      "at": 1591.2000000476837,
+      "state": "released-in-air",
+      "player": {
+        "x": 169,
+        "y": 421,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 19,
+      "at": 1618,
+      "state": "released-in-air",
+      "player": {
+        "x": 174,
+        "y": 448,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 20,
+      "at": 1657.5,
+      "state": "released-in-air",
+      "player": {
+        "x": 179,
+        "y": 478,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 21,
+      "at": 1685.4000000953674,
+      "state": "released-in-air",
+      "player": {
+        "x": 184,
+        "y": 510,
+        "w": 20,
+        "h": 25
+      },
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "frame": 22,
+      "at": 1725.7999999523163,
+      "state": "released-in-air",
+      "player": null,
+      "input": [],
+      "progress": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "hold-jump-and-right",
+      "file": "poki12-1-hold-probe-0-hold-jump-and-right.png"
+    },
+    {
+      "state": "released-in-air",
+      "file": "poki12-1-hold-probe-1-released-in-air.png"
+    },
+    {
+      "state": "hold-probe-ended",
+      "file": "poki12-1-hold-probe-2-hold-probe-ended.png"
+    }
+  ]
+}

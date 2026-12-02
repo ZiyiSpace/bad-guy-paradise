@@ -1,0 +1,786 @@
+{
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-0-entry.png"
+    },
+    {
+      "label": "target-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-1-target-0.png"
+    },
+    {
+      "label": "phase-1-181",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-2-phase-1-181.png"
+    },
+    {
+      "label": "phase-end-1",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-3-phase-end-1.png"
+    },
+    {
+      "label": "pulse-entry",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-4-pulse-entry.png"
+    },
+    {
+      "label": "pulse-down-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-5-pulse-down-0.png"
+    },
+    {
+      "label": "pulse-up-0",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-6-pulse-up-0.png"
+    },
+    {
+      "label": "pulse-down-8",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-7-pulse-down-8.png"
+    },
+    {
+      "label": "pulse-up-8",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-8-pulse-up-8.png"
+    },
+    {
+      "label": "pulse-final",
+      "file": "poki3-finale-stairs-space-pulses-1795807126275-9-pulse-final.png"
+    }
+  ],
+  "entry": {
+    "at": 2387.5999999940395,
+    "label": "pulse-entry",
+    "actor": {
+      "x": 477,
+      "y": 403,
+      "w": 11,
+      "h": 29
+    },
+    "scrollOffset": 417,
+    "worldX": 894,
+    "ceiling": [
+      139,
+      -1,
+      429
+    ],
+    "doorVisible": false
+  },
+  "rows": [
+    {
+      "at": 2420.9000000059605,
+      "label": "pulse-down-0",
+      "actor": {
+        "x": 473,
+        "y": 403,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 420,
+      "worldX": 893,
+      "ceiling": [
+        136,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2545.5,
+      "label": "pulse-up-0",
+      "actor": {
+        "x": 477,
+        "y": 366,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 440,
+      "worldX": 917,
+      "ceiling": [
+        116,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2563.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 478,
+        "y": 364,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 442,
+      "worldX": 920,
+      "ceiling": [
+        114,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2697.0999999940395,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 363,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 468,
+      "worldX": 944,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2729.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 367,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 475,
+      "worldX": 951,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2853.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 333,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 496,
+      "worldX": 972,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 2887.0999999940395,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 328,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 502,
+      "worldX": 978,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3029.0999999940395,
+      "label": null,
+      "actor": {
+        "x": 478,
+        "y": 331,
+        "w": 16,
+        "h": 29
+      },
+      "scrollOffset": 530,
+      "worldX": 1008,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3064,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 331,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 536,
+      "worldX": 1012,
+      "ceiling": [
+        -1,
+        429,
+        429
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3195.9000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 560,
+      "worldX": 1036,
+      "ceiling": [
+        191,
+        429,
+        -1
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3229.300000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 291,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 566,
+      "worldX": 1042,
+      "ceiling": [
+        168,
+        429,
+        -1
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3363.800000011921,
+      "label": null,
+      "actor": {
+        "x": 478,
+        "y": 295,
+        "w": 16,
+        "h": 29
+      },
+      "scrollOffset": 590,
+      "worldX": 1068,
+      "ceiling": [
+        226,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3396,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 597,
+      "worldX": 1073,
+      "ceiling": [
+        244,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3537.7000000178814,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 259,
+        "w": 19,
+        "h": 24
+      },
+      "scrollOffset": 624,
+      "worldX": 1100,
+      "ceiling": [
+        297,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3572,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 255,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 630,
+      "worldX": 1106,
+      "ceiling": [
+        -1,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3705,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 258,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 654,
+      "worldX": 1130,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3737.800000011921,
+      "label": "pulse-down-8",
+      "actor": {
+        "x": 476,
+        "y": 264,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 658,
+      "worldX": 1134,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3871.0999999940395,
+      "label": "pulse-up-8",
+      "actor": {
+        "x": 478,
+        "y": 295,
+        "w": 16,
+        "h": 29
+      },
+      "scrollOffset": 682,
+      "worldX": 1160,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 3904.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 688,
+      "worldX": 1164,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4036.9000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 259,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 715,
+      "worldX": 1191,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4070.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 255,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 724,
+      "worldX": 1200,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4204,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 258,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 743,
+      "worldX": 1219,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4237.5,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 264,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 749,
+      "worldX": 1225,
+      "ceiling": [
+        429,
+        429,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4370.0999999940395,
+      "label": null,
+      "actor": {
+        "x": 478,
+        "y": 295,
+        "w": 16,
+        "h": 29
+      },
+      "scrollOffset": 773,
+      "worldX": 1251,
+      "ceiling": [
+        429,
+        -1,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4404.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 295,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 779,
+      "worldX": 1255,
+      "ceiling": [
+        429,
+        -1,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4537.4000000059605,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 262,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 803,
+      "worldX": 1279,
+      "ceiling": [
+        429,
+        -1,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4570.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 259,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 810,
+      "worldX": 1286,
+      "ceiling": [
+        429,
+        71,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4706.300000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 264,
+        "w": 20,
+        "h": 25
+      },
+      "scrollOffset": 831,
+      "worldX": 1307,
+      "ceiling": [
+        429,
+        71,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4745.5999999940395,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 275,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 840,
+      "worldX": 1316,
+      "ceiling": [
+        429,
+        71,
+        71
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 4870.800000011921,
+      "label": null,
+      "actor": {
+        "x": 476,
+        "y": 293,
+        "w": 20,
+        "h": 24
+      },
+      "scrollOffset": 858,
+      "worldX": 1334,
+      "ceiling": [
+        429,
+        71,
+        71
+      ],
+      "doorVisible": false
+    }
+  ],
+  "final": {
+    "at": 5714.700000017881,
+    "label": "pulse-final",
+    "actor": {
+      "x": 474,
+      "y": 295,
+      "w": 12,
+      "h": 29
+    },
+    "scrollOffset": 873,
+    "worldX": 1347,
+    "ceiling": [
+      429,
+      71,
+      143
+    ],
+    "doorVisible": false
+  },
+  "outcome": "top",
+  "method": "Trusted native Right and repeated Space; visible canvas pixels only."
+}

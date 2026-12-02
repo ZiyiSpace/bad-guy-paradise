@@ -1,0 +1,6849 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 77.70833333334124,
+  "phase": 60,
+  "level": "3-16-5",
+  "player": {
+    "x": 906,
+    "y": -3491.850000000007,
+    "w": 12,
+    "h": 29,
+    "vx": 0,
+    "vy": 450,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 15.533333333333092
+    },
+    {
+      "fired": true,
+      "at": 17.62499999999964
+    },
+    {
+      "fired": true,
+      "at": 20.18333333333283
+    },
+    {
+      "fired": true,
+      "at": 23.24166666666599
+    },
+    {
+      "fired": true,
+      "at": 28.716666666665677
+    },
+    {
+      "fired": true,
+      "at": 33.32499999999875
+    },
+    {
+      "fired": true,
+      "at": 35.808333333331944
+    },
+    {
+      "fired": true,
+      "at": 37.09999999999854
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": true,
+      "at": 74.30833333333854
+    },
+    {
+      "fired": true,
+      "at": 76.92500000000729
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.8166666666666662,
+      "player": {
+        "x": 361.5,
+        "y": 331,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-stair-0",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 1,
+      "time": 1.5999999999999968,
+      "player": {
+        "x": 468,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-stair-1",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 2,
+      "time": 2.4166666666666607,
+      "player": {
+        "x": 577.5,
+        "y": 259,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-stair-2",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 3,
+      "time": 2.891666666666659,
+      "player": {
+        "x": 615,
+        "y": 115,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-row-2",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 4,
+      "time": 3.766666666666656,
+      "player": {
+        "x": 761.55,
+        "y": 7,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-board",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 5,
+      "time": 6.366666666666773,
+      "player": {
+        "x": 305.09999999999985,
+        "y": 7,
+        "w": 12,
+        "h": 29,
+        "vx": -36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "first-board",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 6,
+      "time": 9.683333333333424,
+      "player": {
+        "x": 572.9999999999998,
+        "y": -353,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "center-ladder-9",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 7,
+      "time": 11.033333333333347,
+      "player": {
+        "x": 370.4999999999998,
+        "y": -533,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "mountain-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 8,
+      "time": 11.99999999999996,
+      "player": {
+        "x": 227.99999999999977,
+        "y": -389,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "mountain-0",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 9,
+      "time": 13.149999999999894,
+      "player": {
+        "x": 151.49999999999977,
+        "y": -569,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "mountain-left-ladder-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 10,
+      "time": 13.933333333333183,
+      "player": {
+        "x": 218.99999999999977,
+        "y": -605,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-left-stair-1",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 11,
+      "time": 14.583333333333146,
+      "player": {
+        "x": 327.3749999999998,
+        "y": -713,
+        "w": 12,
+        "h": 29,
+        "vx": 54,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-left-stair-4",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 12,
+      "time": 15.533333333333092,
+      "player": {
+        "x": 406.57499999999976,
+        "y": -677,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-0-cap",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 13,
+      "time": 16.349999999999714,
+      "player": {
+        "x": 406.57499999999976,
+        "y": -857,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-0-cap",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 14,
+      "time": 17.633333333332974,
+      "player": {
+        "x": 540.0749999999998,
+        "y": -678.875,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-1-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 15,
+      "time": 18.749999999999577,
+      "player": {
+        "x": 540.0749999999998,
+        "y": -929,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-1-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 16,
+      "time": 20.199999999999495,
+      "player": {
+        "x": 685.5749999999998,
+        "y": -680.75,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-2-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 17,
+      "time": 21.649999999999412,
+      "player": {
+        "x": 685.5749999999998,
+        "y": -1001,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-2-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 18,
+      "time": 23.233333333332656,
+      "player": {
+        "x": 828.0749999999998,
+        "y": -677,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-3-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 19,
+      "time": 25.033333333332553,
+      "player": {
+        "x": 828.0749999999998,
+        "y": -1073,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-3-toe",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 20,
+      "time": 25.766666666665845,
+      "player": {
+        "x": 802.5749999999998,
+        "y": -1145,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-high-pad",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 21,
+      "time": 28.08333333333238,
+      "player": {
+        "x": 726.0749999999998,
+        "y": -1253,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "column-exit-pad",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.8333333333333293,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 22,
+      "time": 28.733333333332343,
+      "player": {
+        "x": 655.5749999999998,
+        "y": -1361,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "little-row-3",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 23,
+      "time": 29.616666666665626,
+      "player": {
+        "x": 513.0749999999998,
+        "y": -1361,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "little-row-2",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 24,
+      "time": 30.49999999999891,
+      "player": {
+        "x": 370.5749999999998,
+        "y": -1361,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "little-row-1",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 25,
+      "time": 31.383333333332192,
+      "player": {
+        "x": 228.07499999999982,
+        "y": -1361,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "little-row-0",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 26,
+      "time": 32.049999999998825,
+      "player": {
+        "x": 119.0249999999998,
+        "y": -1469,
+        "w": 12,
+        "h": 29,
+        "vx": -36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "little-left-high",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 27,
+      "time": 33.333333333332085,
+      "player": {
+        "x": 219,
+        "y": -1649,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "long-board-left",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 28,
+      "time": 36.61666666666523,
+      "player": {
+        "x": 795.3,
+        "y": -1721,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "board-right-column",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 29,
+      "time": 37.09999999999854,
+      "player": {
+        "x": 832.8,
+        "y": -1865,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "board-right-ladder-5",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 30,
+      "time": 37.266666666665195,
+      "player": {
+        "x": 862.95,
+        "y": -1865,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "moving-row-4",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.16666666666666666,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 31,
+      "time": 43.533333333331505,
+      "player": {
+        "x": 78.00000000000006,
+        "y": -1901,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "face-left-stair-0",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.8166666666666627,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 32,
+      "time": 44.24999999999813,
+      "player": {
+        "x": 148.50000000000006,
+        "y": -1973,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "face-left-stair-2",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 33,
+      "time": 45.03333333333142,
+      "player": {
+        "x": 183.00000000000006,
+        "y": -2009,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "face-left-stair-3",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 34,
+      "time": 45.166666666664746,
+      "player": {
+        "x": 183.00000000000006,
+        "y": -2090.4000000000015,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -498,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 35,
+      "time": 45.483333333331394,
+      "player": {
+        "x": 217.50000000000006,
+        "y": -2081,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "face-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 36,
+      "time": 45.983333333331366,
+      "player": {
+        "x": 296.55000000000007,
+        "y": -2092.375,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 330,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 37,
+      "time": 50.53333333333111,
+      "player": {
+        "x": 865.5,
+        "y": -2261,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "face-right-stair-4",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 38,
+      "time": 51.316666666664396,
+      "player": {
+        "x": 807,
+        "y": -2297,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "middle-high-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 39,
+      "time": 55.716666666664146,
+      "player": {
+        "x": 82.5,
+        "y": -2441,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "high-left-ladder-3",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 40,
+      "time": 56.43333333333077,
+      "player": {
+        "x": 147,
+        "y": -2513,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-mountain-stair-1",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 41,
+      "time": 57.083333333330735,
+      "player": {
+        "x": 255.375,
+        "y": -2621,
+        "w": 12,
+        "h": 29,
+        "vx": 54,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-mountain-core",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 42,
+      "time": 58.86666666666397,
+      "player": {
+        "x": 565.875,
+        "y": -2621,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-mountain-core",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 43,
+      "time": 59.81666666666391,
+      "player": {
+        "x": 726.2249999999999,
+        "y": -2621,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-right-foundation",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 44,
+      "time": 60.96666666666385,
+      "player": {
+        "x": 903,
+        "y": -2873,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-right-ladder-5",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 45,
+      "time": 61.93333333333046,
+      "player": {
+        "x": 835.5,
+        "y": -2837,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-0",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 46,
+      "time": 62.71666666666375,
+      "player": {
+        "x": 768,
+        "y": -2873,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-1",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 47,
+      "time": 63.49999999999704,
+      "player": {
+        "x": 694.5,
+        "y": -2909,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-2",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 48,
+      "time": 64.46666666666404,
+      "player": {
+        "x": 621,
+        "y": -2873,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-3",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 49,
+      "time": 65.249999999998,
+      "player": {
+        "x": 550.5,
+        "y": -2909,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 50,
+      "time": 66.03333333333195,
+      "player": {
+        "x": 477,
+        "y": -2945,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-5",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 51,
+      "time": 66.99999999999939,
+      "player": {
+        "x": 403.5,
+        "y": -2909,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-6",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 52,
+      "time": 67.78333333333335,
+      "player": {
+        "x": 333,
+        "y": -2945,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-7",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 53,
+      "time": 68.58333333333398,
+      "player": {
+        "x": 259.5,
+        "y": -2981,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-8",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 54,
+      "time": 69.36666666666794,
+      "player": {
+        "x": 189,
+        "y": -3017,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "zigzag-9",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 55,
+      "time": 70.08333333333518,
+      "player": {
+        "x": 115.49999999999999,
+        "y": -3089,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "fold-stair-0",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 56,
+      "time": 71.85000000000325,
+      "player": {
+        "x": 325,
+        "y": -3305,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "fold-stair-6",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 57,
+      "time": 73.16666666667096,
+      "player": {
+        "x": 227.5,
+        "y": -3485,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "fold-left-stair-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 58,
+      "time": 73.43333333333784,
+      "player": {
+        "x": 264.55,
+        "y": -3461,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "final-hall-left",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "portals": []
+    },
+    {
+      "phase": 59,
+      "time": 77.65000000000786,
+      "player": {
+        "x": 905.55,
+        "y": -3518.100000000007,
+        "w": 12,
+        "h": 29,
+        "vx": 36,
+        "vy": 450,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "portals": []
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 16588.200000000186,
+      "gameTime": 0.016666666666666666,
+      "phase": 0
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 16592.200000000186,
+      "gameTime": 0.016666666666666666,
+      "phase": 0
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 16599.10000000056,
+      "gameTime": 0.049999999999999996,
+      "phase": 0
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 16868.299999999814,
+      "gameTime": 0.3166666666666668,
+      "phase": 0
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 17367.700000000186,
+      "gameTime": 0.8166666666666662,
+      "phase": 1
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 17374.900000000373,
+      "gameTime": 0.8166666666666662,
+      "phase": 1
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 17400.799999999814,
+      "gameTime": 0.8499999999999994,
+      "phase": 1
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 17884,
+      "gameTime": 1.333333333333331,
+      "phase": 1
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 18150.400000000373,
+      "gameTime": 1.5999999999999968,
+      "phase": 2
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 18155.299999999814,
+      "gameTime": 1.5999999999999968,
+      "phase": 2
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 18184.200000000186,
+      "gameTime": 1.63333333333333,
+      "phase": 2
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 18685.60000000056,
+      "gameTime": 2.1333333333333284,
+      "phase": 2
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 18968.299999999814,
+      "gameTime": 2.4166666666666607,
+      "phase": 3
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 18975.700000000186,
+      "gameTime": 2.4166666666666607,
+      "phase": 3
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 19000.200000000186,
+      "gameTime": 2.449999999999994,
+      "phase": 3
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 19099.799999999814,
+      "gameTime": 2.5499999999999936,
+      "phase": 3
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 19434.60000000056,
+      "gameTime": 2.891666666666659,
+      "phase": 4
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 19440.700000000186,
+      "gameTime": 2.891666666666659,
+      "phase": 4
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 19467.799999999814,
+      "gameTime": 2.916666666666659,
+      "phase": 4
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 20183.60000000056,
+      "gameTime": 3.633333333333323,
+      "phase": 4
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 20317.200000000186,
+      "gameTime": 3.766666666666656,
+      "phase": 5
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 22783.5,
+      "gameTime": 6.233333333333433,
+      "phase": 5
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 22916.60000000056,
+      "gameTime": 6.366666666666773,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 22926.400000000373,
+      "gameTime": 6.366666666666773,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 22949,
+      "gameTime": 6.400000000000108,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23034.5,
+      "gameTime": 6.483333333333445,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23050.10000000056,
+      "gameTime": 6.500000000000113,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23149.5,
+      "gameTime": 6.600000000000118,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23166.5,
+      "gameTime": 6.616666666666785,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23267.5,
+      "gameTime": 6.71666666666679,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23282.900000000373,
+      "gameTime": 6.733333333333458,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23383,
+      "gameTime": 6.833333333333463,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23399,
+      "gameTime": 6.85000000000013,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23500.900000000373,
+      "gameTime": 6.950000000000135,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23516.60000000056,
+      "gameTime": 6.966666666666803,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23615.799999999814,
+      "gameTime": 7.066666666666808,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23632.200000000186,
+      "gameTime": 7.083333333333475,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23732.900000000373,
+      "gameTime": 7.18333333333348,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23765.10000000056,
+      "gameTime": 7.216666666666815,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 23866.900000000373,
+      "gameTime": 7.31666666666682,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 23900.200000000186,
+      "gameTime": 7.350000000000155,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 24000.5,
+      "gameTime": 7.45000000000016,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 24033.700000000186,
+      "gameTime": 7.483333333333495,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 24136.299999999814,
+      "gameTime": 7.591666666666834,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 24167.700000000186,
+      "gameTime": 7.616666666666835,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 24269.400000000373,
+      "gameTime": 7.71666666666684,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 24300.299999999814,
+      "gameTime": 7.750000000000175,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 24335.200000000186,
+      "gameTime": 7.78333333333351,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 24401.700000000186,
+      "gameTime": 7.85000000000018,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 24434.700000000186,
+      "gameTime": 7.883333333333515,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 24523.10000000056,
+      "gameTime": 7.966666666666852,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 24550.5,
+      "gameTime": 8.000000000000187,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 25018.299999999814,
+      "gameTime": 8.466666666666827,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 25034.5,
+      "gameTime": 8.483333333333492,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 25499.60000000056,
+      "gameTime": 8.950000000000133,
+      "phase": 6
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 25516.5,
+      "gameTime": 8.966666666666798,
+      "phase": 6
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 26232.799999999814,
+      "gameTime": 9.683333333333424,
+      "phase": 7
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 26237.700000000186,
+      "gameTime": 9.683333333333424,
+      "phase": 7
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 26266.799999999814,
+      "gameTime": 9.716666666666756,
+      "phase": 7
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 26865.900000000373,
+      "gameTime": 10.316666666666721,
+      "phase": 7
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 26882.299999999814,
+      "gameTime": 10.333333333333387,
+      "phase": 7
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 27283,
+      "gameTime": 10.733333333333364,
+      "phase": 7
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 27583.200000000186,
+      "gameTime": 11.033333333333347,
+      "phase": 8
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 28298.900000000373,
+      "gameTime": 11.749999999999973,
+      "phase": 8
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 28549.400000000373,
+      "gameTime": 11.99999999999996,
+      "phase": 9
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 28554.10000000056,
+      "gameTime": 11.99999999999996,
+      "phase": 9
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 28566.799999999814,
+      "gameTime": 12.016666666666625,
+      "phase": 9
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 28866.10000000056,
+      "gameTime": 12.316666666666608,
+      "phase": 9
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 28882.700000000186,
+      "gameTime": 12.333333333333274,
+      "phase": 9
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 28898.900000000373,
+      "gameTime": 12.34999999999994,
+      "phase": 9
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 28982.299999999814,
+      "gameTime": 12.433333333333268,
+      "phase": 9
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 28999.10000000056,
+      "gameTime": 12.449999999999934,
+      "phase": 9
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 29702.400000000373,
+      "gameTime": 13.149999999999894,
+      "phase": 10
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 29707.200000000186,
+      "gameTime": 13.149999999999894,
+      "phase": 10
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 29716.10000000056,
+      "gameTime": 13.16666666666656,
+      "phase": 10
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 29982.299999999814,
+      "gameTime": 13.433333333333211,
+      "phase": 10
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 30149,
+      "gameTime": 13.599999999999868,
+      "phase": 10
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 30165.299999999814,
+      "gameTime": 13.616666666666534,
+      "phase": 10
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 30169.700000000186,
+      "gameTime": 13.616666666666534,
+      "phase": 10
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 30182,
+      "gameTime": 13.6333333333332,
+      "phase": 10
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 30485.60000000056,
+      "gameTime": 13.933333333333183,
+      "phase": 11
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 30489.60000000056,
+      "gameTime": 13.933333333333183,
+      "phase": 11
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 30497.900000000373,
+      "gameTime": 13.949999999999848,
+      "phase": 11
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 31015.799999999814,
+      "gameTime": 14.466666666666486,
+      "phase": 11
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 31136.900000000373,
+      "gameTime": 14.583333333333146,
+      "phase": 12
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 31145.10000000056,
+      "gameTime": 14.583333333333146,
+      "phase": 12
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 31165.799999999814,
+      "gameTime": 14.616666666666477,
+      "phase": 12
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 31434.60000000056,
+      "gameTime": 14.883333333333129,
+      "phase": 12
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 31467.60000000056,
+      "gameTime": 14.91666666666646,
+      "phase": 12
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 31501.5,
+      "gameTime": 14.949999999999791,
+      "phase": 12
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 32902.40000000037,
+      "gameTime": 16.349999999999714,
+      "phase": 14
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 32908.700000000186,
+      "gameTime": 16.349999999999714,
+      "phase": 14
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 32935.700000000186,
+      "gameTime": 16.383333333333045,
+      "phase": 14
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 33567.799999999814,
+      "gameTime": 17.016666666666342,
+      "phase": 14
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 35302.60000000056,
+      "gameTime": 18.749999999999577,
+      "phase": 16
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 35307.90000000037,
+      "gameTime": 18.749999999999577,
+      "phase": 16
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 35335.799999999814,
+      "gameTime": 18.78333333333291,
+      "phase": 16
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 36033.60000000056,
+      "gameTime": 19.48333333333287,
+      "phase": 16
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 38199.700000000186,
+      "gameTime": 21.649999999999412,
+      "phase": 18
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 38204.60000000056,
+      "gameTime": 21.649999999999412,
+      "phase": 18
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 38233.299999999814,
+      "gameTime": 21.683333333332744,
+      "phase": 18
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 38918.60000000056,
+      "gameTime": 22.36666666666604,
+      "phase": 18
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 41584,
+      "gameTime": 25.033333333332553,
+      "phase": 20
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 41588.90000000037,
+      "gameTime": 25.033333333332553,
+      "phase": 20
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 41616.10000000056,
+      "gameTime": 25.066666666665885,
+      "phase": 20
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 41649,
+      "gameTime": 25.099999999999216,
+      "phase": 20
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 42318,
+      "gameTime": 25.766666666665845,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42325.700000000186,
+      "gameTime": 25.766666666665845,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 42350,
+      "gameTime": 25.799999999999176,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42635,
+      "gameTime": 26.083333333332494,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42801,
+      "gameTime": 26.24999999999915,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42835.200000000186,
+      "gameTime": 26.283333333332482,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 42842.799999999814,
+      "gameTime": 26.283333333332482,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 42867.40000000037,
+      "gameTime": 26.316666666665814,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42871.799999999814,
+      "gameTime": 26.316666666665814,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42902.200000000186,
+      "gameTime": 26.349999999999145,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 42907.40000000037,
+      "gameTime": 26.349999999999145,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 42933.10000000056,
+      "gameTime": 26.383333333332477,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42939.200000000186,
+      "gameTime": 26.383333333332477,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 42967.200000000186,
+      "gameTime": 26.416666666665808,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 42972.700000000186,
+      "gameTime": 26.416666666665808,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43000.299999999814,
+      "gameTime": 26.44999999999914,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43005.10000000056,
+      "gameTime": 26.44999999999914,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43033.60000000056,
+      "gameTime": 26.48333333333247,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43038.700000000186,
+      "gameTime": 26.48333333333247,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43066.10000000056,
+      "gameTime": 26.516666666665802,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43071.700000000186,
+      "gameTime": 26.516666666665802,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43100,
+      "gameTime": 26.549999999999134,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43105,
+      "gameTime": 26.549999999999134,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43132.200000000186,
+      "gameTime": 26.583333333332465,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43137.299999999814,
+      "gameTime": 26.583333333332465,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43165.60000000056,
+      "gameTime": 26.616666666665797,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43171.200000000186,
+      "gameTime": 26.616666666665797,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43199,
+      "gameTime": 26.649999999999128,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43203.5,
+      "gameTime": 26.649999999999128,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43233.200000000186,
+      "gameTime": 26.68333333333246,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43238.90000000037,
+      "gameTime": 26.68333333333246,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43267.200000000186,
+      "gameTime": 26.71666666666579,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43272.200000000186,
+      "gameTime": 26.71666666666579,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43300,
+      "gameTime": 26.749999999999122,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43304.10000000056,
+      "gameTime": 26.749999999999122,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43334.10000000056,
+      "gameTime": 26.783333333332454,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43338.299999999814,
+      "gameTime": 26.783333333332454,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43366.799999999814,
+      "gameTime": 26.816666666665785,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43371.5,
+      "gameTime": 26.816666666665785,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43399.90000000037,
+      "gameTime": 26.849999999999117,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43404.200000000186,
+      "gameTime": 26.849999999999117,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43434.799999999814,
+      "gameTime": 26.88333333333245,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43439.200000000186,
+      "gameTime": 26.88333333333245,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43469,
+      "gameTime": 26.91666666666578,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43472.60000000056,
+      "gameTime": 26.91666666666578,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43502.200000000186,
+      "gameTime": 26.94999999999911,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43505.200000000186,
+      "gameTime": 26.94999999999911,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43532.5,
+      "gameTime": 26.983333333332443,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43536,
+      "gameTime": 26.983333333332443,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43570,
+      "gameTime": 27.016666666665774,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43574.60000000056,
+      "gameTime": 27.016666666665774,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43598.700000000186,
+      "gameTime": 27.049999999999105,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43602.40000000037,
+      "gameTime": 27.049999999999105,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43631.90000000037,
+      "gameTime": 27.083333333332437,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43634.60000000056,
+      "gameTime": 27.083333333332437,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43668.60000000056,
+      "gameTime": 27.11666666666577,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43672.5,
+      "gameTime": 27.11666666666577,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43699.10000000056,
+      "gameTime": 27.1499999999991,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43703.10000000056,
+      "gameTime": 27.1499999999991,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43733.200000000186,
+      "gameTime": 27.18333333333243,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43738.10000000056,
+      "gameTime": 27.18333333333243,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43772,
+      "gameTime": 27.216666666665763,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43777.60000000056,
+      "gameTime": 27.216666666665763,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43799.299999999814,
+      "gameTime": 27.249999999999094,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43802.200000000186,
+      "gameTime": 27.249999999999094,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43832,
+      "gameTime": 27.283333333332425,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43834.700000000186,
+      "gameTime": 27.283333333332425,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43869.40000000037,
+      "gameTime": 27.316666666665757,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43873.700000000186,
+      "gameTime": 27.316666666665757,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43899.700000000186,
+      "gameTime": 27.34999999999909,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43903.700000000186,
+      "gameTime": 27.34999999999909,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43932,
+      "gameTime": 27.38333333333242,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43935,
+      "gameTime": 27.38333333333242,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 43983,
+      "gameTime": 27.433333333332417,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 43987.299999999814,
+      "gameTime": 27.433333333332417,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44021.700000000186,
+      "gameTime": 27.46666666666575,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44024.799999999814,
+      "gameTime": 27.46666666666575,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44048.5,
+      "gameTime": 27.49999999999908,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44051,
+      "gameTime": 27.49999999999908,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44085.90000000037,
+      "gameTime": 27.53333333333241,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44090.299999999814,
+      "gameTime": 27.53333333333241,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44118.60000000056,
+      "gameTime": 27.566666666665743,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44124,
+      "gameTime": 27.566666666665743,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44152,
+      "gameTime": 27.599999999999074,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44155.200000000186,
+      "gameTime": 27.599999999999074,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44185.700000000186,
+      "gameTime": 27.633333333332406,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44190.40000000037,
+      "gameTime": 27.633333333332406,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44217.299999999814,
+      "gameTime": 27.666666666665737,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44222.60000000056,
+      "gameTime": 27.666666666665737,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44250.700000000186,
+      "gameTime": 27.69999999999907,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44255.700000000186,
+      "gameTime": 27.69999999999907,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44283.5,
+      "gameTime": 27.7333333333324,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44289,
+      "gameTime": 27.7333333333324,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44317.200000000186,
+      "gameTime": 27.76666666666573,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44321.799999999814,
+      "gameTime": 27.76666666666573,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44349.799999999814,
+      "gameTime": 27.799999999999063,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44354.60000000056,
+      "gameTime": 27.799999999999063,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44383.90000000037,
+      "gameTime": 27.833333333332394,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44388.60000000056,
+      "gameTime": 27.833333333332394,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44416.200000000186,
+      "gameTime": 27.866666666665726,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44420.90000000037,
+      "gameTime": 27.866666666665726,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44450.299999999814,
+      "gameTime": 27.899999999999057,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44454,
+      "gameTime": 27.899999999999057,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44483.90000000037,
+      "gameTime": 27.93333333333239,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44488.90000000037,
+      "gameTime": 27.93333333333239,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44517.299999999814,
+      "gameTime": 27.96666666666572,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44521.40000000037,
+      "gameTime": 27.96666666666572,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44550.200000000186,
+      "gameTime": 27.99999999999905,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44554.799999999814,
+      "gameTime": 27.99999999999905,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44588.5,
+      "gameTime": 28.033333333332383,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44591.90000000037,
+      "gameTime": 28.033333333332383,
+      "phase": 21
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 44616,
+      "gameTime": 28.066666666665714,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44619.90000000037,
+      "gameTime": 28.066666666665714,
+      "phase": 21
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 44634.5,
+      "gameTime": 28.08333333333238,
+      "phase": 22
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 44649.5,
+      "gameTime": 28.099999999999046,
+      "phase": 22
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 44951.200000000186,
+      "gameTime": 28.39999999999903,
+      "phase": 22
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 45283.799999999814,
+      "gameTime": 28.733333333332343,
+      "phase": 23
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 45288.40000000037,
+      "gameTime": 28.733333333332343,
+      "phase": 23
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 45317.200000000186,
+      "gameTime": 28.766666666665675,
+      "phase": 23
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 46000.700000000186,
+      "gameTime": 29.44999999999897,
+      "phase": 23
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 46167.799999999814,
+      "gameTime": 29.616666666665626,
+      "phase": 24
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 46174.10000000056,
+      "gameTime": 29.616666666665626,
+      "phase": 24
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 46201.40000000037,
+      "gameTime": 29.649999999998958,
+      "phase": 24
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 46882.799999999814,
+      "gameTime": 30.333333333332252,
+      "phase": 24
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 47051.200000000186,
+      "gameTime": 30.49999999999891,
+      "phase": 25
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 47057.90000000037,
+      "gameTime": 30.49999999999891,
+      "phase": 25
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 47083.60000000056,
+      "gameTime": 30.53333333333224,
+      "phase": 25
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 47770.90000000037,
+      "gameTime": 31.216666666665535,
+      "phase": 25
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 47935.60000000056,
+      "gameTime": 31.383333333332192,
+      "phase": 26
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 47940.40000000037,
+      "gameTime": 31.383333333332192,
+      "phase": 26
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 47969.799999999814,
+      "gameTime": 31.416666666665524,
+      "phase": 26
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 48467.40000000037,
+      "gameTime": 31.916666666665495,
+      "phase": 26
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 48600.799999999814,
+      "gameTime": 32.049999999998825,
+      "phase": 27
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 48606,
+      "gameTime": 32.049999999998825,
+      "phase": 27
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 48632.5,
+      "gameTime": 32.083333333332156,
+      "phase": 27
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 49085.5,
+      "gameTime": 32.53333333333213,
+      "phase": 27
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 49118.40000000037,
+      "gameTime": 32.56666666666546,
+      "phase": 27
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 49182.5,
+      "gameTime": 32.633333333332125,
+      "phase": 27
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 49884.90000000037,
+      "gameTime": 33.333333333332085,
+      "phase": 28
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 49890.10000000056,
+      "gameTime": 33.333333333332085,
+      "phase": 28
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 49936,
+      "gameTime": 33.38333333333208,
+      "phase": 28
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 50601.40000000037,
+      "gameTime": 34.04999999999871,
+      "phase": 28
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 50634.60000000056,
+      "gameTime": 34.08333333333204,
+      "phase": 28
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 51100.90000000037,
+      "gameTime": 34.54999999999868,
+      "phase": 28
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 51132.60000000056,
+      "gameTime": 34.583333333332014,
+      "phase": 28
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 52450.700000000186,
+      "gameTime": 35.899999999998606,
+      "phase": 28
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 52483.700000000186,
+      "gameTime": 35.93333333333194,
+      "phase": 28
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 53000.10000000056,
+      "gameTime": 36.449999999998575,
+      "phase": 28
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 53168.799999999814,
+      "gameTime": 36.61666666666523,
+      "phase": 29
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 53175.799999999814,
+      "gameTime": 36.61666666666523,
+      "phase": 29
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 53200.200000000186,
+      "gameTime": 36.64999999999856,
+      "phase": 29
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 53300.5,
+      "gameTime": 36.74999999999856,
+      "phase": 29
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 53650.299999999814,
+      "gameTime": 37.09999999999854,
+      "phase": 30
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 53818.10000000056,
+      "gameTime": 37.266666666665195,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 53823.40000000037,
+      "gameTime": 37.266666666665195,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 53829.299999999814,
+      "gameTime": 37.266666666665195,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 53849.799999999814,
+      "gameTime": 37.299999999998526,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 55166.799999999814,
+      "gameTime": 38.61666666666512,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 55199.60000000056,
+      "gameTime": 38.64999999999845,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 56033.40000000037,
+      "gameTime": 39.483333333331736,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 56067,
+      "gameTime": 39.51666666666507,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 56749.90000000037,
+      "gameTime": 40.19999999999836,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 56782.200000000186,
+      "gameTime": 40.23333333333169,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 57250.90000000037,
+      "gameTime": 40.69999999999833,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 57283.299999999814,
+      "gameTime": 40.733333333331665,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 57737,
+      "gameTime": 41.18333333333164,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 57766.90000000037,
+      "gameTime": 41.21666666666497,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58100.799999999814,
+      "gameTime": 41.549999999998285,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58268.700000000186,
+      "gameTime": 41.71666666666494,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58318.5,
+      "gameTime": 41.76666666666494,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58324.90000000037,
+      "gameTime": 41.76666666666494,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58349.799999999814,
+      "gameTime": 41.79999999999827,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58358.299999999814,
+      "gameTime": 41.79999999999827,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58382.799999999814,
+      "gameTime": 41.8333333333316,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58387.700000000186,
+      "gameTime": 41.8333333333316,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58416.200000000186,
+      "gameTime": 41.86666666666493,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58421.200000000186,
+      "gameTime": 41.86666666666493,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58450.10000000056,
+      "gameTime": 41.899999999998265,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58455,
+      "gameTime": 41.899999999998265,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58483.299999999814,
+      "gameTime": 41.933333333331596,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58488.5,
+      "gameTime": 41.933333333331596,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58517.299999999814,
+      "gameTime": 41.96666666666493,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58523.40000000037,
+      "gameTime": 41.96666666666493,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58550.40000000037,
+      "gameTime": 41.99999999999826,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58557.200000000186,
+      "gameTime": 41.99999999999826,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58584.299999999814,
+      "gameTime": 42.03333333333159,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58590.40000000037,
+      "gameTime": 42.03333333333159,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58617.299999999814,
+      "gameTime": 42.06666666666492,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58622.5,
+      "gameTime": 42.06666666666492,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58649.60000000056,
+      "gameTime": 42.09999999999825,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58655.799999999814,
+      "gameTime": 42.09999999999825,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58682.700000000186,
+      "gameTime": 42.133333333331585,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58687.799999999814,
+      "gameTime": 42.133333333331585,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58718.700000000186,
+      "gameTime": 42.166666666664916,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58724.299999999814,
+      "gameTime": 42.166666666664916,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58750.700000000186,
+      "gameTime": 42.19999999999825,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58756.60000000056,
+      "gameTime": 42.19999999999825,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58783.90000000037,
+      "gameTime": 42.23333333333158,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58789.799999999814,
+      "gameTime": 42.23333333333158,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58817.60000000056,
+      "gameTime": 42.26666666666491,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58823.10000000056,
+      "gameTime": 42.26666666666491,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58850.40000000037,
+      "gameTime": 42.29999999999824,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58857.700000000186,
+      "gameTime": 42.29999999999824,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58882.40000000037,
+      "gameTime": 42.333333333331574,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58887.90000000037,
+      "gameTime": 42.333333333331574,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58917.40000000037,
+      "gameTime": 42.366666666664905,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58923.10000000056,
+      "gameTime": 42.366666666664905,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58951.200000000186,
+      "gameTime": 42.399999999998236,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58959,
+      "gameTime": 42.399999999998236,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 58983.40000000037,
+      "gameTime": 42.43333333333157,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 58988.90000000037,
+      "gameTime": 42.43333333333157,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59017.40000000037,
+      "gameTime": 42.4666666666649,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59025.10000000056,
+      "gameTime": 42.4666666666649,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59051.200000000186,
+      "gameTime": 42.49999999999823,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59056.90000000037,
+      "gameTime": 42.49999999999823,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59084.700000000186,
+      "gameTime": 42.53333333333156,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59091.200000000186,
+      "gameTime": 42.53333333333156,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59117.799999999814,
+      "gameTime": 42.566666666664894,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59123.40000000037,
+      "gameTime": 42.566666666664894,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59151.5,
+      "gameTime": 42.599999999998225,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59158.60000000056,
+      "gameTime": 42.599999999998225,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59183.700000000186,
+      "gameTime": 42.63333333333156,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59189,
+      "gameTime": 42.63333333333156,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59217.700000000186,
+      "gameTime": 42.66666666666489,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59223.40000000037,
+      "gameTime": 42.66666666666489,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59249.90000000037,
+      "gameTime": 42.69999999999822,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59254.700000000186,
+      "gameTime": 42.69999999999822,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59283.40000000037,
+      "gameTime": 42.73333333333155,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59289.200000000186,
+      "gameTime": 42.73333333333155,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59316,
+      "gameTime": 42.76666666666488,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59321.799999999814,
+      "gameTime": 42.76666666666488,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59350.799999999814,
+      "gameTime": 42.799999999998214,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59355.700000000186,
+      "gameTime": 42.799999999998214,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59383.799999999814,
+      "gameTime": 42.833333333331545,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59388.200000000186,
+      "gameTime": 42.833333333331545,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59417.10000000056,
+      "gameTime": 42.86666666666488,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59423.10000000056,
+      "gameTime": 42.86666666666488,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59450,
+      "gameTime": 42.89999999999821,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59455,
+      "gameTime": 42.89999999999821,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59483.5,
+      "gameTime": 42.93333333333154,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59488.799999999814,
+      "gameTime": 42.93333333333154,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59517.700000000186,
+      "gameTime": 42.96666666666487,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59523.299999999814,
+      "gameTime": 42.96666666666487,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59550.5,
+      "gameTime": 42.9999999999982,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59555.700000000186,
+      "gameTime": 42.9999999999982,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59582.700000000186,
+      "gameTime": 43.033333333331534,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59587.90000000037,
+      "gameTime": 43.033333333331534,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59616.700000000186,
+      "gameTime": 43.066666666664865,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59622.60000000056,
+      "gameTime": 43.066666666664865,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59651.5,
+      "gameTime": 43.0999999999982,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59657.60000000056,
+      "gameTime": 43.0999999999982,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59683.200000000186,
+      "gameTime": 43.13333333333153,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59688.799999999814,
+      "gameTime": 43.13333333333153,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59717.200000000186,
+      "gameTime": 43.16666666666486,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59722.5,
+      "gameTime": 43.16666666666486,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59749.90000000037,
+      "gameTime": 43.19999999999819,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59755.200000000186,
+      "gameTime": 43.19999999999819,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59783.200000000186,
+      "gameTime": 43.23333333333152,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59787.40000000037,
+      "gameTime": 43.23333333333152,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59834.299999999814,
+      "gameTime": 43.28333333333152,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59840.10000000056,
+      "gameTime": 43.28333333333152,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59867.60000000056,
+      "gameTime": 43.31666666666485,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59875.799999999814,
+      "gameTime": 43.31666666666485,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59900.799999999814,
+      "gameTime": 43.34999999999818,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59909.90000000037,
+      "gameTime": 43.34999999999818,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59932.10000000056,
+      "gameTime": 43.383333333331514,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59936.10000000056,
+      "gameTime": 43.383333333331514,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 59966.60000000056,
+      "gameTime": 43.416666666664845,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 59972.5,
+      "gameTime": 43.416666666664845,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 60000.200000000186,
+      "gameTime": 43.44999999999818,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60005.299999999814,
+      "gameTime": 43.44999999999818,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60032,
+      "gameTime": 43.48333333333151,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 60035.60000000056,
+      "gameTime": 43.48333333333151,
+      "phase": 31
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 60065.60000000056,
+      "gameTime": 43.51666666666484,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60071,
+      "gameTime": 43.51666666666484,
+      "phase": 31
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 60081.799999999814,
+      "gameTime": 43.533333333331505,
+      "phase": 32
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 60100.200000000186,
+      "gameTime": 43.54999999999817,
+      "phase": 32
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60400.799999999814,
+      "gameTime": 43.849999999998154,
+      "phase": 32
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 60800.200000000186,
+      "gameTime": 44.24999999999813,
+      "phase": 33
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60804.799999999814,
+      "gameTime": 44.24999999999813,
+      "phase": 33
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 60833.40000000037,
+      "gameTime": 44.28333333333146,
+      "phase": 33
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 60917.799999999814,
+      "gameTime": 44.36666666666479,
+      "phase": 33
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 61583,
+      "gameTime": 45.03333333333142,
+      "phase": 34
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 61617.10000000056,
+      "gameTime": 45.06666666666475,
+      "phase": 34
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 61718.200000000186,
+      "gameTime": 45.166666666664746,
+      "phase": 35
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 61835.10000000056,
+      "gameTime": 45.283333333331406,
+      "phase": 35
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 62033.5,
+      "gameTime": 45.483333333331394,
+      "phase": 36
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 62039.10000000056,
+      "gameTime": 45.483333333331394,
+      "phase": 36
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 62067.10000000056,
+      "gameTime": 45.516666666664726,
+      "phase": 36
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 62200.200000000186,
+      "gameTime": 45.64999999999805,
+      "phase": 36
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 62234.200000000186,
+      "gameTime": 45.68333333333138,
+      "phase": 36
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 62333.90000000037,
+      "gameTime": 45.78333333333138,
+      "phase": 36
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 62368.40000000037,
+      "gameTime": 45.81666666666471,
+      "phase": 36
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 62400.299999999814,
+      "gameTime": 45.84999999999804,
+      "phase": 36
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 62534,
+      "gameTime": 45.983333333331366,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 62567.40000000037,
+      "gameTime": 46.0166666666647,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 62601,
+      "gameTime": 46.04999999999803,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 62872.799999999814,
+      "gameTime": 46.31666666666468,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 62899.40000000037,
+      "gameTime": 46.34999999999801,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 63172.40000000037,
+      "gameTime": 46.61666666666466,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 63200.10000000056,
+      "gameTime": 46.649999999997995,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 63450.40000000037,
+      "gameTime": 46.89999999999798,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 63482.700000000186,
+      "gameTime": 46.93333333333131,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 63750.799999999814,
+      "gameTime": 47.199999999997964,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 63783.5,
+      "gameTime": 47.233333333331295,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 64052.299999999814,
+      "gameTime": 47.49999999999795,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 64084.40000000037,
+      "gameTime": 47.53333333333128,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 64352.299999999814,
+      "gameTime": 47.79999999999793,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 64384.60000000056,
+      "gameTime": 47.83333333333126,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 64633.90000000037,
+      "gameTime": 48.08333333333125,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 64666.60000000056,
+      "gameTime": 48.11666666666458,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 64933.799999999814,
+      "gameTime": 48.38333333333123,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 64967.299999999814,
+      "gameTime": 48.41666666666456,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 65233.10000000056,
+      "gameTime": 48.68333333333121,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 65267.40000000037,
+      "gameTime": 48.716666666664544,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 65370.40000000037,
+      "gameTime": 48.81666666666454,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 65399.40000000037,
+      "gameTime": 48.84999999999787,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 65499.299999999814,
+      "gameTime": 48.949999999997864,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 65533.60000000056,
+      "gameTime": 48.983333333331196,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 65800.5,
+      "gameTime": 49.24999999999785,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 65833,
+      "gameTime": 49.28333333333118,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 65838.70000000019,
+      "gameTime": 49.28333333333118,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 66283.70000000019,
+      "gameTime": 49.73333333333115,
+      "phase": 37
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 66322.10000000056,
+      "gameTime": 49.766666666664484,
+      "phase": 37
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 67084.29999999981,
+      "gameTime": 50.53333333333111,
+      "phase": 38
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 67090.5,
+      "gameTime": 50.53333333333111,
+      "phase": 38
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 67118.10000000056,
+      "gameTime": 50.56666666666444,
+      "phase": 38
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 67331.79999999981,
+      "gameTime": 50.78333333333109,
+      "phase": 38
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 67873.20000000019,
+      "gameTime": 51.316666666664396,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 67879.29999999981,
+      "gameTime": 51.316666666664396,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 67901.20000000019,
+      "gameTime": 51.34999999999773,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 68484.29999999981,
+      "gameTime": 51.93333333333103,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 68502.29999999981,
+      "gameTime": 51.949999999997694,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 69349.29999999981,
+      "gameTime": 52.799999999997645,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 69384,
+      "gameTime": 52.83333333333098,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 69968.70000000019,
+      "gameTime": 53.41666666666428,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 70001,
+      "gameTime": 53.44999999999761,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 70570.40000000037,
+      "gameTime": 54.01666666666424,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 70599.79999999981,
+      "gameTime": 54.049999999997574,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 71184.5,
+      "gameTime": 54.633333333330874,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 71216.79999999981,
+      "gameTime": 54.666666666664206,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 71782.40000000037,
+      "gameTime": 55.23333333333084,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 71819.79999999981,
+      "gameTime": 55.26666666666417,
+      "phase": 39
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 71917.70000000019,
+      "gameTime": 55.366666666664166,
+      "phase": 39
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 72268.79999999981,
+      "gameTime": 55.716666666664146,
+      "phase": 40
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 72273.60000000056,
+      "gameTime": 55.716666666664146,
+      "phase": 40
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 72299.79999999981,
+      "gameTime": 55.74999999999748,
+      "phase": 40
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 72568,
+      "gameTime": 56.01666666666413,
+      "phase": 40
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 72983.29999999981,
+      "gameTime": 56.43333333333077,
+      "phase": 41
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 72989.29999999981,
+      "gameTime": 56.43333333333077,
+      "phase": 41
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 73016.60000000056,
+      "gameTime": 56.4666666666641,
+      "phase": 41
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 73515.5,
+      "gameTime": 56.966666666664075,
+      "phase": 41
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 73633.29999999981,
+      "gameTime": 57.083333333330735,
+      "phase": 42
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 75283.20000000019,
+      "gameTime": 58.73333333333064,
+      "phase": 42
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 75416.70000000019,
+      "gameTime": 58.86666666666397,
+      "phase": 43
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 75422.60000000056,
+      "gameTime": 58.86666666666397,
+      "phase": 43
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 75449.70000000019,
+      "gameTime": 58.8999999999973,
+      "phase": 43
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 76233.5,
+      "gameTime": 59.68333333333059,
+      "phase": 43
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 76367.29999999981,
+      "gameTime": 59.81666666666391,
+      "phase": 44
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 76373.10000000056,
+      "gameTime": 59.81666666666391,
+      "phase": 44
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 76400,
+      "gameTime": 59.849999999997245,
+      "phase": 44
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 77000,
+      "gameTime": 60.44999999999721,
+      "phase": 44
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 77033.70000000019,
+      "gameTime": 60.48333333333054,
+      "phase": 44
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 77300.20000000019,
+      "gameTime": 60.74999999999719,
+      "phase": 44
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 77517,
+      "gameTime": 60.96666666666385,
+      "phase": 45
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 77528.20000000019,
+      "gameTime": 60.96666666666385,
+      "phase": 45
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 77549.40000000037,
+      "gameTime": 60.99999999999718,
+      "phase": 45
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 77816.90000000037,
+      "gameTime": 61.26666666666383,
+      "phase": 45
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 78483.70000000019,
+      "gameTime": 61.93333333333046,
+      "phase": 46
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 78488.29999999981,
+      "gameTime": 61.93333333333046,
+      "phase": 46
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 78518.29999999981,
+      "gameTime": 61.96666666666379,
+      "phase": 46
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 78784.5,
+      "gameTime": 62.23333333333044,
+      "phase": 46
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 79267.29999999981,
+      "gameTime": 62.71666666666375,
+      "phase": 47
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 79282,
+      "gameTime": 62.71666666666375,
+      "phase": 47
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 79300.79999999981,
+      "gameTime": 62.74999999999708,
+      "phase": 47
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 79600.70000000019,
+      "gameTime": 63.04999999999706,
+      "phase": 47
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 80051.5,
+      "gameTime": 63.49999999999704,
+      "phase": 48
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 80056.70000000019,
+      "gameTime": 63.49999999999704,
+      "phase": 48
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 80083.40000000037,
+      "gameTime": 63.53333333333037,
+      "phase": 48
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 80383.29999999981,
+      "gameTime": 63.83333333333035,
+      "phase": 48
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 81018.29999999981,
+      "gameTime": 64.46666666666404,
+      "phase": 49
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 81024.79999999981,
+      "gameTime": 64.46666666666404,
+      "phase": 49
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 81050.29999999981,
+      "gameTime": 64.4999999999974,
+      "phase": 49
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 81333.40000000037,
+      "gameTime": 64.78333333333096,
+      "phase": 49
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 81800.60000000056,
+      "gameTime": 65.249999999998,
+      "phase": 50
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 81808.60000000056,
+      "gameTime": 65.249999999998,
+      "phase": 50
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 81834.10000000056,
+      "gameTime": 65.28333333333136,
+      "phase": 50
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 82133.40000000037,
+      "gameTime": 65.5833333333316,
+      "phase": 50
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 82584.40000000037,
+      "gameTime": 66.03333333333195,
+      "phase": 51
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 82589.29999999981,
+      "gameTime": 66.03333333333195,
+      "phase": 51
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 82618,
+      "gameTime": 66.06666666666531,
+      "phase": 51
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 82917.70000000019,
+      "gameTime": 66.36666666666555,
+      "phase": 51
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 83552,
+      "gameTime": 66.99999999999939,
+      "phase": 52
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 83558.29999999981,
+      "gameTime": 66.99999999999939,
+      "phase": 52
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 83584.29999999981,
+      "gameTime": 67.03333333333275,
+      "phase": 52
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 83868.90000000037,
+      "gameTime": 67.31666666666631,
+      "phase": 52
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 84333.20000000019,
+      "gameTime": 67.78333333333335,
+      "phase": 53
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 84340.5,
+      "gameTime": 67.78333333333335,
+      "phase": 53
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 84367.5,
+      "gameTime": 67.8166666666667,
+      "phase": 53
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 84667.60000000056,
+      "gameTime": 68.11666666666694,
+      "phase": 53
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 85132.20000000019,
+      "gameTime": 68.58333333333398,
+      "phase": 54
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 85136.70000000019,
+      "gameTime": 68.58333333333398,
+      "phase": 54
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 85165.70000000019,
+      "gameTime": 68.61666666666734,
+      "phase": 54
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 85449.79999999981,
+      "gameTime": 68.9000000000009,
+      "phase": 54
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 85916.10000000056,
+      "gameTime": 69.36666666666794,
+      "phase": 55
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 85925.10000000056,
+      "gameTime": 69.36666666666794,
+      "phase": 55
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 85949.79999999981,
+      "gameTime": 69.4000000000013,
+      "phase": 55
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 86249.90000000037,
+      "gameTime": 69.70000000000154,
+      "phase": 55
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 86635.10000000056,
+      "gameTime": 70.08333333333518,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 86642.5,
+      "gameTime": 70.08333333333518,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 86669.70000000019,
+      "gameTime": 70.11666666666854,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 87267.20000000019,
+      "gameTime": 70.71666666666901,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 87300.40000000037,
+      "gameTime": 70.75000000000237,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 87450.90000000037,
+      "gameTime": 70.90000000000249,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 87483,
+      "gameTime": 70.93333333333585,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 87564.90000000037,
+      "gameTime": 71.01666666666925,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 87581.5,
+      "gameTime": 71.03333333333593,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 87681.90000000037,
+      "gameTime": 71.13333333333601,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 87715,
+      "gameTime": 71.16666666666937,
+      "phase": 56
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 87781.60000000056,
+      "gameTime": 71.23333333333609,
+      "phase": 56
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 88398.60000000056,
+      "gameTime": 71.85000000000325,
+      "phase": 57
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 88403.40000000037,
+      "gameTime": 71.85000000000325,
+      "phase": 57
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 88414.60000000056,
+      "gameTime": 71.86666666666993,
+      "phase": 57
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 88864.79999999981,
+      "gameTime": 72.31666666667029,
+      "phase": 57
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 88981.60000000056,
+      "gameTime": 72.43333333333705,
+      "phase": 57
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 88998.20000000019,
+      "gameTime": 72.45000000000373,
+      "phase": 57
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 89715.40000000037,
+      "gameTime": 73.16666666667096,
+      "phase": 58
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 89848,
+      "gameTime": 73.3000000000044,
+      "phase": 58
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 89982,
+      "gameTime": 73.43333333333784,
+      "phase": 59
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 89986.29999999981,
+      "gameTime": 73.43333333333784,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 89998.79999999981,
+      "gameTime": 73.45000000000452,
+      "phase": 59
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 90848.40000000037,
+      "gameTime": 74.3000000000052,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 90866.79999999981,
+      "gameTime": 74.31666666667188,
+      "phase": 59
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 91732.29999999981,
+      "gameTime": 75.18333333333923,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 91769.60000000056,
+      "gameTime": 75.2166666666726,
+      "phase": 59
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 92598.29999999981,
+      "gameTime": 76.05000000000659,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 92614.70000000019,
+      "gameTime": 76.06666666667327,
+      "phase": 59
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true,
+      "at": 93465,
+      "gameTime": 76.91666666667395,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true,
+      "at": 93481.60000000056,
+      "gameTime": 76.93333333334063,
+      "phase": 59
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 94065.79999999981,
+      "gameTime": 77.51666666667442,
+      "phase": 59
+    }
+  ],
+  "method": "Continuous game animation and trusted native keyboard. Selected fourth room once; fifth room and ending entered through ordinary game transitions. No manual physics steps, progress bypass or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "continuous-3-16-5-1795889248416.png"
+}

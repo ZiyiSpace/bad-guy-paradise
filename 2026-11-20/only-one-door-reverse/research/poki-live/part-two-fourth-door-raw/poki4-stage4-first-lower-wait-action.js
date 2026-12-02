@@ -1,0 +1,9 @@
+if(state==='start'){send('retry',true);mark('prepare');}
+if(state==='prepare'&&stateAge()>60){send('retry',false);mark('ready');}
+if(state==='ready'&&stateAge()>700&&pl&&pl.w<=18&&pl.y<180){capture('initial');send('left',true);mark('left');}
+if(state==='left'&&count%12===0){send('left',false);send('left',true);}
+if(state==='left'&&pl&&pl.y>=348&&pl.x<150){release();capture('lower-land');mark('lower');}
+if(state==='lower'&&stateAge()>250){send('right',true);mark('approach');}
+if(state==='approach'&&count%12===0){send('right',false);send('right',true);}
+if(state==='approach'&&pl&&pl.x>=171){release();capture('at-first-bump');mark('wait');}
+if(state==='wait'&&stateAge()>3500){capture('after-first-bump');stop=true;}

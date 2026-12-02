@@ -1,0 +1,398 @@
+{
+  "done": false,
+  "state": "lift-exit",
+  "k": 6,
+  "top": 216,
+  "frameNo": 164,
+  "last": {
+    "x": 773,
+    "y": 96,
+    "w": 20,
+    "h": 24
+  },
+  "records": [
+    {
+      "tag": "reset-frame-10",
+      "at": 305.7000000476837,
+      "player": null,
+      "top": 432,
+      "k": 0,
+      "file": "/tmp/poki6-5-controller-000.png"
+    },
+    {
+      "tag": "spawn",
+      "at": 423.2000000476837,
+      "player": {
+        "x": 223,
+        "y": 403,
+        "w": 10,
+        "h": 29
+      },
+      "top": 432,
+      "k": 0,
+      "file": "/tmp/poki6-5-controller-001.png"
+    },
+    {
+      "tag": "approach-frame-20",
+      "at": 623.5,
+      "player": {
+        "x": 259,
+        "y": 403,
+        "w": 11,
+        "h": 29
+      },
+      "top": 432,
+      "k": 0,
+      "file": "/tmp/poki6-5-controller-002.png"
+    },
+    {
+      "tag": "takeoff-0",
+      "at": 657.2000000476837,
+      "player": {
+        "x": 263,
+        "y": 403,
+        "w": 15,
+        "h": 29
+      },
+      "top": 432,
+      "k": 0,
+      "file": "/tmp/poki6-5-controller-003.png"
+    },
+    {
+      "tag": "jump-frame-30",
+      "at": 1207.5,
+      "player": {
+        "x": 304,
+        "y": 367,
+        "w": 15,
+        "h": 29
+      },
+      "top": 432,
+      "k": 0,
+      "file": "/tmp/poki6-5-controller-004.png"
+    },
+    {
+      "tag": "land-1",
+      "at": 1390.0999999046326,
+      "player": {
+        "x": 340,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "top": 396,
+      "k": 1,
+      "file": "/tmp/poki6-5-controller-005.png"
+    },
+    {
+      "tag": "takeoff-1",
+      "at": 1424.2999999523163,
+      "player": {
+        "x": 339,
+        "y": 367,
+        "w": 16,
+        "h": 29
+      },
+      "top": 396,
+      "k": 1,
+      "file": "/tmp/poki6-5-controller-006.png"
+    },
+    {
+      "tag": "jump-frame-40",
+      "at": 1557.2000000476837,
+      "player": {
+        "x": 337,
+        "y": 337,
+        "w": 20,
+        "h": 24
+      },
+      "top": 396,
+      "k": 1,
+      "file": "/tmp/poki6-5-controller-007.png"
+    },
+    {
+      "tag": "jump-frame-50",
+      "at": 1889.5999999046326,
+      "player": {
+        "x": 398,
+        "y": 329,
+        "w": 15,
+        "h": 29
+      },
+      "top": 396,
+      "k": 1,
+      "file": "/tmp/poki6-5-controller-008.png"
+    },
+    {
+      "tag": "land-2",
+      "at": 1956.7999999523163,
+      "player": {
+        "x": 414,
+        "y": 331,
+        "w": 10,
+        "h": 29
+      },
+      "top": 360,
+      "k": 2,
+      "file": "/tmp/poki6-5-controller-009.png"
+    },
+    {
+      "tag": "takeoff-2",
+      "at": 1991.0999999046326,
+      "player": {
+        "x": 411,
+        "y": 331,
+        "w": 15,
+        "h": 29
+      },
+      "top": 360,
+      "k": 2,
+      "file": "/tmp/poki6-5-controller-010.png"
+    },
+    {
+      "tag": "jump-frame-60",
+      "at": 2223.7999999523163,
+      "player": {
+        "x": 427,
+        "y": 288,
+        "w": 20,
+        "h": 24
+      },
+      "top": 360,
+      "k": 2,
+      "file": "/tmp/poki6-5-controller-011.png"
+    },
+    {
+      "tag": "land-3",
+      "at": 2489.0999999046326,
+      "player": {
+        "x": 480,
+        "y": 295,
+        "w": 11,
+        "h": 29
+      },
+      "top": 324,
+      "k": 3,
+      "file": "/tmp/poki6-5-controller-012.png"
+    },
+    {
+      "tag": "takeoff-3",
+      "at": 2522.7999999523163,
+      "player": {
+        "x": 483,
+        "y": 295,
+        "w": 15,
+        "h": 29
+      },
+      "top": 324,
+      "k": 3,
+      "file": "/tmp/poki6-5-controller-013.png"
+    },
+    {
+      "tag": "jump-frame-70",
+      "at": 2556.5999999046326,
+      "player": {
+        "x": 481,
+        "y": 295,
+        "w": 20,
+        "h": 24
+      },
+      "top": 324,
+      "k": 3,
+      "file": "/tmp/poki6-5-controller-014.png"
+    },
+    {
+      "tag": "jump-frame-80",
+      "at": 2888.2000000476837,
+      "player": {
+        "x": 523,
+        "y": 257,
+        "w": 21,
+        "h": 24
+      },
+      "top": 324,
+      "k": 3,
+      "file": "/tmp/poki6-5-controller-015.png"
+    },
+    {
+      "tag": "land-4",
+      "at": 3012.7000000476837,
+      "player": {
+        "x": 549,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "top": 288,
+      "k": 4,
+      "file": "/tmp/poki6-5-controller-016.png"
+    },
+    {
+      "tag": "takeoff-4",
+      "at": 3039.5999999046326,
+      "player": {
+        "x": 555,
+        "y": 259,
+        "w": 12,
+        "h": 29
+      },
+      "top": 288,
+      "k": 4,
+      "file": "/tmp/poki6-5-controller-017.png"
+    },
+    {
+      "tag": "jump-frame-90",
+      "at": 3239.7000000476837,
+      "player": {
+        "x": 565,
+        "y": 218,
+        "w": 20,
+        "h": 25
+      },
+      "top": 288,
+      "k": 4,
+      "file": "/tmp/poki6-5-controller-018.png"
+    },
+    {
+      "tag": "land-5",
+      "at": 3539.2000000476837,
+      "player": {
+        "x": 624,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "top": 252,
+      "k": 5,
+      "file": "/tmp/poki6-5-controller-019.png"
+    },
+    {
+      "tag": "approach-frame-100",
+      "at": 3573.2000000476837,
+      "player": {
+        "x": 627,
+        "y": 223,
+        "w": 15,
+        "h": 29
+      },
+      "top": 252,
+      "k": 5,
+      "file": "/tmp/poki6-5-controller-020.png"
+    },
+    {
+      "tag": "takeoff-5",
+      "at": 3575.7999999523163,
+      "player": {
+        "x": 627,
+        "y": 223,
+        "w": 15,
+        "h": 29
+      },
+      "top": 252,
+      "k": 5,
+      "file": "/tmp/poki6-5-controller-021.png"
+    },
+    {
+      "tag": "jump-frame-110",
+      "at": 3923.5,
+      "player": {
+        "x": 664,
+        "y": 185,
+        "w": 20,
+        "h": 24
+      },
+      "top": 252,
+      "k": 5,
+      "file": "/tmp/poki6-5-controller-022.png"
+    },
+    {
+      "tag": "land-6",
+      "at": 4056.5999999046326,
+      "player": {
+        "x": 693,
+        "y": 187,
+        "w": 11,
+        "h": 29
+      },
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-023.png"
+    },
+    {
+      "tag": "lift-wait-frame-120",
+      "at": 4256.200000047684,
+      "player": {
+        "x": 701,
+        "y": 170,
+        "w": 11,
+        "h": 28
+      },
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-024.png"
+    },
+    {
+      "tag": "lift-wait-frame-130",
+      "at": 4591.599999904633,
+      "player": {
+        "x": 701,
+        "y": 131,
+        "w": 11,
+        "h": 29
+      },
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-025.png"
+    },
+    {
+      "tag": "lift-exit-takeoff",
+      "at": 4723.700000047684,
+      "player": {
+        "x": 701,
+        "y": 115,
+        "w": 11,
+        "h": 29
+      },
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-026.png"
+    },
+    {
+      "tag": "lift-exit-frame-140",
+      "at": 4946.099999904633,
+      "player": {
+        "x": 736,
+        "y": 75,
+        "w": 20,
+        "h": 22
+      },
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-027.png"
+    },
+    {
+      "tag": "lift-exit-frame-150",
+      "at": 5305.299999952316,
+      "player": null,
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-028.png"
+    },
+    {
+      "tag": "lift-exit-frame-160",
+      "at": 5641.599999904633,
+      "player": null,
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-029.png"
+    },
+    {
+      "tag": "failure",
+      "at": 5774.700000047684,
+      "player": null,
+      "top": 216,
+      "k": 6,
+      "file": "/tmp/poki6-5-controller-030.png"
+    }
+  ]
+}

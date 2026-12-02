@@ -1,0 +1,61 @@
+{
+  "state": "door-jump-failed",
+  "records": [
+    {
+      "frame": 1,
+      "at": 879,
+      "state": "start",
+      "player": {
+        "x": 150,
+        "y": 331,
+        "w": 10,
+        "h": 29
+      },
+      "input": [],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "doorPixels": {
+        "x": 590,
+        "y": 328,
+        "w": 27,
+        "h": 31
+      }
+    },
+    {
+      "frame": 2,
+      "at": 1896,
+      "state": "start",
+      "player": {
+        "x": 150,
+        "y": 279,
+        "w": 697,
+        "h": 116
+      },
+      "input": [],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "doorPixels": {
+        "x": 790,
+        "y": 329,
+        "w": 27,
+        "h": 31
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "door-jump-failed",
+      "file": "poki10-5-door-jump-probe-0-door-jump-failed.png"
+    }
+  ]
+}

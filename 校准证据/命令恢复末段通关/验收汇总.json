@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "records": [
+    {
+      "id": "3-16-4",
+      "name": "第十六组第四关",
+      "status": "won",
+      "seconds": 14.224999999999833,
+      "events": 30,
+      "allTrusted": true,
+      "file": "continuous-3-16-4-1795889169592.json",
+      "image": "continuous-3-16-4-1795889169592.png"
+    },
+    {
+      "id": "3-16-5",
+      "name": "第十六组第五关",
+      "status": "won",
+      "seconds": 77.70833333334124,
+      "events": 546,
+      "allTrusted": true,
+      "file": "continuous-3-16-5-1795889248416.json",
+      "image": "continuous-3-16-5-1795889248416.png"
+    },
+    {
+      "id": "3-mainline-ending",
+      "name": "自动结尾",
+      "status": "won",
+      "seconds": 17.016666666666342,
+      "events": 0,
+      "allTrusted": true,
+      "file": "continuous-3-mainline-ending-1795889266477.json",
+      "image": "continuous-3-mainline-ending-1795889266477.png"
+    }
+  ],
+  "finalState": {
+    "level": "3-mainline-ending",
+    "status": "won",
+    "time": 17.016666666666342,
+    "ending": true,
+    "paused": true,
+    "currentInput": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "taskSpaceId": 3,
+    "page": "p1"
+  },
+  "commandChannel": {
+    "recordedAt": "2026-11-28T18:07:36.894Z",
+    "priorFailure": "Command start request timed out after 5000ms",
+    "currentToolCommandsStartedSuccessfully": true,
+    "rootCause": "Unconfirmed. The original tool startup failure has not recurred in this recovery turn.",
+    "checks": [
+      {
+        "name": "bash_without_profile",
+        "milliseconds": 4.169290999999999,
+        "status": 0,
+        "error": null,
+        "stdout": "/Users/bytedance/Desktop/card sum/card1\n",
+        "stderr": ""
+      },
+      {
+        "name": "bash_login",
+        "milliseconds": 50.047791000000004,
+        "status": 0,
+        "error": null,
+        "stdout": "/Users/bytedance/Desktop/card sum/card1\n",
+        "stderr": ""
+      }
+    ],
+    "sourceHashes": {
+      "outputs/js/part-three-sixteenth.js": "5694662a128394097ca96a2e8253ed9681ffc1ad597019afcf05733cff0e3b61",
+      "tests/route-input.js": "93c93ac4dffe3bfcc6b79d1a7e068d7d142b2fc5f0bdaf4c541ce3e43662dc69"
+    },
+    "formalResult": "passed 222 / 222"
+  },
+  "startupRootCauseConfirmed": false,
+  "originalWholeFrameFidelityVerified": false,
+  "physicalPhoneVerified": false
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Poki Level Devil third chapter eleventh door",
+  "source": "Visible guide pixels and ordinary video timeline; original native game still reports preparing advertisement.",
+  "localNativeWon": ["3-11-1", "3-11-2", "3-11-3", "3-11-4", "3-11-5"],
+  "nativeEvidence": [
+    "poki-third-eleventh-first-native-1795830612358.json",
+    "poki-third-eleventh-second-native-1795830630547.json",
+    "poki-third-eleventh-third-native-1795829948643.json",
+    "poki-third-eleventh-fourth-native-1795830547059.json",
+    "poki-third-eleventh-fifth-native-1795830849505.json"
+  ],
+  "runtimeEvidence": [
+    "poki-third-eleventh-fourth-current-verification.json",
+    "poki-third-eleventh-fifth-current-verification.json",
+    "poki-third-eleventh-tenth-regression.log"
+  ],
+  "originalSolutionVerified": false,
+  "exactFidelityVerified": false,
+  "physicalPhoneVerified": false,
+  "pending": [
+    "Original native input rules, geometry and trigger timings",
+    "Exact blade outline, sizes and animation phase; current outline is inferred from visible eightfold symmetry",
+    "Original equivalence of the local alternate spring entry and final spring route",
+    "Physical phone and full prior mainline fidelity"
+  ],
+  "nextDoor": "3-12",
+  "corrections": [
+    "Continuous beam crossing retains horizontal motion and hazard contact; beam occludes the sprite",
+    "Entity resize now applies to growing spike groups; third room reaches180px on each side",
+    "Opt-in inverted motion sprite and downward stepped teeth",
+    "Measured fifth room normal jump and spring arc remain consistent across30/60/120Hz"
+  ]
+}

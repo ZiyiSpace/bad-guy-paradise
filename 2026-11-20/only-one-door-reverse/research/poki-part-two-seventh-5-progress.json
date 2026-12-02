@@ -1,0 +1,61 @@
+{
+  "id": "2-7-5",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "original_success_observed": true,
+  "replica_rebuilt": false,
+  "ready_for_1_to_1": false,
+  "current_state": "Passed across full three-button route and matching continuation; independent eighth entry is visible on p1. Fifth replica pending. Earlier partial routes below remain historical observations.",
+  "evidence_policy": "Successful fifth passage and independent eighth entry are frozen in poki-part-two-seventh-5-source.json with56 verified hashes. Failed attempts remain in /tmp/poki-seventh-raw.",
+  "confirmed_solution": {
+    "source": "poki-part-two-seventh-5-source.json",
+    "buttons": "left192, right765, left192",
+    "return": "Drop at630 to ground; short jump at519 skips462 bottom launch; return to222 gap and touch left button again.",
+    "exit": "Move right after third contact; ride246 bottom and354 intermediate launch pads to the central door.",
+    "wall_bottom_sequence": [180, 144, 108, 0],
+    "center_block_remains": [462, 108, 36, 36],
+    "single_capture_complete": false,
+    "replica_verified": false
+  },
+  "spawn_after_effective_R": [366, 402, 12, 30],
+  "geometry_observed": {
+    "floor": [30, 432, 900, 72],
+    "door_grey": [468, 78, 24, 30],
+    "initial_center_side_walls": [[453, 0, 12, 180], [495, 0, 12, 180]],
+    "center_lower_block": [462, 108, 36, 36],
+    "launch_pads": [
+      [66, 426, 36], [246, 426, 36], [462, 426, 36], [678, 426, 36], [858, 426, 36],
+      [174, 354, 36], [750, 354, 36], [354, 318, 36], [570, 318, 36],
+      [66, 246, 36], [246, 246, 36], [678, 246, 36], [858, 246, 36],
+      [390, 174, 36], [534, 174, 36]
+    ],
+    "first_ground_button": [180, 420, 24, 12],
+    "second_ground_button_after_first_touch": [756, 420, 24, 12],
+    "left_upper_gun": [30, 108, 36, 36]
+  },
+  "verified_partial_routes": [
+    {
+      "capture": "/tmp/poki-seventh-raw/poki2-seventh5-right-route2.json",
+      "result": "Without buttons, reaches top-right pad and enclosure, then slides down its right wall and falls.",
+      "route": "From spawn run right toward582, stop; after318-pad contact and rising below270 run right, stop at666 so drift ends near678. On descent at207 immediately reverse left. Stop at558 so drift ends near546 on174 pad; rise below75 then move left. Wall blocks at507 until actor falls below180.",
+      "limits": "The first unoptimized target681 drifts to696 and reverses too late to land on534..570. Corrected666 threshold succeeds."
+    },
+    {
+      "capture": "/tmp/poki-seventh-raw/poki2-seventh5-real-button.json",
+      "result": "An actual first ground-button touch launches a homing projectile, moves the active button right, and reduces center wall bottom180 to144. Waiting at the first button dies.",
+      "route": "Use steer222 to fall through the gap between174..210 and246..282, then move left only when actor y>=396. Walking left at upper elevations skips the button."
+    },
+    {
+      "capture": "/tmp/poki-seventh-raw/poki2-seventh5-button-race.json",
+      "result": "Two actual ground contacts observed. Center side walls end near108 after second contact; central lower block108..144 remains. Leftward return dies near489,162 to the earlier projectile.",
+      "route": "Effective R; left to225 then steer222 until ground; left to192, immediately run right to804; steer810 until ground then left to765. Continue left and ride678 bottom,570 intermediate and534 upper pads; enclosure blocks at507 then projectile intercepts during drop near center.",
+      "limits": "Both button positions are depressed after second touch. Whether a third touch reactivates a button, how the central lower block clears, and the final exit path are unverified."
+    }
+  ],
+  "quality": {
+    "first_round": "Direct right bounce chain misses the top pad if reversal is late, then still blocks at the unmodified enclosure after timing repair.",
+    "comparison": "Actual ground-button contact versus apparent upper crossing: only ground contact relocates the button and changes the enclosure. First and second contact PNGs show36px reductions.",
+    "revision": "Drop through gaps before contacts, reverse earlier on678 pad, and keep moving after button activation.",
+    "second_round": "The revised short jump avoids central interception and reaches the third button. Independent PNGs confirm sidewalls180→144→108→0 and unchanged central block. Matching continuation reaches map and separate eighth entry; fifth original passed across two captures. Replica and exact1:1 remain unverified."
+  }
+}

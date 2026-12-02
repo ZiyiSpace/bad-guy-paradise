@@ -1,0 +1,45 @@
+if(state==='start'){
+  window.dispatchEvent(new KeyboardEvent('keydown',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));
+  mark('retry');
+}
+if(state==='retry'&&stateAge()>100){
+  window.dispatchEvent(new KeyboardEvent('keyup',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));
+  mark('ready');
+}
+if(state==='ready'&&stateAge()>550){capture('original-initial');send('left',true);mark('push-bottom');}
+if(state==='push-bottom'&&stateAge()>1400){send('jump',true);capture('mount-bottom');mark('bottom-hop');}
+if(state==='bottom-hop'&&stateAge()>180){send('jump',false);mark('walk-bottom');}
+if(state==='walk-bottom'&&pl&&pl.x<=660&&pl.y>=363&&pl.y<=369){release();mark('bottom-settle');}
+if(state==='bottom-settle'&&stateAge()>300){send('left',true);send('jump',true);mark('square-hop');}
+if(state==='square-hop'&&stateAge()>180){send('jump',false);mark('square-arrive');}
+if(state==='square-arrive'&&pl&&pl.x<=606){release();capture('square-arrival');mark('square-settle');}
+if(state==='square-settle'&&stateAge()>350){send('right',true);mark('square-right');}
+if(state==='square-right'&&pl&&pl.x>=624){send('jump',true);mark('lower-lip-hop');}
+if(state==='lower-lip-hop'&&stateAge()>180){send('jump',false);mark('push-lower-cap');}
+if(state==='push-lower-cap'&&pl&&pl.x>=741){release();capture('lower-cap-pushed-right');mark('lip-settle');}
+if(state==='lip-settle'&&stateAge()>350){send('right',true);send('jump',true);mark('lower-cap-hop');}
+if(state==='lower-cap-hop'&&stateAge()>180){send('jump',false);mark('lower-cap-walk');}
+if(state==='lower-cap-walk'&&pl&&pl.x>=876){release();capture('on-lower-cap');mark('lower-cap-settle');}
+if(state==='lower-cap-settle'&&stateAge()>350){send('right',true);send('jump',true);mark('ledge-hop');}
+if(state==='ledge-hop'&&stateAge()>180){send('jump',false);mark('ledge-arrive');}
+if(state==='ledge-arrive'&&pl&&pl.x>=909&&pl.y>=219&&pl.y<=225){release();capture('right-ledge');mark('ledge-settle');}
+if(state==='ledge-settle'&&stateAge()>350){send('left',true);send('jump',true);mark('upper-lip-hop');}
+if(state==='upper-lip-hop'&&stateAge()>180){send('jump',false);mark('upper-push');}
+if(state==='upper-push'&&pl&&pl.x<=786&&pl.y>=183&&pl.y<=192){release();capture('upper-cap-pushed-left');mark('upper-lip-settle');}
+if(state==='upper-lip-settle'&&stateAge()>350){send('left',true);send('jump',true);mark('upper-cap-hop');}
+if(state==='upper-cap-hop'&&stateAge()>180){send('jump',false);mark('upper-cap-walk');}
+if(state==='upper-cap-walk'&&pl&&pl.x<=660&&pl.y>=147&&pl.y<=153){release();capture('upper-cap-left-edge');mark('upper-cap-settle');}
+if(state==='upper-cap-settle'&&stateAge()>350){send('left',true);send('jump',true);mark('middle-hop');}
+if(state==='middle-hop'&&stateAge()>180){send('jump',false);mark('middle-push');}
+if(state==='middle-push'&&pl&&pl.x<=540&&pl.y>=111&&pl.y<=120){release();capture('middle-cap-pushed-left');mark('middle-lip-settle');}
+if(state==='middle-lip-settle'&&stateAge()>350){send('left',true);send('jump',true);mark('middle-cap-hop');}
+if(state==='middle-cap-hop'&&stateAge()>180){send('jump',false);mark('middle-cap-walk');}
+if(state==='middle-cap-walk'&&pl&&pl.x<=402&&pl.y>=75&&pl.y<=81){capture('middle-left-edge');mark('drop-left');}
+if(state==='drop-left'&&pl&&pl.x<=246&&pl.y>=252&&pl.y<=261){release();capture('on-left-cap');mark('left-settle');}
+if(state==='left-settle'&&stateAge()>350){send('left',true);mark('left-edge');}
+if(state==='left-edge'&&pl&&pl.x<=192){send('jump',true);capture('left-door-jump');mark('door-hop');}
+if(state==='door-hop'&&stateAge()>180){send('jump',false);mark('door-arrive');}
+if(state==='door-arrive'&&pl&&pl.x<=81){release();capture('door-approach');mark('door-settle');}
+if(progress[3]&&state!=='success'){release();capture('four-hud-marks');mark('success');}
+if(state==='success'&&stateAge()>850){capture('stable-next-room');stop=true;}
+if(pl&&pl.y>490&&!['retry','ready','success'].includes(state)){release();capture('fell');stop=true;}

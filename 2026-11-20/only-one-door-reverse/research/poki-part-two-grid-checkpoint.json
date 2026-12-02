@@ -1,0 +1,239 @@
+{
+  "active": "2-6-1",
+  "source_passed": [
+    "2-5-1",
+    "2-5-2",
+    "2-5-3",
+    "2-5-4",
+    "2-5-5"
+  ],
+  "replica_passed": [
+    "2-5-1",
+    "2-5-2",
+    "2-5-3",
+    "2-5-4",
+    "2-5-5"
+  ],
+  "counts": {
+    "canonical": 104,
+    "reference": 105,
+    "local_routes": 222
+  },
+  "browser_main_wins": 5,
+  "counterexample_checks": 11,
+  "browser_resets": 16,
+  "continuous_successor": "2-6-1",
+  "release_committed_pixels": 36,
+  "static_masks": [
+    {
+      "id": "2-5-1",
+      "pixels_compared": 419886,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          500,
+          396,
+          200,
+          108
+        ],
+        [
+          246,
+          72,
+          36,
+          36
+        ],
+        [
+          318,
+          396,
+          36,
+          36
+        ],
+        [
+          600,
+          105,
+          42,
+          30
+        ],
+        [
+          522,
+          210,
+          48,
+          48
+        ],
+        [
+          600,
+          321,
+          42,
+          39
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-1-initial.png",
+      "browser": "2-5-1-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-2",
+      "pixels_compared": 446688,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          498,
+          72,
+          36,
+          36
+        ],
+        [
+          498,
+          432,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-1-initial.png",
+      "browser": "2-5-2-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-3",
+      "pixels_compared": 447984,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          462,
+          36,
+          36,
+          36
+        ],
+        [
+          462,
+          432,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-1-initial.png",
+      "browser": "2-5-3-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-4",
+      "pixels_compared": 435024,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          498,
+          180,
+          36,
+          36
+        ],
+        [
+          426,
+          180,
+          36,
+          36
+        ],
+        [
+          786,
+          174,
+          108,
+          24
+        ],
+        [
+          210,
+          180,
+          36,
+          36
+        ],
+        [
+          642,
+          108,
+          36,
+          36
+        ],
+        [
+          102,
+          288,
+          36,
+          36
+        ],
+        [
+          390,
+          252,
+          36,
+          36
+        ],
+        [
+          714,
+          252,
+          36,
+          36
+        ],
+        [
+          426,
+          324,
+          36,
+          36
+        ],
+        [
+          786,
+          252,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-1-initial.png",
+      "browser": "2-5-4-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-5",
+      "pixels_compared": 445032,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          438,
+          294,
+          12,
+          30
+        ],
+        [
+          426,
+          324,
+          36,
+          36
+        ],
+        [
+          606,
+          360,
+          36,
+          72
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-1-initial.png",
+      "browser": "2-5-5-grid-browser-main-start.png"
+    }
+  ],
+  "frozen_raw_sha256_checked": 668,
+  "ready_for_1_to_1": false,
+  "quality": {
+    "first_round": "Frozen source routes, repeated 36px stops and release completion; deterministic route check.",
+    "comparison": "Grid commitment versus hover/jump; source per-pixel wall masks exposed top-room and stair silhouette mistakes.",
+    "revision": "Restore open top cells, separate gear pixels from walls, source 3px silhouettes and shared middle portal use counter.",
+    "second_round": "Current native browser four main wins, seven counterexamples/alternative sequence, eleven R resets, one continuous automatic chain, partial-key-release check and 222/222 routes.",
+    "source_fifth": {
+      "first_round": "Controlled block moved without horizontal carriage; native held-key comparison reproduced the falling character.",
+      "comparison": "Matched public walkthrough exposed the upper companion omitted by earlier low-height routes.",
+      "second_round": "Poki original six-cell lift, side transport, single-cell withdrawal, visible falling door entry and completed-door map."
+    },
+    "fifth_build": {
+      "first_round": "Data-driven controlled platform, source-derived upper companion and gravity; deterministic routes.",
+      "comparison": "Independent source/browser masks exposed retracting boundary nubs that initial masks missed.",
+      "revision": "Restore input-dependent left-nub retraction and the shortened top nub from frozen PNGs.",
+      "second_round": "Current native browser main/four alternatives/five R resets, five-stage automatic chain, initial and moved-block masks and all 222 routes."
+    }
+  },
+  "remaining": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。",
+  "phase": "continue-sixth-after-five-grid-builds",
+  "original_fifth_capture_segments": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth5-drop-continuation.json"
+  ],
+  "original_fifth_map": "poki-live/part-two-fifth-door-raw/poki2-fifth5-map-confirmation-4-map-confirmed.png",
+  "motion_comparison": "../../only-one-door-replica/tests/poki-part-two-grid-fifth-motion-comparison.json"
+}

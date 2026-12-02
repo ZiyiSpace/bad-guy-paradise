@@ -1,0 +1,322 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 59.099999994039536,
+      "state": "start",
+      "player": {
+        "x": 78,
+        "y": 330,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 0,
+          "ranges": []
+        },
+        {
+          "y": 36,
+          "ranges": []
+        },
+        {
+          "y": 108,
+          "ranges": []
+        },
+        {
+          "y": 144,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 348,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": [
+            [
+              0,
+              858
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 372,
+          "ranges": [
+            [
+              0,
+              858
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 384,
+          "ranges": [
+            [
+              0,
+              858
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 396,
+          "ranges": [
+            [
+              0,
+              858
+            ],
+            [
+              864,
+              888
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 408,
+          "ranges": [
+            [
+              0,
+              861
+            ],
+            [
+              891,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 420,
+          "ranges": [
+            [
+              0,
+              861
+            ],
+            [
+              891,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 432,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 468,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 504,
+          "ranges": [
+            [
+              0,
+              960
+            ]
+          ]
+        }
+      ],
+      "progress": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "door": {
+        "x": 864,
+        "y": 402,
+        "w": 24,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "source-entry-3-5-4-fresh-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 29376864.599999994
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 29376875.799999982
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 29376885.099999994
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 29376928.699999988
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 29376938.299999982
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 29376948.699999988
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 29376864.599999994,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 29376875.799999982,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 29376885.099999994,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 29376928.699999988,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 29376938.199999988,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 29376948.699999988,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": true,
+    "resetDomKey": true,
+    "solidRgb": [
+      162,
+      90,
+      50
+    ],
+    "every": 0,
+    "duration": 3000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      0,
+      36,
+      108,
+      144,
+      180,
+      216,
+      252,
+      288,
+      324,
+      348,
+      360,
+      372,
+      384,
+      396,
+      408,
+      420,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-fifth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "tag": "source-entry-3-5-4-fresh",
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-third-fourth-door-third-entry-action.js",
+    "directDomKeys": false,
+    "nativeCdp": true,
+    "nativeJump": true,
+    "nativeBridge": true,
+    "nativeOnly": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "jumpFirst": true,
+    "shortRetry": true,
+    "frameClock": true,
+    "leanUpper": true
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

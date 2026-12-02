@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "canonical_source_and_local_routes": 93,
+    "reference_implementations": 94,
+    "actual_runtime_routes": 222,
+    "additional_original_only_routes": 0
+  },
+  "browser_main_wins": 1,
+  "browser_wrong_route_deaths": 2,
+  "local_only_missed_door": 1,
+  "browser_resets": 4,
+  "wiki_local_links": 328,
+  "broken_links": [],
+  "terrain_iou": 1.0,
+  "ready_for_1_to_1": false,
+  "next": {
+    "id": "2-3-5",
+    "original_success_observed": false,
+    "replica_rebuilt": false,
+    "initial_spawn": [
+      114,
+      402,
+      12,
+      30
+    ],
+    "initial_door": [
+      858,
+      396,
+      36,
+      36
+    ],
+    "initial_description": "左右下廊连着竖井，中央高墙；正在实玩升台与顶廊重组。",
+    "latest_source": "poki4-tunnels-stage5-entry.json",
+    "remaining": "实玩第五关完整主路和错路，替换旧模板；继续全部后续主线，再补未决原作片段、动态参数、总数和手机。"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "comparisons": [
+    {
+      "id": "2-4-1",
+      "dynamic": false,
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-0-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-1-rotations-browser-main-start.png",
+      "hud_rows_excluded": 72,
+      "doors_excluded": true,
+      "ready_for_1_to_1": false,
+      "comparison": "2-4-1-rotations-initial-source-local.png"
+    },
+    {
+      "id": "2-4-2",
+      "dynamic": false,
+      "terrain_iou": 1.0,
+      "changed_pixels": 0,
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage2-straight-0-initial.png",
+      "local": "../../only-one-door-replica/tests/2-4-2-rotations-browser-main-start.png",
+      "hud_rows_excluded": 72,
+      "doors_excluded": true,
+      "ready_for_1_to_1": false,
+      "comparison": "2-4-2-rotations-initial-source-local.png"
+    },
+    {
+      "id": "2-4-1",
+      "dynamic": true,
+      "terrain_iou": 0.9986737400530504,
+      "changed_pixels": 225,
+      "source": "poki-live/part-two-fourth-door-raw/poki4-stage1-straight-6-frame-72.png",
+      "local": "../../only-one-door-replica/tests/2-4-1-rotations-browser-main-left-exit-exposed.png",
+      "hud_rows_excluded": 72,
+      "doors_excluded": true,
+      "ready_for_1_to_1": false,
+      "comparison": "2-4-1-rotations-angle44-source-local.png"
+    }
+  ],
+  "wall_fit": {
+    "center": [
+      12.003595653480383,
+      197.2495312620803
+    ],
+    "half_width": 125.9801653753969,
+    "sum_squared_residual": 0.02373329398644855,
+    "edge_fits": [
+      {
+        "file": "poki4-stage1-straight-3-frame-36.png",
+        "angle_degrees": 14.191664891602336,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-4-frame-48.png",
+        "angle_degrees": 24.01340581156546,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-5-frame-60.png",
+        "angle_degrees": 33.79645644581579,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-6-frame-72.png",
+        "angle_degrees": 43.92828723542392,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-7-frame-84.png",
+        "angle_degrees": 53.6448673367735,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-8-frame-96.png",
+        "angle_degrees": 63.79769744554245,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-9-frame-108.png",
+        "angle_degrees": 73.57050672327509,
+        "samples": 74
+      },
+      {
+        "file": "poki4-stage1-straight-10-frame-120.png",
+        "angle_degrees": 83.31141276132739,
+        "samples": 30
+      }
+    ]
+  },
+  "limit": "Initial terrain only matches exactly. One wall angle is compared independently; it does not establish angular timing, collision, complete outline, door/HUD or phone fidelity.",
+  "ready_for_1_to_1": false
+}

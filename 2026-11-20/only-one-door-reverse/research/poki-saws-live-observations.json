@@ -1,0 +1,512 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "door_no": 11,
+  "status": "original-five-stage-main-routes-and-local-browser-verified; exact-fidelity-and-branches-pending",
+  "ready": false,
+  "verified_total_levels": null,
+  "measurement_space": "960x540 visible Canvas, brown=(114,79,58), background=(249,190,119)",
+  "collection": "Normal gameplay keyboard and visible Canvas pixels only; no original engine, level API, or storage inspection.",
+  "raw_directory": "poki-live/eleventh-door-raw",
+  "physics_caveat": "Sampler reduces rendered FPS and sometimes pauses a frame. Wall-clock rates are not directly original physics constants. Preserve measured coordinates, per-frame trajectories, and uncertainty; compare local physical behavior before choosing constants.",
+  "stages": [
+    {
+      "id": "1-11-1",
+      "original_solution_verified": true,
+      "geometry": {
+        "room": {
+          "left": 30,
+          "right": 930,
+          "ceiling": 36
+        },
+        "floor": {
+          "x": 66,
+          "y": 360,
+          "w": 828,
+          "h": 108
+        },
+        "idle_black_player": {
+          "x": 142,
+          "y": 331,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 822,
+          "y": 324,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "A radius-about-18 saw is half embedded in the floor and moves horizontally even while the player is stationary.",
+        "Observed turning centers are approximately 282 and 678; these are bounds, not a verified spawn phase.",
+        "After the player crosses it, it stops near the crossing position. In the successful sample its visible left edge is about 500, center about 518.",
+        "It later grows to radius about 38 and chases right. Player can outrun this chase and enter the exit."
+      ],
+      "evidence": {
+        "walk_failure": "poki11-1-approach-and-stop.json",
+        "idle_control": "poki11-1-idle-cycle.json",
+        "crossing": "poki11-1-first-crossing.json",
+        "successor": "poki11-1-exit-confirmation.json"
+      },
+      "audit": "Crossing sampler's terminal 'failed' is a false classification of player disappearance into the door. The independent successor frame shows two filled progress cells and a different floor.",
+      "pending": [
+        "Exact motion origin/phase, crossing trigger, growth delay, growth rate, chase speed, and collision radius."
+      ],
+      "local_reconstruction_verified": true,
+      "local_validation_scope": "主要解法、对应死亡反例、浏览器过门和截图；未包括所有支路和精确参数。",
+      "local_evidence": [
+        "poki-live/eleventh-door-raw/poki11-1-approach-and-stop.json",
+        "poki-live/eleventh-door-raw/poki11-1-idle-cycle.json",
+        "poki-live/eleventh-door-raw/poki11-1-first-crossing.json",
+        "poki-live/eleventh-door-raw/poki11-1-exit-confirmation.json",
+        "../../only-one-door-replica/tests/1-11-1-saws-start.png",
+        "../../only-one-door-replica/tests/1-11-1-saws-event-0.png",
+        "../../only-one-door-replica/tests/poki-saws-browser.json",
+        "../../only-one-door-replica/tests/poki-saws-fidelity-second.log",
+        "poki-saws-jump-comparison.json",
+        "poki-saws-terrain-comparison.json"
+      ],
+      "local_physics_comparison": {
+        "jump": "旧565/3200弧横移140，当前893.41684546/8569.11870782弧横移约83；y(x)误差18.17→1.15像素，未包含精确动画碰撞。",
+        "fall": "可见连续落速15像素/样本，跑速约6像素/样本，对应本地400跑速下1000落速上限。",
+        "source_constants_verified": false
+      }
+    },
+    {
+      "id": "1-11-2",
+      "original_solution_verified": true,
+      "geometry": {
+        "room": {
+          "left": 30,
+          "right": 930,
+          "ceiling": 36
+        },
+        "floor": {
+          "x": 102,
+          "y": 360,
+          "w": 756,
+          "h": 108
+        },
+        "idle_black_player": {
+          "x": 142,
+          "y": 331,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 822,
+          "y": 324,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Small saw oscillates in a narrow interval. Observed visible left-edge limits 300 and 408 imply center limits about 318 and 426.",
+        "Jumping too early as the saw retreats fails; jumping near its left reversal also lets it catch the landing.",
+        "Successful first crossing: wait near x264, run when saw's visible left edge approaches394 moving right, jump near x298.",
+        "After crossing, saw stops. Successful sample freezes at visible x330, center about348.",
+        "Further right movement releases a much faster rear charge. In the sampled route movement begins between player samples x556 and x560.",
+        "Jump over the rear charge when the gap behind the player is about85. The saw passes ahead.",
+        "The saw stops farther right and grows after the player enters the exit. The successor is the third stage."
+      ],
+      "evidence": {
+        "early_jump_failure": "poki11-2-first-crossing.json",
+        "left_turn_failure": "poki11-2-head-on-crossing.json",
+        "rear_charge_failure": "poki11-2-wait-turn-crossing.json",
+        "two_jump_route": "poki11-2-double-crossing.json",
+        "successor": "poki11-2-successor-confirmation.json"
+      },
+      "audit": "Two-jump sample's late 'death-particles' is a false classification of the devil-face level transition. The independent successor frame has three filled progress cells.",
+      "pending": [
+        "Crossing-relative stop condition, rear charge trigger precision, target center, subsequent growth limit and timing, physics constants."
+      ],
+      "local_reconstruction_verified": true,
+      "local_validation_scope": "主要解法、对应死亡反例、浏览器过门和截图；未包括所有支路和精确参数。",
+      "local_evidence": [
+        "poki-live/eleventh-door-raw/poki11-2-first-crossing.json",
+        "poki-live/eleventh-door-raw/poki11-2-head-on-crossing.json",
+        "poki-live/eleventh-door-raw/poki11-2-wait-turn-crossing.json",
+        "poki-live/eleventh-door-raw/poki11-2-double-crossing.json",
+        "poki-live/eleventh-door-raw/poki11-2-successor-confirmation.json",
+        "../../only-one-door-replica/tests/1-11-2-saws-start.png",
+        "../../only-one-door-replica/tests/1-11-2-saws-event-0.png",
+        "../../only-one-door-replica/tests/1-11-2-saws-event-1.png",
+        "../../only-one-door-replica/tests/1-11-2-saws-event-2.png",
+        "../../only-one-door-replica/tests/1-11-2-saws-event-3.png",
+        "../../only-one-door-replica/tests/poki-saws-browser.json",
+        "../../only-one-door-replica/tests/poki-saws-fidelity-second.log",
+        "poki-saws-jump-comparison.json",
+        "poki-saws-terrain-comparison.json"
+      ],
+      "local_physics_comparison": {
+        "jump": "旧565/3200弧横移140，当前893.41684546/8569.11870782弧横移约83；y(x)误差18.17→1.15像素，未包含精确动画碰撞。",
+        "fall": "可见连续落速15像素/样本，跑速约6像素/样本，对应本地400跑速下1000落速上限。",
+        "source_constants_verified": false
+      }
+    },
+    {
+      "id": "1-11-3",
+      "original_solution_verified": true,
+      "geometry": {
+        "room": {
+          "left": 30,
+          "right": 930,
+          "ceiling": 36
+        },
+        "left_floor": {
+          "x": 0,
+          "y": 288,
+          "w": 138
+        },
+        "middle_platform": {
+          "x": 174,
+          "y": 288,
+          "w": 612,
+          "h": 72
+        },
+        "lower_floor": {
+          "x": 138,
+          "y": 396,
+          "w": 684
+        },
+        "right_floor": {
+          "x": 822,
+          "y": 288,
+          "w": 138
+        },
+        "idle_black_player": {
+          "x": 70,
+          "y": 259,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 252,
+          "w": 36,
+          "h": 36
+        },
+        "saw_center": {
+          "x": 480,
+          "y": 288
+        },
+        "lower_right_unverified_spring_glyph": {
+          "bar": [
+            786,
+            389,
+            36,
+            2
+          ],
+          "base": [
+            800,
+            391,
+            8,
+            5
+          ]
+        }
+      },
+      "mechanic": [
+        "Center saw initially grows from a small radius to about64.",
+        "Approaching around x330 makes it shrink to about18. It stays small long enough for a deliberate jump.",
+        "Waiting beside it eventually fails: it grows much larger, to about133 in the continuous successful sample, and later moves left.",
+        "Successful route: jump first36-wide gap near x108; approach x328 and wait for shrink; run and jump near x427 across the small saw; continue and jump the exit gap near x757; enter the right door.",
+        "Stable later progress confirms the next maze is stage4, not a hidden continuation of stage3."
+      ],
+      "evidence": {
+        "shrink_after_approach": "poki11-3-large-saw-approach.json",
+        "waiting_failure": "poki11-3-small-saw-crossing-final.png",
+        "shrink_then_regrowth": "poki11-3-shrink-and-left-charge.json",
+        "complete_top_route": "poki11-3-continuous-top-route.json",
+        "maze_retry": "poki11-3-maze-retry-confirmation.json",
+        "stable_fourth_progress": "poki11-maze-stable-progress.json"
+      },
+      "audit": "The first maze frames retain three progress cells during the animation; the stable progress sample later has four. A low scan top and a held right key also let the sampler run into a maze death; that is not a failed stage3 solution.",
+      "pending": [
+        "Initial growth trigger/time, shrink exact threshold, hold duration, final growth rate and leftward motion, lower-right small bars."
+      ],
+      "local_reconstruction_verified": true,
+      "local_validation_scope": "主要解法、对应死亡反例、浏览器过门和截图；未包括所有支路和精确参数。",
+      "local_evidence": [
+        "poki-live/eleventh-door-raw/poki11-3-large-saw-approach.json",
+        "poki-live/eleventh-door-raw/poki11-3-small-saw-crossing-final.png",
+        "poki-live/eleventh-door-raw/poki11-3-shrink-and-left-charge.json",
+        "poki-live/eleventh-door-raw/poki11-3-continuous-top-route.json",
+        "poki-live/eleventh-door-raw/poki11-3-maze-retry-confirmation.json",
+        "poki-live/eleventh-door-raw/poki11-maze-stable-progress.json",
+        "../../only-one-door-replica/tests/1-11-3-saws-start.png",
+        "../../only-one-door-replica/tests/1-11-3-saws-event-0.png",
+        "../../only-one-door-replica/tests/1-11-3-saws-event-1.png",
+        "../../only-one-door-replica/tests/poki-saws-browser.json",
+        "../../only-one-door-replica/tests/poki-saws-fidelity-second.log",
+        "poki-saws-jump-comparison.json",
+        "poki-saws-terrain-comparison.json"
+      ],
+      "local_physics_comparison": {
+        "jump": "旧565/3200弧横移140，当前893.41684546/8569.11870782弧横移约83；y(x)误差18.17→1.15像素，未包含精确动画碰撞。",
+        "fall": "可见连续落速15像素/样本，跑速约6像素/样本，对应本地400跑速下1000落速上限。",
+        "source_constants_verified": false
+      }
+    },
+    {
+      "id": "1-11-4",
+      "original_solution_verified": true,
+      "geometry": {
+        "ceiling": 36,
+        "start_corridor": {
+          "x": 30,
+          "y": 36,
+          "w": 180,
+          "h": 36
+        },
+        "left_shaft": {
+          "x": 138,
+          "y": 72,
+          "w": 72,
+          "h": 360
+        },
+        "bottom_corridor": {
+          "x": 138,
+          "y": 396,
+          "w": 432,
+          "h": 36
+        },
+        "right_ladder": {
+          "x": 534,
+          "y": 288,
+          "w": 36,
+          "bar_tops": [
+            288,
+            324,
+            360,
+            396
+          ]
+        },
+        "middle_corridor": {
+          "x": 246,
+          "y": 252,
+          "w": 324,
+          "h": 36
+        },
+        "left_ladder": {
+          "x": 246,
+          "y": 144,
+          "w": 36,
+          "bar_tops": [
+            144,
+            180,
+            216,
+            252
+          ]
+        },
+        "upper_corridor": {
+          "x": 246,
+          "y": 108,
+          "w": 396,
+          "h": 36
+        },
+        "right_drop": {
+          "x": 606,
+          "y": 144,
+          "w": 36,
+          "h": 288
+        },
+        "exit_room": {
+          "x": 606,
+          "y": 324,
+          "w": 324,
+          "h": 108
+        },
+        "idle_black_player_visible_under_hud": {
+          "x": 106,
+          "y": 61,
+          "w": 11,
+          "h": 11
+        },
+        "physical_spawn_inferred": {
+          "x": 106,
+          "y": 43
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 396,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Two radius-about28 saws start embedded in opposite shaft walls at y144 and y342. They remain fixed while the player is idle.",
+        "Entering and descending switches the shaft threats. Successful descent uses the right side for the upper saw, then moves left after player y204 for the lower saw.",
+        "The thin segmented bars can be climbed in36-unit steps, with repeated separate jump presses.",
+        "A saw emerges at the right ladder near its top. Turn left as soon as reaching the middle corridor rather than pausing or continuing to jump.",
+        "Climb the second ladder and move right through the upper corridor. A wall saw appears there after the descent.",
+        "A final small floor saw around x714 appears in the exit room. Jump immediately after landing near x666 before crossing it.",
+        "The complete ready-gated route ends with five filled cells and the fifth-stage room.",
+        "右梯伏击锯在y342露出后向上逼近；失败图中圆心约y296，立即左转可逃。上层落井后的左墙锯圆心约606/180。"
+      ],
+      "evidence": {
+        "idle_saws": "poki11-4-idle-saw-positions.json",
+        "successful_shaft_descent": "poki11-4-shaft-side-switching.json",
+        "right_ladder_ambush_failure": "poki11-4-continuous-maze-route.json",
+        "final_room_ambush_failure": "poki11-4-top-ladder-immediate-turn.json",
+        "complete_route": "poki11-4-ready-gated-complete-route.json"
+      },
+      "audit": "Immediate Space while death animation was still active did not reliably restart. Start controller only after a narrow player is visibly back at the start and fourth cell is filled. Bar rendering and one-way collision semantics need local verification.",
+      "pending": [
+        "Exact wall-saw endpoints and y-trigger conditions, ladder ambush timing, final spike/saw trigger, segmented bar collision/rendering detail."
+      ],
+      "local_reconstruction_verified": true,
+      "local_validation_scope": "主要解法、对应死亡反例、浏览器过门和截图；未包括所有支路和精确参数。",
+      "local_evidence": [
+        "poki-live/eleventh-door-raw/poki11-4-idle-saw-positions.json",
+        "poki-live/eleventh-door-raw/poki11-4-shaft-side-switching.json",
+        "poki-live/eleventh-door-raw/poki11-4-continuous-maze-route.json",
+        "poki-live/eleventh-door-raw/poki11-4-top-ladder-immediate-turn.json",
+        "poki-live/eleventh-door-raw/poki11-4-ready-gated-complete-route.json",
+        "../../only-one-door-replica/tests/1-11-4-saws-start.png",
+        "../../only-one-door-replica/tests/1-11-4-saws-event-0.png",
+        "../../only-one-door-replica/tests/1-11-4-saws-event-1.png",
+        "../../only-one-door-replica/tests/1-11-4-saws-event-2.png",
+        "../../only-one-door-replica/tests/1-11-4-saws-event-3.png",
+        "../../only-one-door-replica/tests/poki-saws-browser.json",
+        "../../only-one-door-replica/tests/poki-saws-fidelity-second.log",
+        "poki-saws-jump-comparison.json",
+        "poki-saws-terrain-comparison.json"
+      ],
+      "local_physics_comparison": {
+        "jump": "旧565/3200弧横移140，当前893.41684546/8569.11870782弧横移约83；y(x)误差18.17→1.15像素，未包含精确动画碰撞。",
+        "fall": "可见连续落速15像素/样本，跑速约6像素/样本，对应本地400跑速下1000落速上限。",
+        "source_constants_verified": false
+      }
+    },
+    {
+      "id": "1-11-5",
+      "original_solution_verified": true,
+      "geometry": {
+        "upper_left_ceiling": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 108
+        },
+        "upper_left_floor": {
+          "x": 0,
+          "y": 144,
+          "w": 210,
+          "h": 252
+        },
+        "lower_left_floor": {
+          "x": 0,
+          "y": 432,
+          "w": 210
+        },
+        "room_ceiling": {
+          "x": 174,
+          "y": 0,
+          "w": 612,
+          "h": 36
+        },
+        "upper_right_ceiling": {
+          "x": 786,
+          "y": 0,
+          "w": 174,
+          "h": 180
+        },
+        "middle_right_wall": {
+          "x": 786,
+          "y": 216,
+          "w": 174,
+          "h": 144
+        },
+        "lower_right_wall_extension": {
+          "x": 930,
+          "y": 360,
+          "w": 30,
+          "h": 36
+        },
+        "exit_floor": {
+          "x": 822,
+          "y": 432,
+          "w": 138
+        },
+        "idle_black_player": {
+          "x": 142,
+          "y": 115,
+          "w": 11,
+          "h": 29
+        },
+        "door_outer": {
+          "x": 858,
+          "y": 396,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "mechanic": [
+        "Ordinary rightward running falls into the large central void. The upper left edge x0 is blocked; it does not wrap.",
+        "Large radius-about38 wheels appear after progressing to the edge. At least three separate centers were observed at y162, y234, and y450.",
+        "The first upper wheel is a moving support. Jumping onto it and releasing every key leaves the player carried at top y97.",
+        "Upper wheel moves right, turns at the right side, then returns left at the same height. It does not turn downward.",
+        "Another wheel crosses leftward at y234; a later lower support moves right at y450. A combined bounding box/centroid wrongly merged separate wheels in the initial probe.",
+        "Successful solution: approach edge and stop near x190; wait for upper wheel's clipped visible centroid around112 then jump; ride upper wheel through its reversal; when the lower wheel is about60..110 pixels left of the rider, briefly step right off the returning upper wheel for3 sampled frames, then release input.",
+        "The player falls onto the lower wheel at y385 and is carried right. Near x795, move right toward the lower exit. The complete sample reaches the world map with the next door selected."
+      ],
+      "evidence": {
+        "fall_failure": "poki11-5-current-state-final.png",
+        "spawn": "poki11-5-restart-spawn.json",
+        "left_boundary": "poki11-5-left-corridor-probe.json",
+        "bad_early_jump": "poki11-5-first-gap-jump.json",
+        "wheel_support_contact": "poki11-5-wheel-contact-probe.json",
+        "one_use_no_relaunch": [
+          "poki11-5-full-wheel-route.json",
+          "poki11-5-jump-launched-wheel-route.json"
+        ],
+        "separate_rows": "poki11-5-wheel-rows-separate-tracking.json",
+        "successful_transfer": "poki11-5-upper-to-lower-transfer.json",
+        "map_success": "poki11-5-upper-to-lower-transfer-final.png"
+      },
+      "audit": "Successful transfer's terminal 'missing-player-unresolved' denotes the world map, not death. The recorded frames include landing on the lower wheel and approaching the lower door. Pressing Space while alive does not reset a spent wheel cycle. Never use the map tombstone number as the total level count: it changed from182 to197 while deaths accumulated.",
+      "pending": [
+        "Wheel spawn triggers/delays, movement rates and turn centers, support vs side-contact collision semantics, middle wheel hazard/support behavior, repeat source route from another retry."
+      ],
+      "local_reconstruction_verified": true,
+      "local_validation_scope": "主要解法、对应死亡反例、浏览器过门和截图；未包括所有支路和精确参数。",
+      "local_evidence": [
+        "poki-live/eleventh-door-raw/poki11-5-current-state-final.png",
+        "poki-live/eleventh-door-raw/poki11-5-restart-spawn.json",
+        "poki-live/eleventh-door-raw/poki11-5-left-corridor-probe.json",
+        "poki-live/eleventh-door-raw/poki11-5-first-gap-jump.json",
+        "poki-live/eleventh-door-raw/poki11-5-wheel-contact-probe.json",
+        "poki-live/eleventh-door-raw/poki11-5-full-wheel-route.json",
+        "poki-live/eleventh-door-raw/poki11-5-jump-launched-wheel-route.json",
+        "poki-live/eleventh-door-raw/poki11-5-wheel-rows-separate-tracking.json",
+        "poki-live/eleventh-door-raw/poki11-5-upper-to-lower-transfer.json",
+        "poki-live/eleventh-door-raw/poki11-5-upper-to-lower-transfer-final.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-start.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-event-0.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-upper-ride.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-event-1.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-transfer.png",
+        "../../only-one-door-replica/tests/1-11-5-saws-lower-ride.png",
+        "../../only-one-door-replica/tests/poki-saws-browser.json",
+        "../../only-one-door-replica/tests/poki-saws-fidelity-second.log",
+        "poki-saws-jump-comparison.json",
+        "poki-saws-terrain-comparison.json"
+      ],
+      "local_physics_comparison": {
+        "jump": "旧565/3200弧横移140，当前893.41684546/8569.11870782弧横移约83；y(x)误差18.17→1.15像素，未包含精确动画碰撞。",
+        "fall": "可见连续落速15像素/样本，跑速约6像素/样本，对应本地400跑速下1000落速上限。",
+        "source_constants_verified": false
+      }
+    }
+  ],
+  "quality": {
+    "first_round": "Visible source geometry and normal gameplay failure/idle/crossing probes.",
+    "substantive_comparison": "Stationary vs moving saw behavior; retreating vs head-on jumps; combined wheel centroid vs separately sampled height bands; riding continuously vs transferring.",
+    "second_round": "Successor stages independently confirmed, fourth stage solved from ready-gated retry, fifth transfer landed on the lower support and reached the map.；当前本地修订后五关浏览器通过，左右换边、停锯后追、缩锯久等、爬梯上移锯及上下换乘分支通过。",
+    "local_verification": "五关可见浏览器过门、八组错误分支、222路线；比较旧/拟合/离散补偿跳弧，当前地形像素对照。仍有明确支路缺口。",
+    "completion": "Full requested game and exact1:1 fidelity are still incomplete."
+  }
+}

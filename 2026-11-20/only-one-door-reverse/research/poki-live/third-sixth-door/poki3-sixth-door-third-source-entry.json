@@ -1,0 +1,199 @@
+{
+  "state": "start",
+  "records": [
+    {
+      "frame": 1,
+      "at": 29.700000017881393,
+      "state": "start",
+      "player": {
+        "x": 60,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 168,
+          "ranges": []
+        },
+        {
+          "y": 171,
+          "ranges": []
+        },
+        {
+          "y": 174,
+          "ranges": []
+        },
+        {
+          "y": 180,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": [
+            [
+              897,
+              924
+            ]
+          ]
+        },
+        {
+          "y": 324,
+          "ranges": [
+            [
+              0,
+              174
+            ],
+            [
+              894,
+              930
+            ]
+          ]
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki3-sixth-door-third-source-entry-0-entry.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 33302770.099999994
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 33302779.599999994
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 33302798.299999982
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 33302769.900000006,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 33302779.599999994,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 33302798.299999982,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": false,
+    "solidRgb": [
+      153,
+      70,
+      38
+    ],
+    "every": 0,
+    "duration": 1000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      168,
+      171,
+      174,
+      180,
+      216,
+      240,
+      252,
+      288,
+      324,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-sixth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-visible-entry-only-action.js",
+    "tag": "poki3-sixth-door-third-source-entry",
+    "nativeCdp": true,
+    "nativeOnly": true,
+    "directDomKeys": false,
+    "nativeJump": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "frameClock": true,
+    "nativeReset": false
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

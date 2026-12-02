@@ -1,0 +1,37 @@
+{
+  "scope": "Third chapter ordinary door 13: five local rooms reconstructed and natively playable; original equivalence and physical phone pending.",
+  "browser": {"taskSpaceId":23,"local":"p1","source":null,"guide":"p2"},
+  "browserRecovery": "Previous space 17 disappeared. Restored a local page in a new task space for the same task. Unrelated user/browser tasks were not operated.",
+  "playableURL": "http://127.0.0.1:8775/",
+  "source": {
+    "guideURL": "https://www.bilibili.com/video/BV1JpuE6kErU/",
+    "frames": "poki-live/third-thirteenth/",
+    "measurements": "poki-live/third-thirteenth/player-track.json",
+    "registeredGeometry": "poki-live/third-thirteenth/stitched-geometry.json",
+    "method": "Visible video pixels only. No original engine, asset, storage or hidden game-state reads.",
+    "notVerified": [
+      "Original native controls and trigger bounds",
+      "Exact first-room gap and arch transformation",
+      "Circle-array motion phase, edge shortcut and enlargement trigger",
+      "Fifth-room ascending input model, disappearing geometry and final door position",
+      "Physical phone controls and fidelity"
+    ]
+  },
+  "local": {
+    "module": "../../only-one-door-replica/outputs/js/part-three-thirteenth.js",
+    "geometryModule": "../../only-one-door-replica/outputs/js/part-three-thirteenth-geometry.js",
+    "secondRound": "../../only-one-door-replica/tests/poki-third-thirteenth-second-round.json",
+    "checks": "All five routes at 30/60/120 Hz, unsafe-input counterexamples, reset/data isolation, signed scrolling, upper world bound and twelve prior rooms passed.",
+    "native": [
+      {"id":"3-13-1","time":19.65833333333286,"trustedKeys":28,"evidence":"poki-third-thirteenth-1-native-1795836642622.json"},
+      {"id":"3-13-2","time":14.716666666666471,"trustedKeys":22,"evidence":"poki-third-thirteenth-2-native-1795836657358.json"},
+      {"id":"3-13-3","time":18.03333333333295,"trustedKeys":8,"evidence":"poki-third-thirteenth-3-native-1795836675407.json"},
+      {"id":"3-13-4","time":11.791666666666638,"trustedKeys":150,"evidence":"poki-third-thirteenth-4-native-1795836687205.json"},
+      {"id":"3-13-5","time":19.799999999999518,"trustedKeys":76,"evidence":"poki-third-thirteenth-5-native-1795836707008.json"}
+    ],
+    "nativeMethod": "Current browser animation loop and trusted native keyboard; ordinary level selection, no world mutation/manual physics stepping during the route.",
+    "visualInspection": "../../only-one-door-replica/tests/poki-third-thirteenth-native-contact.png"
+  },
+  "phone": "adb devices -l returned no connected device.",
+  "remaining": "Third chapter doors 14,15,16; fidelity/original verification and physical phone. No overall completion claim."
+}

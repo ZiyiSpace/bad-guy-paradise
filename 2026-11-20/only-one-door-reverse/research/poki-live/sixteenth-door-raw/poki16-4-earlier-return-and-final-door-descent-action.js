@@ -1,0 +1,74 @@
+if(state==='start'){
+ if(prompt>30){send('jump',true);mark('ready');}
+ else if(pl&&pl.x<100&&pl.y>=216&&pl.y<=228){mark('prepare');}
+ else{send('left',true);mark('reset-via-death');}
+}
+if(state==='reset-via-death'&&prompt>30){release();send('jump',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+4){release();mark('prepare');}
+if(state==='prepare'&&count>=arrivalFrame+20){capture('retry-idle');send('right',true);mark('first-button-approach');}
+if(state==='first-button-approach'&&pl&&pl.x>=210&&pl.w<32){release();send('jump',true);mark('first-flip');capture('first-flip');}
+if(state==='first-flip'&&count>=arrivalFrame+4){send('jump',false);mark('first-button-wait');}
+if(state==='first-button-wait'&&pl&&pl.y>=285&&pl.y<=294&&pl.w<32&&count>=arrivalFrame+20){
+ capture('first-button-contact');mark('first-button-settle');}
+if(state==='first-button-settle'&&count>=arrivalFrame+3){
+send('right',true);send('jump',true);mark('second-flip-moving');}
+if(state==='second-flip-moving'&&count>=arrivalFrame+4){send('jump',false);mark('middle-button-align');}
+if(state==='middle-button-align'&&pl&&pl.x>=318&&pl.w<32){send('right',false);mark('middle-button-land');}
+if(state==='middle-button-land'&&pl&&pl.y>=201&&pl.y<=222&&pl.w<32){
+ capture('middle-button-contact');mark('middle-button-settle');}
+if(state==='middle-button-settle'&&count>=arrivalFrame+2){
+ send('jump',true);mark('third-flip-moving');}
+if(state==='third-flip-moving'&&count>=arrivalFrame+4){send('jump',false);mark('third-flip-clear-saw');}
+if(state==='third-flip-clear-saw'&&pl&&pl.y<=165&&pl.w<32){send('right',true);mark('right-under-beam');capture('above-middle-saw');}
+if(state==='right-under-beam'&&pl&&pl.x>=540&&pl.w<32){
+ release();send('jump',true);mark('avoid-lower-return');capture('lower-return-flip');}
+if(state==='avoid-lower-return'&&count>=arrivalFrame+4){send('jump',false);mark('lower-return-fall');}
+if(state==='lower-return-fall'&&pl&&pl.y>=360&&pl.w<32){send('right',true);mark('run-after-lower-return');}
+if(state==='run-after-lower-return'&&pl&&pl.x>=822&&pl.y>=207&&pl.y<=228&&pl.w<32){
+ release();send('jump',true);mark('last-button-flip');capture('last-button-flip');}
+if(state==='last-button-flip'&&count>=arrivalFrame+4){send('jump',false);mark('third-button-land');}
+if(state==='third-button-land'&&pl&&pl.y>=285&&pl.y<=294&&pl.w<32){
+ capture('third-button-contact');mark('third-button-settle');}
+if(state==='third-button-settle'&&count>=arrivalFrame+3){send('jump',true);mark('fourth-flip');}
+if(state==='fourth-flip'&&count>=arrivalFrame+4){send('jump',false);send('left',true);mark('return-left-above-beam');}
+if(state==='return-left-above-beam'&&pl&&pl.x<=666&&pl.y>=210&&pl.y<=228&&pl.w<32){
+ release();send('jump',true);mark('fourth-button-underpass');capture('avoid-returning-upper-saw');}
+if(state==='fourth-button-underpass'&&count>=arrivalFrame+4){send('jump',false);mark('fourth-button-underpass-wait');}
+if(state==='fourth-button-underpass-wait'&&pl&&pl.y>=285&&pl.y<=303&&pl.w<32&&count>=arrivalFrame+20){
+ send('left',true);mark('fourth-button-align');}
+if(state==='fourth-button-align'&&pl&&pl.x<=414&&pl.w<32){send('jump',true);mark('fourth-button-top-flip');capture('early-return-flip-to-fourth-button');}
+if(state==='fourth-button-top-flip'&&count>=arrivalFrame+4){send('jump',false);mark('fourth-button-top-air-align');}
+if(state==='fourth-button-top-air-align'&&pl&&pl.x<=234&&pl.w<32){release();mark('fourth-button-top-land');}
+if(state==='fourth-button-top-land'&&pl&&pl.y>=204&&pl.y<=222&&pl.w<32){
+ capture('fourth-button-contact');mark('fourth-button-top-settle');}
+if(state==='fourth-button-top-settle'&&count>=arrivalFrame+3){send('jump',true);mark('fifth-button-flip');}
+if(state==='fifth-button-flip'&&count>=arrivalFrame+4){send('jump',false);mark('fifth-button-air');}
+if(state==='fifth-button-air'&&pl&&pl.y>=285&&pl.y<=297&&pl.w<32&&count>=arrivalFrame+20){mark('fifth-spikes-left-safe-land');capture('fifth-stationary-left-landing');}
+if(state==='fifth-spikes-left-safe-land'&&pl&&pl.y>=285&&pl.y<=297&&pl.w<32){mark('fifth-spikes-left-safe-settle');}
+if(state==='fifth-spikes-left-safe-settle'&&count>=arrivalFrame+3){send('jump',true);send('right',true);mark('fifth-spikes-wrap-to-top');capture('avoid-lower-left-spikes');}
+if(state==='fifth-spikes-wrap-to-top'&&count>=arrivalFrame+5){send('jump',false);mark('fifth-spikes-top-align');}
+if(state==='fifth-spikes-top-align'&&pl&&pl.x>=426&&pl.w<32){release();mark('fifth-spikes-top-land');}
+if(state==='fifth-spikes-top-land'&&pl&&pl.y>=210&&pl.y<=228&&pl.w<32){mark('fifth-spikes-top-settle');}
+if(state==='fifth-spikes-top-settle'&&count>=arrivalFrame+2){send('jump',true);mark('fifth-direct-button-flip');}
+if(state==='fifth-direct-button-flip'&&count>=arrivalFrame+4){send('jump',false);mark('fifth-button-land');}
+if(state==='fifth-button-land'&&pl&&pl.y>=285&&pl.y<=303&&pl.w<32){
+ capture('fifth-button-contact');mark('fifth-button-settle');}
+if(state==='fifth-button-settle'&&count>=arrivalFrame+3){send('jump',true);mark('fifth-button-leave');}
+if(state==='fifth-button-leave'&&count>=arrivalFrame+4){send('jump',false);mark('fifth-button-leave-air');}
+if(state==='fifth-button-leave-air'&&pl&&pl.y>=360&&pl.w<32){send('right',true);mark('exit-approach');}
+if(state==='exit-approach'&&pl&&pl.x>=588&&pl.w<32){release();mark('sixth-button-land');}
+if(state==='sixth-button-land'&&pl&&pl.y>=210&&pl.y<=228&&pl.w<32){capture('sixth-button-contact');mark('sixth-button-settle');}
+if(state==='sixth-button-settle'&&count>=arrivalFrame+3){send('jump',true);mark('sixth-button-leave');}
+if(state==='sixth-button-leave'&&count>=arrivalFrame+5){send('jump',false);mark('sixth-button-air');}
+if(state==='sixth-button-air'&&pl&&pl.y>=285&&pl.y<=303&&pl.w<32&&count>=arrivalFrame+20){mark('sixth-button-under-settle');capture('sixth-button-stationary-under-land');}
+if(state==='sixth-button-under-settle'&&count>=arrivalFrame+3){send('jump',true);send('right',true);mark('avoid-last-lower-return');}
+if(state==='avoid-last-lower-return'&&count>=arrivalFrame+5){send('jump',false);mark('right-wall-top-approach');}
+if(state==='right-wall-top-approach'&&pl&&pl.x>=822&&pl.y>=210&&pl.y<=228&&pl.w<32){
+release();send('jump',true);mark('right-wall-last-up-wrap');capture('right-wall-last-up-wrap');}
+if(state==='right-wall-last-up-wrap'&&count>=arrivalFrame+5){send('jump',false);mark('right-wall-last-up-air');}
+if(state==='right-wall-last-up-air'&&pl&&pl.y<=150&&pl.w<32){send('right',true);mark('right-door-underpass');}
+if(state==='right-door-underpass'&&pl&&pl.x>=894&&pl.w<32){release();mark('right-door-under-land');capture('door-under-alignment');}
+if(state==='right-door-under-land'&&pl&&pl.y>=285&&pl.y<=303&&pl.w<32){mark('right-door-under-settle');}
+if(state==='right-door-under-settle'&&count>=arrivalFrame+4){send('jump',true);mark('door-shaft-final-wrap');capture('door-shaft-final-wrap');}
+if(state==='door-shaft-final-wrap'&&count>=arrivalFrame+5){release();mark('exit-wait');}
+if(state==='exit-wait'&&count>=arrivalFrame+110){capture('successor');stop=true;}

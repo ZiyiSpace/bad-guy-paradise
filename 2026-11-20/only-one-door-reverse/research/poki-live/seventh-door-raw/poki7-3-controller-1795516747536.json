@@ -1,0 +1,102 @@
+{
+  "done": false,
+  "state": "follow",
+  "frameNo": 186,
+  "records": [
+    {
+      "tag": "spawn",
+      "at": 60.200000047683716,
+      "player": {
+        "x": 115,
+        "y": 259,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-0.png"
+    },
+    {
+      "tag": "board-moving-spring",
+      "at": 1504.9000000953674,
+      "player": {
+        "x": 220,
+        "y": 264,
+        "w": 20,
+        "h": 24
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-1.png"
+    },
+    {
+      "tag": "follow-24",
+      "at": 1882.0999999046326,
+      "player": {
+        "x": 277,
+        "y": 315,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-2.png"
+    },
+    {
+      "tag": "follow-48",
+      "at": 2699.5,
+      "player": {
+        "x": 362,
+        "y": 314,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-3.png"
+    },
+    {
+      "tag": "follow-72",
+      "at": 3668.4000000953674,
+      "player": {
+        "x": 465,
+        "y": 252,
+        "w": 20,
+        "h": 25
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-4.png"
+    },
+    {
+      "tag": "follow-96",
+      "at": 4465.599999904633,
+      "player": {
+        "x": 398,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-5.png"
+    },
+    {
+      "tag": "follow-120",
+      "at": 5248.900000095367,
+      "player": {
+        "x": 267,
+        "y": 367,
+        "w": 11,
+        "h": 29
+      },
+      "file": "/tmp/poki7-3-controller-1795516747536-6.png"
+    },
+    {
+      "tag": "follow-144",
+      "at": 6065.599999904633,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516747536-7.png"
+    },
+    {
+      "tag": "follow-168",
+      "at": 6882.400000095367,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516747536-8.png"
+    },
+    {
+      "tag": "failure",
+      "at": 7499.900000095367,
+      "player": null,
+      "file": "/tmp/poki7-3-controller-1795516747536-9.png"
+    }
+  ]
+}

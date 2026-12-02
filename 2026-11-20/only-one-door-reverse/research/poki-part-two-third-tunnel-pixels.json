@@ -1,0 +1,19 @@
+{
+  "id": "2-3-3",
+  "terrain_iou": 1.0,
+  "changed_pixels": 0,
+  "source": "poki-live/part-two-tunnels-raw/poki4-tunnels-stage3-wide-final-0-initial.png",
+  "local": "../../only-one-door-replica/tests/2-3-3-browser-main-start.png",
+  "comparison": "poki-2-3-3-source-local.png",
+  "hud_rows_excluded": 72,
+  "exclusions": [
+    [
+      24,
+      246,
+      72,
+      291
+    ]
+  ],
+  "limit": "Initial terrain mask only, excluding HUD and door. Motion, collision timing and phone play remain unverified.",
+  "ready_for_1_to_1": false
+}

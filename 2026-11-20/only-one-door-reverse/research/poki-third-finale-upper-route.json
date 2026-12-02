@@ -1,0 +1,15 @@
+{
+  "reset": false,
+  "trackScroll": true,
+  "tag": "poki3-finale-upper-automatic",
+  "initialScrollOffset": 1374,
+  "solidRgb": [152,12,11],
+  "captureMs": 150,
+  "doorBox": [0,100,36,36],
+  "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-finale/",
+  "phases": [
+    {"keys":["ArrowRight"],"untilWorldX":1900,"duration":4000,"sampleMs":10},
+    {"keys":[],"untilY":{"to":185,"compare":"gte"},"duration":12000,"sampleMs":20},
+    {"keys":["ArrowLeft"],"untilWorldX":2050,"duration":3000,"sampleMs":10,"stopOnTarget":true}
+  ]
+}

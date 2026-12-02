@@ -1,0 +1,25 @@
+const actor=pl&&pl.w<=15&&pl.h>=24&&pl.h<=36;
+if(state==='start'){capture('before-retry');send('retry',true);mark('reset');}
+else if(state==='reset'&&count-arrivalFrame>2){release();mark('settle');}
+else if(state==='settle'&&actor&&stateAge()>400){capture('initial');send('left',true);mark('connector');}
+else if(state==='connector'&&actor&&pl.x<=333){release();send('jump',true);capture('connector');mark('top-rise');}
+else if(state==='top-rise'&&actor&&pl.y<=129){release();send('right',true);capture('top-row');mark('top-symbol');}
+else if(state==='top-symbol'&&(!actor||pl.x>=627)){release();capture('top-contact');mark('first-transfer');}
+else if(state==='first-transfer'&&actor&&pl.x>=108&&pl.x<=120&&pl.y===366){send('right',true);capture('left-L-arrival');mark('left-L-right');}
+else if(state==='left-L-right'&&actor&&pl.x>=177){release();send('jump',true);mark('left-L-rise');}
+else if(state==='left-L-rise'&&actor&&pl.y<=309){release();send('left',true);mark('left-L-symbol');}
+else if(state==='left-L-symbol'&&(!actor||pl.x<=138)){release();capture('left-L-contact');mark('second-transfer');}
+else if(state==='second-transfer'&&actor&&pl.x===618&&pl.y===366){send('jump',true);capture('middle-arrival');mark('middle-rise-one');}
+else if(state==='middle-rise-one'&&actor&&pl.y<=276){release();send('right',true);mark('middle-right');}
+else if(state==='middle-right'&&(!actor||pl.x>=714)){release();capture('middle-right-contact');mark('middle-loop');}
+else if(state==='middle-loop'&&actor&&pl.x===618&&pl.y===366){send('jump',true);capture('middle-loop-arrival');mark('middle-rise-two');}
+else if(state==='middle-rise-two'&&actor&&pl.y<=276){release();send('left',true);mark('middle-left');}
+else if(state==='middle-left'&&(!actor||pl.x<=423)){release();capture('middle-left-contact');mark('third-transfer');}
+else if(state==='third-transfer'&&actor&&pl.x===618&&pl.y===438){send('right',true);capture('lower-arrival');mark('bottom-right');}
+else if(state==='bottom-right'&&actor&&pl.x>=681){release();send('jump',true);mark('lower-rise');}
+else if(state==='lower-rise'&&actor&&pl.y<=381){release();send('right',true);mark('lower-far-right');}
+else if(state==='lower-far-right'&&actor&&pl.x>=789){release();send('jump',true);capture('far-right-turn');mark('right-symbol');}
+else if(state==='right-symbol'&&(!actor||pl.y<=285)){release();capture('right-symbol-contact');mark('last-transfer');}
+else if(state==='last-transfer'&&actor&&pl.x===510&&pl.y===186){send('right',true);capture('door-room-arrival');mark('door-right');}
+else if(state==='door-right'&&progress[4]){release();capture('next-stage');mark('passed');}
+else if(state==='passed'&&stateAge()>1400){capture('fifth-stage-confirmed');stop=true;}

@@ -1,0 +1,14 @@
+if(count===1){send('right',true);mark('restart-key');}
+if(count===2)send('right',false);
+if(state==='restart-key'&&count>8&&pl&&pl.x<80&&pl.y>325&&pl.y<335&&pl.w<25){mark('ready');send('right',true);}
+if(state==='ready'&&pl&&pl.x>=98){send('jump',true);mark('up-1');}
+if(state==='up-1'&&count-arrivalFrame===4)send('jump',false);
+if(state==='up-1'&&pl&&pl.y<=40&&pl.x>130&&pl.w<25){send('jump',true);mark('down-1');}
+if(state==='down-1'&&count-arrivalFrame===4)send('jump',false);
+if(state==='down-1'&&pl&&pl.y>=327&&pl.y<=333&&pl.x>426&&pl.x<535&&pl.w<25){send('jump',true);mark('up-2');}
+if(state==='up-2'&&count-arrivalFrame===4)send('jump',false);
+if(state==='up-2'&&pl&&pl.y<=40&&pl.x>500&&pl.w<25){send('jump',true);mark('down-2');}
+if(state==='down-2'&&count-arrivalFrame===4)send('jump',false);
+if(count%8===0&&count>15)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});
+if(pl&&pl.w<25&&progress[1]){release();mark('second-ready');stop=true;}
+if(count===165){release();mark('route-end');stop=true;}

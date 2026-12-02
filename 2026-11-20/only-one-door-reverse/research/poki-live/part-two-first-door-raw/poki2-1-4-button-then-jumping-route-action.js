@@ -1,0 +1,15 @@
+if(state==='start'){send('retry',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+3){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.w<30&&pl.x<100&&pl.y>350){capture('initial');send('right',true);mark('left-button');}
+if(state==='left-button'&&pl&&pl.x>=150){send('jump',true);capture('left-button-jump');mark('jump-run');}
+if(['left-button','jump-run'].includes(state)&&count%8===0){send('right',false);send('right',true);}
+if(state==='jump-run'&&pl&&pl.w<30){
+if(held.has('jump')&&pl.y<350)send('jump',false);
+if(!held.has('jump')&&pl.y>=363)send('jump',true);
+if(door&&door.y<330&&!images.some(i=>i.state==='door-relocated'))capture('door-relocated');
+}
+if(['left-button','jump-run'].includes(state)){
+if(pl&&pl.w>65){release();capture('collision');mark('death');stop=true;}
+if(!pl){release();capture('player-disappeared');mark(lastSeen&&lastSeen.x>650?'transition':'death');if(state==='death')stop=true;}
+}
+if(state==='transition'&&pl&&pl.w<30&&pl.x<200){capture('fifth-stage');mark('successor');stop=true;}

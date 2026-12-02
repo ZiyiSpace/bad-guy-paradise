@@ -1,0 +1,17 @@
+if(state==='start'){send('right',true);mark('ready');}
+if(state==='ready'&&count>=arrivalFrame+3){release();mark('prepare');}
+if(state==='prepare'&&pl&&pl.w<35&&pl.x<400&&pl.y>350){
+capture('initial');send('right',true);mark('trigger-circle');}
+if(state==='trigger-circle'&&pl&&pl.w<35&&pl.x>=306){
+release();send('left',true);capture('trigger-circle');mark('retreat-left');}
+if(state==='retreat-left'&&pl&&pl.w<35&&pl.x<=180){
+release();capture('safe-left');mark('wait-peak');}
+if(state==='wait-peak'&&centerObstacleBottom>=390){capture('first-peak');mark('wait-small');}
+if(state==='wait-small'&&centerObstacleBottom<=225){capture('small-size');mark('wait-next-grow');}
+if(state==='wait-next-grow'&&centerObstacleBottom>=249){
+send('right',true);capture('start-before-next-peak');mark('run-exit');}
+if(state==='run-exit'&&!pl){
+release();capture('player-disappeared');
+if(lastSeen&&lastSeen.x>840)mark('transition');else{mark('death');stop=true;}}
+if(state==='run-exit'&&pl&&pl.w>60&&pl.x<820){release();capture('collision-burst');mark('death');stop=true;}
+if(state==='transition'&&progress[2]){capture('third-stage');mark('successor');stop=true;}

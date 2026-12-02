@@ -1,0 +1,31 @@
+{
+  "method": "Least squares y(x) from visible player bounds; independent of elapsed sampler milliseconds.",
+  "source": "poki-live/eleventh-door-raw/poki11-3-continuous-top-route.json",
+  "frames": [
+    94,
+    106
+  ],
+  "fit": {
+    "quadratic": 0.026778495961929806,
+    "linear": -2.1442804604447487,
+    "constant": 258.94375200512656
+  },
+  "reconstructed_with_run_speed": 400,
+  "candidate_jump_speed": 857.7121841778995,
+  "candidate_gravity": 8569.118707817537,
+  "visible_peak_y": 216.01808975376358,
+  "fall_terminal_candidate": {
+    "source": "poki-live/eleventh-door-raw/poki11-5-upper-to-lower-transfer.json",
+    "frames": [
+      292,
+      299
+    ],
+    "visible_dy_per_sample": 15,
+    "source_running_dx_per_sample_about": 6,
+    "fall_run_ratio": 2.5,
+    "reconstructed_max_fall_with_run_speed_400": 1000,
+    "caveat": "Ratio of visible per-frame steps; occasional skipped/repeated frames excluded. Original velocity is not read."
+  },
+  "caveat": "Pixel bounds include running squash and frame lag; fitted values are reconstruction candidates, not original constants.",
+  "rmse_pixels": 0.2901665077485511
+}

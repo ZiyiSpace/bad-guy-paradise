@@ -1,0 +1,1173 @@
+{
+  "done": false,
+  "state": "jump",
+  "k": 3,
+  "frameNo": 247,
+  "last": {
+    "x": 573,
+    "y": 437,
+    "w": 19,
+    "h": 24
+  },
+  "disappear": [
+    3,
+    3,
+    2,
+    1,
+    1
+  ],
+  "returns": [
+    2,
+    2,
+    2,
+    1,
+    0
+  ],
+  "records": [
+    {
+      "tag": "spawn",
+      "at": 1455.1000001430511,
+      "player": {
+        "x": 115,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-000.png"
+    },
+    {
+      "tag": "approach-frame-12",
+      "at": 1556.1000001430511,
+      "player": {
+        "x": 129,
+        "y": 221,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-001.png"
+    },
+    {
+      "tag": "plank-0-disappear",
+      "at": 1605.6000001430511,
+      "player": {
+        "x": 138,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-002.png"
+    },
+    {
+      "tag": "plank-1-disappear",
+      "at": 1608,
+      "player": {
+        "x": 138,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-003.png"
+    },
+    {
+      "tag": "plank-2-disappear",
+      "at": 1610.2000000476837,
+      "player": {
+        "x": 138,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-004.png"
+    },
+    {
+      "tag": "plank-3-disappear",
+      "at": 1614.7000000476837,
+      "player": {
+        "x": 138,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-005.png"
+    },
+    {
+      "tag": "plank-4-disappear",
+      "at": 1616.9000000953674,
+      "player": {
+        "x": 138,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-006.png"
+    },
+    {
+      "tag": "approach-frame-24",
+      "at": 1953.6000001430511,
+      "player": {
+        "x": 205,
+        "y": 221,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-007.png"
+    },
+    {
+      "tag": "plank-0-return",
+      "at": 2203.7999999523163,
+      "player": {
+        "x": 251,
+        "y": 221,
+        "w": 19,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-008.png"
+    },
+    {
+      "tag": "approach-frame-36",
+      "at": 2286.7999999523163,
+      "player": {
+        "x": 266,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-009.png"
+    },
+    {
+      "tag": "first-edge",
+      "at": 2289.2000000476837,
+      "player": {
+        "x": 266,
+        "y": 221,
+        "w": 15,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-010.png"
+    },
+    {
+      "tag": "jump-0",
+      "at": 2337.7999999523163,
+      "player": {
+        "x": 278,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-011.png"
+    },
+    {
+      "tag": "jump-frame-48",
+      "at": 2704.100000143051,
+      "player": {
+        "x": 339,
+        "y": 196,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-012.png"
+    },
+    {
+      "tag": "land-1",
+      "at": 2819.2000000476837,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-013.png"
+    },
+    {
+      "tag": "wait-frame-60",
+      "at": 2953.2999999523163,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-014.png"
+    },
+    {
+      "tag": "wait-frame-72",
+      "at": 3254.100000143051,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-015.png"
+    },
+    {
+      "tag": "wait-frame-84",
+      "at": 3537,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-016.png"
+    },
+    {
+      "tag": "plank-1-return",
+      "at": 3656,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-017.png"
+    },
+    {
+      "tag": "jump-1",
+      "at": 3659.5,
+      "player": {
+        "x": 349,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-018.png"
+    },
+    {
+      "tag": "jump-frame-96",
+      "at": 3770.2999999523163,
+      "player": {
+        "x": 366,
+        "y": 193,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-019.png"
+    },
+    {
+      "tag": "jump-frame-108",
+      "at": 3970.9000000953674,
+      "player": {
+        "x": 403,
+        "y": 186,
+        "w": 19,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-020.png"
+    },
+    {
+      "tag": "land-2",
+      "at": 4121.100000143051,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-021.png"
+    },
+    {
+      "tag": "wait-frame-120",
+      "at": 4254.299999952316,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-022.png"
+    },
+    {
+      "tag": "wait-frame-132",
+      "at": 4553.400000095367,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-023.png"
+    },
+    {
+      "tag": "wait-frame-144",
+      "at": 4936.799999952316,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-024.png"
+    },
+    {
+      "tag": "plank-2-return",
+      "at": 5170.700000047684,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-025.png"
+    },
+    {
+      "tag": "jump-2",
+      "at": 5172.799999952316,
+      "player": {
+        "x": 418,
+        "y": 223,
+        "w": 11,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-026.png"
+    },
+    {
+      "tag": "jump-frame-156",
+      "at": 5270.700000047684,
+      "player": {
+        "x": 432,
+        "y": 201,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-027.png"
+    },
+    {
+      "tag": "jump-frame-168",
+      "at": 5637,
+      "player": {
+        "x": 485,
+        "y": 221,
+        "w": 20,
+        "h": 24
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-028.png"
+    },
+    {
+      "tag": "land-3",
+      "at": 5670.600000143051,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-029.png"
+    },
+    {
+      "tag": "wait-frame-180",
+      "at": 6004,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-030.png"
+    },
+    {
+      "tag": "wait-frame-192",
+      "at": 6436.400000095367,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-031.png"
+    },
+    {
+      "tag": "plank-0-disappear",
+      "at": 6652.700000047684,
+      "player": null,
+      "disappear": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-032.png"
+    },
+    {
+      "tag": "plank-1-disappear",
+      "at": 6654.600000143051,
+      "player": null,
+      "disappear": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-033.png"
+    },
+    {
+      "tag": "plank-2-disappear",
+      "at": 6656.400000095367,
+      "player": null,
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-034.png"
+    },
+    {
+      "tag": "plank-0-return",
+      "at": 6669.600000143051,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-035.png"
+    },
+    {
+      "tag": "plank-1-return",
+      "at": 6671.5,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-036.png"
+    },
+    {
+      "tag": "plank-2-return",
+      "at": 6673.400000095367,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-037.png"
+    },
+    {
+      "tag": "plank-3-return",
+      "at": 6675.100000143051,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-038.png"
+    },
+    {
+      "tag": "jump-3",
+      "at": 6676.799999952316,
+      "player": {
+        "x": 490,
+        "y": 223,
+        "w": 10,
+        "h": 29
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-039.png"
+    },
+    {
+      "tag": "jump-frame-204",
+      "at": 6753.400000095367,
+      "player": {
+        "x": 500,
+        "y": 206,
+        "w": 21,
+        "h": 24
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-040.png"
+    },
+    {
+      "tag": "jump-frame-216",
+      "at": 8338.400000095367,
+      "player": {
+        "x": 573,
+        "y": 250,
+        "w": 19,
+        "h": 24
+      },
+      "disappear": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-041.png"
+    },
+    {
+      "tag": "plank-0-disappear",
+      "at": 8672.5,
+      "player": {
+        "x": 573,
+        "y": 399,
+        "w": 19,
+        "h": 25
+      },
+      "disappear": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-042.png"
+    },
+    {
+      "tag": "jump-frame-228",
+      "at": 8755.5,
+      "player": {
+        "x": 573,
+        "y": 437,
+        "w": 19,
+        "h": 24
+      },
+      "disappear": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-043.png"
+    },
+    {
+      "tag": "plank-1-disappear",
+      "at": 9154.100000143051,
+      "player": null,
+      "disappear": [
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-044.png"
+    },
+    {
+      "tag": "jump-frame-240",
+      "at": 9157.100000143051,
+      "player": null,
+      "disappear": [
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-045.png"
+    },
+    {
+      "tag": "failure",
+      "at": 9387.600000143051,
+      "player": null,
+      "disappear": [
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "returns": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "file": "/tmp/poki6-4-controller-046.png"
+    }
+  ]
+}

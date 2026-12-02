@@ -1,0 +1,9 @@
+if(state==='start'){capture('upper-right-wall');send('left',true);mark('to-right-gap');}
+if(state==='to-right-gap'&&pl&&pl.x<=693){release();capture('right-gap-descent');mark('fall-right-gap');}
+if(state==='fall-right-gap'&&stateAge()>850){capture('landed-third-box');send('right',true);send('jump',true);mark('to-right-floor');}
+if(state==='to-right-floor'&&stateAge()>200){send('jump',false);mark('floor-arrive');}
+if(state==='floor-arrive'&&pl&&pl.x>=825){release();capture('right-door-site');mark('pause');}
+if(state==='pause'&&stateAge()>800){capture('right-site-response');stop=true;}
+if(progress[4]&&state!=='success'){release();capture('five-hud-marks');mark('success');}
+if(state==='success'&&stateAge()>950){capture('stable-next-room');stop=true;}
+if(pl&&pl.y>490){release();capture('fell');stop=true;}

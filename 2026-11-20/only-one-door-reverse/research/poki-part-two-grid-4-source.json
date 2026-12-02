@@ -1,0 +1,71 @@
+{
+  "id": "2-5-4",
+  "source_url": "https://poki.com/zh/g/level-devil",
+  "observed_at": "2026-11-25",
+  "method": "Ordinary keyboard inputs and visible canvas pixels; uninterrupted reset-to-passage run.",
+  "original_success_observed": true,
+  "original_success_recording_complete": true,
+  "replica_rebuilt": true,
+  "replica_browser_success": true,
+  "ready_for_1_to_1": false,
+  "initial_spawn": [
+    438,
+    186,
+    12,
+    30
+  ],
+  "initial_door": [
+    498,
+    180,
+    36,
+    36
+  ],
+  "initial_image": "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-1-initial.png",
+  "success_image": "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-33-fifth-stage-confirmed.png",
+  "source_run": "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route.json",
+  "movement": {
+    "type": "committed-grid-steps",
+    "cell_size_observed": 36,
+    "keys_verified": [
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp"
+    ],
+    "release": "Completes the current grid step.",
+    "timing": "Not calibrated against native timing; visible capture cadence varies."
+  },
+  "observations": [
+    "Start room210..462,y180..216. Moving left to330 and rising opens the318..354 connector to the108..144 top row.",
+    "Start-room left square sends the player to294,294 in an isolated chamber that becomes spiked; this route kills the player.",
+    "The top-right square sends the player to114,366 in the left L room.",
+    "Move right to186, rise to294, then left to the120,306 square. It sends the player to618,366 in the middle T room.",
+    "In the successful run the middle right square returns to618,366; the subsequent middle left square sends the player to618,438 in the lower bent passage.",
+    "A separate run used middle left twice: the first returned to618,366, the second sent to618,438. Arrival depends on prior use; per-symbol fixed destinations are insufficient.",
+    "From the lower passage move right690, up366, right798, then up to the804,270 square. Arrival is510,186 in the door room.",
+    "Lower-left approach is cut by a large circular obstacle and killed the player before a portal arrival could be observed.",
+    "The door begins moving right around the top-square approach and eventually stops inside the spiked786..894 region.",
+    "An uninterrupted route catches the door before it reaches the spiked region. Waiting across separate tool calls let it reach the spikes, where running right killed the player.",
+    "The successful run produces the fifth-stage open vertical room and five filled progress squares."
+  ],
+  "reference_colors": {
+    "background": "#c7d98e",
+    "solid": "#308176"
+  },
+  "evidence": [
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-action.js",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-1-initial.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-26-door-room-arrival.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-33-fifth-stage-confirmed.png",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-second-middle-left.json",
+    "poki-live/part-two-fifth-door-raw/poki2-fifth4-teeth-test.json"
+  ],
+  "name": "符号循环传送，抓住移门进入刺区前的窗口",
+  "replica_success_recording_complete": true,
+  "browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser.json",
+  "negative_browser": "../../only-one-door-replica/tests/poki-part-two-grid-browser-negative.json",
+  "retry": "../../only-one-door-replica/tests/poki-part-two-grid-retry.json",
+  "continuous": "../../only-one-door-replica/tests/poki-part-two-grid-five-continuous.json",
+  "static_pixels": "../../only-one-door-replica/tests/poki-part-two-grid-pixel-comparison.json",
+  "pending": "第五门五关来源与本地连续通关已通过；原作第五关单段完整采集仍待补齐。36px步进时速、机关精确动态/碰撞、角色剪影、HUD、真实总数与手机仍待核验。继续后续主线，最后补Balls首关和16-1连续来源。"
+}

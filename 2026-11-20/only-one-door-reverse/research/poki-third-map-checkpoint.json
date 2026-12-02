@@ -1,0 +1,63 @@
+{
+  "active":"3-2-5",
+  "phase":"second-door-three-rebuilt-fourth-source-solved",
+  "task_space":13,
+  "source_page":"p1",
+  "local_page":"p2",
+  "source_state":"p1 PLAYING3-2-5 after fourth-native-r13-column-jump, independently inspected source-after-fourth-r13.png with five filled progress squares. All keys released; native-visible-controller gate persists. Current /tmp/poki13-request.json is FOURTH-STAGE r13 config: NEVER run it on fifth stage. Read detailed poki-third-second-door-checkpoint.json.",
+  "recording":"poki-live/third-first/poki3-first-continuous-r14.json",
+  "source_success":"poki-live/third-first/source-after-door-r14.png",
+  "entry":"poki-live/third-first/source-entry.png",
+  "entry_pixels":"poki-live/third-first/source-entry-pixels.json",
+  "colors":{"background":[254,173,76],"solid":[171,125,80]},
+  "geometry":{
+    "view":[960,540],
+    "spawn":[150,78],
+    "left_wall":[0,0,102,396],
+    "right_wall":[858,0,102,540],
+    "top_beam":[102,108,720,36],
+    "middle_beam":[138,252,720,36],
+    "floor":[0,396,960,144],
+    "door_approx":[786,360,36,36],
+    "gears":"Eight outer stars orbit a common center. Offline original image fit: center480.0346/251.9032, radius143.8714,105 visible centers, mean error0.2334px. A pair of inner stars was observed at radius72.0411(mean),35 centers. Inner reveal and later outward expansion triggers/timing remain reconstructed."
+  },
+  "route":"First-r14 continuously reaches the door with108/108 trusted native inputs, actionError null. Top: jump within70px and hop aroundx507..645 for hidden second gear. Middle: track high gears72px to their right; wait until rows180/216/240 clear while162 is present. Bottom: jump within55px and re-arm on landing after300ms; consecutive low gears require linked jumps. Door-outline ranges must not be classified as stars. Source disappearance at door must be followed by animation wait, not called death.",
+  "scripts":{
+    "run":"poki-third-first-run.mjs",
+    "action":"poki-third-first-action.js",
+    "visible_recorder":"poki-thirteenth-capture.mjs",
+    "entry_capture":"poki-third-source-entry.mjs"
+  },
+  "negative_and_comparison":{
+    "r1":"Periodic hopping missed the top gear and died.",
+    "r2":"Jumping100px ahead was too early; landed into a left-moving gear.",
+    "r3":"Jumping70px ahead passed the top beam. Middle high gear reached the actor's head; low row240 alone did not detect it.",
+    "r4":"Adding row216 high-gear wait passed the right middle gear; standing still for the left middle gear died as it moved toward the actor.",
+    "r5":"Following the high gear at a safe horizontal offset passed both middle gears and reached bottom. After a bottom wait, the next jump atframe521 died nearframe528. Inspect current recording and frames508..532 before adjusting bottom timing/gear tracking."
+  },
+  "local":"All five first-door stages rebuilt from original play and screen measurements; timing remains reconstructed. First two full routes use DOM keyboard verification; last three full routes have native trusted-browser wins. Current3-1-4 won27/27trusted;3-1-5 won5/5trusted, both completedtrue. core supports orbitFall and playerOrbit in addition to previous orbit actions. Other third doors remain generated approximations. Exact triggers/star/sprite animation and phone fidelity pending. p2 ready1-1-1; HTTP8775 unchanged.",
+  "local_evidence":{
+    "browser":"only-one-door-replica/tests/poki-third-first-browser.json",
+    "native":"Current rebuilt level: native right x226.94, native Space y41.875, R resetx150; all statusplaying. Full browser route uses DOM keys and wins; completedtrue. This is not full native route proof.",
+    "fidelity":"only-one-door-replica/tests/poki-third-first-fidelity.log; wins at30/60/120 display rates with production fixed1/120 physics; straight-run saw negative and reset passed.",
+    "regression":"only-one-door-replica/tests/poki-third-first-loop-regression.log;15 previous chapter saw/wrap/hatch checks passed.",
+    "pixels":"only-one-door-replica/tests/poki-third-first-pixels.json;329130 fixed-room pixels match original exactly after excluding moving stars, actor, doorway and HUD. Previous flat-floor geometry agreement0.5626. This is not full visual fidelity."
+  },
+  "browser_cache_lesson":"p2.reload loaded an older OODRender despite fetch(js/render.js) returning new text. Check actual OODRender.draw.toString(); Network.setCacheDisabled true before reload fixed it, then false restored. Edge pixels821 on top beam and138 on middle beam are source color194/138/79, not solid or background.",
+  "second_checkpoint":"poki-third-second-checkpoint.json",
+  "second_local_evidence":{
+    "browser":"only-one-door-replica/tests/poki-third-second-browser.json:won/completedtrue; native Rightx846,Spacey38.0139,Rresetx834,allplaying. Full browser route DOM keys.",
+    "runtime":"tests/poki-third-second-fidelity.log:winning route at30/60/120 display rates with120fixed physics; saw negative,hidden-block and orbit reset pass.",
+    "comparison":"tests/poki-third-second-pixels.json:436543 fixed-room pixels exactly equal after excluding HUD/actor/door/moving stars. Initial round found720 edge pixels wrong, fixed wall pixel bands and captured current browser round2.",
+    "regression":"tests/poki-third-first-new-orbit-regression.log passes.",
+    "route_comparison":"Naive initial wait0.6 and hop route failed. Earlier crossing0.3 and source-like orbit following passed ladder; ordinary-input beam search found unchanged-physics bottom route. Browser test played it without manual physics stepping.",
+    "fit":"research/poki-live/third-second/source-second-orbit-visible-fit.json; door excluded from star components to avoid false three-point circle fits."
+  },
+  "third_entry":"poki-live/third-third/source-entry-after-second-r19.png; floor0..960 at252..288,spawn near150/223,door822/216,8inner stars around480/252/r144 and additional outer stars visible. Additional outer ring sizes/triggers unverified. Ordinary R reset can establish fresh native entry.",
+  "third_checkpoint":"poki-third-third-checkpoint.json",
+  "fourth_checkpoint":"poki-third-fourth-checkpoint.json",
+  "second_door_checkpoint":"poki-third-second-door-checkpoint.json",
+  "second_door_entry":"poki-live/third-second-door/source-after-second-r3-exit.png:3-2-3, walls102/858,ceiling144,floor360,spawn798/331,door138/324. First two generated stages replaced with screen-measured rooms.",
+  "latest_quality":"Current3-2-1/2 native-browser wins/completed true,27/27 and25/25 trusted;30/60/120 runtime wins, shaft/false-door/sinking-floor negatives, full reset and preceding regression pass. Initial/opened fixed-room pixels1:440500/440500,439958/439958;2:441168/441168,439858/439858 exact excludingHUD/actors/doors. Full replica still incomplete.",
+  "next":["Rebuild source-solved3-2-4, runtime/native/negative/reset/pixel verify;3-2-3 now verified23/23nativewin andfixedpixel495956/495956initial,496139/496139final.","Observe/native-play3-2-5 then rebuild generated stage.","Continue all remaining third-map doors/finale and pending second-finale roof, earlier exactness and phone checks."]
+}

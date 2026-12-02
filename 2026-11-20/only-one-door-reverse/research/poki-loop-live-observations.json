@@ -1,0 +1,865 @@
+{
+  "reference_url": "https://poki.com/zh/g/level-devil",
+  "reference_build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+  "observed_at": "2026-11-24",
+  "status": "original-five-main-routes-and-current-local-browser-verified; exact-fidelity-and-branches-pending",
+  "local_reconstruction_verified": true,
+  "ready_for_1_to_1": false,
+  "method": "Ordinary keyboard input and visible Canvas/compositor pixels; source engine and storage APIs were not read.",
+  "raw_directory": "poki-live/fifteenth-door-raw",
+  "reference_colors": {
+    "background": "#ab7050",
+    "solid": "#3d1e0f"
+  },
+  "physics_pending": [
+    "The earlier180-air-speed guess was not established. Equal-x path fitting prefers400/8000/980 for15-1, 380/8000/900 for15-2 and380/8000/1060 for15-3; these fit visible paths, not exact time or original constants.",
+    "Horizontal and vertical wrapping preserve periodic overshoot locally. Exact original thresholds, collider dimensions, jump input buffering/friction and all alternative routes remain uncalibrated."
+  ],
+  "stages": [
+    {
+      "id": "1-15-1",
+      "name": "门换到柱后，开刺逼玩家再绕回来",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player": [
+          510,
+          186,
+          12,
+          30
+        ],
+        "central_column": [
+          462,
+          0,
+          36,
+          540
+        ],
+        "crossbar": [
+          426,
+          216,
+          108,
+          36
+        ],
+        "door_outer": [
+          426,
+          180,
+          36,
+          36
+        ],
+        "changed_door_outer": [
+          498,
+          180,
+          36,
+          36
+        ],
+        "new_left_spikes_approximately": [
+          426,
+          204,
+          36,
+          12
+        ],
+        "continuous_floor": false,
+        "raster_column_color_bounds": [
+          461,
+          0,
+          38,
+          540
+        ]
+      },
+      "mechanic": [
+        "Leaving the tiny starting support falls through the bottom and resumes from the top.",
+        "Moving through the right boundary wraps to the left side of the full-height central column.",
+        "Approaching the left door swaps it to the right side and raises spikes on the former left support.",
+        "Retreat immediately, wrap through the left boundary back to the right, align with the new door and fall onto its support."
+      ],
+      "success": "poki15-1-door-swap-return-route.json",
+      "independent_successor": "poki15-2-left-door-probe-0-initial.png",
+      "failures": [
+        "poki15-1-wrap-to-door-route.json"
+      ],
+      "pending": [
+        "精确1:1仍未完成：按钮/门/锯触发域、锯升入与横移端点时序、巨锯成长、碰撞盒、缓冲、摩擦与全部支路仍待标定。三个等x轨迹片段约6..14像素误差，仅拟合可见路径；地形IoU仅覆盖静态起始形状。原作第三关去程有三次跳输入，本地简化左行也可到安全台，替代路线是否一致尚未核实。主路线通过不等于精确1:1；剩余主线、前门支路、恶魔脸/地图、真实全量计数和手机未验收。"
+      ],
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fifteenth-door-raw/poki15-1-door-swap-return-route.json",
+        "poki-live/fifteenth-door-raw/poki15-2-left-door-probe-0-initial.png",
+        "poki-live/fifteenth-door-raw/poki15-1-wrap-to-door-route.json",
+        "../../only-one-door-replica/tests/1-15-1-loop-start.png",
+        "../../only-one-door-replica/tests/1-15-1-loop-support-null.png",
+        "../../only-one-door-replica/tests/1-15-1-loop-event-0.png",
+        "../../only-one-door-replica/tests/1-15-1-loop-support-crossbar.png",
+        "../../only-one-door-replica/tests/1-15-1-loop-end.png",
+        "../../only-one-door-replica/tests/poki-loop-browser.json",
+        "../../only-one-door-replica/tests/poki-loop-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-loop-routes-final.log",
+        "poki-loop-physics-comparison.json",
+        "poki-loop-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前五关浏览器主路线、15组机关/错路/重开、222路线与必要回归；非精确1:1。"
+    },
+    {
+      "id": "1-15-2",
+      "name": "逃出右侧笼子，在横锯间循环落回左门",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player_approximately": [
+          890,
+          187,
+          12,
+          29
+        ],
+        "right_wall": [
+          930,
+          0,
+          30,
+          540
+        ],
+        "cage_roof": [
+          786,
+          108,
+          174,
+          36
+        ],
+        "cage_left_wall": [
+          786,
+          144,
+          36,
+          108
+        ],
+        "start_ledge": [
+          858,
+          216,
+          72,
+          36
+        ],
+        "door_outer": [
+          30,
+          324,
+          36,
+          36
+        ],
+        "door_base": [
+          0,
+          360,
+          66,
+          36
+        ],
+        "saws": {
+          "count": 5,
+          "row_y": 450,
+          "radius_approximately": 18,
+          "spacing": 108,
+          "initial_visible_centers_x": [
+            12,
+            120,
+            228,
+            336,
+            444
+          ],
+          "entry": "Rise vertically from below the bottom; after the player approaches the left third, slide right."
+        },
+        "revealed_roof_spikes_approximately": [
+          786,
+          96,
+          144,
+          12
+        ]
+      },
+      "mechanic": [
+        "Leave the cage to the left, descend and use repeated vertical screen wraps.",
+        "The cage roof becomes spiked and a moving row of five saws enters from the left below the doorway.",
+        "The recorded successful route stops around visible x134 between saws, waits for a vertical wrap, then moves left to about x42 and lands on the door base.",
+        "The direct continuous-left route collides with the leftmost saw."
+      ],
+      "success": "poki15-2-saw-gap-loop-route.json",
+      "independent_successor": "poki15-3-blocked-right-probe-0-initial.png",
+      "failures": [
+        "poki15-2-left-door-probe.json"
+      ],
+      "pending": [
+        "精确1:1仍未完成：按钮/门/锯触发域、锯升入与横移端点时序、巨锯成长、碰撞盒、缓冲、摩擦与全部支路仍待标定。三个等x轨迹片段约6..14像素误差，仅拟合可见路径；地形IoU仅覆盖静态起始形状。原作第三关去程有三次跳输入，本地简化左行也可到安全台，替代路线是否一致尚未核实。主路线通过不等于精确1:1；剩余主线、前门支路、恶魔脸/地图、真实全量计数和手机未验收。"
+      ],
+      "observation_corrections": [
+        "Fresh inspection of frames40/60/80/100 and the gap screenshot disproved an immediate left-to-right entry. Five centers stay12/120/228/336/444 while rising to450; then the row moves right."
+      ],
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fifteenth-door-raw/poki15-2-saw-gap-loop-route.json",
+        "poki-live/fifteenth-door-raw/poki15-3-blocked-right-probe-0-initial.png",
+        "poki-live/fifteenth-door-raw/poki15-2-left-door-probe.json",
+        "../../only-one-door-replica/tests/1-15-2-loop-start.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-support-start.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-support-null.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-event-0.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-event-1.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-support-door-base.png",
+        "../../only-one-door-replica/tests/1-15-2-loop-end.png",
+        "../../only-one-door-replica/tests/poki-loop-browser.json",
+        "../../only-one-door-replica/tests/poki-loop-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-loop-routes-final.log",
+        "poki-loop-physics-comparison.json",
+        "poki-loop-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前五关浏览器主路线、15组机关/错路/重开、222路线与必要回归；非精确1:1。"
+    },
+    {
+      "id": "1-15-3",
+      "name": "到最后安全台，再折返绕回打开的出生笼",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player_approximately": [
+          43,
+          331,
+          12,
+          29
+        ],
+        "left_upper_wall": [
+          0,
+          0,
+          30,
+          324
+        ],
+        "left_lower_wall": [
+          0,
+          396,
+          30,
+          144
+        ],
+        "right_upper_wall": [
+          930,
+          0,
+          30,
+          324
+        ],
+        "right_lower_wall": [
+          930,
+          396,
+          30,
+          144
+        ],
+        "left_roof": [
+          0,
+          288,
+          138,
+          36
+        ],
+        "cage_partition": [
+          102,
+          324,
+          36,
+          36
+        ],
+        "door_base": [
+          0,
+          360,
+          210,
+          36
+        ],
+        "door_outer": [
+          174,
+          324,
+          36,
+          36
+        ],
+        "floating_platforms": [
+          [
+            318,
+            360,
+            72,
+            36
+          ],
+          [
+            498,
+            360,
+            72,
+            36
+          ],
+          [
+            678,
+            360,
+            72,
+            36
+          ],
+          [
+            858,
+            360,
+            102,
+            36
+          ]
+        ],
+        "revealed_spikes": [
+          [
+            498,
+            348,
+            72,
+            12
+          ],
+          [
+            678,
+            348,
+            72,
+            12
+          ],
+          [
+            858,
+            348,
+            36,
+            12
+          ]
+        ],
+        "revealed_lower_trap_approximately": [
+          174,
+          432,
+          180,
+          36
+        ]
+      },
+      "mechanic": [
+        "Rightward movement is blocked by the birth cage; exit through the left window and wrap into the right-side window.",
+        "Cross the floating-platform area with vertical wraps and align around x338 over the last safe platform at x318.",
+        "The observed traversal opens the birth-cage partition and reveals spikes on three other platforms; the precise trigger still needs separation from time and approach position.",
+        "Land on the last safe platform, return right, wrap through the right window to the left window, then walk through the opened cage into the door.",
+        "Continuing left beneath the door or waiting in the final gap hits a newly revealed wide spiked trap below it."
+      ],
+      "success": "poki15-3-last-platform-return-through-opened-cage.json",
+      "independent_successor": "poki15-4-first-column-gap-probe-0-initial.png",
+      "failures": [
+        "poki15-3-blocked-right-probe.json",
+        "poki15-3-left-window-four-jumps.json",
+        "poki15-3-final-gap-vertical-loop.json"
+      ],
+      "pending": [
+        "精确1:1仍未完成：按钮/门/锯触发域、锯升入与横移端点时序、巨锯成长、碰撞盒、缓冲、摩擦与全部支路仍待标定。三个等x轨迹片段约6..14像素误差，仅拟合可见路径；地形IoU仅覆盖静态起始形状。原作第三关去程有三次跳输入，本地简化左行也可到安全台，替代路线是否一致尚未核实。主路线通过不等于精确1:1；剩余主线、前门支路、恶魔脸/地图、真实全量计数和手机未验收。"
+      ],
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "local_evidence": [
+        "poki-live/fifteenth-door-raw/poki15-3-last-platform-return-through-opened-cage.json",
+        "poki-live/fifteenth-door-raw/poki15-4-first-column-gap-probe-0-initial.png",
+        "poki-live/fifteenth-door-raw/poki15-3-blocked-right-probe.json",
+        "poki-live/fifteenth-door-raw/poki15-3-left-window-four-jumps.json",
+        "poki-live/fifteenth-door-raw/poki15-3-final-gap-vertical-loop.json",
+        "../../only-one-door-replica/tests/1-15-3-loop-start.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-support-door-base.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-support-platform-4.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-support-null.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-event-0.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-support-safe.png",
+        "../../only-one-door-replica/tests/1-15-3-loop-end.png",
+        "../../only-one-door-replica/tests/poki-loop-browser.json",
+        "../../only-one-door-replica/tests/poki-loop-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-loop-routes-final.log",
+        "poki-loop-physics-comparison.json",
+        "poki-loop-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前五关浏览器主路线、15组机关/错路/重开、222路线与必要回归；非精确1:1。"
+    },
+    {
+      "id": "1-15-4",
+      "name": "四按钮开柱洞，交错横台与底部追锯",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "geometry": {
+        "idle_black_player_approximately": [
+          43,
+          187,
+          12,
+          29
+        ],
+        "left_wall": [
+          0,
+          0,
+          30,
+          540
+        ],
+        "columns_initial": [
+          [
+            210,
+            0,
+            36,
+            540
+          ],
+          [
+            426,
+            0,
+            36,
+            540
+          ],
+          [
+            642,
+            0,
+            36,
+            540
+          ],
+          [
+            858,
+            0,
+            36,
+            540
+          ]
+        ],
+        "top_ledges": [
+          [
+            246,
+            36,
+            144,
+            36
+          ],
+          [
+            462,
+            36,
+            144,
+            36
+          ],
+          [
+            678,
+            36,
+            144,
+            36
+          ]
+        ],
+        "middle_ledges": [
+          [
+            0,
+            108,
+            138,
+            36
+          ],
+          [
+            318,
+            108,
+            108,
+            36
+          ],
+          [
+            498,
+            108,
+            144,
+            36
+          ],
+          [
+            714,
+            108,
+            144,
+            36
+          ]
+        ],
+        "lower_ledges": [
+          [
+            246,
+            180,
+            72,
+            36
+          ],
+          [
+            462,
+            180,
+            144,
+            36
+          ],
+          [
+            678,
+            180,
+            144,
+            36
+          ]
+        ],
+        "start_ledge": [
+          0,
+          216,
+          138,
+          36
+        ],
+        "door_outer": [
+          912,
+          252,
+          36,
+          36
+        ],
+        "door_base": [
+          894,
+          288,
+          66,
+          36
+        ],
+        "right_lower_wall": [
+          930,
+          324,
+          30,
+          216
+        ],
+        "button_centers_approximately": [
+          [
+            43,
+            102
+          ],
+          [
+            372,
+            102
+          ],
+          [
+            552,
+            174
+          ],
+          [
+            768,
+            102
+          ]
+        ],
+        "column_openings_approximately": {
+          "top": 324,
+          "bottom": 432,
+          "note": "First two settled openings measured from fresh-four-button-maze-route-final.png. The opening animates: initial top endpoints398/409 precede the settled324."
+        }
+      },
+      "mechanic": [
+        "Leave the first support, align left and wrap vertically to press the first button.",
+        "Cross the opened first column's lower gap, then wrap vertically to the second room's top.",
+        "Walk off the top ledge to the right, return left over the middle ledge's button, and leave that ledge on its left to reach the lower ledge before crossing column two.",
+        "In room three, leave the top to the right, return left off the middle ledge and land on the lower ledge; walk right across the third button, then descend through column three.",
+        "In room four, leave the top to the right, return left across the fourth middle-ledged button, descend off its left edge onto the lower ledge, and cross column four.",
+        "Align with the right door after a vertical wrap. Stopping at the far right misses the door because horizontal drift remains; a final left correction entered it.",
+        "A growing wave of bottom saws kills slow or paused traversals. The interrupted first full traversal died; the uninterrupted retry reached the exit support."
+      ],
+      "partial_progress": [
+        "poki15-4-first-button-opens-column.json",
+        "poki15-4-three-remaining-buttons-maze-route.json",
+        "poki15-4-fresh-four-button-maze-route.json"
+      ],
+      "failures": [
+        "poki15-4-alternating-ledge-buttons-maze-route.json",
+        "poki15-4-fourth-gap-to-door-success.json"
+      ],
+      "pending": [
+        "精确1:1仍未完成：按钮/门/锯触发域、锯升入与横移端点时序、巨锯成长、碰撞盒、缓冲、摩擦与全部支路仍待标定。三个等x轨迹片段约6..14像素误差，仅拟合可见路径；地形IoU仅覆盖静态起始形状。原作第三关去程有三次跳输入，本地简化左行也可到安全台，替代路线是否一致尚未核实。主路线通过不等于精确1:1；剩余主线、前门支路、恶魔脸/地图、真实全量计数和手机未验收。"
+      ],
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "success": [
+        "poki15-4-continuous-four-button-maze.json",
+        "poki15-4-final-door-align-success.json"
+      ],
+      "independent_successor": "poki15-5-observed-original-initial-0-initial.png",
+      "local_evidence": [
+        "poki-live/fifteenth-door-raw/poki15-4-continuous-four-button-maze.json",
+        "poki-live/fifteenth-door-raw/poki15-4-final-door-align-success.json",
+        "poki-live/fifteenth-door-raw/poki15-5-observed-original-initial-0-initial.png",
+        "poki-live/fifteenth-door-raw/poki15-4-alternating-ledge-buttons-maze-route.json",
+        "poki-live/fifteenth-door-raw/poki15-4-fourth-gap-to-door-success.json",
+        "../../only-one-door-replica/tests/1-15-4-loop-start.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-start.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-null.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-button-button-1.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-middle-1.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-column-1.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-top-2.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-middle-2.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-button-button-2.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-lower-2.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-column-2.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-top-3.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-middle-3.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-lower-3.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-button-button-3.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-column-3.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-top-4.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-middle-4.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-button-button-4.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-lower-4.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-event-0.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-column-4.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-support-door-base.png",
+        "../../only-one-door-replica/tests/1-15-4-loop-end.png",
+        "../../only-one-door-replica/tests/poki-loop-browser.json",
+        "../../only-one-door-replica/tests/poki-loop-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-loop-routes-final.log",
+        "poki-loop-physics-comparison.json",
+        "poki-loop-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前五关浏览器主路线、15组机关/错路/重开、222路线与必要回归；非精确1:1。"
+    },
+    {
+      "id": "1-15-5",
+      "original_success_observed": true,
+      "original_failure_observed": true,
+      "local_reconstruction_verified": true,
+      "ready_for_1_to_1": false,
+      "status": "original-main-route-and-current-local-browser-verified; exact-fidelity-pending",
+      "pending": [
+        "精确1:1仍未完成：按钮/门/锯触发域、锯升入与横移端点时序、巨锯成长、碰撞盒、缓冲、摩擦与全部支路仍待标定。三个等x轨迹片段约6..14像素误差，仅拟合可见路径；地形IoU仅覆盖静态起始形状。原作第三关去程有三次跳输入，本地简化左行也可到安全台，替代路线是否一致尚未核实。主路线通过不等于精确1:1；剩余主线、前门支路、恶魔脸/地图、真实全量计数和手机未验收。"
+      ],
+      "name": "双层单向跳口、前后锯夹行、诱巨锯后绕屏回门",
+      "geometry": {
+        "idle_black_player_approximately": [
+          476,
+          404,
+          8,
+          28
+        ],
+        "door_outer": [
+          210,
+          72,
+          36,
+          36
+        ],
+        "start_support": [
+          426,
+          432,
+          108,
+          72
+        ],
+        "solid_rows": [
+          [
+            0,
+            108,
+            714,
+            36
+          ],
+          [
+            822,
+            108,
+            138,
+            36
+          ],
+          [
+            0,
+            180,
+            426,
+            36
+          ],
+          [
+            534,
+            180,
+            426,
+            36
+          ],
+          [
+            0,
+            252,
+            210,
+            36
+          ],
+          [
+            318,
+            252,
+            642,
+            36
+          ],
+          [
+            0,
+            324,
+            642,
+            36
+          ],
+          [
+            750,
+            324,
+            210,
+            36
+          ],
+          [
+            0,
+            396,
+            426,
+            36
+          ],
+          [
+            534,
+            396,
+            426,
+            36
+          ]
+        ],
+        "dashed_hatches_bottom_to_top": [
+          [
+            426,
+            396,
+            108,
+            36
+          ],
+          [
+            642,
+            324,
+            108,
+            36
+          ],
+          [
+            210,
+            252,
+            108,
+            36
+          ],
+          [
+            426,
+            180,
+            108,
+            36
+          ],
+          [
+            714,
+            108,
+            108,
+            36
+          ]
+        ],
+        "hatch_support_observation": "Four upper hatches catch the player at their bottom line after the first jump and at their top after a second jump. Settled visible player tops: second332/296, third260/224, fourth188/152, fifth116/80. Exact line thickness/collider remains unknown.",
+        "observed_small_saw_rows_approximately": [
+          306,
+          234,
+          162
+        ],
+        "third_corridor_saws": {
+          "count_observed": 2,
+          "row_y": 162,
+          "radius_approximately": 18,
+          "front_wait_center_approximately": 480,
+          "front_path_observed": "Enters from right, moves left to480, waits, then moves right.",
+          "rear_path_observed": "Enters from left later and moves right; faster than the running player in these sampled traces."
+        },
+        "top_giant_saw": {
+          "center_y_approximately": 0,
+          "radius_approximately": 108,
+          "path_observed": "Emerges/grows near the left and rolls right through the top corridor.",
+          "trigger": "Uncalibrated; turning at visible682 was too early to yield a safe route, waiting for a wide visible footprint was too late; turning near590 succeeded."
+        },
+        "dashed_pixel_profile": {
+          "tile_width": 36,
+          "starts": [
+            3,
+            14,
+            25
+          ],
+          "width": 8,
+          "height": 4
+        }
+      },
+      "mechanic": [
+        "Jump out of the starting notch onto the bottom corridor, run left and wrap to the right, then align over the hatch at642..750.",
+        "Jump onto that hatch's lower dashed line, release and jump again to its upper line.",
+        "Approach left to about402 before retreating right, wrap into the left side, and reach the next hatch at210..318; the direct left route meets a revealed saw.",
+        "Use two jumps through the third hatch, run right to the middle hatch at426..534, and use two jumps again.",
+        "On the next corridor, run left to about216. The front saw retreats to480 and waits while the rear saw enters from the left.",
+        "The successful sampled route starts right as the rear saw becomes visible near the left boundary, passes between the two saws and begins the final two jumps around730. Waiting until the rear saw reaches70 loses too much lead and dies before the hatch.",
+        "On the top corridor, approach left to about590, reverse right before the growing giant saw catches up, wrap into the left boundary and run right into the210 door.",
+        "The successful fifth-stage input trace returned to the map with the completed fifteenth door. A separate later capture confirmed that map and normal Space input subsequently entered the distinct sixteenth-stage layout."
+      ],
+      "success": "poki15-5-earlier-giant-trigger-retreat.json",
+      "independent_successor": [
+        "poki15-5-independent-completed-map-and-sixteenth-successor-0-completed-fifteenth-door-map.png",
+        "poki15-5-independent-sixteenth-layout.png"
+      ],
+      "failures": [
+        "poki15-5-double-jump-hatches-and-saws.json",
+        "poki15-5-wrapped-hatch-route-first.json",
+        "poki15-5-two-saw-baits-and-top-exit.json",
+        "poki15-5-rear-saw-synchronized-return.json",
+        "poki15-5-earlier-gap-and-fifth-hatch.json",
+        "poki15-5-giant-bait-right-wrap-door-route.json",
+        "poki15-5-visible-giant-trigger-right-wrap.json"
+      ],
+      "local_evidence": [
+        "poki-live/fifteenth-door-raw/poki15-5-earlier-giant-trigger-retreat.json",
+        "poki-live/fifteenth-door-raw/poki15-5-independent-completed-map-and-sixteenth-successor-0-completed-fifteenth-door-map.png",
+        "poki-live/fifteenth-door-raw/poki15-5-independent-sixteenth-layout.png",
+        "poki-live/fifteenth-door-raw/poki15-5-double-jump-hatches-and-saws.json",
+        "poki-live/fifteenth-door-raw/poki15-5-wrapped-hatch-route-first.json",
+        "poki-live/fifteenth-door-raw/poki15-5-two-saw-baits-and-top-exit.json",
+        "poki-live/fifteenth-door-raw/poki15-5-rear-saw-synchronized-return.json",
+        "poki-live/fifteenth-door-raw/poki15-5-earlier-gap-and-fifth-hatch.json",
+        "poki-live/fifteenth-door-raw/poki15-5-giant-bait-right-wrap-door-route.json",
+        "poki-live/fifteenth-door-raw/poki15-5-visible-giant-trigger-right-wrap.json",
+        "../../only-one-door-replica/tests/1-15-5-loop-start.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-0-upper.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-0-left.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-0-right.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-null.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-1-lower.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-1-upper.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-1-left.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-event-0.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-1-right.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-2-lower.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-2-upper.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-2-right.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-event-1.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-3-lower.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-3-upper.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-event-2.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-3-left.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-event-3.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-3-right.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-4-lower.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-hatch-4-upper.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-4-left.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-event-4.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-support-row-4-right.png",
+        "../../only-one-door-replica/tests/1-15-5-loop-end.png",
+        "../../only-one-door-replica/tests/poki-loop-browser.json",
+        "../../only-one-door-replica/tests/poki-loop-fidelity-final.log",
+        "../../only-one-door-replica/tests/poki-loop-routes-final.log",
+        "poki-loop-physics-comparison.json",
+        "poki-loop-terrain-comparison.json"
+      ],
+      "local_validation_scope": "当前五关浏览器主路线、15组机关/错路/重开、222路线与必要回归；非精确1:1。"
+    }
+  ],
+  "independent_walkthrough": {
+    "url": "https://www.bilibili.com/video/BV1gzGA64EvM/?t=932",
+    "local_video": "/tmp/only-door-ch1.mp4",
+    "interval_seconds": [
+      932,
+      1030
+    ],
+    "scope": "Different build and no input log. Visible sequence confirms the third-stage cage return, fourth-stage alternating ledges, fifth-stage two-step hatches, two-saw timing and giant-saw retreat. Exact source parameters still require calibration.",
+    "contact_sheets": [
+      "independent-bilibili-15-932-951.jpg",
+      "independent-bilibili-15-952-971.jpg",
+      "independent-bilibili-15-972-991.jpg",
+      "independent-bilibili-15-992-1011.jpg",
+      "independent-bilibili-15-1006-1030.jpg",
+      "independent-bilibili-15-1011-two-saws.jpg",
+      "independent-bilibili-15-1015-giant-retreat.jpg"
+    ]
+  },
+  "quality": {
+    "first_round": "替换五套旧模板并跑主线，发现锯入场、水平绕回误撞和追锯时序缺口。",
+    "comparison": "三个等x源轨迹片段、五幅独立RGB地形与原作错路对照；推翻180空中跑速和立即横入五锯。",
+    "revisions": "周期绕屏保留余量/落脚，分关拟合落速，五锯先升后移，两段跳口和虚线像素，巨锯去除早折返捷径。",
+    "second_round": "当前五关浏览器/存档、15组机关与错路重开、222路线及平台变化/传送/重力回归通过。"
+  },
+  "capture_limitations": [
+    "After the latest original reload, Canvas GPU readback slowed to 11..16 sampled frames in approximately44 seconds.",
+    "Sampling after requestAnimationFrame plus setTimeout0 returned black cleared WebGL buffers; that experiment is not gameplay evidence.",
+    "A compositor-clip screenshot attempt timed out at Page.captureScreenshot. Its decoder was verified on a frozen source initial image, but the capture loop did not complete.",
+    "Browser metrics override did not lower the source iframe's canvas resolution: observed2062x1160, CSS1031x580, dpr2.",
+    "Do not classify a black frame, transient missing sprite or HUD-only progress as death or completion.",
+    "Recovered rAF-only Canvas sampling after the visible viewport resized to640x360. Later traces were usable but GPU readback/image encoding still caused uneven wall-clock delays; sampled wall time must not be treated as exact source physics."
+  ],
+  "next": "继续第十六门及指定Poki全部主线；补前门支路/参数、恶魔脸/地图、真实全量计数和手机。",
+  "original_main_routes_confirmed": 5,
+  "frozen_original_evidence": [
+    "poki15-4-continuous-four-button-maze.json",
+    "poki15-4-final-door-align-success.json",
+    "poki15-5-observed-original-initial-0-initial.png",
+    "poki15-5-earlier-giant-trigger-retreat.json",
+    "poki15-5-earlier-giant-trigger-retreat-final.png",
+    "poki15-5-independent-completed-map-and-sixteenth-successor-0-completed-fifteenth-door-map.png",
+    "poki15-5-independent-sixteenth-layout.png",
+    "poki15-5-double-jump-hatches-and-saws.json",
+    "poki15-5-wrapped-hatch-route-first.json",
+    "poki15-5-two-saw-baits-and-top-exit.json",
+    "poki15-5-rear-saw-synchronized-return.json",
+    "poki15-5-earlier-gap-and-fifth-hatch.json",
+    "poki15-5-giant-bait-right-wrap-door-route.json",
+    "poki15-5-visible-giant-trigger-right-wrap.json"
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "state": "gap-sixth-fourth-ride",
+  "records": [
+    {
+      "frame": 1,
+      "at": 29.80000001192093,
+      "state": "start",
+      "player": {
+        "x": 765,
+        "y": 114,
+        "w": 9,
+        "h": 30
+      },
+      "input": [],
+      "rowMasks": [
+        {
+          "y": 72,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              138,
+              246
+            ],
+            [
+              354,
+              462
+            ],
+            [
+              570,
+              678
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 108,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              138,
+              246
+            ],
+            [
+              354,
+              462
+            ],
+            [
+              570,
+              678
+            ],
+            [
+              828,
+              852
+            ],
+            [
+              894,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 144,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              138,
+              246
+            ],
+            [
+              354,
+              462
+            ],
+            [
+              570,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 168,
+          "ranges": [
+            [
+              0,
+              30
+            ],
+            [
+              138,
+              246
+            ],
+            [
+              354,
+              462
+            ],
+            [
+              570,
+              960
+            ]
+          ]
+        },
+        {
+          "y": 180,
+          "ranges": [
+            [
+              174,
+              210
+            ],
+            [
+              354,
+              390
+            ],
+            [
+              426,
+              462
+            ],
+            [
+              570,
+              678
+            ]
+          ]
+        },
+        {
+          "y": 192,
+          "ranges": []
+        },
+        {
+          "y": 198,
+          "ranges": []
+        },
+        {
+          "y": 204,
+          "ranges": []
+        },
+        {
+          "y": 210,
+          "ranges": []
+        },
+        {
+          "y": 216,
+          "ranges": []
+        },
+        {
+          "y": 240,
+          "ranges": []
+        },
+        {
+          "y": 252,
+          "ranges": []
+        },
+        {
+          "y": 270,
+          "ranges": []
+        },
+        {
+          "y": 288,
+          "ranges": []
+        },
+        {
+          "y": 324,
+          "ranges": []
+        },
+        {
+          "y": 360,
+          "ranges": []
+        },
+        {
+          "y": 396,
+          "ranges": []
+        },
+        {
+          "y": 432,
+          "ranges": []
+        },
+        {
+          "y": 468,
+          "ranges": []
+        },
+        {
+          "y": 504,
+          "ranges": []
+        }
+      ],
+      "progress": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "door": {
+        "x": 825,
+        "y": 114,
+        "w": 27,
+        "h": 30
+      }
+    }
+  ],
+  "images": [
+    {
+      "state": "entry",
+      "frame": 1,
+      "file": "poki3-sixth-door-fourth-native-r3-resume-0-entry.png"
+    },
+    {
+      "state": "motion-started",
+      "frame": 1,
+      "file": "poki3-sixth-door-fourth-native-r3-resume-1-motion-started.png"
+    },
+    {
+      "state": "exit-approach",
+      "frame": 1,
+      "file": "poki3-sixth-door-fourth-native-r3-resume-2-exit-approach.png"
+    }
+  ],
+  "inputAudit": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true,
+      "at": 34915801.400000006
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true,
+      "at": 34915816.29999998
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "trusted": true,
+      "at": 34915831.19999999
+    }
+  ],
+  "blockedExternalInput": [
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "at": 34915801.400000006,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "at": 34915816.19999999,
+      "accepted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowUp",
+      "at": 34915831.19999999,
+      "accepted": true
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 13,
+    "page": "p1",
+    "focusPoint": [
+      625,
+      400
+    ],
+    "domKeys": false,
+    "resetDomKey": false,
+    "solidRgb": [
+      153,
+      70,
+      38
+    ],
+    "every": 18,
+    "duration": 18000,
+    "doorScanTop": 80,
+    "doorScanBottom": 530,
+    "rowMasks": [
+      72,
+      108,
+      144,
+      168,
+      180,
+      192,
+      198,
+      204,
+      210,
+      216,
+      240,
+      252,
+      270,
+      288,
+      324,
+      360,
+      396,
+      432,
+      468,
+      504
+    ],
+    "outputDirectory": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-sixth-door/",
+    "allowTopLeftActor": false,
+    "allowTopRightActor": false,
+    "action": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-third-sixth-door-fourth-route-action.js",
+    "tag": "poki3-sixth-door-fourth-native-r3-resume",
+    "nativeCdp": true,
+    "nativeOnly": true,
+    "directDomKeys": false,
+    "nativeJump": true,
+    "keyHeartbeat": false,
+    "noJumpHeartbeat": true,
+    "frameClock": true,
+    "nativeReset": false
+  },
+  "method": "Ordinary native trusted keyboard throughout the recorded route; visible canvas sampling only. Reset method is specified separately in captureOptions."
+}

@@ -1,0 +1,61 @@
+{
+  "reconstruction_revision": "eleventh-fifth-20261126-r1",
+  "implemented_rooms": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4",
+    "2-11-5"
+  ],
+  "source_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4",
+    "2-11-5"
+  ],
+  "replica_passed": [
+    "2-11-1",
+    "2-11-2",
+    "2-11-3",
+    "2-11-4",
+    "2-11-5"
+  ],
+  "ready_for_1_to_1": false,
+  "source_recording": {
+    "route": "poki-live/eleventh-fifth/poki2-eleventh5-native-feedback-r3.json",
+    "single_continuous_recording": true,
+    "completion_map": "poki-live/eleventh-fifth/completion-map-native.png",
+    "successor_native": "poki-live/eleventh-fifth/successor-twelfth-first-native.png",
+    "note": "R3 passes all seven gaps in one native-key run. Actor disappears after x849/y258 beside the door. Its generic missing-actor label was a success-detector limitation: the later native screen shows the completion map, then normal map input enters the twelfth group. Ordinary Skip Ad dismisses advertisements only; the game Skip>> control was not used."
+  },
+  "observed_mechanics": {
+    "geometry": "One platform row at288–360. Start0..138, six72-wide islands beginning174/282/390/498/606/714, end822..960. All seven gaps are36 wide.",
+    "spawn_door": "Spawn42/258; door858/252/36/36.",
+    "inversion": "Same held right key moves right then left. Native feedback swaps directional keys after observing reversed displacement; repeated switches also occur in mid-jump. Period and reset phase are not precisely measured.",
+    "solution": "Jump sequential gaps and swap direction keys as controls reverse. No visible saws or projectiles occur in this room."
+  },
+  "first_round": {
+    "browser": "poki-eleventh-fifth/browser-fifth-first.json",
+    "end": "won",
+    "full_routes": "222/222"
+  },
+  "comparison": {
+    "source_fixed_direction": "R1 walks forward then reverses under the same right key and exits the left edge; R3 adapts using visible displacement and passes.",
+    "replica_fixed_direction": "Straight right without jumps dies in the first gap; invert-aware jumps pass.",
+    "native_same_key": "Right moves forward during the normal phase and backward during the inverted phase.",
+    "timing_limit": "1.2s normal plus1.2s inverted is reconstructed; wall-clock recordings include browser-call gaps, so exact source timing is not asserted."
+  },
+  "second_round": {
+    "browser": "poki-eleventh-fifth/browser-fifth-round.json",
+    "continuous_five_room_successor": "2-12-1",
+    "native": "poki-eleventh-fifth/native-fifth.json",
+    "native_right_jump_reset_and_same_key_reversal": true
+  },
+  "pending": [
+    "Continue twelfth group and all remaining mainline",
+    "Exact inversion period/reset phase, geometry, physical timing and collision",
+    "Dynamic appearance, door/actor, HUD/map and phone",
+    "Earlier source-capture and exactness gaps remain"
+  ]
+}

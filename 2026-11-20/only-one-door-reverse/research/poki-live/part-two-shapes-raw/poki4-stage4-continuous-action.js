@@ -1,0 +1,40 @@
+if(state==='start'){
+  window.dispatchEvent(new KeyboardEvent('keydown',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));mark('retry');
+}
+if(state==='retry'&&stateAge()>100){
+  window.dispatchEvent(new KeyboardEvent('keyup',{key:'r',code:'KeyR',keyCode:82,which:82,bubbles:true}));mark('ready');
+}
+if(state==='ready'&&stateAge()>900){capture('stable-original-initial');send('right',true);mark('push-first');}
+if(state==='push-first'&&pl&&pl.x>=300){send('jump',true);capture('first-upper-gap-hop');mark('first-hop');}
+if(state==='first-hop'&&stateAge()>180){send('jump',false);mark('push-second');}
+if(state==='push-second'&&pl&&pl.x>=480){send('jump',true);capture('second-upper-gap-hop');mark('second-hop');}
+if(state==='second-hop'&&stateAge()>180){send('jump',false);mark('push-third');}
+if(state==='push-third'&&pl&&pl.x>=660){send('jump',true);capture('third-upper-gap-hop');mark('third-hop');}
+if(state==='third-hop'&&stateAge()>180){send('jump',false);mark('upper-right');}
+if(state==='upper-right'&&pl&&pl.x>=750){release();capture('three-boxes-dropped');mark('right-settle');}
+if(state==='right-settle'&&stateAge()>450){send('left',true);mark('third-upper-return');}
+if(state==='third-upper-return'&&pl&&pl.x<=726){send('jump',true);mark('third-return-hop');}
+if(state==='third-return-hop'&&stateAge()>180){send('jump',false);mark('second-upper-return');}
+if(state==='second-upper-return'&&pl&&pl.x<=546){send('jump',true);mark('second-return-hop');}
+if(state==='second-return-hop'&&stateAge()>180){send('jump',false);mark('first-gap-drop');}
+if(state==='first-gap-drop'&&pl&&pl.x<=339){release();capture('drop-through-first-upper-gap');mark('drop-settle');}
+if(state==='drop-settle'&&stateAge()>1000){capture('first-grown-box');send('left',true);mark('first-lower-left-edge');}
+if(state==='first-lower-left-edge'&&pl&&pl.x<=285){send('jump',true);mark('left-floor-hop');}
+if(state==='left-floor-hop'&&stateAge()>180){send('jump',false);mark('left-floor-arrive');}
+if(state==='left-floor-arrive'&&pl&&pl.x<=234){release();capture('left-door-side');mark('left-floor-settle');}
+if(state==='left-floor-settle'&&stateAge()>450){send('left',true);mark('trigger-door');}
+if(state==='trigger-door'&&door&&door.x>750){
+  release();capture('door-flees-right');send('right',true);send('jump',true);mark('first-lower-hop');
+}
+if(state==='first-lower-hop'&&stateAge()>180){send('jump',false);mark('first-lower-walk');}
+if(state==='first-lower-walk'&&pl&&pl.x>=399){send('jump',true);capture('first-lower-gap-hop');mark('second-lower-hop');}
+if(state==='second-lower-hop'&&stateAge()>180){send('jump',false);mark('second-lower-walk');}
+if(state==='second-lower-walk'&&pl&&pl.x>=579){send('jump',true);capture('second-lower-gap-hop');mark('third-lower-hop');}
+if(state==='third-lower-hop'&&stateAge()>180){send('jump',false);mark('third-lower-walk');}
+if(state==='third-lower-walk'&&pl&&pl.x>=759){send('jump',true);capture('last-lower-gap-hop');mark('right-floor-hop');}
+if(state==='right-floor-hop'&&stateAge()>180){send('jump',false);mark('right-door');}
+if(progress[4]&&state!=='success'){release();capture('five-hud-marks');mark('success');}
+if(state==='success'&&stateAge()>950){capture('stable-next-room');stop=true;}
+if(pl&&(pl.w>45||pl.h>60||pl.y>490)&&!['ready','retry','right-door','success'].includes(state)){
+  release();capture('death-particles');stop=true;
+}

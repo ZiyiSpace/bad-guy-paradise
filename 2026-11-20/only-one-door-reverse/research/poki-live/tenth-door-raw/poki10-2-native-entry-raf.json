@@ -1,0 +1,47 @@
+{
+  "state": "failed",
+  "age": 0,
+  "records": [
+    {
+      "at": 640,
+      "state": "initial",
+      "age": 0.64,
+      "player": {
+        "x": 609,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "input": []
+    },
+    {
+      "at": 1754,
+      "state": "approach",
+      "age": 1.114,
+      "player": {
+        "x": 573,
+        "y": 318,
+        "w": 58,
+        "h": 42
+      },
+      "input": [
+        "left"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "approach",
+      "file": "poki10-2-native-entry-raf-0-approach.png"
+    },
+    {
+      "state": "failed",
+      "file": "poki10-2-native-entry-raf-1-failed.png"
+    },
+    {
+      "state": "end",
+      "file": "poki10-2-native-entry-raf-2-end.png"
+    }
+  ],
+  "method": "Native browser keyboard; visible pixels only"
+}

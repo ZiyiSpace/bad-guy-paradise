@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "at": 15.5,
+      "label": null,
+      "actor": {
+        "x": 43,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "ceiling": [
+        220,
+        184,
+        232
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 44.900000005960464,
+      "label": null,
+      "actor": {
+        "x": 43,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "ceiling": [
+        220,
+        184,
+        232
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 80.2999999821186,
+      "label": null,
+      "actor": {
+        "x": 43,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "ceiling": [
+        220,
+        184,
+        232
+      ],
+      "doorVisible": false
+    },
+    {
+      "at": 82.09999999403954,
+      "label": "entry",
+      "actor": {
+        "x": 43,
+        "y": 331,
+        "w": 11,
+        "h": 29
+      },
+      "ceiling": [
+        220,
+        184,
+        232
+      ],
+      "doorVisible": false
+    }
+  ],
+  "images": [
+    {
+      "label": "entry",
+      "file": "poki3-seventh-door-fifth-source-entry-0-entry.png"
+    }
+  ],
+  "audit": [],
+  "options": {
+    "tag": "poki3-seventh-door-fifth-source-entry",
+    "reset": false,
+    "phases": []
+  },
+  "phases": [],
+  "method": "Ordinary native keyboard; visible canvas pixels only; ordinary DOM R reset when requested."
+}

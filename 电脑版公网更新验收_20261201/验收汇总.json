@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "version": "r128-clockwork-knight",
+  "production": "https://4b16afbc.only-one-door-ziyi.pages.dev/",
+  "url": "https://door.ziyi.pp.ua/",
+  "bundle": "js/app-1f0ac8c4e69c66e74bdb.js",
+  "style": "css/style-b79e78d670aa721319be.css",
+  "scriptCount": 66,
+  "releaseFileCount": 8,
+  "changedExistingScripts": [
+    "js/levels.js",
+    "js/render.js"
+  ],
+  "addedScripts": [
+    "js/layout.js",
+    "js/open-scenery.js",
+    "js/clockwork-art.js"
+  ],
+  "preservedExistingScripts": 61,
+  "routesPassed": 222,
+  "physicsAndScoreVersionUnchanged": true,
+  "previousPublicProgress": "21 / 222",
+  "originalPlayerAndSaveByteIdentical": true,
+  "trustedNativeInputs": 109,
+  "native": [
+    {
+      "id": "1-2-1",
+      "time": 3.7833333333333226,
+      "status": "won"
+    },
+    {
+      "id": "2-11-1",
+      "time": 9.416666666666773,
+      "status": "won"
+    },
+    {
+      "id": "3-3-2",
+      "time": 3.2583333333333244,
+      "status": "won"
+    },
+    {
+      "id": "2-7-3",
+      "time": 17.574999999999644,
+      "status": "won"
+    },
+    {
+      "id": "1-12-1",
+      "time": 2.2666666666666613,
+      "status": "won"
+    }
+  ],
+  "controls": {
+    "death": {
+      "status": "dead",
+      "cause": "spike",
+      "time": 0.7083333333333333
+    },
+    "restart": {
+      "level": "1-2-2",
+      "x": 114,
+      "y": 295,
+      "style": "css/style-b79e78d670aa721319be.css",
+      "errors": []
+    },
+    "menu": {
+      "count": 222,
+      "paused": true
+    }
+  },
+  "resources": 6,
+  "resourceHashesMatch": true,
+  "leaderboardHealth": true,
+  "contentAddressedStyles": true,
+  "phoneVerified": false,
+  "all222NativeKeyboardVerified": false,
+  "fullOriginalFrameFidelityVerified": false,
+  "evidenceDirectory": "/Users/bytedance/Desktop/card sum/card1/电脑版公网更新验收_20261201",
+  "archive": "/Users/bytedance/.trae-cn/task-checkpoints/pc-clockwork-public-20261201"
+}

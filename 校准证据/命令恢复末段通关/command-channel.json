@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-11-28T18:07:36.894Z",
+  "priorFailure": "Command start request timed out after 5000ms",
+  "currentToolCommandsStartedSuccessfully": true,
+  "rootCause": "Unconfirmed. The original tool startup failure has not recurred in this recovery turn.",
+  "checks": [
+    {
+      "name": "bash_without_profile",
+      "milliseconds": 4.169290999999999,
+      "status": 0,
+      "error": null,
+      "stdout": "/Users/bytedance/Desktop/card sum/card1\n",
+      "stderr": ""
+    },
+    {
+      "name": "bash_login",
+      "milliseconds": 50.047791000000004,
+      "status": 0,
+      "error": null,
+      "stdout": "/Users/bytedance/Desktop/card sum/card1\n",
+      "stderr": ""
+    }
+  ],
+  "sourceHashes": {
+    "outputs/js/part-three-sixteenth.js": "5694662a128394097ca96a2e8253ed9681ffc1ad597019afcf05733cff0e3b61",
+    "tests/route-input.js": "93c93ac4dffe3bfcc6b79d1a7e068d7d142b2fc5f0bdaf4c541ce3e43662dc69"
+  },
+  "formalResult": "passed 222 / 222"
+}

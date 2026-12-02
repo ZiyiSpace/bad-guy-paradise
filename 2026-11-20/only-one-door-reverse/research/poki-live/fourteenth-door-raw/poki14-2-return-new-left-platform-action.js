@@ -1,0 +1,16 @@
+if(count===1)mark('ready');
+if(state==='ready'){
+ send('space',count%12<3);
+ if(pl&&pl.w<24&&pl.x<80&&pl.y>=365&&pl.y<380){release();mark('start-wait');}
+}
+if(state==='start-wait'&&stateAge()>300){send('right',true);send('jump',true);mark('first-gap');}
+if(state==='first-gap'&&count-arrivalFrame>3)send('jump',false);
+if(state==='first-gap'&&pl&&pl.w<30&&pl.x>312){release();mark('left-column');}
+if(state==='left-column'&&pl&&pl.w<30&&pl.y>=411&&pl.y<416){release();mark('left-column-wait');}
+if(state==='left-column-wait'&&stateAge()>350){send('right',true);send('jump',true);mark('trigger-columns');}
+if(state==='trigger-columns'&&count-arrivalFrame>3)send('jump',false);
+if(state==='trigger-columns'&&pl&&pl.w<30&&pl.x>412){release();send('left',true);mark('return-new-left-platform');}
+if(state==='return-new-left-platform'&&pl&&pl.w<30&&pl.x<225){release();mark('new-left-platform');}
+if(state==='new-left-platform'&&stateAge()>3200){release();mark('left-platform-result');stop=true;}
+if(missing>8&&state!=='ready'){release();mark('death');stop=true;}
+if(count%20===0)images.push({state:'frame-'+count,pixels:ctx.getImageData(0,0,960,540)});

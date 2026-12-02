@@ -1,0 +1,1487 @@
+{
+  "state": "confirmed",
+  "records": [
+    {
+      "frame": 1,
+      "at": 45.600000001490116,
+      "state": "start",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 8.799999997019768,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "at": 76.30000000447035,
+      "state": "watch-transition",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.899999998509884,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "at": 97.30000000447035,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.5,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "at": 131.5,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.5,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "at": 173.5,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "at": 199.20000000298023,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.200000002980232,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "at": 232.10000000149012,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.399999998509884,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "at": 264.70000000298023,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.6000000014901161,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "at": 315.1000000014901,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.7999999970197678,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "at": 339.70000000298023,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.600000001490116,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "at": 373.70000000298023,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.2999999970197678,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "at": 406.1000000014901,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.2999999970197678,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "at": 439.5,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 1.5,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 14,
+      "at": 471.70000000298023,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.100000001490116,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 15,
+      "at": 515.6000000014901,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.2999999970197678,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "at": 549.3000000044703,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.7000000029802322,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 17,
+      "at": 583.8000000044703,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 3.399999998509884,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "at": 615.7000000029802,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.7000000029802322,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 19,
+      "at": 650.1000000014901,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 3.399999998509884,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 20,
+      "at": 687,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 7.699999995529652,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 21,
+      "at": 718.2000000029802,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 3.5,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 22,
+      "at": 750.1000000014901,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 23,
+      "at": 785.3000000044703,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.600000001490116,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "at": 825.5,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 2.1999999955296516,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 25,
+      "at": 850,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 3,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    },
+    {
+      "frame": 26,
+      "at": 893.9000000059605,
+      "state": "confirmed",
+      "player": {
+        "x": 42,
+        "y": 294,
+        "w": 12,
+        "h": 30
+      },
+      "input": [],
+      "platforms": [
+        {
+          "x": 66,
+          "y": 324,
+          "w": 828,
+          "h": 36
+        }
+      ],
+      "door": {
+        "x": 897,
+        "y": 294,
+        "w": 27,
+        "h": 30
+      },
+      "lowerPortal": null,
+      "prompt": 0,
+      "saws": [],
+      "ceilingTrapPixels": 0,
+      "readMs": 4.200000002980232,
+      "progress": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "centerObstacleBottom": 360,
+      "circles": [],
+      "floorGaps": [
+        {
+          "x": 30,
+          "w": 900
+        }
+      ],
+      "coloredObjects": [
+        {
+          "x": 897,
+          "y": 288,
+          "w": 27,
+          "h": 6,
+          "area": 90
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "state": "transition-start",
+      "frame": 1,
+      "file": "poki2-sixth2-successor-watch-0-transition-start.png"
+    },
+    {
+      "state": "third-stage-arrival",
+      "frame": 2,
+      "file": "poki2-sixth2-successor-watch-1-third-stage-arrival.png"
+    },
+    {
+      "state": "frame-9",
+      "frame": 9,
+      "file": "poki2-sixth2-successor-watch-2-frame-9.png"
+    },
+    {
+      "state": "frame-18",
+      "frame": 18,
+      "file": "poki2-sixth2-successor-watch-3-frame-18.png"
+    },
+    {
+      "state": "third-stage-stable",
+      "frame": 26,
+      "file": "poki2-sixth2-successor-watch-4-third-stage-stable.png"
+    },
+    {
+      "state": "final",
+      "frame": 26,
+      "file": "poki2-sixth2-successor-watch-5-final.png"
+    }
+  ],
+  "actionError": null,
+  "captureOptions": {
+    "taskSpaceId": 4,
+    "page": "p1",
+    "arrowKeys": true,
+    "solidRgb": [
+      36,
+      113,
+      126
+    ],
+    "floorY": 540,
+    "platformScanTop": 39,
+    "scanObjects": true,
+    "stopOnPrompt": false,
+    "every": 9,
+    "outputDirectory": "/tmp/poki-part-two-sixth-door-raw/",
+    "tag": "poki2-sixth2-successor-watch",
+    "action": "/tmp/poki2-sixth2-successor-watch.js",
+    "duration": 9000
+  }
+}

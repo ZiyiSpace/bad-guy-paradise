@@ -1,0 +1,268 @@
+{
+  "id": "2-7-1",
+  "method": "Independent Pillow scan of retained visible 320-sampled PNG; no engine data.",
+  "initial_image": "poki-live/part-two-seventh-door-raw/poki2-seventh1-platform-probe-3-initial.png",
+  "palette": {
+    "background": [
+      219,
+      195,
+      108
+    ],
+    "solid": [
+      17,
+      87,
+      144
+    ]
+  },
+  "terrain_bands": [
+    {
+      "y": 108,
+      "runs": []
+    },
+    {
+      "y": 216,
+      "runs": [
+        [
+          177,
+          9
+        ],
+        [
+          189,
+          18
+        ],
+        [
+          213,
+          9
+        ],
+        [
+          225,
+          18
+        ],
+        [
+          858,
+          3
+        ],
+        [
+          864,
+          30
+        ]
+      ]
+    },
+    {
+      "y": 219,
+      "runs": [
+        [
+          858,
+          36
+        ]
+      ]
+    },
+    {
+      "y": 246,
+      "runs": [
+        [
+          870,
+          9
+        ]
+      ]
+    },
+    {
+      "y": 249,
+      "runs": [
+        [
+          870,
+          12
+        ]
+      ]
+    },
+    {
+      "y": 252,
+      "runs": [
+        [
+          0,
+          714
+        ],
+        [
+          750,
+          210
+        ]
+      ]
+    },
+    {
+      "y": 288,
+      "runs": [
+        [
+          786,
+          36
+        ]
+      ]
+    },
+    {
+      "y": 321,
+      "runs": []
+    },
+    {
+      "y": 324,
+      "runs": [
+        [
+          897,
+          27
+        ]
+      ]
+    },
+    {
+      "y": 327,
+      "runs": [
+        [
+          786,
+          36
+        ],
+        [
+          897,
+          3
+        ],
+        [
+          924,
+          3
+        ]
+      ]
+    },
+    {
+      "y": 330,
+      "runs": [
+        [
+          786,
+          36
+        ],
+        [
+          894,
+          3
+        ],
+        [
+          924,
+          6
+        ]
+      ]
+    },
+    {
+      "y": 348,
+      "runs": [
+        [
+          399,
+          18
+        ],
+        [
+          786,
+          36
+        ],
+        [
+          894,
+          3
+        ],
+        [
+          924,
+          6
+        ]
+      ]
+    },
+    {
+      "y": 357,
+      "runs": [
+        [
+          396,
+          24
+        ],
+        [
+          786,
+          36
+        ],
+        [
+          894,
+          3
+        ],
+        [
+          924,
+          6
+        ]
+      ]
+    },
+    {
+      "y": 360,
+      "runs": [
+        [
+          0,
+          960
+        ]
+      ]
+    },
+    {
+      "y": 396,
+      "runs": []
+    }
+  ],
+  "main_platforms": [
+    [
+      0,
+      252,
+      714,
+      36
+    ],
+    [
+      750,
+      252,
+      210,
+      36
+    ],
+    [
+      0,
+      360,
+      960,
+      36
+    ],
+    [
+      786,
+      288,
+      36,
+      33
+    ],
+    [
+      786,
+      327,
+      36,
+      33
+    ]
+  ],
+  "short_one_way_foothold": [
+    177,
+    216,
+    66,
+    6
+  ],
+  "spawn_visible": [
+    42,
+    222,
+    12,
+    30
+  ],
+  "door_grey": [
+    897,
+    330,
+    27,
+    30
+  ],
+  "observed": [
+    "The dashed short platform supports the actor at y186.",
+    "Approaching x595 then retreating to the short platform survives the upper volley.",
+    "After a safe wait, all upper bullets disappear; this observation does not prove every firing rule.",
+    "The actor descends through x714..750 to the lower corridor.",
+    "Walking against the exit's lower wall blocks progress at visible x774.",
+    "Jumping onto the lower button depresses it and releases three rightward projectiles, spaced 72px."
+  ],
+  "unverified": [
+    "Exact gun thresholds, finite firing count, and repeat behavior.",
+    "Lower projectile contact with the exit wall and a complete successful route.",
+    "Exact collision shapes, physical timing, native 960px drawing, HUD and phones."
+  ],
+  "original_success_observed": false,
+  "ready_for_1_to_1": false
+}

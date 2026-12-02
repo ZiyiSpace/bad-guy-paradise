@@ -1,0 +1,56 @@
+{
+  "method": "Independent PNG solid-color masks from source capture and current browser canvas.",
+  "ready_for_1_to_1": false,
+  "results": [
+    {
+      "id": "2-2-3",
+      "source": "poki-live/part-two-shapes-raw/poki4-stage3-continuous-0-original-initial.png",
+      "local": "tests/2-2-3-browser-main-start.png",
+      "comparison": "poki-part-two-stage3-source-local.png",
+      "terrain_rgb": [
+        87,
+        150,
+        117
+      ],
+      "intersection": 80400,
+      "union": 80400,
+      "changed_pixels": 0,
+      "terrain_iou": 1.0,
+      "exclusions": {
+        "hud_top_rows": 64,
+        "left_door_region": [
+          30,
+          350,
+          140,
+          435
+        ]
+      },
+      "limit": "Initial terrain mask only; excludes HUD/door, not a dynamic or whole-image equivalence result."
+    },
+    {
+      "id": "2-2-4",
+      "source": "poki-live/part-two-shapes-raw/poki4-stage4-continuous-0-stable-original-initial.png",
+      "local": "tests/2-2-4-browser-main-start.png",
+      "comparison": "poki-part-two-stage4-source-local.png",
+      "terrain_rgb": [
+        87,
+        150,
+        117
+      ],
+      "intersection": 230001,
+      "union": 230001,
+      "changed_pixels": 0,
+      "terrain_iou": 1.0,
+      "exclusions": {
+        "hud_top_rows": 64,
+        "left_door_region": [
+          30,
+          350,
+          215,
+          435
+        ]
+      },
+      "limit": "Initial terrain mask only; excludes HUD/door, not a dynamic or whole-image equivalence result."
+    }
+  ]
+}

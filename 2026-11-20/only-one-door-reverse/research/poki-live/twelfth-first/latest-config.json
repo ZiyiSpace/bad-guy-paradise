@@ -1,0 +1,17 @@
+{
+  "tag":"poki2-twelfth1-native-fourth-r8",
+  "taskSpaceId":11,
+  "page":"p1",
+  "action":"/tmp/poki2-twelfth1-fourth.js",
+  "captureModule":"/tmp/poki2-native-capture.mjs",
+  "duration":20000,
+  "outputDirectory":"/tmp/poki-twelfth-raw/",
+  "solidRgb":[78,13,105],
+  "floorY":324,
+  "doorScanTop":60,
+  "doorScanBottom":324,
+  "rowMasks":[69,72,75,78,81,84,105,108,141,144,177,180,213,216,249,252,285,288,321,324,357,360,369,372,375,378,381,384,387,393,396,429,432,465,468],
+  "allowTopLeftActor":true,
+  "allowTopRightActor":false,
+  "every":20
+}
