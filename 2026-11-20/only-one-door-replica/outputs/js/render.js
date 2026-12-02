@@ -528,7 +528,8 @@
     ctx.restore();
   }
 
-  function drawFixedPlayer(ctx, p, gravityAxis, gravityDir, jetpack) {
+  function drawFixedPlayer(ctx, p, gravityAxis, gravityDir, jetpack, rt) {
+    if (root.OODHD && rt && root.OODHD.actor(ctx,p,rt,gravityAxis,gravityDir,jetpack)) return;
     // One pose for idle, sliding, jumping and flight. Only mechanics that
     // change the physical size or gravity direction change its transform.
     var bodyW = p.w, bodyH = p.h;
@@ -828,7 +829,7 @@
 
   function draw(ctx, rt, t, opts) {
     opts = opts || {};
-    if (ART) ART.scene(ctx, rt.level);
+    if (ART) ART.scene(ctx, rt.level, ctx.getTransform());
     var shake = rt.shakeTime > 0 ? rt.shakePower * Math.min(1, rt.shakeTime / (rt.shakeTotal || 0.4)) : 0;
     var sx = opts.shakeX !== undefined ? opts.shakeX : (Math.random() - 0.5) * shake;
     var sy = opts.shakeY !== undefined ? opts.shakeY : (Math.random() - 0.5) * shake;
@@ -1426,11 +1427,15 @@
           }
           ctx.fillStyle = '#000000';
         }
-        drawFixedPlayer(ctx, player, rt.gravityAxis, rt.gravityDir, rt.jetpack);
+        drawFixedPlayer(ctx, player, rt.gravityAxis, rt.gravityDir, rt.jetpack, rt);
         ctx.restore();
       }
       }
       drawParticles(ctx, rt.particles);
+      if (root.OODHD && !rt.level.mainlineEnding && !rt.level.secondFinaleEnding) {
+        root.OODHD.deathFeedback(ctx,rt,{left:rt.level.horizontalScroll?Math.round(rt.cameraOffsetX/3)*3:0,
+          top:rt.level.verticalScroll?-Math.round(rt.cameraOffsetY/3)*3:0,viewWidth:W,viewHeight:H});
+      }
       ctx.restore();
       if (rt.level.mainlineEnding) return;
       var hud = !opts.mobileHUD && root.OODReferenceHUD &&
@@ -1503,10 +1508,14 @@
     if (rt.status !== 'dead' && !rt.portalTransit) {
       for (var actor of rt.players || [rt.player]) {
         if (rt.level.hideWinningActor && actor.hiddenAfterWin) continue;
-        drawFixedPlayer(ctx, actor, rt.gravityAxis, rt.gravityDir, rt.jetpack);
+        drawFixedPlayer(ctx, actor, rt.gravityAxis, rt.gravityDir, rt.jetpack, rt);
       }
     }
     drawParticles(ctx, rt.particles);
+    if(root.OODHD){
+      var left=rt.level.scrollX?Math.max(0,Math.min(rt.width-W,rt.player.x+rt.player.w/2-W*.46)):0;
+      root.OODHD.deathFeedback(ctx,rt,{left:left,top:0,viewWidth:W,viewHeight:H});
+    }
 
     ctx.restore();
 
@@ -1514,7 +1523,7 @@
     drawToast(ctx, rt.toast);
 
     // 死亡红闪
-    if (rt.status === 'dead' && rt.statusT < 0.34) {
+    if (!root.OODHD && rt.status === 'dead' && rt.statusT < 0.34) {
       ctx.fillStyle = 'rgba(220,40,40,' + (0.36 * (1 - rt.statusT / 0.34)) + ')';
       ctx.fillRect(0, 0, W, H);
     }
@@ -1525,6 +1534,22 @@
     }
   }
 
-  root.OODRender = { draw: draw, W: W, H: H };
+  // BEGIN HD PRESENTATION
+  function drawHD(ctx, rt, t, view, width, height) {
+    ctx.save();
+    try {
+      ctx.setTransform(1,0,0,1,0,0);
+      ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+      var matte=ctx.createLinearGradient(0,0,0,height);
+      matte.addColorStop(0,'#31486c');matte.addColorStop(.63,'#253651');matte.addColorStop(1,'#121c30');
+      ctx.fillStyle=matte;ctx.fillRect(0,0,width,height);
+      ctx.beginPath();ctx.rect(view.x,view.y,view.drawWidth,view.drawHeight);ctx.clip();
+      ctx.translate(view.x,view.y);ctx.scale(view.scale,view.scale);ctx.translate(-view.left,-view.top);
+      ctx.imageSmoothingEnabled=true;
+      draw(ctx,rt,t,{shakeX:0,shakeY:0,mobileHUD:true});
+    } finally {ctx.restore();}
+  }
+  // END HD PRESENTATION
+  root.OODRender = { draw: draw, drawHD:drawHD, W: W, H: H };
   loadTextures();
 })(typeof globalThis !== 'undefined' ? globalThis : this);

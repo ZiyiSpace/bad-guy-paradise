@@ -19,12 +19,15 @@
     root.classList.toggle('mobile-portrait', isPortrait());
     rotate.classList.toggle('hidden', !isPortrait());
     if (!callbacks) return;
-    callbacks.resetInput();
+    // A toolbar resize or fullscreen resize is not a touch cancellation.
+    // Only orientation transitions should clear live contacts.
     if (isPortrait() && !portraitPaused) {
+      callbacks.resetInput();
       portraitWasPaused = callbacks.isPaused();
       portraitPaused = true;
       callbacks.pause();
     } else if (!isPortrait() && portraitPaused) {
+      callbacks.resetInput();
       portraitPaused = false;
       if (!portraitWasPaused && menu.classList.contains('hidden')) callbacks.resume();
     }

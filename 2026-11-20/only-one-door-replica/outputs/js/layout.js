@@ -39,7 +39,7 @@
       var height = app.clientHeight - parseFloat(appStyle.paddingTop) -
         parseFloat(appStyle.paddingBottom) - hud.getBoundingClientRect().height -
         footer.getBoundingClientRect().height - playerBar.getBoundingClientRect().height -
-        parseFloat(appStyle.rowGap) * 3 - 1;
+        parseFloat(appStyle.rowGap) - 2;
       width = Math.min(width, Math.max(0, height - 2) * 16 / 9 + 2);
     }
     width = Math.max(2, Math.floor(width * 16) / 16);
