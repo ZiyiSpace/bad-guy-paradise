@@ -7,8 +7,7 @@
   var sceneCanvas = document.createElement('canvas');
   sceneCanvas.width = 960; sceneCanvas.height = 540;
   var ctx = sceneCanvas.getContext('2d');
-  var overview = false;
-  var cameraLeft = null;
+  var lastPaint = -Infinity;
   var STEP = 1 / 120;
   var LEVELS = window.LEVELS || [];
   var CORE = window.OODCore;
@@ -250,13 +249,7 @@
     else { if (challenge) challenge.cancel(); showScreen('home'); }
   };
   $('btn-rotate-home').onclick = function () { if (challenge) challenge.cancel(); showScreen('home'); };
-  $('btn-camera').onclick = function () {
-    if (!closeCameraEligible(state.rt)) return;
-    overview = !overview; cameraLeft = null;
-    $('btn-camera').textContent = overview ? '近景' : '全景';
-    $('btn-camera').setAttribute('aria-pressed', String(overview));
-    canvas.focus({preventScroll:true});
-  };
+  $('btn-camera').classList.add('hidden');
   $('v2-settings').onclick = function () { shellReturn = screenState; showScreen('settings'); };
 
   /* ── 音效（WebAudio 合成，无外部资源） ── */
@@ -496,7 +489,7 @@
     document.body.dataset.screen = 'playing';
     $('app').inert = false;
     $('v2-shell').hidden = true;
-    cameraLeft = null;
+    lastPaint = -Infinity;
     if (!keepChallenge) {
       if (challenge) challenge.cancel();
       challenge = window.OODPlayerStore.createChallenge({ levelId: LEVELS[clamp(i, 0, LEVELS.length - 1)].id });
@@ -661,35 +654,20 @@
     }
   }
 
-  function closeCameraEligible(rt) {
-    return !!(rt && !state.postFinale && /^1-1-[1-5]$/.test(rt.level.id));
-  }
-
-  // Pure view fit: world units never change; the destination always uses one
-  // uniform scale. Only the five explicitly reviewed opening layouts can crop.
+  // Fixed composition: never follow the player or change horizontal framing.
+  // Wide opening rooms may crop only the decorative top/bottom of the world.
   // BEGIN VIEW FIT
-  function fitView(width, height, ratio, touchSize, close, playerX, previousLeft, desktop) {
-    // Fill the view without stretching or a separate dark control strip.
-    // The opening rooms share a floor at y=360. Keep controls below the footline.
-    var playHeight = height;
-    var viewHeight = close ? (desktop ? 360 : Math.max(210, Math.min(360, height / ratio * 29 / 36))) : 540;
-    var viewWidth = close ? Math.min(960, viewHeight * width / height) : 960;
-    if (close && viewWidth === 960) viewHeight = Math.min(540,960 * height / width);
-    var controlReserve = desktop ? .25 : Math.min(.38, Math.max(.27,(touchSize + 24) * ratio / height));
-    var top = close ? Math.max(0,Math.min(540-viewHeight,360-viewHeight*(1-controlReserve))) : 0;
-    var left = 0;
-    if (close) {
-      var maxLeft = 960 - viewWidth;
-      left = previousLeft == null ? playerX - viewWidth * .33 : previousLeft;
-      left = Math.max(0, Math.min(maxLeft, left));
-      if (playerX < left + viewWidth * .30) left = playerX - viewWidth * .30;
-      else if (playerX > left + viewWidth * .68) left = playerX - viewWidth * .68;
-      left = Math.max(0, Math.min(maxLeft, left));
-    }
-    var scale = Math.min(width / viewWidth, playHeight / viewHeight);
-    return { left:left, top:top, viewWidth:viewWidth, viewHeight:viewHeight,
-      x:(width - viewWidth * scale) / 2, y:(playHeight - viewHeight * scale) / 2,
-      drawWidth:viewWidth * scale, drawHeight:viewHeight * scale, playHeight:playHeight, scale:scale };
+  function fitView(width, height, ratio, touchSize, opening, playerX, previousLeft, desktop) {
+    var viewWidth = 960;
+    var viewHeight = opening && !desktop ? Math.max(360, Math.min(540, 960 * height / width)) : 540;
+    var top = opening && !desktop ? Math.max(0, Math.min(540-viewHeight,360-viewHeight*.73)) : 0;
+    var scale = Math.min(width / viewWidth, height / viewHeight);
+    return {left:0,top:top,viewWidth:viewWidth,viewHeight:viewHeight,
+      x:(width-viewWidth*scale)/2,y:(height-viewHeight*scale)/2,
+      drawWidth:viewWidth*scale,drawHeight:viewHeight*scale,playHeight:height,scale:scale};
+  }
+  function renderRatio(width,height,dpr,mobile){
+    return Math.min(dpr||1,mobile?1.5:2,Math.sqrt((mobile?950000:1600000)/Math.max(1,width*height)));
   }
   // END VIEW FIT
 
@@ -700,22 +678,17 @@
     var sx = (Math.random() - 0.5) * s;
     var sy = (Math.random() - 0.5) * s;
     var bounds = canvas.getBoundingClientRect();
-    var ratio = Math.min(window.devicePixelRatio || 1, 2);
+    var mobile = window.OODMobile.isTouch();
+    var opening = !state.postFinale && !!(window.OODHD && window.OODHD.eligible(rt));
+    var ratio = opening ? renderRatio(bounds.width,bounds.height,window.devicePixelRatio,mobile) : Math.min(window.devicePixelRatio || 1, 2);
     var width = Math.max(1, Math.round(bounds.width * ratio));
     var height = Math.max(1, Math.round(bounds.height * ratio));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
-    var mobile = window.OODMobile.isTouch();
-    var eligible = closeCameraEligible(rt);
-    var cameraButton = $('btn-camera');
-    cameraButton.classList.toggle('hidden', !eligible);
-    var closeCamera = eligible && !overview;
-    var touchSize = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
-    var view = fitView(width, height, ratio, touchSize, closeCamera, rt.player.x + rt.player.w / 2, cameraLeft, !mobile);
-    cameraLeft = closeCamera ? view.left : null;
-    if (!state.postFinale && window.OODHD && window.OODHD.eligible(rt)) {
+    var view = fitView(width,height,ratio,0,opening,0,null,!mobile);
+    if (opening) {
       // Draw vectors and the existing full-size illustrated backdrop directly
       // into device pixels. No 960x540 raster intermediate in the pilot.
-      window.OODHD.draw(displayContext, rt, view, width, height, ratio, sx, sy);
+      window.OODHD.draw(displayContext, rt, view, width, height, ratio, 0, 0);
     } else {
       ctx.clearRect(0, 0, 960, 540);
       RENDER.draw(ctx, rt, rt.time, { shakeX: sx, shakeY: sy, mobileHUD: true });
@@ -750,7 +723,9 @@
       }
       if (guard >= 10) state.acc = 0;
     }
-    if (screenState === 'playing') draw();
+    // Keep the existing 120 Hz simulation. On high-refresh displays avoid
+    // painting an identical static room more than ~60 times per second.
+    if (screenState === 'playing' && now-lastPaint >= 15.2) { draw(); lastPaint=now; }
     if (now - lastChallengeHUD >= 100) {
       updateChallengeHUD();
       lastChallengeHUD = now;

@@ -5,7 +5,7 @@
 var W=960,H=540, image=typeof Image!=='undefined'?new Image():null;
 if(image) image.src='assets/cloud-clocktower-background-v2.jpg';
 var reduced=typeof matchMedia==='function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-var visual=new WeakMap(), patterns=new WeakMap();
+var visual=new WeakMap(), patterns=new WeakMap(), sceneCaches=new WeakMap();
 function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
 function eligible(rt){return !!(rt&&rt.level&&/^1-1-[1-5]$/.test(rt.level.id)&&!rt.portalTransit&&rt.gravityAxis!=='x'&&rt.gravityDir!==-1);}
 function rng(n){n=Math.sin(n*127.1+311.7)*43758.5453;return n-Math.floor(n);}
@@ -18,16 +18,13 @@ function background(c,view,t){
  c.fillStyle=grad(c,0,y,0,y+h,[[0,'#688ec4'],[.54,'#aebfd9'],[1,'#ffdfb0']]);c.fillRect(x,y,w,h);
  if(image&&image.complete&&image.naturalWidth){
   var s=Math.max(w/image.naturalWidth,h/image.naturalHeight),iw=image.naturalWidth*s,ih=image.naturalHeight*s;
-  var drift=clamp((view.left/(W-w||1)-.5)*32,-16,16);
   c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
-  // Small horizontal drift only where source overscan permits. Preserve the tower.
-  c.drawImage(image,x+(w-iw)*.52+clamp(drift,-Math.max(0,iw-w)*.35,Math.max(0,iw-w)*.35),y+(h-ih)*.42,iw,ih);c.restore();
+  c.drawImage(image,x+(w-iw)*.52,y+(h-ih)*.42,iw,ih);c.restore();
  }else{
   for(var j=0;j<9;j++){var bx=x+w*(j/8),by=y+h*(.4+.15*rng(j));ellipse(c,bx,by,w*.12,h*.16,'#f6e4c9');}
  }
  c.fillStyle=grad(c,0,y,0,y+h,[[0,'#243e6810'],[.48,'#fff1d514'],[1,'#d7b78c22']]);c.fillRect(x,y,w,h);
- // Tiny distant motes, not collision objects. No distracting foreground stars.
- if(!reduced)for(var i=0;i<11;i++){var px=x+w*rng(i+20),py=y+h*((rng(i+42)+t*.007)%1);ellipse(c,px,py,.45,.45,'#fff4d277');}
+
 }
 // Cache one high-density, seamless stone tile. Geometry still lives in world units.
 function masonry(c){
@@ -53,8 +50,7 @@ function exposed(face,all,side){
   out.forEach(function(a){if(hi<=a[0]||lo>=a[1])next.push(a);else{if(lo>a[0])next.push([a[0],lo]);if(hi<a[1])next.push([hi,a[1]]);}});out=next;
  });return out.filter(function(a){return a[1]-a[0]>.03;});
 }
-function terrain(c,rt){
- var faces=rt.solidPlatforms().filter(function(p){return !p.concealed&&p.kind!=='invisible'&&p.w>0&&p.h>0;});
+function terrain(c,faces){
  c.save();c.beginPath();faces.forEach(function(p){c.rect(p.x,p.y,p.w,p.h);});c.clip();
  c.fillStyle=masonry(c)||'#33435e';c.fillRect(-2,-2,W+4,H+4);
  c.fillStyle=grad(c,0,0,0,H,[[0,'#111c3655'],[.63,'#111c3608'],[.76,'#111c3638'],[1,'#0a172b85']]);c.fillRect(0,0,W,H);
@@ -119,10 +115,39 @@ function actor(c,p,rt){
  path(c,'M-8 -22 Q0 -24 8 -22 L5 -19 Q-2 -18 -8 -20 Z','#c85a42','#733842',.8);ellipse(c,-5,-21,2.1,1.3,'#f5a36e');
  c.restore();c.restore();
 }
-function draw(c,rt,view,width,height,ratio,sx,sy){
- c.save();c.setTransform(1,0,0,1,0,0);c.fillStyle='#16233a';c.fillRect(0,0,width,height);c.beginPath();c.rect(view.x,view.y,view.drawWidth,view.drawHeight);c.clip();
- c.translate(view.x,view.y);c.scale(view.scale,view.scale);c.translate(-view.left,-view.top);background(c,view,rt.time);
- c.translate(sx||0,sy||0);terrain(c,rt);portal(c,rt.door,rt);actor(c,rt.player,rt);
+// Static background and settled terrain are cached at the final pixel size.
+ // A changing pit is rendered from live collision faces, never a stale snapshot.
+ function surface(w,h){var a=document.createElement('canvas');a.width=w;a.height=h;return a;}
+ function worldTransform(c,view){
+  c.beginPath();c.rect(view.x,view.y,view.drawWidth,view.drawHeight);c.clip();
+  c.translate(view.x,view.y);c.scale(view.scale,view.scale);c.translate(-view.left,-view.top);
+ }
+ function geometryKey(faces){return faces.map(function(p){return [p.x,p.y,p.w,p.h].join(',');}).join(';');}
+ function drawScene(c,rt,view,width,height){
+  var key=[width,height,view.left,view.top,view.viewWidth,view.viewHeight,view.x,view.y,view.scale,image&&image.complete&&image.naturalWidth||0].join(':');
+  var cache=sceneCaches.get(c);
+  if(!cache||cache.key!==key){
+   cache={key:key,bg:surface(width,height),ground:surface(width,height),last:null,ready:null};
+   var b=cache.bg.getContext('2d');b.fillStyle='#16233a';b.fillRect(0,0,width,height);
+   b.save();worldTransform(b,view);background(b,view,0);b.restore();
+   sceneCaches.set(c,cache);
+  }
+  var faces=rt.solidPlatforms().filter(function(p){return !p.concealed&&p.kind!=='invisible'&&p.w>0&&p.h>0;});
+  var current=geometryKey(faces);
+  if(cache.ready===current){c.drawImage(cache.ground,0,0);return;}
+  if(cache.last===current){
+   var g=cache.ground.getContext('2d');g.setTransform(1,0,0,1,0,0);g.drawImage(cache.bg,0,0);
+   g.save();worldTransform(g,view);terrain(g,faces);g.restore();cache.ready=current;
+   c.drawImage(cache.ground,0,0);
+  }else{
+   // Moving/growing holes are exact this frame; don't rebuild a large cache every tick.
+   c.drawImage(cache.bg,0,0);c.save();worldTransform(c,view);terrain(c,faces);c.restore();
+  }
+  cache.last=current;
+ }
+ function draw(c,rt,view,width,height,ratio,sx,sy){
+ c.save();c.setTransform(1,0,0,1,0,0);drawScene(c,rt,view,width,height);
+ worldTransform(c,view);portal(c,rt.door,rt);actor(c,rt.player,rt);
  (rt.particles||[]).forEach(function(p){c.save();c.globalAlpha=clamp(p.life/p.max,0,1);ellipse(c,p.x,p.y,p.r||1,p.r||1,p.color||'#ffe9b3');c.restore();});c.restore();
  c.save();c.setTransform(ratio,0,0,ratio,0,0);var mid=width/ratio/2,top=12;
  for(var i=0;i<5;i++){var x=mid+(i-2)*15;c.fillStyle=i<rt.level.stage?'#f7d798':'#1f304777';c.strokeStyle='#ffedc2';c.lineWidth=1;c.beginPath();c.moveTo(x,top);c.lineTo(x+4,top+4);c.lineTo(x,top+8);c.lineTo(x-4,top+4);c.closePath();c.fill();c.stroke();}

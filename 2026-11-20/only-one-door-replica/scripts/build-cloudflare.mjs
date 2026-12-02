@@ -82,7 +82,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v2.5-native-vector-pilot', source, destination, bundleName, styleName,
+  version: 'v2.6-fixed-camera-performance', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false
