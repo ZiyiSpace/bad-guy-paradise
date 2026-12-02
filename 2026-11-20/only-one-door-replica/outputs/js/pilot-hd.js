@@ -120,6 +120,42 @@ function deathOrigin(p,view){
   edgeX:x<view.left?1:x>right?-1:0,edgeY:y<view.top?1:y>bottom?-1:0};
 }
 // END ACTION POLICY
+// BEGIN SHAPE ART
+// Shape puzzles need the drawn body to follow the physical extents, even
+// at extreme aspect ratios. Keep the ordinary pose exactly at normal size.
+var shapeBounds=null;
+function spriteReady(){return knight&&knight.complete&&knight.naturalWidth===512&&knight.naturalHeight===80;}
+function frameBounds(frame){
+ if(!shapeBounds){
+  shapeBounds=[];
+  try{
+   var sheet=document.createElement('canvas');sheet.width=512;sheet.height=80;
+   var sc=sheet.getContext('2d',{willReadFrequently:true});sc.drawImage(knight,0,0);
+   var rgba=sc.getImageData(0,0,512,80).data;
+   for(var f=0;f<8;f++){
+    var l=64,r=-1,t=80,b=-1;
+    for(var yy=0;yy<80;yy++)for(var xx=0;xx<64;xx++){
+     if(rgba[(yy*512+f*64+xx)*4+3]>12){l=Math.min(l,xx);r=Math.max(r,xx);t=Math.min(t,yy);b=Math.max(b,yy);}
+    }
+    shapeBounds.push(r>=l?{x:l,y:t,w:r-l+1,h:b-t+1}:{x:0,y:0,w:64,h:77});
+   }
+  }catch(e){shapeBounds=[];}
+ }
+ return shapeBounds[frame]||{x:0,y:0,w:64,h:77};
+}
+function shapeBlend(rt,p,w,h){
+ if(!(rt.level&&rt.level.shapeAnimation)&&!(p.size&&p.size!=='normal')&&!rt.shapeTween)return 0;
+ var ph=rt.level&&rt.level.physics||{},normalW=ph.playerW||22,normalH=ph.playerH||34;
+ return clamp(Math.max(Math.abs(Math.log(w/normalW)),Math.abs(Math.log(h/normalH)))/Math.log(1.6),0,1);
+}
+function shapeSpriteRect(b,w,h,scale,mix){
+ // Cross-fade the dimensions, not the sprite. At full deformation the
+ // visible artwork is exactly the collision width/height and feet anchor.
+ var ordinaryX=(b.x-39)*scale,ordinaryY=(b.y-77)*scale;
+ return {x:ordinaryX*(1-mix)-w*.5*mix,y:ordinaryY*(1-mix)-h*mix,
+  w:b.w*scale*(1-mix)+w*mix,h:b.h*scale*(1-mix)+h*mix};
+}
+// END SHAPE ART
 function actor(c,p,rt,gravityAxis,gravityDir){
  var v=visual.get(p);if(!v){v={ground:!!p.onGround,land:-10};visual.set(p,v);}
  if(p.onGround&&!v.ground)v.land=rt.time;v.ground=!!p.onGround;
@@ -130,12 +166,24 @@ function actor(c,p,rt,gravityAxis,gravityDir){
  var bodyH=horizontal?p.w:p.h,bodyW=horizontal?p.h:p.w;
  var local=horizontal?{onGround:p.onGround,vx:(p.vy||0),vy:(p.vx||0)*dir}:{onGround:p.onGround,vx:p.vx,vy:(p.vy||0)*dir};
  var frame=actionFrame(local,rt,rt.time-v.land<.09),scale=bodyH*1.22/61;
+ var mix=shapeBlend(rt,p,bodyW,bodyH);
  // Preserve the established foot anchor under horizontal/inverted gravity.
  c.save();c.translate(p.x+p.w/2,p.y+p.h/2);
  if(horizontal)c.rotate(-dir*Math.PI/2);else c.scale(1,dir);
  c.translate(0,bodyH/2);
  if(!dead&&!won&&p.onGround)ellipse(c,0,.65,Math.min(9,bodyW*.75),2.2,'#111a2f77');
- c.scale(p.face<0?-scale:scale,scale);
+ if(mix>0&&spriteReady()){
+  var b=frameBounds(frame),rect=shapeSpriteRect(b,bodyW,bodyH,scale,mix);
+  c.scale(p.face<0?-1:1,1);
+  c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+  if(won)c.globalAlpha*=Math.max(0,1-age/.27);
+  c.drawImage(knight,frame*64+b.x,b.y,b.w,b.h,rect.x,rect.y,rect.w,rect.h);
+  c.restore();return;
+ }
+ // Asset-loading fallback keeps the new mascot and independent dimensions.
+ var sx=scale*(1-mix)+bodyW/42*mix,sy=scale*(1-mix)+bodyH/43*mix;
+ c.scale(p.face<0?-sx:sx,sy);
+ if(mix>0)c.translate(6*mix,0);
  if(dead){c.scale(1+age*3,1-age*3);}
  if(won){c.globalAlpha*=Math.max(0,1-age/.27);c.scale(1-age,1-age);}
  if(!dead&&!won&&p.onGround){var squash=Math.max(0,1-(rt.time-v.land)/.095)*.09;c.scale(1+squash,1-squash);}
@@ -240,10 +288,12 @@ function doorLight(c,d,rt){
  c.restore();
 }
 function sharedActor(c,p,rt,axis,dir,jetpack){
- // Special compact or jetpack bodies retain their established exact silhouette.
  var h=axis==='x'?p.w:p.h,w=axis==='x'?p.h:p.w;
- if(jetpack||h<20||w<10||w/h>1.25||w/h<.24)return false;
- if(!knight||!knight.complete||knight.naturalWidth!==512||knight.naturalHeight!==80)return false;
+ if(jetpack||!(w>0&&h>0))return false;
+ var shape=!!(rt.level&&rt.level.shapeAnimation)||!!rt.shapeTween||!!(p.size&&p.size!=='normal');
+ // Never fall back to the 12x29 bitmap during a shape puzzle, including
+ // a tiny body or a width/height tween. Jetpacks keep their specific art.
+ if(!shape&&(h<20||w<10||w/h>1.25||w/h<.24||!spriteReady()))return false;
  actor(c,p,rt,axis,dir);return true;
 }
 root.OODHD={eligible:eligible,draw:draw,exposed:exposed,actor:sharedActor,
