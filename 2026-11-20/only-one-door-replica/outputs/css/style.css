@@ -907,3 +907,58 @@ html.touch-device .caption {
   html.touch-device #stage-wrap { display: block; padding: 0; }
   html.touch-device #touch { position: fixed; min-height: 0; }
 }
+
+/* V2 game navigation and stage */
+body { background: #111e34; }
+#v2-shell { position: fixed; inset: 0; z-index: 30; overflow: auto; color: #fff4d9;
+  background: linear-gradient(90deg,rgba(13,28,50,.89),rgba(20,37,64,.12)),url('../assets/cloud-clocktower-background-v2.jpg') center/cover; }
+#v2-shell[hidden] { display: none; }
+.v2-nav { display:flex; align-items:center; justify-content:space-between; padding: max(20px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)); }
+#v2-shell button { cursor:pointer; color:inherit; border:1px solid #e6c48d66; background:#162942c9; border-radius:14px; padding:15px 24px; font:600 16px system-ui; min-height:48px; }
+#v2-shell button:focus-visible { outline:3px solid #ffdf9b; outline-offset:4px; }
+#v2-shell button:disabled { opacity:.45; cursor:default; }
+#v2-content { margin: min(9vh,90px) auto 40px; width:min(100% - 48px,1080px); }
+#v2-content h1 { margin:0 0 24px; font:900 clamp(34px,6vw,80px)/1.1 system-ui; letter-spacing:.05em; text-shadow:0 4px 0 #26344b; }
+#v2-content > button { display:block; margin:14px 0; min-width:260px; }
+#v2-content .v2-primary { background:#efd09a; color:#18243b; border:0; box-shadow:0 5px 0 #957049; }
+.v2-subtitle { font-size:22px; letter-spacing:.3em; margin:0 0 40px; }
+#v2-content .v2-chapter { display:inline-flex; align-items:end; width:30%; min-width:230px; min-height:210px; margin-right:2%; background:linear-gradient(0deg,#14243f,transparent),url('../assets/cloud-clocktower-background-v2.jpg') center/cover; text-align:left; }
+.chapter-2 { background-position:70% center !important; }
+.chapter-3 { background-position:right center !important; }
+.v2-door { display:inline-block; vertical-align:top; padding:16px; margin:8px; border:1px solid #dcb67c66; border-radius:18px; background:#13243ed9; }
+.v2-door h2 { font-size:16px; margin:0 0 14px; }
+.v2-door button { margin:3px; padding:12px !important; }
+#v2-content label { display:block; padding:20px 0; }
+#v2-content input { display:block; width:260px; margin-top:20px; }
+body:not([data-screen="playing"]) #app { visibility:hidden; }
+.feature-overlay { z-index:60; }
+#footer, .player-bar, #btn-menu, #btn-ranking, #btn-mute { display:none !important; }
+#app { grid-template-rows:auto 1fr; }
+#btn-mobile-menu { display:inline-flex !important; }
+@media (max-width:600px) {
+ #v2-content { margin-top:8vh; }
+ #v2-content > button { width:100%; }
+ #v2-content .v2-chapter { width:100%; min-height:140px; }
+ .v2-nav { padding:16px; }
+ .v2-subtitle { font-size:17px; }
+}
+@media (max-height:480px) {
+ #v2-content { margin-top:10px; }
+ #v2-content h1 { font-size:38px; margin-bottom:12px; }
+ .v2-subtitle { margin-bottom:18px; font-size:16px; }
+ #v2-content > button { margin:9px 0; padding:11px 22px; }
+ #v2-content .v2-chapter { min-height:150px; margin-right:2%; }
+ .v2-nav { padding:10px 24px; }
+}
+
+#btn-mobile-menu::after { content:'暂停'; }
+html.touch-device #btn-mobile-menu::after { content:none; }
+#btn-camera { display:none; }
+html.touch-device #btn-camera { display:block; }
+
+.v2-chapter { flex-direction:column; justify-content:flex-end; align-items:flex-start !important; vertical-align:top; gap:8px; }
+.v2-chapter span { font-size:13px; color:#f5dfb7; }
+#hud .level-meta { display:none; }
+
+body[data-screen=home] .v2-nav > span { visibility:hidden; }
+.v2-controls { font-size:13px; color:#f4dfbc; margin:20px 0; }

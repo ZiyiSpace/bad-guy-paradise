@@ -80,7 +80,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'r129-mobile-landscape', source, destination, bundleName, styleName,
+  version: 'v2-experience-sample', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: true, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false
