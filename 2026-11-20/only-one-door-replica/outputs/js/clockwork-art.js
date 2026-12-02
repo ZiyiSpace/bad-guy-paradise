@@ -12,6 +12,27 @@
   var profiles = new WeakMap(), scenes = new WeakMap();
   var backgrounds = new Map(), BACKGROUND_LIMIT = 4;
   var backgroundImage = null;
+  // Generated sprite crops, enabled only for the first five reviewed rooms.
+  var pilotScenes = new WeakMap(), pilotAssets = Object.create(null);
+  if (typeof Image !== 'undefined') {
+    ['knight','stone','edge','portal','banner'].forEach(function(name) {
+      var img = new Image(); img.src = 'assets/v22/' + name + '.webp'; pilotAssets[name] = img;
+    });
+  }
+  function pilot(ctx) { return pilotScenes.get(ctx) === true; }
+  function asset(name) {
+    var img = pilotAssets[name]; return img && img.complete && img.naturalWidth ? img : null;
+  }
+  function pilotKnight(ctx,p) {
+    var img = pilot(ctx) && asset('knight');
+    if (!img || p.h < 20 || p.w < 10) return false;
+    // Keep the foot anchor exactly at the physical sole; scarf is decorative.
+    var h = p.h, w = Math.min(h * img.naturalWidth / img.naturalHeight, p.w + 10);
+    ctx.save(); ctx.translate(p.x + p.w/2, p.y + p.h);
+    if (p.face < 0) ctx.scale(-1,1);
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(img, -w/2, -h, w, h); ctx.restore(); return true;
+  }
   if (typeof Image !== 'undefined') {
     var suppliedBackground = new Image();
     suppliedBackground.onload = function () {
@@ -106,7 +127,7 @@
     profiles.set(level, result);
     return result;
   }
-  function scene(ctx, level) { scenes.set(ctx, profile(level)); }
+  function scene(ctx, level) { scenes.set(ctx, profile(level)); pilotScenes.set(ctx, /^1-1-[1-5]$/.test(level.id || '')); }
   function quiet(ctx) { return !!(scenes.get(ctx) && scenes.get(ctx).quiet); }
 
   function canvas(w, h) {
@@ -446,7 +467,16 @@
     if (!entry[key]) entry[key] = ctx.createPattern(brick, 'repeat');
     return entry[key];
   }
-  function fillStone(ctx, isQuiet) { ctx.fillStyle = brickPattern(ctx, isQuiet) || C.stone; }
+  function fillStone(ctx, isQuiet) {
+    var img = pilot(ctx) && asset('stone');
+    if (img) {
+      if (!patterns.has(ctx)) patterns.set(ctx,Object.create(null));
+      var entry = patterns.get(ctx);
+      if (!entry.pilot) entry.pilot = ctx.createPattern(img,'repeat');
+      ctx.fillStyle = entry.pilot || C.stone; return;
+    }
+    ctx.fillStyle = brickPattern(ctx, isQuiet) || C.stone;
+  }
   function platform(ctx, x, y, w, h, bottomTrim) {
     if (w <= 0 || h <= 0) return;
     // Large floors and ceilings use the same opaque material as platforms.
@@ -466,6 +496,11 @@
     var capY = bottomTrim ? y + h - cap : y;
     ctx.fillStyle = calm && bottomTrim ? '#89909e' : calm ? '#c5b69b' : C.edge;
     ctx.fillRect(x, capY, w, cap);
+    var edgeImage = pilot(ctx) && asset('edge');
+    if (edgeImage) {
+      var tileW = Math.max(24, cap * edgeImage.naturalWidth / edgeImage.naturalHeight);
+      for (var ex = Math.floor(x / tileW) * tileW; ex < x + w; ex += tileW) ctx.drawImage(edgeImage,ex,capY,tileW,cap);
+    }
     ctx.fillStyle = calm ? '#eee4cd40' : '#fff2d080'; ctx.fillRect(x, capY, w, Math.min(1, cap));
     ctx.fillStyle = '#b18b6555'; ctx.fillRect(x, capY + cap - 2, w, 2);
     ctx.strokeStyle = '#8d745f85'; ctx.lineWidth = 1;
@@ -570,6 +605,12 @@
     ctx.globalAlpha *= d.alpha === undefined ? 1 : d.alpha;
     var x = d.x, y = d.y, w = d.w, h = d.h, trim = Math.min(4, w / 6);
     ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+    var img = pilot(ctx) && asset('portal');
+    if (img) {
+      ctx.imageSmoothingEnabled = true; ctx.drawImage(img,x,y,w,h);
+      if (won) { ctx.fillStyle = '#fff1cb50'; ctx.fillRect(x,y,w,h); }
+      ctx.restore(); return;
+    }
     ctx.fillStyle = '#70533c'; ctx.fillRect(x, y, w, h);
     ctx.fillStyle = '#e8ba70'; ctx.fillRect(x + 1, y + 1, w - 2, h - 2);
     var g = ctx.createLinearGradient(x, y, x + w, y + h);
@@ -594,6 +635,6 @@
   root.OODClockwork = {
     background: drawBackground, colors: C, platform: platform, ceiling: ceiling, pixels: pixels,
     door: door, fillStone: fillStone, gear: gear, decorations: decorations, hudColor: hudColor,
-    sceneryColor: sceneryColor, scene: scene, profile: profile
+    sceneryColor: sceneryColor, scene: scene, profile: profile, pilotKnight: pilotKnight, pilotAsset: asset, isPilot: pilot
   };
 })(typeof globalThis !== 'undefined' ? globalThis : this);

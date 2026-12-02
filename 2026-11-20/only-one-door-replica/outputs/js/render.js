@@ -529,6 +529,7 @@
   }
 
   function drawFixedPlayer(ctx, p, gravityAxis, gravityDir, jetpack) {
+    if (ART && ART.pilotKnight && gravityAxis !== 'x' && gravityDir === 1 && !jetpack && ART.pilotKnight(ctx,p)) return;
     // One pose for idle, sliding, jumping and flight. Only mechanics that
     // change the physical size or gravity direction change its transform.
     var bodyW = p.w, bodyH = p.h;
@@ -1152,6 +1153,17 @@
           visibleHeight === undefined ? solid.h : visibleHeight, /ceiling|roof/.test(solid.id));
       }
       ART.decorations(ctx, rt, t);
+      // Decorative banner stays inside solid floor, never on a playable surface or hidden hazard.
+      if (ART.isPilot(ctx)) {
+        var flag = ART.pilotAsset('banner');
+        if (flag) {
+          for (var floor of rt.solidPlatforms()) {
+            if (floor.concealed || floor.kind === 'invisible' || floor.y !== 360 || floor.h < 65 || floor.w < 130) continue;
+            ctx.save(); ctx.beginPath(); ctx.rect(floor.x,floor.y,floor.w,floor.h); ctx.clip();
+            ctx.drawImage(flag, floor.x + Math.min(85, floor.w * .23), floor.y + 8, 25, 34); ctx.restore();
+          }
+        }
+      }
       if (rt.playerOrbit && rt.playerOrbit.active && !rt.playerOrbit.hideMarker) {
         var orbitMarker = rt.playerOrbit;
         ctx.save();

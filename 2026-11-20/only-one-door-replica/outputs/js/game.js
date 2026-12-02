@@ -634,10 +634,14 @@
   // uniform scale. Only the five explicitly reviewed opening layouts can crop.
   // BEGIN VIEW FIT
   function fitView(width, height, ratio, touchSize, close, playerX, previousLeft) {
-    var playHeight = close ? Math.max(1, height - Math.min(height * .27, (touchSize + 26) * ratio)) : height;
-    var viewHeight = close ? Math.max(230, Math.min(290, playHeight / ratio * 29 / 32)) : 540;
-    var viewWidth = close ? Math.max(420, Math.min(960, viewHeight * width / playHeight)) : 960;
-    var top = close ? 360 - viewHeight * .80 : 0;
+    // Fill the view without stretching or a separate dark control strip.
+    // The opening rooms share a floor at y=360. Keep controls below the footline.
+    var playHeight = height;
+    var viewHeight = close ? Math.max(210, Math.min(360, height / ratio * 29 / 36)) : 540;
+    var viewWidth = close ? Math.min(960, viewHeight * width / height) : 960;
+    if (close && viewWidth === 960) viewHeight = Math.min(540,960 * height / width);
+    var controlReserve = Math.min(.38, Math.max(.27,(touchSize + 24) * ratio / height));
+    var top = close ? Math.max(0,Math.min(540-viewHeight,360-viewHeight*(1-controlReserve))) : 0;
     var left = 0;
     if (close) {
       var maxLeft = 960 - viewWidth;
@@ -679,7 +683,7 @@
     matte.addColorStop(0, '#31486c'); matte.addColorStop(.63, '#253651'); matte.addColorStop(1, '#121c30');
     displayContext.fillStyle = matte;
     displayContext.fillRect(0, 0, width, height);
-    displayContext.imageSmoothingEnabled = view.scale < 1;
+    displayContext.imageSmoothingEnabled = true;
     displayContext.drawImage(sceneCanvas, view.left, view.top, view.viewWidth, view.viewHeight,
       view.x, view.y, view.drawWidth, view.drawHeight);
     var badge = $('invert-badge');
